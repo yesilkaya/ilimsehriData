@@ -30,6 +30,102 @@
     "url": "https://backup.qurango.net/radio/khalid_aljileel/stream.mp3"
   },
   {
+    "id": "33",
+    "nameTr": "Abdurrahman es-Südeys",
+    "nameFa": "عبدالرحمن السدیس",
+    "url": "https://backup.qurango.net/radio/abdulrahman_alsudaes/stream.mp3"
+  },
+  {
+    "id": "2",
+    "nameTr": "Ebu Bekir eş-Şatri",
+    "nameFa": "شيخ ابوبکر الشاطری",
+    "url": "https://backup.qurango.net/radio/shaik_abu_bakr_al_shatri/stream.mp3"
+  },
+  {
+    "id": "75",
+    "nameTr": "Mahmud Halil el-Husari",
+    "nameFa": "محمود خليل الحصري",
+    "url": "https://backup.qurango.net/radio/mahmoud_khalil_alhussary_mojawwad/stream.mp3"
+  },
+  {
+    "id": "14",
+    "nameTr": "Halid el-Kahtani",
+    "nameFa": "خالد القحطانی",
+    "url": "https://backup.qurango.net/radio/khaled_alqahtani/stream.mp3"
+  },
+  {
+    "id": "53",
+    "nameTr": "Nasır el-Katami",
+    "nameFa": "ناصر القطامي",
+    "url": "https://backup.qurango.net/radio/nasser_alqatami/stream.mp3"
+  },
+  {
+    "id": "56",
+    "nameTr": "Hani er-Rifai",
+    "nameFa": "هانی بن عبدالرحمن الرفاعی",
+    "url": "https://backup.qurango.net/radio/hani_arrifai/stream.mp3"
+  },
+  {
+    "id": "3",
+    "nameTr": "Ahmed el-Acemi",
+    "nameFa": "إبراهیم العسیری",
+    "url": "https://backup.qurango.net/radio/ahmad_alajmy/stream.mp3"
+  },
+  {
+    "id": "59",
+    "nameTr": "Yasir el-Kuraşi",
+    "nameFa": "یاسر القرشی",
+    "url": "https://backup.qurango.net/radio/yasser_alqurashi/stream.mp3"
+  },
+  {
+    "id": "91",
+    "nameTr": "İbrahim ed-Dosari",
+    "nameFa": "ولید بن محمد النائحی",
+    "url": "https://backup.qurango.net/radio/ibrahim_aldosari/stream.mp3"
+  },
+  {
+    "id": "111",
+    "nameTr": "Abdurrahman el-Macid",
+    "nameFa": "عبدالرحمن الماجد",
+    "url": "https://backup.qurango.net/radio/abdulrahman_almajed/stream.mp3"
+  },
+  {
+    "id": "90",
+    "nameTr": "Mahmud er-Rifai",
+    "nameFa": "محمود الرفاعی",
+    "url": "https://backup.qurango.net/radio/mahmood_al_rifai/stream.mp3"
+  },
+  {
+    "id": "5",
+    "nameTr": "Ahmed Sabir",
+    "nameFa": "احمد صابر",
+    "url": "https://backup.qurango.net/radio/ahmad_saber/stream.mp3"
+  },
+  {
+    "id": "120",
+    "nameTr": "Ahmed Halil Şahin",
+    "nameFa": "أحمد خليل شاهين",
+    "url": "https://backup.qurango.net/radio/ahmad_shaheen/stream.mp3"
+  },
+  {
+    "id": "100",
+    "nameTr": "Ahmed et-Trablusi",
+    "nameFa": "احمد الطرابلسی",
+    "url": "https://backup.qurango.net/radio/ahmed_altrabulsi/stream.mp3"
+  },
+  {
+    "id": "1",
+    "nameTr": "İbrahim el-Akdar",
+    "nameFa": "ابراهيم الاخضر",
+    "url": "https://backup.qurango.net/radio/ibrahim_alakdar/stream.mp3"
+  },
+  {
+    "id": "10925",
+    "nameTr": "Kur'an Anlamlarının Türkçe Tercümesi",
+    "nameFa": "ترجمه معانی قرآن کریم به زبان ترکی",
+    "url": "https://backup.qurango.net/radio/translation_quran_turkish/stream.mp3"
+  },
+  {
     "id": "109057",
     "nameTr": "Sabah Zikirleri",
     "nameFa": "اذکار صبحگاهی",
@@ -40,11 +136,5 @@
     "nameTr": "Akşam Zikirleri",
     "nameFa": "اذكار شام",
     "url": "https://backup.qurango.net/radio/athkar_masa/stream.mp3"
-  },
-  {
-    "id": "10925",
-    "nameTr": "Kur'an Anlamlarının Türkçe Tercümesi",
-    "nameFa": "ترجمه معانی قرآن کریم به زبان ترکی",
-    "url": "https://backup.qurango.net/radio/translation_quran_turkish/stream.mp3"
   }
 ]
