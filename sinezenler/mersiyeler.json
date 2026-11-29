@@ -24,14 +24,6 @@
     "duration": 346
   },
   {
-    "id": "499",
-    "title": "İntikam",
-    "artist": "Seccad Muhammedi",
-    "audio_url": "https://hekimane.com/wp-content/uploads/2026/11/mersiye-499.mp3",
-    "cover_url": "https://api.ehlibeytradyo.com/storage/v1/object/public/radio-covers/covers/1791635271994-32d846e8-754b-46c1-bc2b-5fc0d42e0d91.jpg",
-    "duration": 197
-  },
-  {
     "id": "360",
     "title": "Ayrılık Kaderimizdir",
     "artist": "Mehdi Resuli",
@@ -1206,14 +1198,6 @@
     "audio_url": "https://muzik.ehlibeytradyo.com/1782919727938-mehdi_resuli_-_heyd_r_baba_dunya_yalan_dunyadi_2021.mp3",
     "cover_url": "https://api.ehlibeytradyo.com/storage/v1/object/public/covers/1782919729040-cover.webp",
     "duration": 383
-  },
-  {
-    "id": "649",
-    "title": "Rehberin Yolu Apaçıktır",
-    "artist": "Meysam Motiee",
-    "audio_url": "https://muzik.ehlibeytradyo.com/tracks/1792668448741-8704fcd1-c1e5-4d80-8a9b-78963ef6c9d3.mp3",
-    "cover_url": "https://api.ehlibeytradyo.com/storage/v1/object/public/radio-covers/covers/1792668454481-f5f1905f-63ff-4a2d-ab5a-d82e5845075d.jpg",
-    "duration": 189
   },
   {
     "id": "286",
@@ -2872,14 +2856,6 @@
     "duration": 255
   },
   {
-    "id": "116",
-    "title": "Ey Rehberim",
-    "artist": "Hüseyin Sotoodeh",
-    "audio_url": "https://muzik.ehlibeytradyo.com/1787908225008-ey_rehberim.mp3",
-    "cover_url": "https://api.ehlibeytradyo.com/storage/v1/object/public/covers/1787908224471-cover.webp",
-    "duration": 199
-  },
-  {
     "id": "317",
     "title": "Hayat Suyu",
     "artist": "Mohammad Hossein Haddadian",
@@ -4038,14 +4014,6 @@
     "audio_url": "https://muzik.ehlibeytradyo.com/tracks/1792744624692-02ae3d88-531d-41a8-9c28-0ebb820b937f.mp3",
     "cover_url": "https://api.ehlibeytradyo.com/storage/v1/object/public/radio-covers/covers/1792744632877-c7640cab-e99f-40e2-945e-9639e2c13c9c.jpg",
     "duration": 305
-  },
-  {
-    "id": "448",
-    "title": "Rehberimin Sevgisiyle",
-    "artist": "Hosein Taheri",
-    "audio_url": "https://muzik.ehlibeytradyo.com/tracks/1791354848197-0c52a4c9-017c-4cb0-bb73-63882006465d.mp3",
-    "cover_url": "https://api.ehlibeytradyo.com/storage/v1/object/public/radio-covers/covers/1791354854371-fd0a1551-ca4e-406c-8d0f-bee0156ec4e2.jpg",
-    "duration": 220
   },
   {
     "id": "455",
