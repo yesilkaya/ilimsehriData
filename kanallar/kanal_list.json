@@ -33,12 +33,7 @@
     "title": "İmam Rıza Haremi – Azadi Avlusu",
     "image": "https://w7.pngwing.com/pngs/963/936/png-transparent-imam-reza-shrine-haram-shia-islam-pilgr-imam-reza-gold-religious-pilgrim-thumbnail.png",
     "url": "https://newlive.nasimrezvan.com/hls/Azadi-Sahn/index.m3u8"
-  },
-  {
-    "title": "İmam Rıza Haremi – Goharşad Avlusu",
-    "image": "https://wsrv.nl/?url=cdn.heyatonline.ir/Haram/2025/08/03/3f618bdf-ac5e-49c1-878c-549da8a41e57.jpeg&w=512&output=png",
-    "url": "https://newlive.nasimrezvan.com/hls/Goharshad-Sahn/index.m3u8"
-  },
+  }
   {
     "title": "İmam Rıza Haremi – Türbe Programları",
     "image": "https://wsrv.nl/?url=cdn.heyatonline.ir/Haram/2025/08/03/fbd9b71e-25b0-4cdc-9cfa-1de890cabc84.jpeg&w=512&output=png",
@@ -53,10 +48,5 @@
     "title": "Kazımiye – İmam Musa Kâzım ve İmam Muhammed Cevad Türbesi",
     "image": "https://kerbelatur.com/wp-content/uploads/2018/06/Kaz%C4%B1meyn.jpg",
     "url": "https://live.aljawadain.org/live/broadcast/playlist.m3u8"
-  },
-  {
-    "title": "Samarra – İmam Hadi ve İmam Hasan Askerî Türbesi",
-    "image": "https://kerbelatur.com/wp-content/uploads/2018/06/%C4%B0mam_Hadi.jpg",
-    "url": "https://stream.alkafeel.net/live/alkafeel/rAa5PGot3/manifest.m3u8"
   }
 ]
