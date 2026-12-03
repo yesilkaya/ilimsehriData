@@ -16,7 +16,47 @@
   },
   {
     "title": "İmam Rıza Haremi",
-    "image": "https://cdn.heyatonline.ir/Haram/2025/08/03/8879fde5-6c10-4dc2-b06b-db28a2ffd1fd.jpeg",
+    "image": "https://w7.pngwing.com/pngs/198/421/png-transparent-imam-reza-shrine-safar-shahada-shia-islam-imam-reza-ahl-albayt-smh-reza-thumbnail.png",
     "url": "https://newlive.nasimrezvan.com/hls/Enghelab-Sahn/index.m3u8"
+  },
+  {
+    "title": "Hz. Fatıma Masume Türbesi",
+    "image": "http://commons.wikishia.net/w/images/thumb/a/ac/%D8%B1%D9%88%D8%B2_%D8%B9%D8%A7%D8%B4%D9%88%D8%B1%D8%A7_%D8%AF%D8%B1_%D8%AD%D8%B1%D9%85_%D8%AD%D8%B6%D8%B1%D8%AA_%D9%85%D8%B9%D8%B5%D9%88%D9%85%D9%87.jpg/600px-%D8%B1%D9%88%D8%B2_%D8%B9%D8%A7%D8%B4%D9%88%D8%B1%D8%A7_%D8%AF%D8%B1_%D8%AD%D8%B1%D9%85_%D8%AD%D8%B6%D8%B1%D8%AA_%D9%85%D8%B9%D8%B5%D9%88%D9%85%D9%87.jpg",
+    "url": "https://media.tekye.net/play/sYggPj476DfV5s8xuc5UR27hUNSRIdkT.m3u8"
+  },
+  {
+    "title": "İmam Rıza Haremi – Zarih",
+    "image": "https://w7.pngwing.com/pngs/685/494/png-transparent-imam-reza-shrine-tafsir-al-mizan-shia-islam-social-app-imam-reza-shrine-islam-ahl-albayt-tableware-thumbnail.png",
+    "url": "https://newlive.nasimrezvan.com/hls/Rawzeh-ye-Monavvareh/index.m3u8"
+  },
+  {
+    "title": "İmam Rıza Haremi – Azadi Avlusu",
+    "image": "https://w7.pngwing.com/pngs/963/936/png-transparent-imam-reza-shrine-haram-shia-islam-pilgr-imam-reza-gold-religious-pilgrim-thumbnail.png",
+    "url": "https://newlive.nasimrezvan.com/hls/Azadi-Sahn/index.m3u8"
+  },
+  {
+    "title": "İmam Rıza Haremi – Goharşad Avlusu",
+    "image": "https://wsrv.nl/?url=cdn.heyatonline.ir/Haram/2025/08/03/3f618bdf-ac5e-49c1-878c-549da8a41e57.jpeg&w=512&output=png",
+    "url": "https://newlive.nasimrezvan.com/hls/Goharshad-Sahn/index.m3u8"
+  },
+  {
+    "title": "İmam Rıza Haremi – Türbe Programları",
+    "image": "https://wsrv.nl/?url=cdn.heyatonline.ir/Haram/2025/08/03/fbd9b71e-25b0-4cdc-9cfa-1de890cabc84.jpeg&w=512&output=png",
+    "url": "https://newlive.nasimrezvan.com/hls/Shrine-Programs/index.m3u8"
+  },
+  {
+    "title": "Kerbela",
+    "image": "https://static.vecteezy.com/system/resources/thumbnails/017/257/680/small_2x/watercolor-beautiful-painted-islamic-mosque-png.png",
+    "url": "https://stream.alkafeel.net/live/alkafeel/playlist.m3u8"
+  },
+  {
+    "title": "Kazımiye – İmam Musa Kâzım ve İmam Muhammed Cevad Türbesi",
+    "image": "https://kerbelatur.com/wp-content/uploads/2018/06/Kaz%C4%B1meyn.jpg",
+    "url": "https://live.aljawadain.org/live/broadcast/playlist.m3u8"
+  },
+  {
+    "title": "Samarra – İmam Hadi ve İmam Hasan Askerî Türbesi",
+    "image": "https://kerbelatur.com/wp-content/uploads/2018/06/%C4%B0mam_Hadi.jpg",
+    "url": "https://stream.alkafeel.net/live/alkafeel/rAa5PGot3/manifest.m3u8"
   }
 ]
