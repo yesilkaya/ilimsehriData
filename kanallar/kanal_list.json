@@ -13,5 +13,10 @@
     "title": "Kudüs TV",
     "image": "https://www.kudustv.com.tr/assets/img/logo.png",
     "url": "https://yayin3.haber100.com/kudustvapp/kudustv/playlist.m3u8"
+  },
+  {
+    "title": "İmam Rıza Haremi",
+    "image": "https://cdn.heyatonline.ir/Haram/2025/08/03/8879fde5-6c10-4dc2-b06b-db28a2ffd1fd.jpeg",
+    "url": "https://newlive.nasimrezvan.com/hls/Enghelab-Sahn/index.m3u8"
   }
 ]
