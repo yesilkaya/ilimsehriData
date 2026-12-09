@@ -1,6 +1,15 @@
 {
   "versions": [
     {
+      "version": "3.2.22",
+      "versionCode": 64,
+      "notes": [
+        "Soru & Cevap bölümünde kendi sorularınızı görebilir, yanıtlandığında bildirim alabilir ve soru ile cevabı paylaşabilirsiniz.",
+        "Kâbe ve İmam Ali Türbesi canlı yayınları eklendi.",
+        "Ana sayfada uygulama içi genel arama özelliği getirildi."
+      ]
+    },
+    {
       "version": "3.2.21",
       "versionCode": 63,
       "notes": [
