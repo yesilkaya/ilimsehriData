@@ -1,0 +1,361 @@
+{
+  "eyyamullah": [
+    {
+      "id": 1,
+      "miladi": "02/01/2026",
+      "hicri": "13 Recep 1447",
+      "ack": "İmam Ali’nin (a.s) Kutlu Doğumu",
+      "kategori": "3"
+    },
+    {
+      "id": 2,
+      "miladi": "10/01/2026",
+      "hicri": "21 Recep 1447",
+      "ack": "İmam Muhammed Taki’nin (a.s) Kutlu Doğumu",
+      "kategori": "3"
+    },
+    {
+      "id": 3,
+      "miladi": "13/01/2026",
+      "hicri": "24 Recep 1447",
+      "ack": "Hayber Kalesi'nin İmam Ali (a.s) tarafından fethedilmesi",
+      "kategori": "2"
+    },
+    {
+      "id": 4,
+      "miladi": "14/01/2026",
+      "hicri": "25 Recep 1447",
+      "ack": "İmam Musa-i Kazım'ın (a.s) Şehadeti",
+      "kategori": "1"
+    },
+    {
+      "id": 5,
+      "miladi": "15/01/2026",
+      "hicri": "26 Recep 1447",
+      "ack": "Hz. Ebu Talip'in Vefatı",
+      "kategori": "2"
+    },
+    {
+      "id": 6,
+      "miladi": "16/01/2026",
+      "hicri": "27 Recep 1447",
+      "ack": "Meb'es Bayramı - Hz. Resullah'ın (s.a.a) peygamber seçildiği gün",
+      "kategori": "2"
+    },
+    {
+      "id": 7,
+      "miladi": "18/01/2026",
+      "hicri": "29 Recep 1447",
+      "ack": "Müminlerin annesi Hz.Hatice'nin (s.a) Vefatı",
+      "kategori": "1"
+    },
+    {
+      "id": 8,
+      "miladi": "20/01/2026",
+      "hicri": "1 Şaban 1447",
+      "ack": "Şaban Ayı'nın Başlangıcı",
+      "kategori": "2"
+    },
+    {
+      "id": 9,
+      "miladi": "22/01/2026",
+      "hicri": "3 Şaban 1447",
+      "ack": "İmam Hüseyin'in (a.s) Kutlu Doğumu",
+      "kategori": "3"
+    },
+    {
+      "id": 10,
+      "miladi": "23/01/2026",
+      "hicri": "4 Şaban 1447",
+      "ack": "Alemdar Hz. Abbas’ın (a.s) Doğumu",
+      "kategori": "3"
+    },
+    {
+      "id": 11,
+      "miladi": "24/01/2026",
+      "hicri": "5 Şaban 1447",
+      "ack": "İmam Zeynel Abidin'in (a.s) Kutlu Doğumu",
+      "kategori": "3"
+    },
+    {
+      "id": 12,
+      "miladi": "03/02/2026",
+      "hicri": "15 Şaban 1447",
+      "ack": "İmam Mehdi'nin (a.s) Kutlu Doğumu",
+      "kategori": "3"
+    },
+    {
+      "id": 13,
+      "miladi": "19/02/2026",
+      "hicri": "1 Ramazan 1447",
+      "ack": "Ramazan Ayı'nın Başlangıcı",
+      "kategori": "2"
+    },
+    {
+      "id": 14,
+      "miladi": "05/03/2026",
+      "hicri": "15 Ramazan 1447",
+      "ack": "İmam Hasan'ın (a.s) Kutlu Doğumu",
+      "kategori": "3"
+    },
+    {
+      "id": 15,
+      "miladi": "08/03/2026",
+      "hicri": "18 Ramazan 1447",
+      "ack": "Muhtemel Kadir Gecesi - 1.İhya ",
+      "kategori": "2"
+    },
+    {
+      "id": 16,
+      "miladi": "10/03/2026",
+      "hicri": "20 Ramazan 1447",
+      "ack": "Muhtemel Kadir Gecesi - 2.İhya ",
+      "kategori": "2"
+    },
+    {
+      "id": 17,
+      "miladi": "11/03/2026",
+      "hicri": "21 Ramazan 1447",
+      "ack": "İmam Ali'nin (a.s) Şehadeti",
+      "kategori": "1"
+    },
+    {
+      "id": 18,
+      "miladi": "12/03/2026",
+      "hicri": "22 Ramazan 1447",
+      "ack": "Muhtemel Kadir Gecesi - 3.İhya ",
+      "kategori": "2"
+    },
+    {
+      "id": 19,
+      "miladi": "20/03/2026",
+      "hicri": "1 Şevval 1447",
+      "ack": "Ramazan Bayramı 1.Gün",
+      "kategori": "2"
+    },
+    {
+      "id": 20,
+      "miladi": "21/03/2026",
+      "hicri": "2 Şevval 1447",
+      "ack": "Ramazan Bayramı 2.Gün",
+      "kategori": "2"
+    },
+    {
+      "id": 21,
+      "miladi": "22/03/2026",
+      "hicri": "3 Şevval 1447",
+      "ack": "Ramazan Bayramı 3.Gün",
+      "kategori": "2"
+    },
+    {
+      "id": 22,
+      "miladi": "13/04/2026",
+      "hicri": "25 Şevval 1447",
+      "ack": "İmam Cafer-i Sadık'ın (a.s) Şehadeti",
+      "kategori": "1"
+    },
+    {
+      "id": 23,
+      "miladi": "28/04/2026",
+      "hicri": "11 Zilkade 1447",
+      "ack": "İmam Rıza'nın (a.s) Kutlu Doğumu",
+      "kategori": "3"
+    },
+    {
+      "id": 24,
+      "miladi": "17/05/2026",
+      "hicri": "29 Zilkade 1447",
+      "ack": "İmam Muhammed Taki'nin (a.s) Şehadeti",
+      "kategori": "1"
+    },
+    {
+      "id": 25,
+      "miladi": "24/05/2026",
+      "hicri": "7 Zilhicce 1447",
+      "ack": "İmam Muhammed Bagır'ın (a.s) Şehadeti",
+      "kategori": "1"
+    },
+    {
+      "id": 26,
+      "miladi": "27/05/2026",
+      "hicri": "10 Zilhicce 1447",
+      "ack": "Kurban Bayramı 1.gün",
+      "kategori": "2"
+    },
+    {
+      "id": 27,
+      "miladi": "28/05/2026",
+      "hicri": "11 Zilhicce 1447",
+      "ack": "Kurban Bayramı 2.gün",
+      "kategori": "2"
+    },
+    {
+      "id": 28,
+      "miladi": "29/05/2026",
+      "hicri": "12 Zilhicce 1447",
+      "ack": "Kurban Bayramı 3.gün",
+      "kategori": "2"
+    },
+    {
+      "id": 29,
+      "miladi": "30/05/2026",
+      "hicri": "13 Zilhicce 1447",
+      "ack": "Kurban Bayramı 4.gün",
+      "kategori": "2"
+    },
+    {
+      "id": 30,
+      "miladi": "10/06/2026",
+      "hicri": "15 Zilhicce 1447",
+      "ack": "İmam Ali Naki'nin (a.s) Kutlu Doğumu",
+      "kategori": "3"
+    },
+    {
+      "id": 31,
+      "miladi": "04/06/2026",
+      "hicri": "18 Zilhicce 1447",
+      "ack": "Gadir-i Hum Bayramı",
+      "kategori": "3"
+    },
+    {
+      "id": 32,
+      "miladi": "16/06/2026",
+      "hicri": "1 Muharrem 1447",
+      "ack": "Matem Ayı Başlangıcı",
+      "kategori": "1"
+    },
+    {
+      "id": 33,
+      "miladi": "19/06/2026",
+      "hicri": "4 Muharrem 1447",
+      "ack": "Dünya Hz. Ali Asgar Günü",
+      "kategori": "1"
+    },
+    {
+      "id": 34,
+      "miladi": "25/06/2026",
+      "hicri": "10 Muharrem 1447",
+      "ack": "Aşura Günü",
+      "kategori": "1"
+    },
+    {
+      "id": 35,
+      "miladi": "10/07/2026",
+      "hicri": "25 Muharrem 1447",
+      "ack": "İmam Zeynel Abidin'in (a.s) Şehadeti",
+      "kategori": "1"
+    },
+    {
+      "id": 36,
+      "miladi": "21/07/2026",
+      "hicri": "7 Safer 1447",
+      "ack": "İmam Musa-i Kazım'ın (a.s) Kutlu Doğumu",
+      "kategori": "3"
+    },
+    {
+      "id": 37,
+      "miladi": "03/08/2026",
+      "hicri": "20 Safer 1447",
+      "ack": "Erbain",
+      "kategori": "1"
+    },
+    {
+      "id": 38,
+      "miladi": "11/08/2026",
+      "hicri": "28 Safer 1447",
+      "ack": "Hz. Peygamber(s.a.a) ve İmam Hasan'ın (a.s) Şehadetleri",
+      "kategori": "1"
+    },
+    {
+      "id": 39,
+      "miladi": "13/08/2026",
+      "hicri": "29 Safer 1447",
+      "ack": "İmam Rıza'nın (a.s) Şehadeti",
+      "kategori": "1"
+    },
+    {
+      "id": 40,
+      "miladi": "21/08/2026",
+      "hicri": "8 Rebiülevvel 1447",
+      "ack": "İmam Hasan Askeri'nin (a.s) Şehadeti",
+      "kategori": "1"
+    },
+    {
+      "id": 41,
+      "miladi": "30/08/2026",
+      "hicri": "17 Rebiülevvel 1447",
+      "ack": "Hz. Peygamber (s.a.a) ve İmam Cafer-i Sadık'ın (a.s) Kutlu Doğumları",
+      "kategori": "3"
+    },
+    {
+      "id": 42,
+      "miladi": "19/09/2026",
+      "hicri": "8 Rebiülahir 1447",
+      "ack": "İmam Hasan Askeri'nin (a.s) Kutlu Doğumu",
+      "kategori": "3"
+    },
+    {
+      "id": 43,
+      "miladi": "23/10/2026",
+      "hicri": "13 Cemadiyelevvel 1447",
+      "ack": "Hz. Fatımatü’z-Zehra (s.a)'nın  Şehadeti - 1.Rivayet",
+      "kategori": "1"
+    },
+    {
+      "id": 44,
+      "miladi": "12/11/2026",
+      "hicri": "03 Cemaziyelahir 1447",
+      "ack": "Hz. Fatımatü’z-Zehra (s.a)'nın  Şehadeti - 2.Rivayet",
+      "kategori": "1"
+    },
+    {
+      "id": 45,
+      "miladi": "29/11/2026",
+      "hicri": "20 Cemaziyelahir 1447",
+      "ack": "Hz. Fatımatü’z-Zehra (s.a)'nın  Kutlu Doğumu",
+      "kategori": "3"
+    },
+    {
+      "id": 46,
+      "miladi": "10/12/2026",
+      "hicri": "1 Recep 1447",
+      "ack": "Recep Ayı'nın Başlangıcı",
+      "kategori": "2"
+    },
+    {
+      "id": 47,
+      "miladi": "10/12/2026",
+      "hicri": "1 Recep 1447",
+      "ack": "İmam Muhammed Bagır'ın (a.s) Kutlu Doğumu",
+      "kategori": "3"
+    },
+    {
+      "id": 48,
+      "miladi": "12/12/2026",
+      "hicri": "3 Recep 1447",
+      "ack": "İmam Ali Naki'nin (a.s) Şehadeti",
+      "kategori": "1"
+    },
+    {
+      "id": 49,
+      "miladi": "18/12/2026",
+      "hicri": "9 Recep 1447",
+      "ack": "Hz. Ali Asgar'ın Doğumu",
+      "kategori": "3"
+    },
+    {
+      "id": 50,
+      "miladi": "19/12/2026",
+      "hicri": "10 Recep 1447",
+      "ack": "İmam Muhammed Taki'nin (a.s) Kutlu Doğumu",
+      "kategori": "3"
+    },
+    {
+      "id": 51,
+      "miladi": "22/12/2026",
+      "hicri": "13 Recep 1447",
+      "ack": "İmam Ali’nin (a.s) Kutlu Doğumu",
+      "kategori": "3"
+    }
+  ]
+}
