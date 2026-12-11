@@ -4,12 +4,13 @@
   "version": "v1",
   "reciter": "Halwachi",
   "babCount": 100,
+  "fullAudio": "full.mp3",
   "source": {
     "text": "https://www.duas.org/data_v2/dua-jawshan-kabeer.json",
     "timing": "https://www.duas.org/data_v2/dua-jawshan-kabeer-timing.json",
     "audio": "https://mp3.duas.org/Ramdhan%20Special/dua-jawshan-kabeer-halwachi.mp3",
     "reciter": "Halwachi",
-    "note": "Kaynak yalnızca hazırlık içindir; uygulama GitHub içeriğini kullanır."
+    "note": "Uygulama tek parça full.mp3 çalar; babs[].startMs/endMs tam dosya zamanıdır."
   },
   "babs": [
     {
