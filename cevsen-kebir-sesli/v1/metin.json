@@ -1,0 +1,5405 @@
+{
+  "id": "cevsen-kebir-sesli",
+  "title": "Cevşen-i Kebîr (Sesli)",
+  "version": "v1",
+  "language": "ar",
+  "note": "Türkçe meal bu kaynakta yok; İngilizce çeviri meal olarak kullanılmaz.",
+  "babs": [
+    {
+      "bab": 1,
+      "titleEn": "To overcome difficulties",
+      "lines": [
+        {
+          "arapca": "اللَّهُمَّ إِنِّي أَسْألُكَ بِاسْمِكَ يَا اللَّهُ",
+          "transliteration": "allahumma in-ne as-aluka bis-mika yal-lah"
+        },
+        {
+          "arapca": "يَا رَحْمَنُ يَا رَحِيمُ",
+          "transliteration": "ya rahmanu ya rahem"
+        },
+        {
+          "arapca": "يَا كَرِيمُ يَا مُقِيمُ",
+          "transliteration": "ya karemu ya muqem"
+        },
+        {
+          "arapca": "يَا عَظِيمُ يَا قَدِيمُ",
+          "transliteration": "ya `azemu ya qadem"
+        },
+        {
+          "arapca": "يَا عَلِيمُ يَا حَلِيمُ يَا حَكِيمُ",
+          "transliteration": "a `alemu ya halemu ya hakem"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 2,
+      "titleEn": "To seek help",
+      "lines": [
+        {
+          "arapca": "يَا سَيِّدَ السَّادَاتِ",
+          "transliteration": "ya say-yidas-sadat"
+        },
+        {
+          "arapca": "يَا مُجِيبَ الدَّعَوَاتِ",
+          "transliteration": "ya mujebad-da`awat"
+        },
+        {
+          "arapca": "يَا رَافِعَ الدَّرَجَاتِ",
+          "transliteration": "ya rafia'd-darajat"
+        },
+        {
+          "arapca": "يَا وَلِيَّ الْحَسَنَاتِ",
+          "transliteration": "ya wale-yal-hasanat"
+        },
+        {
+          "arapca": "يَا غَافِرَ الْخَطِيئَاتِ",
+          "transliteration": "ya ghafiral-khate-at"
+        },
+        {
+          "arapca": "يَا مُعْطِيَ الْمَسْأَلاتِ",
+          "transliteration": "ya mua'-ti-yal-mas-alat"
+        },
+        {
+          "arapca": "يَا قَابِلَ التَّوْبَاتِ",
+          "transliteration": "ya qabilat-taw-bat"
+        },
+        {
+          "arapca": "يَا سَامِعَ الأَصْوَاتِ",
+          "transliteration": "ya samia'l-as-wat"
+        },
+        {
+          "arapca": "يَا عَالِمَ الْخَفِيَّاتِ",
+          "transliteration": "ya `aalimal-khafe-yat"
+        },
+        {
+          "arapca": "يَا دَافِعَ الْبَلِيَّاتِ",
+          "transliteration": "ya dafia'l-bale-yat"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 3,
+      "titleEn": "To attain honor, dignity",
+      "lines": [
+        {
+          "arapca": "يَا خَيْرَ الْغافِرِينَ",
+          "transliteration": "ya khayral-ghafiren"
+        },
+        {
+          "arapca": "يَا خَيْرَ الْفَاتِحِينَ",
+          "transliteration": "ya khayral-fatihen"
+        },
+        {
+          "arapca": "يَا خَيْرَ النَّاصِرِينَ",
+          "transliteration": "ya khayran-nasiren"
+        },
+        {
+          "arapca": "يَا خَيْرَ الْحَاكِمِينَ",
+          "transliteration": "ya khayral-hakimen"
+        },
+        {
+          "arapca": "يَا خَيْرَ الرَّازِقِينَ",
+          "transliteration": "ya khayrar-raziqen"
+        },
+        {
+          "arapca": "يَا خَيْرَ الْوَارِثِينَ",
+          "transliteration": "ya khayral-warithen"
+        },
+        {
+          "arapca": "يَا خَيْرَ الْحَامِدِينَ",
+          "transliteration": "ya khayral-hamiden"
+        },
+        {
+          "arapca": "يَا خَيْرَ الذَّاكِرِينَ",
+          "transliteration": "ya khayradh-dhakiren"
+        },
+        {
+          "arapca": "يَا خَيْرَ الْمُنْزِلِينَ",
+          "transliteration": "ya khayral-munzilen"
+        },
+        {
+          "arapca": "يَا خَيْرَ الْمُحْسِنِينَ",
+          "transliteration": "ya khayral-muh-sinen"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 4,
+      "titleEn": "To acquire nobility",
+      "lines": [
+        {
+          "arapca": "يَا مَن لَّهُ الْعِزَّةُ وَالْجَمَالُ",
+          "transliteration": "ya mal-lahul-i`iz-zatu wal-jamal"
+        },
+        {
+          "arapca": "يَا مَن لَّهُ الْقُدْرَةُ وَالْكَمَالُ",
+          "transliteration": "ya mal-lahul-qud-ratu wal-kamal"
+        },
+        {
+          "arapca": "يَا مَن لَّهُ الْمُلْكُ وَالجَلاَلُ",
+          "transliteration": "ya mal-lahul-mul-ku wal-jalal"
+        },
+        {
+          "arapca": "يَا مَنْ هُوَ الْكَبِيرُ الْمُتَعَاِل",
+          "transliteration": "ya man huwal-kaberul-muta`aal"
+        },
+        {
+          "arapca": "يَا مُنْشِئَ السَّحَابِ الثِّقَاِل",
+          "transliteration": "ya mun-shias-sahabilth-thiqal"
+        },
+        {
+          "arapca": "يَا مَنْ هُوَ شَدِيدُ الْمِحَاِل",
+          "transliteration": "ya man huwa shadedul-mihal"
+        },
+        {
+          "arapca": "يَا مَنْ هُوَ سَرِيعُ الْحِسَابِ",
+          "transliteration": "ya man huwa sareu'l-hisab"
+        },
+        {
+          "arapca": "يَا مَنْ هُوَ شَدِيدُ الْعِقَابِ",
+          "transliteration": "ya man huwa shadedul-i`iqab"
+        },
+        {
+          "arapca": "يَا مَنْ عِنْدَهُ حُسْنُ الثَّوَابِ",
+          "transliteration": "ya man i`indahu hus-nuth-thawab"
+        },
+        {
+          "arapca": "يَا مَنْ عِنْدَهُ أُمُّ الْكِتَابِ",
+          "transliteration": "ya man i`indahu ummul-kitab"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 5,
+      "titleEn": "To achieve renown, success",
+      "lines": [
+        {
+          "arapca": "اللَّهُمَّ إِنِّي أَسْألُكَ بِاسْمِكَ",
+          "transliteration": "allahumma in-ne as-aluka bis-mika"
+        },
+        {
+          "arapca": "يَا حَنَّانُ يَا مَنَّانُ",
+          "transliteration": "ya han-nanu ya man-nan"
+        },
+        {
+          "arapca": "يَا دَيَّانُ يَا بُرْهَانُ",
+          "transliteration": "ya day-yanu ya bur-han"
+        },
+        {
+          "arapca": "يَا سُلْطَانُ يَا رِضْوَانُ",
+          "transliteration": "ya sul-tanu ya rizwan"
+        },
+        {
+          "arapca": "يَا غُفْرَانُ يَا سُبْحَانَُا مُسْتَعَانُ",
+          "transliteration": "ya ghuf-ranu ya sub-hanu ya mus-ta`aa"
+        },
+        {
+          "arapca": "يَا ذَا الْمَنِّ وَالْبَيَانِ",
+          "transliteration": "ya dhal-man-ni wal-bayan"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 6,
+      "titleEn": "To obtain blessings, ranks",
+      "lines": [
+        {
+          "arapca": "يَا مَنْ تَواضَعَ كُلُّ شَىْءٍ لِعَظَمَتِهِ",
+          "transliteration": "ya man tawadha`a kul-lu shayil-li-a'zamatihi"
+        },
+        {
+          "arapca": "يَا مَنِ اسْتَسلَمَ كُلُّ شَیْ‏ءٍ لِّقُدْرَتِهِ",
+          "transliteration": "ya manis-taslama kul-lu shayil-li-qud-ratih"
+        },
+        {
+          "arapca": "يَا مَن ذَلَّ كُلُّ شَیْ‏ءٍ لِّعِزَّتِهِ",
+          "transliteration": "ya man dhal-la kul-lu shayil-li-i`iz-zatih"
+        },
+        {
+          "arapca": "يَا مَنْ خَضَعَ كُلُّ شَیْ‏ءٍ لِّهَيْبَتِهِ",
+          "transliteration": "ya man khadha`a kul-lu shayil-li-haybatih"
+        },
+        {
+          "arapca": "يَا مَنْ انْقَادَ كُلُّ شَیْ‏ءٍ مِّنْ خَشْيَتِهِ",
+          "transliteration": "ya manin-qada kul-lu shayim-min khash-yatih"
+        },
+        {
+          "arapca": "يَا مَن تَشَقَّقَتِ الْجِبَالُ مِن مَّخَافَتِهِ",
+          "transliteration": "ya man tashaq-qaqatil-jibalu mim-makhafatih"
+        },
+        {
+          "arapca": "يَا مَن قَامَتِ السَّمَاوَاتُ بِأَمْرِهِ",
+          "transliteration": "ya man qamatis-samawatu bi-am-rih"
+        },
+        {
+          "arapca": "يَا مَنْ اسْتَقَرَّتِ الأَرَضُونَ بِإِذْنِهِ",
+          "transliteration": "ya manis-taqar-ratil-aradhuna biidhnih"
+        },
+        {
+          "arapca": "يَا مَن يُّسَبِّحُ الرَّعْدُ بِحَمْدِهِ",
+          "transliteration": "ya may-yusab-bihur-ra`a-du biham-dih"
+        },
+        {
+          "arapca": "يَا مَن لا يَعْتَدِي عَلَى أَهْلِ مَمْلَكَتِهِ",
+          "transliteration": "ya mal-la ya`tade `ala ah-li mam-lakatih"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 7,
+      "titleEn": "To disperse calamities",
+      "lines": [
+        {
+          "arapca": "يَا غَافِرَ الْخَطَايَا",
+          "transliteration": "ya ghafiral-khataya"
+        },
+        {
+          "arapca": "يَا كَاشِفَ الْبَلاَيَا",
+          "transliteration": "ya kashifal-balaya"
+        },
+        {
+          "arapca": "يَا مُنْتَهَى الرَّجَايَا",
+          "transliteration": "ya mun-tahar-rajaya"
+        },
+        {
+          "arapca": "يَا مُجْزِلَ الْعَطَايَا",
+          "transliteration": "ya muj-zilal-a'taya"
+        },
+        {
+          "arapca": "يَا وَاهِبَ الْهَدَايَا",
+          "transliteration": "ya wahibal-hadaya"
+        },
+        {
+          "arapca": "يَا رَازِقَ الْبَرَايَا",
+          "transliteration": "ya raziqal-baraya"
+        },
+        {
+          "arapca": "يَا قَاضِي الْمَنَايَا",
+          "transliteration": "ya qadhiyal-manaya"
+        },
+        {
+          "arapca": "يَا سَامِعَ الشَّكَايَا",
+          "transliteration": "ya samia'ash-shakaya"
+        },
+        {
+          "arapca": "يَا بَاعِثَ الْبَرَايَا",
+          "transliteration": "ya bai`ithal-baraya"
+        },
+        {
+          "arapca": "يَا مُطْلِقَ الأُسَارَى",
+          "transliteration": "ya mut-liqal-usara"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 8,
+      "titleEn": "To ask pardon",
+      "lines": [
+        {
+          "arapca": "يَا ذَا الْحَمْدِ وَالثَّنَاءِ",
+          "transliteration": "ya dhal-ham-di wath-thana-i"
+        },
+        {
+          "arapca": "يَا ذَا الْفَخْرِ وَالْبَهَاءِ",
+          "transliteration": "ya dhal-fakh-ri wal-baha-i"
+        },
+        {
+          "arapca": "يَا ذَا الْمَجْدِ وَالسَّنَاءِ",
+          "transliteration": "ya dhal-maj-di was-sana-i"
+        },
+        {
+          "arapca": "يَا ذَا الْعَهْدِ وَالْوَفَاءِ",
+          "transliteration": "ya dhal-a'h-di wal-wafa-i"
+        },
+        {
+          "arapca": "يَا ذَا الْعَفْوِ وَالرِّضَاءِ",
+          "transliteration": "ya dhal-a'f-wi war-ridha"
+        },
+        {
+          "arapca": "يَا ذَا الْمَنِّ وَالْعَطَاءِ",
+          "transliteration": "ya dhal-man-ni wal-a'ta-i"
+        },
+        {
+          "arapca": "يَا ذَا الْفَصْلِ وَالْقَضَاءِ",
+          "transliteration": "ya dhal-fas-li wal-qadha-i"
+        },
+        {
+          "arapca": "يَا ذَا الْعِزِّ وَالْبَقَاءِ",
+          "transliteration": "ya dhal-i`iz-zi wal-baqa"
+        },
+        {
+          "arapca": "يَا ذَا الْجُودِ وَالسَّخَاءِ",
+          "transliteration": "ya dhal-judi was-sakha-i"
+        },
+        {
+          "arapca": "يَا ذَا الآلاءِ وَالنَّعْمَاءِ",
+          "transliteration": "ya dhal-a-la-i wan-na`a-ma-i"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 9,
+      "titleEn": "To clear away fear, disease",
+      "lines": [
+        {
+          "arapca": "اللَّهُمَّ إِنِّي أَسْألُكَ بِاسْمِكَ",
+          "transliteration": "allahumma in-ne as-aluka bis-mika"
+        },
+        {
+          "arapca": "يَا مَانِعُ يَا دَافِعُ",
+          "transliteration": "ya maniu' ya dafiu'"
+        },
+        {
+          "arapca": "يَا رَافِعُ يَا صَانِعُ",
+          "transliteration": "ya rafiu' ya saniu'"
+        },
+        {
+          "arapca": "يَا نَافِعُ يَا سَامِعُ",
+          "transliteration": "ya nafiu' ya samiu'"
+        },
+        {
+          "arapca": "يَا جَامِعُ يَا شَافِعُ",
+          "transliteration": "ya jamiu' ya shafiu'"
+        },
+        {
+          "arapca": "يَا وَاسِعُ يَا مُوسِعُ",
+          "transliteration": "ya wasiu' ya musiu'"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 10,
+      "titleEn": "To get conduct approved",
+      "lines": [
+        {
+          "arapca": "يَا صَانِعَ كُلِّ مصْنُوعٍ",
+          "transliteration": "ya sania' kul-li ms-nui`in"
+        },
+        {
+          "arapca": "يَّا خَاِلقَ كُلِّ مَخْلُوقٍ",
+          "transliteration": "ya khaliqa kul-li makh-luq"
+        },
+        {
+          "arapca": "يَّا رَازِقَ كُلِّ مَرْزُوقٍ",
+          "transliteration": "ya raziqa kul-li marzuq"
+        },
+        {
+          "arapca": "يَّا مَاِلكَ كُلِّ مَمْلُوكٍ",
+          "transliteration": "ya malika kul-li mam-luk"
+        },
+        {
+          "arapca": "يَّا كَاشِفَ كُلِّ مَكْرُوبٍ",
+          "transliteration": "ya kashifa kul-li mak-rub"
+        },
+        {
+          "arapca": "يَّا فَاِرجَ كُلِّ مَهْمُومٍ",
+          "transliteration": "ya farija kul-li mahum"
+        },
+        {
+          "arapca": "يَّا رَاحِمَ كُلِّ مَرْحُومٍ",
+          "transliteration": "ya rahima kul-li mar-hum"
+        },
+        {
+          "arapca": "يَّا نَاصِرَ كُلِّ مَخْذُولٍ",
+          "transliteration": "ya nasira kul-li makh-dhul"
+        },
+        {
+          "arapca": "يَّا سَاتِرَ كُلِّ مَعْيُوبٍ",
+          "transliteration": "ya satira kul-li ma`a-yub"
+        },
+        {
+          "arapca": "يَّا مَلْجَأَ كُلِّ مَطْرُودٍ",
+          "transliteration": "ya mal-ja kul-li mat-rud"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 11,
+      "titleEn": "To avoid evil and gain prosperity",
+      "lines": [
+        {
+          "arapca": "يَا عُدَّتِي عِنْدَ شِدَّتِي",
+          "transliteration": "ya u'd-date i`inda shid-date"
+        },
+        {
+          "arapca": "يَا رَجَائِي عِنْدَ مُصِيبَتِي",
+          "transliteration": "ya raja-e i`inda musebate"
+        },
+        {
+          "arapca": "يَا مُؤْنِسِي عِنْدَ وَحْشَتِي",
+          "transliteration": "ya mu-nise i`inda wah-shate"
+        },
+        {
+          "arapca": "يَا صَاحِبِي عِنْدَ غُرْبَتِي",
+          "transliteration": "ya sahibe i`inda ghur-bate"
+        },
+        {
+          "arapca": "يَا وَلِيِّي عِنْدَ نِعْمَتِي",
+          "transliteration": "ya wale-ye i`inda nia'-mate"
+        },
+        {
+          "arapca": "يَا غِيَاثِي عِنْدَ كُرْبَتِي",
+          "transliteration": "ya ghiyathe i`inda kur-bate"
+        },
+        {
+          "arapca": "يَا دَلِيلِي عِنْدَ حَيْرَتِي",
+          "transliteration": "ya dalele i`inda hayrate"
+        },
+        {
+          "arapca": "يَا غِنَائِي عِنْدَ افْتِقَارِي",
+          "transliteration": "ya ghina-e i`indaf-tiqare"
+        },
+        {
+          "arapca": "يَا مَلْجَئِي عِنْدَ اضْطِرَارِي",
+          "transliteration": "ya mal-jae i`indadh-tirare"
+        },
+        {
+          "arapca": "يَا مُعِينِي عِنْدَ مَفْزَعِي",
+          "transliteration": "ya mue'ene i`inda mafzae'e"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 12,
+      "titleEn": "To dismiss affliction and secure good fortune",
+      "lines": [
+        {
+          "arapca": "يَا عَلاَّمَ الْغُيُوبِ",
+          "transliteration": "ya `al-lamal-ghuyub"
+        },
+        {
+          "arapca": "يَا غَفَّارَ الذُّنُوبِ،",
+          "transliteration": "ya ghaf-faradh-dhunub"
+        },
+        {
+          "arapca": "يَا سَتَّارَ الْعُيُوبِ",
+          "transliteration": "ya sat-taral-u'yub"
+        },
+        {
+          "arapca": "يَا كَاشِفَ الْكُرُوبِ",
+          "transliteration": "ya kashifal-kurub"
+        },
+        {
+          "arapca": "يَا مُقَلِّبَ الْقُلُوبِ",
+          "transliteration": "ya muqal-libal-qulub"
+        },
+        {
+          "arapca": "يَا طَبِيبَ الْقُلُوبِ",
+          "transliteration": "ya tabebal-qulub"
+        },
+        {
+          "arapca": "يَا مُنَوِّرَ الْقُلُوبِ",
+          "transliteration": "ya munaw-wiral-qulubi,"
+        },
+        {
+          "arapca": "يَا أَنِيسَ الْقُلُوبِ",
+          "transliteration": "ya anesal-qulub"
+        },
+        {
+          "arapca": "يَا مُفَرِّجَ الْهُمُومِ",
+          "transliteration": "ya mufar-rijal-humum"
+        },
+        {
+          "arapca": "يَا مُنَفِّسَ الْغُمُومِ",
+          "transliteration": "ya munaf-fisal-ghumum"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 13,
+      "titleEn": "To cure eye disease",
+      "lines": [
+        {
+          "arapca": "اللَّهُمَّ إِنِّي أَسْألُكَ بِاسْمِكَ",
+          "transliteration": "allahumma in-ne as-aluka bis-mika"
+        },
+        {
+          "arapca": "يَا جَلِيلُ يَا جَمِيلُ",
+          "transliteration": "ya jalelu ya jamel"
+        },
+        {
+          "arapca": "يَا وَكِيلُ يَا كَفِيلُ",
+          "transliteration": "ya wakelu ya kafel"
+        },
+        {
+          "arapca": "يَا دَلِيلُ يَا قَبِيلُ",
+          "transliteration": "ya dalelu ya qabel"
+        },
+        {
+          "arapca": "يَا مُدِيلُ يَا مُنِيلُ",
+          "transliteration": "ya mudelu ya munel"
+        },
+        {
+          "arapca": "يَا مُقِيلُ يَا مُحِيلُ",
+          "transliteration": "ya muqelu ya muhel"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 14,
+      "titleEn": "To increase health",
+      "lines": [
+        {
+          "arapca": "يَا دَلِيلَ الْمُتَحَيِّرِينَ",
+          "transliteration": "ya dalelal-mutahay-yiren"
+        },
+        {
+          "arapca": "يَا غِيَاثَ الْمُسْتَغِيثِينَ",
+          "transliteration": "ya ghiyathal-mus-taghethen"
+        },
+        {
+          "arapca": "يَا صَرِيخَ الْمُسْتَصْرِخِينَ",
+          "transliteration": "ya sarekhal-mus-tas-rikhen"
+        },
+        {
+          "arapca": "يَا جَارَ الْمُسْتَجِيرِينَ",
+          "transliteration": "ya jaral-mus-tajeren"
+        },
+        {
+          "arapca": "يَا أَمَانَ الْخَائِفِينَ",
+          "transliteration": "ya amanal-kha-ifen"
+        },
+        {
+          "arapca": "يَا عَوْنَ الْمُؤْمِنِينَ",
+          "transliteration": "ya `aw-nal-mu-minen"
+        },
+        {
+          "arapca": "يَا رَاحِمَ الْمَسَاكِينَ",
+          "transliteration": "ya rahimal-masaken"
+        },
+        {
+          "arapca": "يَا مَلْجَأَ الْعَاصِينَ",
+          "transliteration": "ya mal-jal-a'asen"
+        },
+        {
+          "arapca": "يَا غَافِرَ الْمُذْنِبِينَ",
+          "transliteration": "ya ghafiral-mudhniben"
+        },
+        {
+          "arapca": "يَا مُجِيبَ دَعْوَةِ الْمُضْطَرِّينَ",
+          "transliteration": "ya mujeba da`a-watil-madhtar-ren"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 15,
+      "titleEn": "To ask for more benefits",
+      "lines": [
+        {
+          "arapca": "يَا ذَا الْجُودِ وَالإِحْسَانِ",
+          "transliteration": "ya dhal-judi wal-ih-san"
+        },
+        {
+          "arapca": "يَا ذَا الْفَضْلِ وَالإمْتِنَانِ",
+          "transliteration": "ya dhal-fadhli wal-im-tinan"
+        },
+        {
+          "arapca": "يَا ذَا الأَمْنِ وَالأَمَانِ",
+          "transliteration": "ya dhal-am-ni wal-aman"
+        },
+        {
+          "arapca": "يَا ذَا الْقُدْسِ وَالسُّبْحَانِ",
+          "transliteration": "ya dhal-qud-si was-sub-han"
+        },
+        {
+          "arapca": "يَا ذَا الْحِكْمَةِ وَالْبَيَانِ",
+          "transliteration": "ya dhal-hik-mati wal-bayan"
+        },
+        {
+          "arapca": "يَا ذَا الرَّحْمَةِ وَالرِّضْوَانِ",
+          "transliteration": "ya dhar-rah-mati war-ridhwan"
+        },
+        {
+          "arapca": "يَا ذَا الْحُجَّةِ وَالْبُرْهَانِ",
+          "transliteration": "ya dhal-huj-jati wal-bur-han"
+        },
+        {
+          "arapca": "يَا ذَا الْعَظَمَةِ وَالسُّلْطَانِ",
+          "transliteration": "ya dhal-a'zamati was-sul-tan"
+        },
+        {
+          "arapca": "يَا ذَا الرَّأْفَةِ وَالْمُسْتَعَانِ",
+          "transliteration": "ya dhar-ra-fati wal-mus-ta`aan"
+        },
+        {
+          "arapca": "يَا ذَا الْعَفْوِ وَالْغُفْرَانِ",
+          "transliteration": "ya dhal-a'f-wi wal-ghuf-ran"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 16,
+      "titleEn": "To solve problems",
+      "lines": [
+        {
+          "arapca": "يَّا مَنْ هُوَ رَبُّ كُلِّ شَیْ‏ءٍ",
+          "transliteration": "ya man huwa rab-bu kul-li shay"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ إِلَهُ كُلِّ شَیْ‏ءٍ",
+          "transliteration": "ya man huwa ilhu kul-li shay"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ خَاِلقُ كُلِّ شَیْ‏ءٍ",
+          "transliteration": "ya man huwa khaliqu kul-li shay"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ صَانِعُ كُلِّ شَیْ‏ءٍ",
+          "transliteration": "ya man huwa saniu' kul-li shay"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ قَبْلَ كُلِّ شَیْ‏ءٍ",
+          "transliteration": "ya man huwa qab-la kul-li shay"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ بَعْدَ كُلِّ شَیْ‏ءٍ",
+          "transliteration": "ya man huwa ba`a-da kul-li shay"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ فَوْقَ كُلِّ شَیْ‏ءٍ",
+          "transliteration": "ya man huwa faw-qa kul-li shay"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ عَاِلمٌ بِكُلِّ شَیْ‏ءٍ",
+          "transliteration": "ya man huwa `aalimum bikul-li shay"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ قَادِرٌ عَلَى كُلِّ شَیْ‏ءٍ",
+          "transliteration": "ya man huwa qadirun `ala kul-li shay"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ يَبْقَى وَيَفْنَى كُلُّ شَیْ‏ءٍ",
+          "transliteration": "ya man huwa yab-qa wa yaf-na kul-lu shay"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 17,
+      "titleEn": "To succeed in all tasks",
+      "lines": [
+        {
+          "arapca": "اللَّهُمَّ إِنِّي أَسْألُكَ بِاسْمِكَ",
+          "transliteration": "allahumma in-ne as-aluka bis-mika"
+        },
+        {
+          "arapca": "يَا مُؤْمِنُ يَا مُهَيْمِنُ",
+          "transliteration": "ya mu-minu ya muhaymin"
+        },
+        {
+          "arapca": "يَا مُكَوِّنُ يَا مُلَقِّنُ",
+          "transliteration": "ya mukaw-winu ya mulaq-qin"
+        },
+        {
+          "arapca": "يَا مُبَيِّنُ يَا مُهَوِّنُ",
+          "transliteration": "ya mubay-yinu ya muhaw-win"
+        },
+        {
+          "arapca": "يَا مُمَكِّنُ يَا مُزَيِّنُ",
+          "transliteration": "ya mumak-kinu ya mu-zay-yin"
+        },
+        {
+          "arapca": "يَا مُعْلِنُ يَا مُقَسِّمُ",
+          "transliteration": "ya mua'-linu ya muqassim"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 18,
+      "titleEn": "To increase livelihood",
+      "lines": [
+        {
+          "arapca": "يَّا مَنْ هُوَ فِي مُلْكِهِ مُقِيمٌ",
+          "transliteration": "ya man huwa fe mul-kihi muqem"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ فِي سُلْطَانِهِ قَدِيمٌ",
+          "transliteration": "ya man huwa fe sul-tanihi qadem"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ فِي جَلاَلِهِ عَظِيمٌ",
+          "transliteration": "ya man huwa fe jalalihi `azem"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ عَلَى عِبَادِهِ رَحِيمٌ",
+          "transliteration": "ya man huwa `ala i`ibadihi rahem"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ بِكُلِّ شَیْ‏ءٍ عَلِيمٌ",
+          "transliteration": "ya man huwa bikul-li shay-in `alem"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ بِمَنْ عَصَاهُ حَلِيمٌ",
+          "transliteration": "ya man huwa biman `asahu halem"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ بِمَن رَّجَاهُ كَرِيمٌ",
+          "transliteration": "ya man huwa bimar-rajahu karem"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ فِي صُنْعِهِ حَكِيمٌ",
+          "transliteration": "ya man huwa fe sun-i`ihi hakem"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ فِي حِكْمَتِهِ لَطِيفٌ",
+          "transliteration": "ya man huwa fe hik-matihi latef"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ فِي لُطْفِهِ قَدِيمٌ",
+          "transliteration": "ya man huwa fe lut-fihi qadem"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 19,
+      "titleEn": "To attain distinction",
+      "lines": [
+        {
+          "arapca": "يَا مَن لا يُرْجَى إِلاَّ فَضْلُهُ",
+          "transliteration": "ya mal-la yur-ja illa fadhluh"
+        },
+        {
+          "arapca": "يَا مَن لا يُسْأَلُ إِلاَّ عَفْوُهُ",
+          "transliteration": "ya mal-la yus-alu illa `af-wuh"
+        },
+        {
+          "arapca": "يَا مَن لا يُنْظَرُ إِلاَّ بِرُّهُ",
+          "transliteration": "ya mal-la yun-zaru illa bir-ruh"
+        },
+        {
+          "arapca": "يَا مَن لا يُخَافُ إِلاَّ عَدْلُهُ",
+          "transliteration": "ya mal-la yukhafu illa `ad-luh"
+        },
+        {
+          "arapca": "يَا مَن لا يَدُومُ إِلاَّ مُلْكُهُ",
+          "transliteration": "ya mal-la yadumu illa mul-kuh"
+        },
+        {
+          "arapca": "يَا مَن لا سُلْطَانَ إِلاَّ سُلْطَانُهُ",
+          "transliteration": "ya mal-la sul-tana illa sul-tanuh"
+        },
+        {
+          "arapca": "يَا مَن وَّسِعَتْ كُلَّ شَیْ‏ءٍ رَّحْمَتُهُ",
+          "transliteration": "ya maw-wasia't kul-la shay-ir-rah-matuh"
+        },
+        {
+          "arapca": "يَا مَنْ سَبَقَتْ رَحْمَتُهُ غَضَبَهُ",
+          "transliteration": "ya man sabaqat rah-matuhu ghadhabah"
+        },
+        {
+          "arapca": "يَا مَنْ أَحَاطَ بِكُلِّ شَیْ‏ءٍ عِلْمُهُ",
+          "transliteration": "ya man ahata bikul-li shay-in i`il-muhu"
+        },
+        {
+          "arapca": "يَا مَن لَّيْسَ أَحَدٌ مِّثْلَهُ",
+          "transliteration": "ya mal-laysa ahadum-mith-lah"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 20,
+      "titleEn": "To disperse worries",
+      "lines": [
+        {
+          "arapca": "يَا فَارِجَ الْهَمِّ",
+          "transliteration": "ya farijal-ham"
+        },
+        {
+          "arapca": "يَا كَاشِفَ الْغَمِّ",
+          "transliteration": "ya kashifal-gham"
+        },
+        {
+          "arapca": "يَا غَافِرَ الذَّنْبِ",
+          "transliteration": "ya ghafiradh-dham-b"
+        },
+        {
+          "arapca": "يَا قَابِلَ التَّوْبِ",
+          "transliteration": "ya qabilat-taw-b"
+        },
+        {
+          "arapca": "يَا خَاِلقَ الْخَلْقِ",
+          "transliteration": "ya khaliqal-khal-q"
+        },
+        {
+          "arapca": "يَا صَادِقَ الْوَعْدِ",
+          "transliteration": "ya sadiqal-wa`a-d"
+        },
+        {
+          "arapca": "يَا مُوفِي الْعَهْدِ",
+          "transliteration": "ya mufi-yal-a'h-d"
+        },
+        {
+          "arapca": "يَا عَالِمَ السِّرِّ",
+          "transliteration": "ya `aalimas-sir"
+        },
+        {
+          "arapca": "يَا فَاِلقَ الْحَبِّ",
+          "transliteration": "ya faliqal-hab-b"
+        },
+        {
+          "arapca": "يَا رَازِقَ الأَنَامِ",
+          "transliteration": "ya raziqal-anam"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 21,
+      "titleEn": "To ask for pardon",
+      "lines": [
+        {
+          "arapca": "اللَّهُمَّ إِنِّي أَسْألُكَ بِاسْمِكَ",
+          "transliteration": "allahumma in-ne as-aluka bis-mika"
+        },
+        {
+          "arapca": "يَا عَلِيُّ يَا وَفِيُّ",
+          "transliteration": "ya `ale-yu ya wafe"
+        },
+        {
+          "arapca": "يَا غَنِيُّ يَا مَلِيُّ",
+          "transliteration": "ya ghane-yu ya male"
+        },
+        {
+          "arapca": "يَا حَفِيُّ يَا رَضِيُّ",
+          "transliteration": "ya hafe-yu ya radhe"
+        },
+        {
+          "arapca": "يَا زَكِيُّ يَا بَدِيُّ",
+          "transliteration": "ya zake-yu ya bade"
+        },
+        {
+          "arapca": "يَا قَوِيُّ يَا وَلِيُّ",
+          "transliteration": "ya qawe-yu ya wale"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 22,
+      "titleEn": "To increase livelihood",
+      "lines": [
+        {
+          "arapca": "يَا مَنْ أَظْهَرَ الْجَمِيلَ",
+          "transliteration": "ya man azharal-jamel"
+        },
+        {
+          "arapca": "يَا مَنْ سَتَرَ الْقَبِيحَ",
+          "transliteration": "ya man sataral-qabeh"
+        },
+        {
+          "arapca": "يَا مَن لَّمْ يُؤَاخِذْ بِالْجَرِيرَةِ",
+          "transliteration": "ya mal-lam yuakhidh bial-jarerah"
+        },
+        {
+          "arapca": "يَا مَن لَّمْ يَهْتِكِ السِّتْرَ",
+          "transliteration": "ya mal-lam yah-tikis-sit-r"
+        },
+        {
+          "arapca": "يَا عَظِيمَ الْعَفْوِ",
+          "transliteration": "ya `azemal-a'f-wi"
+        },
+        {
+          "arapca": "يَا حَسَنَ التَّجَاوُزِ",
+          "transliteration": "ya hasanat-tajawuz"
+        },
+        {
+          "arapca": "يَا وَاسِعَ الْمَغْفِرَةِ",
+          "transliteration": "ya wasia'l-magh-firah"
+        },
+        {
+          "arapca": "يَا بَاسِطَ الْيَدَيْنِ بِالرِّحْمَةِ",
+          "transliteration": "ya basital-yadayni bilr-rih-mah"
+        },
+        {
+          "arapca": "يَا صَاحِبَ كُلِّ نَجْوًى",
+          "transliteration": "ya sahiba kul-li naj-wa"
+        },
+        {
+          "arapca": "يَّا مُنْتَهَى كُلِّ شَكْوًى",
+          "transliteration": "ya mun-taha kul-li shak-wa"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 23,
+      "titleEn": "To get more beneficence",
+      "lines": [
+        {
+          "arapca": "يَّا ذَا النِّعْمَةِ السَّابِغَةِ",
+          "transliteration": "ya dhan-nia'-matis-sabighah"
+        },
+        {
+          "arapca": "يَا ذَا الرَّحْمَةِ الْوَاسِعَةِ",
+          "transliteration": "ya dhar-rah-matil-wasia'h"
+        },
+        {
+          "arapca": "يَا ذَا الْمِنَّةِ السَّابِقَةِ",
+          "transliteration": "ya dhal-min-natis-sabiqah"
+        },
+        {
+          "arapca": "يَا ذَا الْحِكْمَةِ الْبَاِلغَةِ",
+          "transliteration": "ya dhal-hik-matil-balighah"
+        },
+        {
+          "arapca": "يَا ذَا الْقُدْرَةِ الْكَامِلَةِ",
+          "transliteration": "ya dhal-qud-ratil-kamilah"
+        },
+        {
+          "arapca": "يَا ذَا الْحُجَّةِ الْقَاطِعَةِ",
+          "transliteration": "ya dhal-huj-jatil-qatia'h"
+        },
+        {
+          "arapca": "يَا ذَا الْكَرَامَةِ الظَّاهِرَةِ",
+          "transliteration": "ya dhal-karamatiz-zahirah"
+        },
+        {
+          "arapca": "يَا ذَا الْعِزَّةِ الدَّائِمَةِ",
+          "transliteration": "ya dhal-i`iz-zatid-da-imah"
+        },
+        {
+          "arapca": "يَا ذَا الْقُوَّةِ الْمَتِينَةِ",
+          "transliteration": "ya dhal-qu-watil-matenah"
+        },
+        {
+          "arapca": "يَا ذَا الْعَظَمَةِ الْمَنِيعَةِ",
+          "transliteration": "ya dhal-a'zamatil-mani-ya'h"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 24,
+      "titleEn": "To receive bliss from Allah",
+      "lines": [
+        {
+          "arapca": "يَا بَدِيَعَ السَّمَاوَاتِ",
+          "transliteration": "ya badi-ya`as-samawat"
+        },
+        {
+          "arapca": "يَا جَاعِلَ الظُّلُمَاتِ",
+          "transliteration": "ya jai`ilaz-zulumat"
+        },
+        {
+          "arapca": "يَا رَاحِمَ الْعَبَرَاتِ",
+          "transliteration": "ya rahimal-a'barat"
+        },
+        {
+          "arapca": "يَا مُقِيلَ الْعَثَرَاتِ",
+          "transliteration": "ya muqelal-a'tharat"
+        },
+        {
+          "arapca": "يَا سَاتِرَ الْعَوْرَاتِ",
+          "transliteration": "ya satiral-a'w-rat"
+        },
+        {
+          "arapca": "يَا مُحْيِي الأَمْوَاتِ",
+          "transliteration": "ya muh-yi-yal-am-wat"
+        },
+        {
+          "arapca": "يَا مُنْزِلَ الآيَاتِ",
+          "transliteration": "ya munzilal-a-yat"
+        },
+        {
+          "arapca": "يَا مُضَعِّفَ الْحَسَنَاتِ",
+          "transliteration": "ya mudha`a-ifal-hasanat"
+        },
+        {
+          "arapca": "يَا مَاحِيَ السَّيِّئَاتِ",
+          "transliteration": "ya mahi-yas-say-yi-at"
+        },
+        {
+          "arapca": "يَا شَدِيدَ النَّقِمَاتِ",
+          "transliteration": "ya shadedan-naqimat"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 25,
+      "titleEn": "To dispel ill-luck",
+      "lines": [
+        {
+          "arapca": "اللَّهُمَّ إِنِّي أَسْألُكَ بِاسْمِكَ",
+          "transliteration": "allahumma in-ne as-aluka bis-mika"
+        },
+        {
+          "arapca": "يَا مُصَوِّرُ يَا مُقَدِّرُ",
+          "transliteration": "ya musaw-wiru ya muqad-dir"
+        },
+        {
+          "arapca": "يَا مُدَبِّرُ يَا مُطَهِّرُ",
+          "transliteration": "ya mudab-biru ya mutah-hir"
+        },
+        {
+          "arapca": "يَا مُنَوِّرُ يَا مُيَسِّرُ",
+          "transliteration": "ya munaw-wiru ya muyas-sir"
+        },
+        {
+          "arapca": "يَا مُبَشِّرُ يَا مُنْذِرُ",
+          "transliteration": "ya mubash-shiru ya mundhir"
+        },
+        {
+          "arapca": "يَا مُقَدِّمُ يَا مُؤَخِّرُ",
+          "transliteration": "ya muqad-dimu ya muakh-hir"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 26,
+      "titleEn": "To get rid of fever",
+      "lines": [
+        {
+          "arapca": "يَا رَبَّ الْبَيْتِ الْحَرَامِ",
+          "transliteration": "ya rab-bal-baytil-haram"
+        },
+        {
+          "arapca": "يَا رَبَّ الشَّهْرِ الْحَرَامِ",
+          "transliteration": "ya rab-bash-shah-ril-haram"
+        },
+        {
+          "arapca": "يَا رَبَّ الْبَلَدِ الْحَرَامِ",
+          "transliteration": "ya rab-bal-baladil-haram"
+        },
+        {
+          "arapca": "يَا رَبَّ الرُّكْنِ وَالْمَقَامِ",
+          "transliteration": "ya rab-bar-ruk-ni wal-maqam"
+        },
+        {
+          "arapca": "يَا رَبَّ الْمَشْعَرِ الْحَرَامِ",
+          "transliteration": "ya rab-bal-mash-a'ril-harami"
+        },
+        {
+          "arapca": "يَا رَبَّ الْمَسْجِدِ الْحَرَامِ",
+          "transliteration": "ya rab-bal-mas-jidil-haram"
+        },
+        {
+          "arapca": "يَا رَبَّ الْحِلِّ وَالْحَرَامِ",
+          "transliteration": "ya rab-bal-hil-li wal-haram"
+        },
+        {
+          "arapca": "يَا رَبَّ النُّورِ وَالظَّلاَمِ",
+          "transliteration": "ya rab-ban-nuri waz-zalam"
+        },
+        {
+          "arapca": "يَا رَبَّ التَّحِيَّةِ وَالسَّلاَمِ",
+          "transliteration": "ya rab-bat-tahe-yati was-salam"
+        },
+        {
+          "arapca": "يَا رَبَّ الْقُدْرَةِ فِي الأَنَامِ",
+          "transliteration": "ya rab-bal-qud-rati fil-anam"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 27,
+      "titleEn": "To dismiss fear of rulers",
+      "lines": [
+        {
+          "arapca": "يَا أَحْكَمَ الْحَاكِمِينَ",
+          "transliteration": "ya ah-kamal-hakimen"
+        },
+        {
+          "arapca": "يَا أَعْدَلَ الْعَادِلِينَ",
+          "transliteration": "ya a`a-dalal-a'adilen"
+        },
+        {
+          "arapca": "يَا أَصْدَقَ الصَّادِقِينَ",
+          "transliteration": "ya as-daqas-sadiqen"
+        },
+        {
+          "arapca": "يَا أَطْهَرَ الطَّاهِرِينَ",
+          "transliteration": "ya at-harat-tahiren"
+        },
+        {
+          "arapca": "يَا أَحْسَنَ الْخَاِلقِينَ",
+          "transliteration": "ya ah-sanal-khaliqen"
+        },
+        {
+          "arapca": "يَا أَسْرَعَ الْحَاسِبِينَ",
+          "transliteration": "ya as-ra`al-hasiben"
+        },
+        {
+          "arapca": "يَا أَسْمَعَ السَّامِعِينَ",
+          "transliteration": "ya as-ma`as-samie'en"
+        },
+        {
+          "arapca": "يَا أَبْصَرَ النَّاظِرِينَ",
+          "transliteration": "ya ab-saran-naziren"
+        },
+        {
+          "arapca": "يَا أَشْفَعَ الشَّافِعِينَ",
+          "transliteration": "ya ash-fa`ash-shafie'en"
+        },
+        {
+          "arapca": "يَا أَكْرَمَ الأَكْرَمِينَ",
+          "transliteration": "ya ak-ramal-ak-ramen"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 28,
+      "titleEn": "To cure migraine",
+      "lines": [
+        {
+          "arapca": "يَا عِمَادَ مَن لا عِمَادَ لَهُ",
+          "transliteration": "ya i`imada mal-la i`imada lah"
+        },
+        {
+          "arapca": "يَا سَنَدَ مَن لا سَنَدَ لَهُ",
+          "transliteration": "ya sanada mal-la sanada lah"
+        },
+        {
+          "arapca": "يَا ذُخْرَ مَن لا ذُخْرَ لَهُ",
+          "transliteration": "ya dhukh-ra mal-la dhukh-ra lah"
+        },
+        {
+          "arapca": "يَا حِرْزَ مَن لا حِرْزَ لَهُ",
+          "transliteration": "ya hirza mal-la hirza lah"
+        },
+        {
+          "arapca": "يَا غِيَاثَ مَن لا غِيَاثَ لَهُ",
+          "transliteration": "ya ghiyatha mal-laghiyatha lah"
+        },
+        {
+          "arapca": "يَا فَخْرَ مَن لا فَخْرَ لَهُ",
+          "transliteration": "ya fakh-ra mal-la fakh-ra lah"
+        },
+        {
+          "arapca": "يَا عِزَّ مَن لا عِزَّ لَهُ",
+          "transliteration": "ya i`iz-za mal-la i`iz-za lah"
+        },
+        {
+          "arapca": "يَا مُعِينَ مَن لا مُعِينَ لَهُ",
+          "transliteration": "ya mue'ena mal-la mue'ena lah"
+        },
+        {
+          "arapca": "يَا أَنِيسَ مَن لا أَنِيسَ لَهُ",
+          "transliteration": "ya anesa mal-la anesa lah"
+        },
+        {
+          "arapca": "يَا أَمَانَ مَن لا أَمَانَ لَهُ",
+          "transliteration": "ya amana mal-la amana lah"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 29,
+      "titleEn": "To build up defence",
+      "lines": [
+        {
+          "arapca": "اللَّهُمَّ إِنِّي أَسْألُكَ بِاسْمِكَ",
+          "transliteration": "allahumma in-ne as-aluka bis-mika"
+        },
+        {
+          "arapca": "يَا عَاصِمُ يَا قَائِمُ",
+          "transliteration": "ya `aasimu ya qa-im"
+        },
+        {
+          "arapca": "يَا دَائِمُ يَا رَاحِمُ",
+          "transliteration": "ya da-imu ya rahim"
+        },
+        {
+          "arapca": "يَا سَالِمُ يَا حَاكِمُ",
+          "transliteration": "ya salimu ya hakim"
+        },
+        {
+          "arapca": "يَا عَالِمُ يَا قَاسِمُ",
+          "transliteration": "ya `aalimu ya qasim"
+        },
+        {
+          "arapca": "يَا قَابِضُ يَا بَاسِطُ",
+          "transliteration": "ya qabidhu ya basit"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 30,
+      "titleEn": "To win in war",
+      "lines": [
+        {
+          "arapca": "يَا عَاصِمَ مَنِ اسْتَعْصَمَهُ",
+          "transliteration": "ya `aasima manis-ta`a-samah"
+        },
+        {
+          "arapca": "يَا رَاحِمَ مَنِ اسْتَرْحَمَهُ",
+          "transliteration": "ya rahima manis-tar-hamah"
+        },
+        {
+          "arapca": "يَا غَافِرَ مَنِ اسْتَغْفَرَهُ",
+          "transliteration": "ya ghafira manis-tagh-farah"
+        },
+        {
+          "arapca": "يَا نَاصِرَ مَنِ اسْتَنْصَرَهُ",
+          "transliteration": "ya nasira manis-tan-sarah"
+        },
+        {
+          "arapca": "يَا حَافِظَ مَنِ اسْتَحْفَظَهُ",
+          "transliteration": "ya hafiza manis-tah-fazah"
+        },
+        {
+          "arapca": "يَا مُكْرِمَ مَنِ اسْتَكْرَمَهُ",
+          "transliteration": "ya muk-rima manis-tak-ramah"
+        },
+        {
+          "arapca": "يَا مُرْشِدَ مَنِ اسْتَرْشَدَهُ",
+          "transliteration": "ya mur-shida manis-tar-shadah"
+        },
+        {
+          "arapca": "يَا صَرِيخَ مَنِ اسْتَصْرَخَهُ",
+          "transliteration": "ya sarekha manis-tas-rakhah"
+        },
+        {
+          "arapca": "يَا مُعِينَ مَنِ اسْتَعَانَهُ،",
+          "transliteration": "ya mue'ena manis-ta`aana"
+        },
+        {
+          "arapca": "يَا مُغِيثَ مَنِ اسْتَغَاثَهُ",
+          "transliteration": "ya mughetha manis-taghathah"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 31,
+      "titleEn": "To cure eye disease",
+      "lines": [
+        {
+          "arapca": "يَا عَزِيزاً لا يُضَامُ",
+          "transliteration": "ya `azezal-la yudham"
+        },
+        {
+          "arapca": "يَا لَطِيفاً لا يُرَامُ",
+          "transliteration": "ya latefal-la yuram"
+        },
+        {
+          "arapca": "يَا قَيُّوماً لا يَنَامُ",
+          "transliteration": "ya qay-yumal-la yanam"
+        },
+        {
+          "arapca": "يَا دَائِماً لا يَفُوتُ",
+          "transliteration": "ya da-imal-la yafut"
+        },
+        {
+          "arapca": "يَا حَيّاً لا يَمُوتُ",
+          "transliteration": "ya hay-yal-la yamut"
+        },
+        {
+          "arapca": "يَا مَلِكاً لا يَزُولُ",
+          "transliteration": "ya malikal-la yazul"
+        },
+        {
+          "arapca": "يَا بَاقِياً لا يَفْنَى",
+          "transliteration": "ya baqiyal-la yaf-na"
+        },
+        {
+          "arapca": "يَا عَالِماً لا يَجْهَلُ",
+          "transliteration": "ya `aalimal-la yaj-hal"
+        },
+        {
+          "arapca": "يَا صَمَداً لا يُطْعَمُ",
+          "transliteration": "ya samadal-la yut-a'm"
+        },
+        {
+          "arapca": "يَا قَوِيّاً لا يَضْعُفُ",
+          "transliteration": "ya qawe-yal-la yadhu'f"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 32,
+      "titleEn": "To subdue enemies",
+      "lines": [
+        {
+          "arapca": "اللَّهُمَّ إِنِّي أَسْألُكَ بِاسْمِكَ",
+          "transliteration": "allahumma in-ne as-aluka bis-mika"
+        },
+        {
+          "arapca": "يَا أَحَدُ يَا وَاحِدُ",
+          "transliteration": "ya ahadu ya wahid"
+        },
+        {
+          "arapca": "يَا شَاهِدُ يَا مَاجِدُ",
+          "transliteration": "ya shahidu ya majid"
+        },
+        {
+          "arapca": "يَا حَامِدُ يَا رَاشِدُ",
+          "transliteration": "ya hamidu ya rashid"
+        },
+        {
+          "arapca": "يَا بَاعِثُ يَا وَارِثُ",
+          "transliteration": "ya bai`ithu ya warith"
+        },
+        {
+          "arapca": "يَا ضَارُّ يَا نَافِعُ",
+          "transliteration": "ya dha-r-ru ya nafiu'"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 33,
+      "titleEn": "To face rulers",
+      "lines": [
+        {
+          "arapca": "يَا أَعْظَمَ مِنْ كُلِّ عَظِيمٍ",
+          "transliteration": "ya a`a-zama min kul-li `azem"
+        },
+        {
+          "arapca": "يَّا أَكْرَمَ مِنْ كُلِّ كَرِيمٍ",
+          "transliteration": "ya ak-rama min kul-li karemi"
+        },
+        {
+          "arapca": "يَّا أَرْحَمَ مِنْ كُلِّ رَحِيمٍ",
+          "transliteration": "ya ar-hama min kul-li rahem"
+        },
+        {
+          "arapca": "يَّا أَعْلَمَ مِنْ كُلِّ عَلِيمٍ",
+          "transliteration": "ya a`a-lama min kul-li `alem"
+        },
+        {
+          "arapca": "يَّا أَحْكَمَ مِنْ كُلِّ حَكِيمٍ",
+          "transliteration": "ya ah-kama min kul-li hakem"
+        },
+        {
+          "arapca": "يَّا أَقْدَمَ مِنْ كُلِّ قَدِيمٍ",
+          "transliteration": "ya aq-dama min kul-li qadem"
+        },
+        {
+          "arapca": "يَّا أَكْبَرَ مِنْ كُلِّ كَبِيرٍ",
+          "transliteration": "ya ak-bara min kul-li kaber"
+        },
+        {
+          "arapca": "يَّا أَلْطَفَ مِنْ كُلِّ لَطِيفٍ",
+          "transliteration": "ya al-tafa min kul-li latef"
+        },
+        {
+          "arapca": "يَّا أَجَلَّ مِنْ كُلِّ جَلِيلٍ",
+          "transliteration": "ya ajal-la min kul-li jalel"
+        },
+        {
+          "arapca": "يَّا أَعَزَّ مِنْ كُلِّ عَزِيزٍ",
+          "transliteration": "ya a`az-za min kul-li `azez"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 34,
+      "titleEn": "To dispel fear of dark nights",
+      "lines": [
+        {
+          "arapca": "يَا كَرِيمَ الصَّفْحِ",
+          "transliteration": "ya karemas-saf-h"
+        },
+        {
+          "arapca": "يَا عَظِيمَ الْمَنِّ",
+          "transliteration": "ya `azemal-man"
+        },
+        {
+          "arapca": "يَا كَثِيرَ الْخَيْرِ",
+          "transliteration": "ya katheral-khayr"
+        },
+        {
+          "arapca": "يَا قَدِيمَ الْفَضْلِ",
+          "transliteration": "ya qademal-fadhli"
+        },
+        {
+          "arapca": "يَا دَائِمَ اللُّطْفِ،",
+          "transliteration": "ya da-imal-lut-f"
+        },
+        {
+          "arapca": "يَا لَطِيفَ الصُّنْعِ",
+          "transliteration": "ya latefas-sun-i`i"
+        },
+        {
+          "arapca": "يَا مُنَفِّسَ الْكَرْبِ",
+          "transliteration": "ya munaf-fisal-kar-b"
+        },
+        {
+          "arapca": "يَا كَاشِفَ الضُّرِّ",
+          "transliteration": "ya kashifadh-dhur"
+        },
+        {
+          "arapca": "يَا مَاِلكَ الْمُلْكِ",
+          "transliteration": "ya malikal-mulk"
+        },
+        {
+          "arapca": "يَا قَاضِي الْحَقِّ",
+          "transliteration": "ya qadhi-yal-haq-q"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 35,
+      "titleEn": "To cure toothache",
+      "lines": [
+        {
+          "arapca": "يَا مَنْ هُوَ فِي عَهْدِهِ وَفِيٌّ",
+          "transliteration": "ya man huwa fe `ah-dihi wafe"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ فِي وَفَائِهِ قَوِيٌّ",
+          "transliteration": "ya man huwa fe wafa-ihi qawe"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ فِي قُوَّتِهِ عَلِيٌّ",
+          "transliteration": "ya man huwa fe qu-watihi `ale"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ فِي عُلُوُّهِ قَرِيبٌ",
+          "transliteration": "ya man huwa fe u'lu-wuhi qareb"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ فِي قُرْبِهِ لَطِيفٌ",
+          "transliteration": "ya man huwa fe qur-bihi latef"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ فِي لُطْفِهِ شَرِيفٌ",
+          "transliteration": "ya man huwa fe lut-fihi sharef"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ فِي شَرَفِهِ عَزِيزٌ",
+          "transliteration": "ya man huwa fe sharafihi `azez"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ فِي عِزِّهِ عَظِيمٌ",
+          "transliteration": "ya man huwa fe i`iz-zihi `azem"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ فِي عَظَمَتِهِ مَجِيدٌ",
+          "transliteration": "ya man huwa fe `azamatihi majed"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ فِي مَجْدِهِ حَمِيدٌ",
+          "transliteration": "ya man huwa fe maj-dihi hamed"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 36,
+      "titleEn": "To drive away Jinn",
+      "lines": [
+        {
+          "arapca": "اللَّهُمَّ إِنِّي أَسْألُكَ بِاسْمِكَ",
+          "transliteration": "allahumma in-ne as-aluka bis-mika"
+        },
+        {
+          "arapca": "يَا كَافِي يَا شَافِي",
+          "transliteration": "ya kafe ya shafe"
+        },
+        {
+          "arapca": "يَا وَافِي يَا مُعَافِي",
+          "transliteration": "ya wafe ya mua'afe"
+        },
+        {
+          "arapca": "يَا هَادِي يَا دَاعِي",
+          "transliteration": "ya hade ya dae'e"
+        },
+        {
+          "arapca": "يَا قَاضِي يَا رَاضِي",
+          "transliteration": "ya qadhe ya radhe"
+        },
+        {
+          "arapca": "يَا عَاِلي يَا بَاقِي",
+          "transliteration": "ya `aale ya baqe"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 37,
+      "titleEn": "To win in battle",
+      "lines": [
+        {
+          "arapca": "يَا مَن كُلُّ شَیْ‏ءٍ خَاضِعٌ لَّهُ",
+          "transliteration": "ya man kul-lu shay-in khadhiu'l-lah"
+        },
+        {
+          "arapca": "يَا مَن كُلُّ شَیْ‏ءٍ خَاشِعٌ لَّهُ",
+          "transliteration": "ya man kul-lu shay-in khashiu'l-lah"
+        },
+        {
+          "arapca": "يَا مَنْ كُلُّ شَیْ‏ءٍ كَائِنٌ لَّهُ",
+          "transliteration": "ya man kul-lu shay-in ka-inul-lah"
+        },
+        {
+          "arapca": "يَا مَن كُلُّ شَیْ‏ءٍ مَّوْجُودٌ بِهِ",
+          "transliteration": "ya man kul-lu shayim-maw-judum bih"
+        },
+        {
+          "arapca": "يَا مَن كُلُّ شَیْ‏ءٍ مُّنِيبٌ إِلَيْهِ",
+          "transliteration": "ya man kul-lu shayim-munebun ilayh"
+        },
+        {
+          "arapca": "يَا مَن كُلُّ شَیْ‏ءٍ خَائِفٌ مِّنْهُ",
+          "transliteration": "ya man kul-lu shay-in kha-ifum-minh"
+        },
+        {
+          "arapca": "يَا مَن كُلُّ شَیْ‏ءٍ قَائِمٌ بِهِ",
+          "transliteration": "ya man kul-lu shay-in qa-imum bih"
+        },
+        {
+          "arapca": "يَا مَن كُلُّ شَیْ‏ءٍ صَائِرٌ إِلَيْهِ",
+          "transliteration": "ya man kul-lu shay-in sa-irun ilayh"
+        },
+        {
+          "arapca": "يَا مَنْ كُلُّ شَیْ‏ءٍ يُّسَبِّحُ بِحَمْدِهِ",
+          "transliteration": "ya man kul-lu shaye-yusab-bihu biham-dih"
+        },
+        {
+          "arapca": "يَا مَن كُلُّ شَیْ‏ءٍ هَاِلكٌ إِلاَّ وَجْهَهُ",
+          "transliteration": "ya man kul-lu shay-in halikun illa waj-hah"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 38,
+      "titleEn": "To Seek Allah's help",
+      "lines": [
+        {
+          "arapca": "يَا مَن لا مَفَرَّ إِلاَّ إِلَيْهِ",
+          "transliteration": "ya mal-la mafar-ra illa ilayh"
+        },
+        {
+          "arapca": "يَا مَن لا مَفْزَعَ إِلاَّ إِلَيْهِ",
+          "transliteration": "ya mal-la mafza`a illa ilayh"
+        },
+        {
+          "arapca": "يَا مَن لا مَقْصَدَ إِلاَّ إِلَيْهِ",
+          "transliteration": "ya mal-la maq-sada illa ilayh"
+        },
+        {
+          "arapca": "يَا مَن لا مَنجَىً مِنْهُ إِلاَّ إِلَيْهِ",
+          "transliteration": "ya mal-la manja minhu illa ilayhi"
+        },
+        {
+          "arapca": "يَا مَن لا يُرْغَبُ إِلاَّ إلَيهِ",
+          "transliteration": "ya mal-la yur-ghabu illa ilayhi"
+        },
+        {
+          "arapca": "يَا مَن لا حَوْلَ وَلا قُوَّةَ إِلاَّ بِهِ",
+          "transliteration": "ya mal-la haw-la wa-la qu-wata illa bih"
+        },
+        {
+          "arapca": "يَا مَن لا يُسْتَعَانُ إِلاَّ بِهِ",
+          "transliteration": "ya mal-la yus-ta`aanu illa bih"
+        },
+        {
+          "arapca": "يَا مَن لا يُتَوَكَّلُ إِلاَّ عَلَيْهِ",
+          "transliteration": "ya mal-la yutawak-kalu illa `alayh"
+        },
+        {
+          "arapca": "يَا مَن لا يُرْجَى إِلاَّ هُوَ",
+          "transliteration": "ya mal-la yur-ja illa huwa"
+        },
+        {
+          "arapca": "يَا مَن لا يُعْبَدُ إِلاَّ هُوَ",
+          "transliteration": "ya mal-la yua'-badu illa huwa"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 39,
+      "titleEn": "To overwhelm enemy",
+      "lines": [
+        {
+          "arapca": "يَا خَيْرَ الْمَرْهُوبِينَ",
+          "transliteration": "ya khayral-mar-huben"
+        },
+        {
+          "arapca": "يَا خَيْرَ الْمَرْغُوبِينَ",
+          "transliteration": "ya khayral-mar-ghuben"
+        },
+        {
+          "arapca": "يَا خَيْرَ الْمَطْلُوبِينَ",
+          "transliteration": "ya khayral-mat-luben"
+        },
+        {
+          "arapca": "يَا خَيْرَ الْمَسْؤُولِينَ",
+          "transliteration": "ya khayral-mas-ulen"
+        },
+        {
+          "arapca": "يَا خَيْرَ الْمَقْصُودِينَ",
+          "transliteration": "ya khayral-maq-suden"
+        },
+        {
+          "arapca": "يَا خَيْرَ الْمَذْكُورِينَ",
+          "transliteration": "ya khayral-madhkuren"
+        },
+        {
+          "arapca": "يَا خَيْرَ الْمَشْكُورِينَ",
+          "transliteration": "ya khayral-mash-kuren"
+        },
+        {
+          "arapca": "يَا خَيْرَ الْمَحْبُوبِينَ",
+          "transliteration": "ya khayral-mah-buben"
+        },
+        {
+          "arapca": "يَا خَيْرَ الْمَدْعُوِّينَ",
+          "transliteration": "ya khayral-mad-o'o-wen"
+        },
+        {
+          "arapca": "يَا خَيْرَ الْمُسْتَأْنِسِينَ",
+          "transliteration": "ya khayral-mus-ta-nisen"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 40,
+      "titleEn": "To seek forgiveness",
+      "lines": [
+        {
+          "arapca": "اللَّهُمَّ إِنِّي أَسْألُكَ بِاسْمِكَ",
+          "transliteration": "allahumma in-ne as-aluka bis-mika"
+        },
+        {
+          "arapca": "يَا غَافِرُ يَا سَاتِرُ",
+          "transliteration": "ya ghafiru ya satir"
+        },
+        {
+          "arapca": "يَا قَادِرُ يَا قَاهِرُ يَا فَاطِرُ",
+          "transliteration": "ya qadiru ya qa-hiru ya fatir"
+        },
+        {
+          "arapca": "يَا كَاسِرُ يَا جَابِرُ",
+          "transliteration": "ya kasiru ya jabir"
+        },
+        {
+          "arapca": "يَا ذَاكِرُ يَا نَاظِرُ يَا نَاصِرُ",
+          "transliteration": "ya dhakiru ya naziru ya nasir"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 41,
+      "titleEn": "To disperse poisonous winds",
+      "lines": [
+        {
+          "arapca": "يَا مَنْ خَلَقَ فَسَوَّى",
+          "transliteration": "ya man khalaqa fasaw-wa"
+        },
+        {
+          "arapca": "يَا مَن قَدَّرَ فَهَدَى",
+          "transliteration": "ya man qad-dara fahada"
+        },
+        {
+          "arapca": "يَا مَن يَّكْشِفُ الْبَلْوَى",
+          "transliteration": "ya may-yak-shiful-bal-wa"
+        },
+        {
+          "arapca": "يَا مَن يَّسْمَعُ النَّجْوَى",
+          "transliteration": "ya may-yas-mau'n-naj-wa"
+        },
+        {
+          "arapca": "يَا مَن يُّنْقِذُ الْغَرْقَى",
+          "transliteration": "ya may-yun-qidhul-ghar-qa"
+        },
+        {
+          "arapca": "يَا مَن يُّنجِي الْهَلْكَى",
+          "transliteration": "ya may-yunjil-hal-ka"
+        },
+        {
+          "arapca": "يَا مَن يَّشْفِي الْمَرْضَى",
+          "transliteration": "ya may-yash-fil-mar-dha"
+        },
+        {
+          "arapca": "يَا مَنْ أَضْحَكَ وَأَبْكَى",
+          "transliteration": "ya man adhhaka wa ab-ka"
+        },
+        {
+          "arapca": "يَا مَنْ أَمَاتَ وَأَحْيَا",
+          "transliteration": "ya man amata wa ah-ya"
+        },
+        {
+          "arapca": "يَا مَنْ خَلَقَ الزَّوْجَيْنِ الذَّكَرَ وَالأُنْثَى",
+          "transliteration": "ya man khalaqaz-zaw-jaynidh-dhakara wal-un-tha"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 42,
+      "titleEn": "To avoid calamities",
+      "lines": [
+        {
+          "arapca": "يَا مَن فِي الْبَرِّ وَالْبَحْرِ سَبِيلُهُ",
+          "transliteration": "ya man fil-bar-ri wal-bah-ri sabeluh"
+        },
+        {
+          "arapca": "يَا مَن فِي الآفَاقِ آيَاتُهُ",
+          "transliteration": "ya man fil-a-faqi a-yatuh"
+        },
+        {
+          "arapca": "يَا مَن فِي الآيَاتِ بُرْهَانُهُ",
+          "transliteration": "ya man fil-a-yati bur-hanuh"
+        },
+        {
+          "arapca": "يَا مَن فِي الْمَمَاتِ قُدْرَتُهُ",
+          "transliteration": "ya man fel-mamati qud-ratuh"
+        },
+        {
+          "arapca": "يَا مَن فِي الْقُبُورِ عِبْرَتُهُ",
+          "transliteration": "ya man fil-quburi i`ib-ratuh"
+        },
+        {
+          "arapca": "يَا مَن فِي الْقِيَامَةِ مُلْكُهُ",
+          "transliteration": "ya man fil-qiyamati mul-kuh"
+        },
+        {
+          "arapca": "يَا مَن فِي الْحِسَابِ هَيْبَتُهُ",
+          "transliteration": "ya man fil-hisabi haybatuh"
+        },
+        {
+          "arapca": "يَا مَن فِي الْمِيزَانِ قَضَاؤُهُ",
+          "transliteration": "ya man fil-mezani qadha-uh"
+        },
+        {
+          "arapca": "يَا مَن فِي الْجَنَّةِ ثَوَابُهُ",
+          "transliteration": "ya man fil-jan-nati thawabuh"
+        },
+        {
+          "arapca": "يَا مَن فِي النَّارِ عِقَابُهُ",
+          "transliteration": "ya man fin-nari i`iqabuh"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 43,
+      "titleEn": "To get rid of sins",
+      "lines": [
+        {
+          "arapca": "يَا مَنْ إِلَيْهِ يَهْرَبُ الْخَائِفُونَ",
+          "transliteration": "ya man ilayhi yah-rabul-kha-ifun"
+        },
+        {
+          "arapca": "يَا مَنْ إِلَيْهِ يَفْزَعُ الْمُذْنِبُونَ",
+          "transliteration": "ya man ilayhi yafzau'l-mudhnibun"
+        },
+        {
+          "arapca": "يَا مَنْ إِلَيْهِ يَقْصِدُ الْمُنِيبُونَ",
+          "transliteration": "ya man ilayhi yaq-sidul-munebun"
+        },
+        {
+          "arapca": "يَا مَنْ إِلَيْهِ يَرْغَبُ الزَّاهِدُونَ",
+          "transliteration": "ya man ilayhi yar-ghabuz-zahidun"
+        },
+        {
+          "arapca": "يَا مَنْ إِلَيْهِ يَلْجَأُ الْمُتَحَيِّرُونَ",
+          "transliteration": "ya man ilayhi yal-jaul-mutahay-yirun"
+        },
+        {
+          "arapca": "يَا مَنْ بِهِ يَسْتَأْنِسُ الْمُرِيدُونَ",
+          "transliteration": "ya mam bihi yas-ta-nisul-muredun"
+        },
+        {
+          "arapca": "يَا مَنْ بِهِ يَفْتَخِرُ الْمُحِبُّونَ",
+          "transliteration": "ya mam bihi yaf-takhirul-muhib-bun"
+        },
+        {
+          "arapca": "يَا مَن فِي عَفْوِهِ يَطْمَعُ الْخَاطِئُونَ",
+          "transliteration": "ya man fe `af-wihi yat-mau'l-khati-un"
+        },
+        {
+          "arapca": "يَا مَنْ إِلَيْهِ يَسْكُنُ الْمُوقِنُونَ",
+          "transliteration": "ya man ilayhi yas-kunul-muqinun"
+        },
+        {
+          "arapca": "يَا مَنْ عَلَيَهِ يَتَوَكَّلُ الْمُتَوَكِّلُونَ",
+          "transliteration": "ya man `alayahi yatawak-kalul-mutawak-kilun"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 44,
+      "titleEn": "To cultivate love",
+      "lines": [
+        {
+          "arapca": "اللَّهُمَّ إِنِّي أَسْألُكَ بِاسْمِكَ",
+          "transliteration": "allahumma in-ne as-aluka bis-mika"
+        },
+        {
+          "arapca": "يَا حَبِيبُ يَا طَبِيبُ",
+          "transliteration": "ya habebu ya tabeb"
+        },
+        {
+          "arapca": "يَا قَرِيبُ يَا رَقِيبُ",
+          "transliteration": "ya qarebu ya raqeb"
+        },
+        {
+          "arapca": "يَا حَسيِبُ يَا مُهِيبُ",
+          "transliteration": "ya hasebu ya muheb"
+        },
+        {
+          "arapca": "يَا مُثِيبُ يَا مُجِيبُ",
+          "transliteration": "ya muthebu ya mujeb"
+        },
+        {
+          "arapca": "يَا خَبِيرُ يَا بَصِيرُ",
+          "transliteration": "ya khaberu ya baser"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 45,
+      "titleEn": "To dispel fearful dreams",
+      "lines": [
+        {
+          "arapca": "يَا أَقْرَبَ مِنْ كُلِّ قَرِيبٍ",
+          "transliteration": "ya aq-raba min kul-li qareb"
+        },
+        {
+          "arapca": "يَّا أَحَبَّ مِنْ كُلِّ حَبِيبٍ",
+          "transliteration": "ya ahab-ba min kul-li habeb"
+        },
+        {
+          "arapca": "يَّا أَبْصَرَ مِنْ كُلِّ بَصِيرٍ",
+          "transliteration": "ya ab-sara min kul-li baser"
+        },
+        {
+          "arapca": "يَّا أَخْبَرَ مِنْ كُلِّ خَبِيرٍ",
+          "transliteration": "ya akh-bara min kul-li khaber"
+        },
+        {
+          "arapca": "يَّا أَشْرَفَ مِنْ كُلِّ شَرِيفٍ",
+          "transliteration": "ya ash-rafa min kul-li sharef"
+        },
+        {
+          "arapca": "يَّا أَرْفَعَ مِنْ كُلِّ رَفِيعٍ",
+          "transliteration": "ya ar-fa`a min kul-li rafei`in"
+        },
+        {
+          "arapca": "يَّا أَقْوَى مِنْ كُلِّ قَوِيٍّ",
+          "transliteration": "ya aq-wa min kul-li qawe"
+        },
+        {
+          "arapca": "يَّا أَغْنَى مِنْ كُلِّ غَنِيٍّ",
+          "transliteration": "ya agh-na min kul-li ghane"
+        },
+        {
+          "arapca": "يَّا أَجْوَدَ مِنْ كُلِّ جَوَادٍ",
+          "transliteration": "ya aj-wada min kul-li jawad"
+        },
+        {
+          "arapca": "يَّا أَرْأَفَ مِنْ كُلِّ رَؤُوفٍ",
+          "transliteration": "ya ar-afa min kul-li ra’uf"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 46,
+      "titleEn": "To cure infantile paralysis",
+      "lines": [
+        {
+          "arapca": "يَا غَاِلباً غَيْرَ مَغْلُوبٍ",
+          "transliteration": "ya ghaliban ghayra magh-lub"
+        },
+        {
+          "arapca": "يَّا صَانِعاً غَيْرَ مَصْنُوعٍ",
+          "transliteration": "ya sania'an ghayra mas-nui`in"
+        },
+        {
+          "arapca": "يَّا خَاِلقاً غَيْرَ مَخْلُوقٍ",
+          "transliteration": "ya khaliqan ghayra makh-luq"
+        },
+        {
+          "arapca": "يَّا مَاِلكاً غَيْرَ مَمْلُوكٍ",
+          "transliteration": "ya malikan ghayra mam-luk"
+        },
+        {
+          "arapca": "يَّا قَاهِراً غَيْرَ مَقْهُورٍ",
+          "transliteration": "ya qahiran ghayra maq-hur"
+        },
+        {
+          "arapca": "يَّا رَافِعاً غَيْرَ مَرْفُوعٍ",
+          "transliteration": "ya rafia'an ghayra mar-fui`in"
+        },
+        {
+          "arapca": "يَّا حَافِظاً غَيْرَ مَحْفُوظٍ",
+          "transliteration": "ya hafizan ghayra mah-fuzin"
+        },
+        {
+          "arapca": "يَّا نَاصِراً غَيْرَ مَنْصُورٍ",
+          "transliteration": "ya nasiran ghayra man-sur"
+        },
+        {
+          "arapca": "يَّا شَاهِداً غَيْرَ غَائِبٍ",
+          "transliteration": "ya shahidan ghayra gha-ib"
+        },
+        {
+          "arapca": "يَّا قَرِيباً غَيْرَ بَعِيدٍ",
+          "transliteration": "ya qareban ghayra bae'ed"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 47,
+      "titleEn": "To cure epilepsy",
+      "lines": [
+        {
+          "arapca": "يَا نُورَ النُّورِ",
+          "transliteration": "ya nuran-nur"
+        },
+        {
+          "arapca": "يَا مُنَوِّرَ النُّورِ",
+          "transliteration": "ya munaw-wiran-nur"
+        },
+        {
+          "arapca": "يَا خَاِلقَ النُّورِ",
+          "transliteration": "ya khaliqan-nur"
+        },
+        {
+          "arapca": "يَا مُدَبِّرَ النُّورِ",
+          "transliteration": "ya mudab-biran-nuri"
+        },
+        {
+          "arapca": "يَا مُقَدِّرَ النُّورِ",
+          "transliteration": "ya muqad-diran-nur"
+        },
+        {
+          "arapca": "يَا نُورَ كُلِّ نُورٍ",
+          "transliteration": "ya nura kul-li nur"
+        },
+        {
+          "arapca": "يَّا نُوراً قَبْلَ كُلِّ نُورٍ",
+          "transliteration": "ya nuran qab-la kul-li nur"
+        },
+        {
+          "arapca": "يَّا نُوراً بَعْدَ كُلِّ نُورٍ",
+          "transliteration": "ya nuram ba`a-da kul-li nur"
+        },
+        {
+          "arapca": "يَّا نُوراً فَوْقَ كُلِّ نُورٍ",
+          "transliteration": "ya nuran faw-qa kul-li nur"
+        },
+        {
+          "arapca": "يَّا نُوراً لَّيْسَ كَمِثْلِهِ نُورٌ",
+          "transliteration": "ya nural-laysa kamith-lihi nur"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 48,
+      "titleEn": "To get rid of constipation",
+      "lines": [
+        {
+          "arapca": "يَا مَنْ عَطَاؤُهُ شَرِيفٌ",
+          "transliteration": "ya man `ata-uhu sharef"
+        },
+        {
+          "arapca": "يَّا مَن فِعْلُهُ لَطِيفٌ",
+          "transliteration": "ya man fia'-luhu latef"
+        },
+        {
+          "arapca": "يَّا مَن لُّطْفُهُ مُقِيمٌ",
+          "transliteration": "ya mal-lut-fuhu muqem"
+        },
+        {
+          "arapca": "يَّا مَنْ إِحْسَانُهُ قَدِيمٌ",
+          "transliteration": "ya man ih-sanuhu qadem"
+        },
+        {
+          "arapca": "يَّا مَن قَوْلُهُ حَقٌّ",
+          "transliteration": "ya man qaw-luhu haqq"
+        },
+        {
+          "arapca": "يَّا مَن وَّعْدُهُ صِدْقٌ",
+          "transliteration": "ya maw-wa`a-duhu sidq"
+        },
+        {
+          "arapca": "يَّا مَنْ عَفْوُهُ فَضْلٌ",
+          "transliteration": "ya man `af-wuhu fazl"
+        },
+        {
+          "arapca": "يَّا مَنْ عَذَابُهُ عَدْلٌ",
+          "transliteration": "ya man `adhabuhu `ad-l"
+        },
+        {
+          "arapca": "يَّا مَنْ ذِكْرُهُ حُلْوٌ",
+          "transliteration": "ya man dhik-ruhu hulu"
+        },
+        {
+          "arapca": "يَّا مَن فَضْلُهُ عَمِيمٌ",
+          "transliteration": "ya man fadhluh `amem"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 49,
+      "titleEn": "To cure heart ailments",
+      "lines": [
+        {
+          "arapca": "اللَّهُمَّ إِنِّي أَسْألُكَ بِاسْمِكَ",
+          "transliteration": "allahumma in-ne as-aluka bis-mika"
+        },
+        {
+          "arapca": "يَا مُسَهِّلُ يَا مُفَصِّلُ",
+          "transliteration": "ya musah-hilu ya mufas-sil"
+        },
+        {
+          "arapca": "يَا مُبَدِّلُ يَا مُذَلِّلُ",
+          "transliteration": "ya mubad-dilu ya mudhal-lil"
+        },
+        {
+          "arapca": "يَا مُنَزِّلُ يَا مُنَوِّلُ",
+          "transliteration": "ya munaz-zilu ya munaw-wil"
+        },
+        {
+          "arapca": "يَا مُفْضِلُ يَا مُجْزِلُ",
+          "transliteration": "ya muf-dhilu ya mujzil"
+        },
+        {
+          "arapca": "يَا مُمْهِلُ يَا مُجْمِلُ",
+          "transliteration": "ya mum-hilu ya muj-mil"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 50,
+      "titleEn": "To improve eye sight",
+      "lines": [
+        {
+          "arapca": "يَا مَن يَّرَى وَلا يُرَى",
+          "transliteration": "ya may-yara wa-la yura"
+        },
+        {
+          "arapca": "يَا مَن يَّخْلُقُ وَلا يُخْلَقُ",
+          "transliteration": "ya may-yakh-luqu wa-la yukh-laqu"
+        },
+        {
+          "arapca": "يَا مَن يَّهْدِي وَلا يُهْدَى",
+          "transliteration": "ya may-yah-de wa-la yuh-da"
+        },
+        {
+          "arapca": "يَا مَن يُّحْيِي وَلا يُحْيَى",
+          "transliteration": "ya may-yuh-ye wa-la yuh-yia"
+        },
+        {
+          "arapca": "يَا مَن يَّسْأَلُ وَلا يُسْأَلُ",
+          "transliteration": "ya may-yas-alu wa-la yus-al"
+        },
+        {
+          "arapca": "يَا مَن يُّطْعِمُ وَلا يُطْعَمُ",
+          "transliteration": "ya may-yut-i`imu wa-la yut-a'm"
+        },
+        {
+          "arapca": "يَا مَن يُّجِيرُ وَلا يُجَارُ عَلَيْهِ",
+          "transliteration": "ya may-yujeru wa-la yujaru `ailayh"
+        },
+        {
+          "arapca": "يَا مَن يَّقْضِي وَلا يُقْضَى عَلَيْهِ",
+          "transliteration": "ya may-yaq-dhe wa-la yuq-dha `ailayh"
+        },
+        {
+          "arapca": "يَا مَن يَّحْكُمُ وَلا يُحْكَمُ عَلَيْهِ",
+          "transliteration": "ya may-yah-kumu wa-la yuh-kamu `ailayh"
+        },
+        {
+          "arapca": "يَا مَن لَّمْ يَلِدْ وَلَمْ يُولَدْ",
+          "transliteration": "ya mal-lam yalidu wa lam yulad"
+        },
+        {
+          "arapca": "وَلَمْ يَكُن لَّهُ كُفُواً أَحَدٌ",
+          "transliteration": "wa-lam yakul-lahu kufuan ahad"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 51,
+      "titleEn": "To dispel mischief of enemy",
+      "lines": [
+        {
+          "arapca": "يَا نِعْمَ الْحَسِيبُ",
+          "transliteration": "ya nia'-mal-haseb"
+        },
+        {
+          "arapca": "يَا نِعْمَ الطَّبِيبُ",
+          "transliteration": "ya nia'-mat-tabeb"
+        },
+        {
+          "arapca": "يَا نِعْمَ الرَّقِيبُ",
+          "transliteration": "ya nia'-mar-raqeb"
+        },
+        {
+          "arapca": "يَا نِعْمَ القَرِيبُ",
+          "transliteration": "ya nia'-mal-qareb"
+        },
+        {
+          "arapca": "يَا نِعْمَ المُجِيبُ",
+          "transliteration": "ya nia'-mal-mujeb"
+        },
+        {
+          "arapca": "يَا نِعْمَ الحَبِيبُ",
+          "transliteration": "ya nia'-mal-habeb"
+        },
+        {
+          "arapca": "يَا نِعْمَ الكَفِيلُ",
+          "transliteration": "ya nia'-mal-kafel"
+        },
+        {
+          "arapca": "يَا نِعْمَ الوَكِيلُ",
+          "transliteration": "ya nia'-mal-wakel"
+        },
+        {
+          "arapca": "يَا نِعْمَ المَوْلىَ",
+          "transliteration": "ya nia'-mal-maw-la"
+        },
+        {
+          "arapca": "يَا نِعْمَ النَّصِيرُ",
+          "transliteration": "ya nia'-man-naser"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 52,
+      "titleEn": "To get rid of poverty",
+      "lines": [
+        {
+          "arapca": "يَا سُرُورَ الْعَارِفِينَ",
+          "transliteration": "ya surural-a'arifen"
+        },
+        {
+          "arapca": "يَا مُنَى الْمُحِبِّينَ",
+          "transliteration": "ya munal-muhib-ben"
+        },
+        {
+          "arapca": "يَا أَنِيسَ الْمُرِيدِينَ",
+          "transliteration": "ya anesal-mureden"
+        },
+        {
+          "arapca": "يَا حَبِيبَ التَّوَّابِينَ",
+          "transliteration": "ya habebat-taw-waben"
+        },
+        {
+          "arapca": "يَا رَازِقَ الْمُقِلِّينَ",
+          "transliteration": "ya raziqal-muqil-len"
+        },
+        {
+          "arapca": "يَا رَجَاءَ الْمُذْنِبِينَ",
+          "transliteration": "ya raja-al-mudhniben"
+        },
+        {
+          "arapca": "يَا قُرَّةَ عَيْنِ الْعَابِدِينَ",
+          "transliteration": "ya qur-rata `aynil-a'abiden"
+        },
+        {
+          "arapca": "يَا مُنَفِّسَ عَنِ الْمَكْرُوبِينَ",
+          "transliteration": "ya munaf-fisa `anil-mak-ruben"
+        },
+        {
+          "arapca": "يَا مُفَرِّجَ عَنِ الْمَغْمُومِينَ",
+          "transliteration": "ya mufar-rija `anil-magh-mumen"
+        },
+        {
+          "arapca": "يَا إِلَهَ الأَوَّلِينَ وَالآخِرِينَ",
+          "transliteration": "ya ilahal-aw-walena wal-a-khiren"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 53,
+      "titleEn": "To cultivate love",
+      "lines": [
+        {
+          "arapca": "اللَّهُمَّ إِنِّي أَسْألُكَ بِاسْمِكَ",
+          "transliteration": "allahumma in-ne as-aluka bis-mika"
+        },
+        {
+          "arapca": "يَا رَبَّنَا يَا إِلَهَنَا",
+          "transliteration": "ya rab-bana ya ilhana"
+        },
+        {
+          "arapca": "يَا سَيِّدَنَا يَا مَوْلانَا",
+          "transliteration": "ya say-yidana ya maw-lana"
+        },
+        {
+          "arapca": "يَا نَاصِرَنَا يَا حَافِظَنَا",
+          "transliteration": "ya nasirana ya hafizana"
+        },
+        {
+          "arapca": "يَا دَلِيلَنَا يَا مُعِينَنَا",
+          "transliteration": "ya dalelana ya mue'enana"
+        },
+        {
+          "arapca": "يَا حَبِيبَنَا يَا طَبِيبَنَا",
+          "transliteration": "ya habebana ya tabebana"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 54,
+      "titleEn": "To cure toothache",
+      "lines": [
+        {
+          "arapca": "يَا رَبَّ النَّبِيِّينَ وَالأَبْرَارِ",
+          "transliteration": "ya rab-ban-nabe-yena wal-ab-rar"
+        },
+        {
+          "arapca": "يَا رَبَّ الصِّدِّيقِينَ وَالأَخْيَارِ",
+          "transliteration": "ya rab-bas-sid-deqena wal-akh-yar"
+        },
+        {
+          "arapca": "يَا رَبَّ الجَنَّةِ وَالنَّارِ",
+          "transliteration": "ya rab-bal-jan-nati wan-nar"
+        },
+        {
+          "arapca": "يَا رَبَّ الصِّغَارِ وَالْكِبَارِ",
+          "transliteration": "ya rab-bas-sighari wal-kibar"
+        },
+        {
+          "arapca": "يَا رَبَّ الْحُبُوبِ وَالثِّمَارِ",
+          "transliteration": "yarab-bal-hububi wath-thimar"
+        },
+        {
+          "arapca": "يَا رَبَّ الأَنْهَارِ وَالأَشْجَارِ",
+          "transliteration": "yarab-bal-an-hari wal-ash-jar"
+        },
+        {
+          "arapca": "يَا رَبَّ الصَّحَارِي وَالْقِفَارِ",
+          "transliteration": "ya rab-bas-sahare wal-qifar"
+        },
+        {
+          "arapca": "يَا رَبَّ الْبَرَارِي وَالْبِحَارِ",
+          "transliteration": "ya rab-bal-barare wal-bihari"
+        },
+        {
+          "arapca": "يَا رَبَّ اللَّيْلِ وَالنَّهَارِ",
+          "transliteration": "ya rab-bal-layli wan-nahar"
+        },
+        {
+          "arapca": "يَا رَبَّ الإِعْلاَنِ وَالإِسْرَارِ",
+          "transliteration": "ya rab-bal-ia'-lani wal-is-rar"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 55,
+      "titleEn": "To cure pain in ribs",
+      "lines": [
+        {
+          "arapca": "يَا مَن نَّفَذَ فِي كُلِّ شَیْ‏ءٍ أَمْرُهُ",
+          "transliteration": "ya man-nafadha fe kul-li shay-in am-ruh"
+        },
+        {
+          "arapca": "يَا مَن لَّحِقَ بِكُلِّ شَیْ‏ءٍ عِلْمُهُ",
+          "transliteration": "ya mallahiqa bikul-li shay-in i`il-muh"
+        },
+        {
+          "arapca": "يَا مَنْ بَلَغَتْ إِلَى كُلِّ شَیْ‏ءٍ قُدْرَتُهُ",
+          "transliteration": "ya mam balaghat ila kul-li shay-in qud-ratuh"
+        },
+        {
+          "arapca": "يَا مَن لا يُحْصِي الْعِبَادُ نِعَمَهُ",
+          "transliteration": "ya mal-la yuh-sil-i`ibadu nia'mah"
+        },
+        {
+          "arapca": "يَا مَن لا تَبْلُغُ الْخَلائِقُ شُكْرَهُ",
+          "transliteration": "ya mal-la tab-lughul-khala-iqu shuk-rah"
+        },
+        {
+          "arapca": "يَا مَن لا تُدْرِكُ الأَفْهَامُ جَلاَلَهُ",
+          "transliteration": "ya mal-la tud-rikul-af-hamu jalalah"
+        },
+        {
+          "arapca": "يَا مَن لا تَنَالُ الأَوْهَامُ كُنْهَهُ",
+          "transliteration": "ya mal-la tanalul-aw-hamu kun-hah"
+        },
+        {
+          "arapca": "يَا مَنِ الْعَظَمَةُ وَالْكِبْرِيَاءُ رِدَاؤُهُ",
+          "transliteration": "ya manil-a'zamatu wal-kib-ri-ya-u rida-uh"
+        },
+        {
+          "arapca": "يَا مَن لا يَرُدُّ الْعِبَادُ قَضَاءَهُ",
+          "transliteration": "ya mal-la yarud-dul-i`ibadu qadha-ah"
+        },
+        {
+          "arapca": "يَا مَن لا مُلْكَ إِلا مُلْكُهُ",
+          "transliteration": "ya mal-la mul-ka illa mul-kuh"
+        },
+        {
+          "arapca": "يَا مَن لا عَطَاءَ إِلا عَطَاؤُهُ",
+          "transliteration": "ya mal-la `ata-a illa `ata-uh"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 56,
+      "titleEn": "To cure diseases",
+      "lines": [
+        {
+          "arapca": "يَا مَن لَّهُ الْمَثَلُ الأَعْلَى",
+          "transliteration": "ya mal-lahul-mathalul-a`a-la"
+        },
+        {
+          "arapca": "يَا مَن لَّهُ الصِّفَاتُ الْعُلْيَا",
+          "transliteration": "ya mal-lahus-sifatul-u'l-ya"
+        },
+        {
+          "arapca": "يَا مَن لَّهُ الآخِرَةُ وَالأُولَى",
+          "transliteration": "ya mal-lahul-a-khiratu wal-ula"
+        },
+        {
+          "arapca": "يَا مَن لَّهُ جَنَّةُ الْمَأْوَى",
+          "transliteration": "ya mal-lahu jan-natul-ma-wa"
+        },
+        {
+          "arapca": "يَا مَن لَّهُ الآيَاتُ الْكُبْرَى",
+          "transliteration": "ya mal-lahul-a-yatul-kub-ra"
+        },
+        {
+          "arapca": "يَا مَن لَّهُ الأَسْمَاءُ الْحُسْنَى",
+          "transliteration": "ya mal-lahul-as-ma-ul-hus-na"
+        },
+        {
+          "arapca": "يَا مَن لَّهُ الْحُكْمُ وَالْقَضَاءُ",
+          "transliteration": "ya mal-lahul-huk-mu wal-qadha-u"
+        },
+        {
+          "arapca": "يَا مَن لَّهُ الْهَوَاءُ وَالْفَضَاءُ",
+          "transliteration": "ya mal-lahul-hawa-u wal-fadha-u"
+        },
+        {
+          "arapca": "يَا مَن لَّهُ الْعَرْشُ وَالثَّرَى",
+          "transliteration": "ya mal-lahul-a'r-shu wath-thara"
+        },
+        {
+          "arapca": "يَا مَن لَّهُ السَّمَاوَاتُ الْعُلَى",
+          "transliteration": "ya mallahus-samawatul-u'la"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 57,
+      "titleEn": "To prevent hurricane",
+      "lines": [
+        {
+          "arapca": "اللَّهُمَّ إِنِّي أَسْألُكَ بِاسْمِكَ",
+          "transliteration": "allahumma in-ne as-aluka bis-mika"
+        },
+        {
+          "arapca": "يَا عَفُوُّ يَا غَفُورُ",
+          "transliteration": "ya `afu-wu ya ghafur"
+        },
+        {
+          "arapca": "يَا صَبُورُ يا شَكُورُ",
+          "transliteration": "ya saburu ya shakur"
+        },
+        {
+          "arapca": "يَا رَؤُوفُ يَا عَطُوفُ",
+          "transliteration": "ya ra’ufu ya `atuf"
+        },
+        {
+          "arapca": "يَا مَسْؤُولُ يَا وَدُودُ",
+          "transliteration": "ya mas-ulu ya wadud"
+        },
+        {
+          "arapca": "يَا سُبُّوحُ يَا قُدُّوسُ",
+          "transliteration": "ya sub-buhu ya qud-dus"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 58,
+      "titleEn": "To obtain honor and respect",
+      "lines": [
+        {
+          "arapca": "يَا مَن فِي السَّماءِ عَظَمَتُهُ",
+          "transliteration": "ya man fis-sama-i `azamatuh"
+        },
+        {
+          "arapca": "يَا مَن فِي الأَرْضِ آيَاتُهُ",
+          "transliteration": "ya man fil-ar-dhi a-yatuh"
+        },
+        {
+          "arapca": "يَا مَن فِي كُلِّ شَیْ‏ءٍ دَلائِلُهُ",
+          "transliteration": "ya man fe kul-li shay-in dala-iluh"
+        },
+        {
+          "arapca": "يَا مَن فِي الْبِحَارِ عَجَائِبُهُ",
+          "transliteration": "ya man fil-bihari `aja-ibuh"
+        },
+        {
+          "arapca": "يَا مَن فِي الْجِبَالِ خَزَائِنُهُ",
+          "transliteration": "ya man fel-jibali khaza-inuh"
+        },
+        {
+          "arapca": "يَا مَن يَّبْدَأُ الْخَلْقَ ثُمَّ يُعِيدُهُ",
+          "transliteration": "ya may-yabdaul-khal-qa thumma yue'eduh"
+        },
+        {
+          "arapca": "يَا مَنْ إِلَيْهِ يَرْجِعُ الأَمْرُ كُلُّهُ",
+          "transliteration": "ya man ilayhi yar-jiu'l-am-ru kul-luh"
+        },
+        {
+          "arapca": "يَا مَنْ أَظْهَرَ فِي كُلِّ شَیْ‏ءٍ لُّطْفَهُ",
+          "transliteration": "ya man azhara fe kul-li shayil-lut-fah"
+        },
+        {
+          "arapca": "يَا مَنْ أَحْسَنَ كُلَّ شَیْ‏ءٍ خَلَقَهُ",
+          "transliteration": "ya man ah-sana kul-la shay-in khal-qah"
+        },
+        {
+          "arapca": "يَا مَن تَصَرَّفَ فِي الْخَلائِقِ قُدْرَتُهُ",
+          "transliteration": "ya man tasar-rafa fil-khala-iqi qud-ratuh"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 59,
+      "titleEn": "To cure stomachache",
+      "lines": [
+        {
+          "arapca": "يَا حَبِيبَ مَن لا حَبِيبَ لَهُ",
+          "transliteration": "ya habeba mal-la habeba lah"
+        },
+        {
+          "arapca": "يَا طَبِيبَ مَن لا طَبِيبَ لَهُ",
+          "transliteration": "ya tabeba mal-la tabeba lah"
+        },
+        {
+          "arapca": "يَا مُجِيبَ مَن لا مُجِيبَ لَهُ",
+          "transliteration": "ya mujeba mal-la mujeba lah"
+        },
+        {
+          "arapca": "يَا شَفِيقَ مَن لا شَفِيقَ لَهُ",
+          "transliteration": "ya shafeqa mal-la shafeqa lah"
+        },
+        {
+          "arapca": "يَا رَفِيقَ مَن لا رَفِيقَ لَهُ",
+          "transliteration": "ya rafeqa mal-la rafeqa lah"
+        },
+        {
+          "arapca": "يَا مُغِيثَ مَن لا مُغِيثَ لَهُ",
+          "transliteration": "ya mughetha mal-la mughetha lah"
+        },
+        {
+          "arapca": "يَا دَلِيلَ مَن لا دَلِيلَ لَهُ",
+          "transliteration": "ya dalela mal-la dalela lah"
+        },
+        {
+          "arapca": "يَا أَنِيسَ مَن لا أَنِيسَ لَهُ",
+          "transliteration": "ya anesa mal-la anesa lah"
+        },
+        {
+          "arapca": "يَا رَاحِمَ مَن لا رَاحِمَ لَهُ",
+          "transliteration": "ya rahima mal-la rahima lah"
+        },
+        {
+          "arapca": "يَا صَاحِبَ مَن لا صَاحِبَ لَهُ",
+          "transliteration": "ya sahiba mal-la sahiba lah"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 60,
+      "titleEn": "To succeed in vital jobs",
+      "lines": [
+        {
+          "arapca": "يَا كَافِي مَنِ اسْتَكْفَاهُ",
+          "transliteration": "ya kafiya manis-tak-fah"
+        },
+        {
+          "arapca": "يَا هَادِي مَنِ اسْتَهْدَاهُ",
+          "transliteration": "ya hadiya manis-tah-dah"
+        },
+        {
+          "arapca": "يَا كَاِلئَ مَنِ اسْتَكْلاَهُ",
+          "transliteration": "ya kalia manis-tak-lah"
+        },
+        {
+          "arapca": "يَا رَاعِي مَنِ اسْتَرْعَاهُ",
+          "transliteration": "ya rae'ea manis-tar-a'ah"
+        },
+        {
+          "arapca": "يَا شَافِي مَنِ اسْتَشْفَاهُ",
+          "transliteration": "ya shafiya manis-tash-fah"
+        },
+        {
+          "arapca": "يَا قَاضِي مَنِ اسْتَقْضَاهُ",
+          "transliteration": "ya qadhiya manis-taq-dhah"
+        },
+        {
+          "arapca": "يَا مُغْنِي مَنِ اسْتَغْنَاهُ",
+          "transliteration": "ya mugh-niya manis-tagh-nah"
+        },
+        {
+          "arapca": "يَا مُوفِي مَنِ اسْتَوْفَاهُ",
+          "transliteration": "ya mufiya manis-taw-fah"
+        },
+        {
+          "arapca": "يَا مُقَوِّي مَنِ اسْتَقْوَاهُ",
+          "transliteration": "ya muqaw-wiya manis-taq-wah"
+        },
+        {
+          "arapca": "يَا وَلِيَّ مَنِ اسْتَوْلاهُ",
+          "transliteration": "ya wale-ya manis-taw-lah"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 61,
+      "titleEn": "For satisfaction of heart",
+      "lines": [
+        {
+          "arapca": "اللَّهُمَّ إِنِّي أَسْألُكَ بِاسْمِكَ",
+          "transliteration": "allahumma in-ne as-aluka bis-mika"
+        },
+        {
+          "arapca": "يَا خَاِلقُ يَا رَازِقُ",
+          "transliteration": "ya khaliqu ya raziq"
+        },
+        {
+          "arapca": "يَا نَاطِقُ يَا صَادِقُ",
+          "transliteration": "ya natiqu ya sadiq"
+        },
+        {
+          "arapca": "يَا فَاِلقُ يَا فَارِقُ",
+          "transliteration": "ya faliqu ya fariq"
+        },
+        {
+          "arapca": "يَا فَاتِقُ يَا رَاتِقُ",
+          "transliteration": "ya fatiqu ya ratiq"
+        },
+        {
+          "arapca": "يَا سَابِقُ يَا سَامِقُ",
+          "transliteration": "ya sabiqu ya samiq"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 62,
+      "titleEn": "To win friendship of the rich",
+      "lines": [
+        {
+          "arapca": "يَا مَن يُّقَلِّبُ اللَّيْلَ وَالنَّهَارَ",
+          "transliteration": "ya may-yuqal-libul-layla wan-nahar"
+        },
+        {
+          "arapca": "يَا مَن جَعَلَ الظُّلُمَاتِ وَالأَنْوَارَ",
+          "transliteration": "ya man ja`alaz-zulumati wal-an-war"
+        },
+        {
+          "arapca": "يَا مَنْ خَلَقَ الظِّلَّ وَالْحَرُورَ",
+          "transliteration": "ya man khalaqaz-zilla wal-harur"
+        },
+        {
+          "arapca": "يَا مَنْ سَخَّرَ الشَّمْسَ وَالْقَمَرَ",
+          "transliteration": "ya man sakh-harash-sham-sa wal-qamar"
+        },
+        {
+          "arapca": "يَا مَن قَدَّرَ الْخَيْرَ وَالشَّرَّ",
+          "transliteration": "ya man qad-daral-khayra wash-shar"
+        },
+        {
+          "arapca": "يَا مَنْ خَلَقَ الْمَوْتَ وَالْحَيَاةَ",
+          "transliteration": "ya man khalaqal-maw-ta wal-hayat"
+        },
+        {
+          "arapca": "يَا مَن لَّهُ الْخَلْقُ وَالأَمْرُ",
+          "transliteration": "ya mal-lahul-khal-qu wal-am-r"
+        },
+        {
+          "arapca": "يَا مَن لَّمْ يَتِّخِذْ صَاحِبَةً وَّلا وَلَداً",
+          "transliteration": "ya mal-lam yat-tikhidh sahibataw-wa-la walada"
+        },
+        {
+          "arapca": "يَّا مَن لَّيْسَ لَهُ شَرِيكٌ فِي الْمُلْكِ",
+          "transliteration": "ya mal-laysa lahu sharekun fil-mul-k"
+        },
+        {
+          "arapca": "يَا مَن لَّمْ يَكُن لَّهُ وَلِيٌّ مِّنَ الذُّلِّ",
+          "transliteration": "ya mal-lam yakul-lahu wale-yum-minadh-dhul-l"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 63,
+      "titleEn": "To make profit in business",
+      "lines": [
+        {
+          "arapca": "يَا مَن يَّعْلَمُ مُرَادَ الْمُرِيدِينَ",
+          "transliteration": "ya may-ya`a-lamu muradal-m-ruyiden"
+        },
+        {
+          "arapca": "يَا مَن يَّعْلَمُ ضَمِيرَ الصَّاِمتِينَ",
+          "transliteration": "ya may-ya`a-lamu dhameras-samiten"
+        },
+        {
+          "arapca": "يَا مَن يَّسْمَعُ أَنِينَ الْوَاهِنِينَ",
+          "transliteration": "ya may-yas-mau' anenal-wahinen"
+        },
+        {
+          "arapca": "يَا مَن يَّرَى بُكَاءَ الْخَائِفِينَ",
+          "transliteration": "ya may-yara buka-al-kha-ifen"
+        },
+        {
+          "arapca": "يَا مَن يَّمْلِكُ حَوَائِجَ السَّائِلِينَ",
+          "transliteration": "ya may-yam-liku hawa-ijas-sa-ilen"
+        },
+        {
+          "arapca": "يَا مَن يَّقْبَلُ عُذْرَ التَّائِبِينَ",
+          "transliteration": "ya may-yaq-balu u'dhrat-ta-iben"
+        },
+        {
+          "arapca": "يَا مَن لا يُصْلِحُ عَمَلَ الْمُفْسِدِينَ",
+          "transliteration": "ya may-yus-lihu `amalal-muf-siden"
+        },
+        {
+          "arapca": "يَا مَن لا يُضِيعُ أَجْرَ الْمُحْسِنِينَ",
+          "transliteration": "ya mal-la yudheu' aj-ral-muh-sinen"
+        },
+        {
+          "arapca": "يَا مَن لا يَبْعُدُ عَن قُلُوبِ الْعَارِفِينَ",
+          "transliteration": "ya mal-la yab-u'du `an qulubil-a'arifen"
+        },
+        {
+          "arapca": "يَا أَجْوَدَ الأَجْوَدِينَ",
+          "transliteration": "ya ajwadal-ajwaden"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 64,
+      "titleEn": "To cure headache",
+      "lines": [
+        {
+          "arapca": "يَا دَائِمَ الْبَقَاءِ",
+          "transliteration": "ya da-imal-baqa-i"
+        },
+        {
+          "arapca": "يَا سَامِعَ الدُّعَاءِ",
+          "transliteration": "ya samia'd-dua'a-i"
+        },
+        {
+          "arapca": "يَا وَاسِعَ الْعَطَاءِ",
+          "transliteration": "ya wasia'l-a'ta-i"
+        },
+        {
+          "arapca": "يَا غَافِرَ الْخَطَاءِ",
+          "transliteration": "ya ghafiral-khata-i"
+        },
+        {
+          "arapca": "يَا بَدِيعَ السَّمَاءِ",
+          "transliteration": "ya badi-ya's-sama-i"
+        },
+        {
+          "arapca": "يَا حَسَنَ البَلاءِ",
+          "transliteration": "ya hasanal-bala-i"
+        },
+        {
+          "arapca": "يَا جَمِيلَ الثَّنَاءِ",
+          "transliteration": "ya jamelath-thana-i"
+        },
+        {
+          "arapca": "يَا قَدِيمَ السَّنَاءِ",
+          "transliteration": "ya qademas-sana-i"
+        },
+        {
+          "arapca": "يَا كَثِيرَ الْوَفَاءِ",
+          "transliteration": "ya katheral-wafa-i"
+        },
+        {
+          "arapca": "يَا شَرِيفَ الْجَزَاءِ",
+          "transliteration": "ya sharefal-jaza-i"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 65,
+      "titleEn": "To seek forgiveness",
+      "lines": [
+        {
+          "arapca": "اللَّهُمَّ إِنِّي أَسْألُكَ بِاسْمِكَ",
+          "transliteration": "allahumma in-ne as-aluka bis-mika"
+        },
+        {
+          "arapca": "يَا سَتَّارُ يَا غَفَّارُ",
+          "transliteration": "ya sat-taru ya ghaf-far"
+        },
+        {
+          "arapca": "يَا قَهَّارُ يَا جَبَّارُ",
+          "transliteration": "ya qah-haru ya jab-bar"
+        },
+        {
+          "arapca": "يَا صَبَّارُ يَا بَارُّ",
+          "transliteration": "ya sab-baru ya bar"
+        },
+        {
+          "arapca": "يَا مُخْتَارُ يَا فَتَّاحُ",
+          "transliteration": "ya mukh-taru ya fat-tah"
+        },
+        {
+          "arapca": "يَا نَفَّاحُ يَا مُرْتَاحُ",
+          "transliteration": "ya naf-fahu ya mur-tah"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 66,
+      "titleEn": "To get rid of poverty",
+      "lines": [
+        {
+          "arapca": "يَا مَنْ خَلَقَنِي وَسَوَّانِي",
+          "transliteration": "ya man khalaqane wa saw-wane"
+        },
+        {
+          "arapca": "يَا مَن رَّزَقَنِي وَرَبَّانِي",
+          "transliteration": "ya mar-razaqane wa rab-bane"
+        },
+        {
+          "arapca": "يَا مَنْ أَطْعَمَنِي وَسَقَانِي",
+          "transliteration": "ya man at-a'mane wa saqane"
+        },
+        {
+          "arapca": "يَا مَن قَرَّبَنِي وَأَدْنَانِي",
+          "transliteration": "ya man qar-rabane wa ad-nane"
+        },
+        {
+          "arapca": "يَا مَنْ عَصَمَنِي وَكَفَانِي،",
+          "transliteration": "ya man `asamane wa kafane"
+        },
+        {
+          "arapca": "يَا مَنْ حَفَظَنِي وَكَلاَنِي",
+          "transliteration": "ya man hafazane wa kalane"
+        },
+        {
+          "arapca": "يَا مَنْ أَعَزَّنِي وَأَغْنَانِي،",
+          "transliteration": "ya man a`az-zane wa agh-nane"
+        },
+        {
+          "arapca": "يَا مَن وَّفَّقَنِي وَهَدَانِي",
+          "transliteration": "ya maw-waf-faqane wa hadane"
+        },
+        {
+          "arapca": "يَا مَنْ آنَسَنِي وَآوَانِي",
+          "transliteration": "ya man a-nasane wa a-wane"
+        },
+        {
+          "arapca": "ييَا مَنْ أَمَاتَنِي وَأَحْيَانِي",
+          "transliteration": "ya man amatane wa ah-yane"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 67,
+      "titleEn": "To cure eye ailment",
+      "lines": [
+        {
+          "arapca": "يَا مَن يُّحِقُّ الْحَقَّ بِكَلِمَاتِهِ",
+          "transliteration": "ya may-yuhiq-qul-haq-qa bikalimatih"
+        },
+        {
+          "arapca": "يَا مَن يَّقْبَلُ التَّوْبَةَ عَنْ عِبَادِهِ",
+          "transliteration": "ya may-yaq-balut-taw-bata `an i`ibadih"
+        },
+        {
+          "arapca": "يَا مَن يَّحُولُ بَيْنَ الْمَرْءِ وَقَلْبِهِ",
+          "transliteration": "ya may-yahulu baynal-mari wa qal-bih"
+        },
+        {
+          "arapca": "يَا مَن لا تَنْفَعُ الشَّفَاعَةُ إِلا بِإِذْنِهِ",
+          "transliteration": "ya mal-la tan-fau'sh-shafa`atu illa bi-idhnihi"
+        },
+        {
+          "arapca": "يَا مَنْ هُوَ أَعْلَمُ بِمَن ضَلَّ عَنْ سَبِيلِهِ",
+          "transliteration": "ya man huwa a`a-lamu biman dhal-la `an sabelih"
+        },
+        {
+          "arapca": "يَا مَن لا مُعَقِّبَ لِحُكْمِهِ",
+          "transliteration": "ya mal-la mua'q-qiba lihuk-mih"
+        },
+        {
+          "arapca": "يَا مَن لا رَادَّ لِقَضَائِهِ",
+          "transliteration": "ya mal-la ra-d-da liqadha-ih"
+        },
+        {
+          "arapca": "يَا مَنِ انْقَادَ كُلُّ شَیْ‏ءٍ لأَمْرِهِ",
+          "transliteration": "ya man-inqada kul-lu shay-il-lam-rihi"
+        },
+        {
+          "arapca": "يَا مَنِ السَّمَاوَاتُ مَطْوِيَّاتٌ بِيَمِينِهِ",
+          "transliteration": "ya mans-samawatu mat-we-yatum bi-yamenih"
+        },
+        {
+          "arapca": "يَا مَن يُّرْسِلُ الرِّيَاحَ بُشْريً بَيْنَ يَدَيْ رَحْمَتِهِ",
+          "transliteration": "ya may-yur-silur-riyaha bush-ram bayna yaday rah-matih"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 68,
+      "titleEn": "To ward off plague",
+      "lines": [
+        {
+          "arapca": "يَا مَن جَعَلَ الأَرْضَ مِهَاداً",
+          "transliteration": "ya man ja`alal-ar-dha mihada"
+        },
+        {
+          "arapca": "يَّا مَن جَعَلَ الْجِبَالَ أَوْتَاداً",
+          "transliteration": "ya man ja`alal-jibala aw-tada"
+        },
+        {
+          "arapca": "يَّا مَن جَعَلَ الشَّمْسَ سِرَاجاً",
+          "transliteration": "ya man ja`alash-sham-sa siraja"
+        },
+        {
+          "arapca": "يَّا مَن جَعَلَ الْقَمَرَ نُوراً",
+          "transliteration": "ya man ja`alal-qamara nura"
+        },
+        {
+          "arapca": "يَّا مَن جَعَلَ اللَّيْلَ لِبَاساً",
+          "transliteration": "ya man ja`alal-layla libasa"
+        },
+        {
+          "arapca": "يَّا مَن جَعَلَ النَّهَارَ مَعَاشاً",
+          "transliteration": "ya man ja`alan-nahara ma`aa-sha"
+        },
+        {
+          "arapca": "يَّا مَن جَعَلَ النَّوْمَ سُبَاتاً",
+          "transliteration": "ya man ja`alan-naw-ma subata"
+        },
+        {
+          "arapca": "يَّا مَن جَعَلَ السَّمَاءَ بِنَاءاً",
+          "transliteration": "ya man ja`alas-sama-a bina-a"
+        },
+        {
+          "arapca": "يَّا مَن جَعَلَ الأَشْيَاءَ أَزْوَاجاً",
+          "transliteration": "ya man ja`alal-ash-ya-a az-waja"
+        },
+        {
+          "arapca": "يَّا مَن جَعَلَ النَّارَ مِرْصَاداً",
+          "transliteration": "ya man ja`alan-nara mir-sada"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 69,
+      "titleEn": "To achieve eminence",
+      "lines": [
+        {
+          "arapca": "اللَّهُمَّ إِنِّي أَسْألُكَ بِاسْمِكَ",
+          "transliteration": "allahumma in-ne as-aluka bis-mika"
+        },
+        {
+          "arapca": "يَا سَمِيعُ يَا شَفِيعُ",
+          "transliteration": "ya sameu' ya shafeu'"
+        },
+        {
+          "arapca": "يَا رَفِيعُ يَا مَنِيعُ",
+          "transliteration": "ya rafeu' ya maneu'"
+        },
+        {
+          "arapca": "يَا سَرِيعُ يَا بَدِيعُ",
+          "transliteration": "ya sareu' ya badeu'"
+        },
+        {
+          "arapca": "يَا كَبِيرُ يَا قَدِيرُ",
+          "transliteration": "ya kaberu ya qader"
+        },
+        {
+          "arapca": "يَا خَبِيرُ يَا مُجِيرُ",
+          "transliteration": "ya khaberu ya mujer"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 70,
+      "titleEn": "To have long life",
+      "lines": [
+        {
+          "arapca": "يَا حَيّاً قَبْلَ كُلِّ حَيٍّ",
+          "transliteration": "ya hay-yan qab-la kul-li hay"
+        },
+        {
+          "arapca": "يَّا حَيّاً بَعْدَ كُلِّ حَيٍّ",
+          "transliteration": "ya hay-yam ba`a-da kul-li hay"
+        },
+        {
+          "arapca": "يَّا حَيُّ الَّذِي لَيْسَ كَمِثْلِهِ حَيٌّ",
+          "transliteration": "ya hay-yul-ladhe laysa kamith-lihi hay"
+        },
+        {
+          "arapca": "يَّا حَيُّ الَّذِي لا يُشَارِكُهُ حَيٌّ",
+          "transliteration": "ya hay-yul-ladhe la yusha-rikuhu hay"
+        },
+        {
+          "arapca": "يَّا حَيُّ الَّذِي لا يَحْتَاجُ إِلَى حَيٍّ",
+          "transliteration": "ya hay-yul-ladhe la yah-taju ila hay"
+        },
+        {
+          "arapca": "يَّا حَيُّ الَّذِي يُمِيتُ كُلَّ حَيٍّ",
+          "transliteration": "ya hay-yul-ladhe yumetu kul-la hay"
+        },
+        {
+          "arapca": "يَّا حَيُّ الَّذِي يَرْزُقُ كُلَّ حَيٍّ",
+          "transliteration": "ya hay-yul-ladhe yarzuqu kul-la hay"
+        },
+        {
+          "arapca": "يَّا حَيّاً لَّمْ يَرِثِ الْحَيَاةَ مِنْ حَيٍّ",
+          "transliteration": "ya hay-yal-lam yarithil-hayata min hay"
+        },
+        {
+          "arapca": "يَّا حَيُّ الَّذِي يُحْيِي الْمَوْتَى",
+          "transliteration": "ya hay-yul-ladhe yuh-ye al-maw-ta"
+        },
+        {
+          "arapca": "يَا حَيُّ يَا قَيُّومُ، لا تَأْخُذُهُ سِنَةً وَّلا نَوْمٌ",
+          "transliteration": "ya hay-yu ya qay-yumu la ta-khudhuhu sinatuw-wa-la naw-m"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 71,
+      "titleEn": "To prevent cyclone",
+      "lines": [
+        {
+          "arapca": "يَا مَن لَّهُ ذِكْرٌ لا يُنْسَى",
+          "transliteration": "ya mal-lahu dhik-rul-la yun-sa"
+        },
+        {
+          "arapca": "يَا مَن لَّهُ نُورٌ لا يُطْفَى",
+          "transliteration": "ya mal-lahu nurul-la yut-fa"
+        },
+        {
+          "arapca": "يَا مَن لَّهُ نِعَمٌ لا تُعَدُّ",
+          "transliteration": "ya mal-lahu nia'-mul-la tua'd"
+        },
+        {
+          "arapca": "يَّا مَن لَّهُ مُلْكٌ لا يَزُولُ",
+          "transliteration": "ya mal-lahu mul-kul-la yazul"
+        },
+        {
+          "arapca": "يَا مَن لَّهُ ثَنَاءٌ لا يُحْصَى",
+          "transliteration": "ya mal-lahu thana-ul la yuh-sa"
+        },
+        {
+          "arapca": "يَا مَن لَّهُ جَلاَلٌ لا يُكَيَّفُ",
+          "transliteration": "ya mal-lahu jalalul-la yukay-yafu"
+        },
+        {
+          "arapca": "يَا مَن لَّهُ كَمَالٌ لا يُدْرَكُ",
+          "transliteration": "ya mal-lahu kamalul-la yud-rak"
+        },
+        {
+          "arapca": "يَا مَن لَّهُ قَضَاءٌ لا يُرَدُّ",
+          "transliteration": "ya mal-lahu qadha-ul-la yurad-d"
+        },
+        {
+          "arapca": "يَا مَن لَّهُ صِفَاتٌ لا تُبَدَّلُ،",
+          "transliteration": "ya mal-lahu sifatul-la tubad-dal"
+        },
+        {
+          "arapca": "يَا مَن لَّهُ نُعُوتٌ لا تُغَيَّرُ",
+          "transliteration": "ya mal-lahu nuo'otul-la tughay-yar"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 72,
+      "titleEn": "To cure pain in breast",
+      "lines": [
+        {
+          "arapca": "يَا رَبَّ الْعَالَمِينَ",
+          "transliteration": "ya rab-bal-a'alamen"
+        },
+        {
+          "arapca": "يَا مَاِلكَ يَوْمِ الدِّينِ",
+          "transliteration": "ya malika yaw-mid-den"
+        },
+        {
+          "arapca": "يَا غَايَةَ الطَّاِلبِينَ",
+          "transliteration": "ya ghayatat-taliben"
+        },
+        {
+          "arapca": "يَا ظَهْرَ اللاَّجِينَ",
+          "transliteration": "ya zah-ra al-lajen"
+        },
+        {
+          "arapca": "يَا مُدْرِكَ الْهَارِبِينَ",
+          "transliteration": "ya mud-rikal-hariben"
+        },
+        {
+          "arapca": "يَا مَن يُّحِبُّ الصَّابِرِينَ",
+          "transliteration": "ya may-yuhib-bus-sabiren"
+        },
+        {
+          "arapca": "يَا مَن يُّحِبُّ التَّوَّابِينَ",
+          "transliteration": "ya may-yuhib-but-taw-waben"
+        },
+        {
+          "arapca": "يَا مَن يُّحِبُّ الْمُتَطَهِّرِينَ",
+          "transliteration": "ya may-yuhib-bul-mutatah-hiren"
+        },
+        {
+          "arapca": "يَا مَن يُّحِبُّ الْمُحْسِنِينَ",
+          "transliteration": "ya may-yuhib-bul-muh-sinen"
+        },
+        {
+          "arapca": "يَا مَنْ هُوَ أَعْلَمُ بِالْمُهْتَدِينَ",
+          "transliteration": "ya man huwa a`a-lamu bial-muh-taden"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 73,
+      "titleEn": "To cure rheumatism",
+      "lines": [
+        {
+          "arapca": "اللَّهُمَّ إِنِّي أَسْألُكَ بِاسْمِكَ",
+          "transliteration": "allahumma in-ne as-aluka bis-mika"
+        },
+        {
+          "arapca": "يَا شْفِيقُ يَا رَفِيقُ",
+          "transliteration": "ya sh-fequ ya rafeq"
+        },
+        {
+          "arapca": "يَا حَفِيظُ يَا مُحِيطُ",
+          "transliteration": "ya hafezu ya muhet"
+        },
+        {
+          "arapca": "يَا مُقِيتُ يَا مُغِيثُ",
+          "transliteration": "ya muqetu ya mugheth"
+        },
+        {
+          "arapca": "يَا مُعِزُّ يَا مُذِلُّ",
+          "transliteration": "ya mui`iz-zu ya mudhil"
+        },
+        {
+          "arapca": "يَا مُبْدِئُ يَا مُعِيدُ",
+          "transliteration": "ya mubdi-u ya mue'ed"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 74,
+      "titleEn": "To have a son",
+      "lines": [
+        {
+          "arapca": "يَا مَنْ هُوَ أَحَدٌ بِلاَ ضِدٍّ",
+          "transliteration": "ya man huwa ahadum bila dhid-d"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ فَرْدٌ بِلاَ نِدٍّ",
+          "transliteration": "ya man huwa far-dum bila nid-d"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ صَمَدٌبِلاَ عَيْبٍ",
+          "transliteration": "ya man huwa samadum bila `ayb"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ وِتْرٌ بِلاَ كَيْفٍ",
+          "transliteration": "ya man huwa wit-rum bila kayf"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ قَاضٍ بِلاَ حَيْفٍ",
+          "transliteration": "ya man huwa qadhim bila hayf"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ رَبٌّ بِلاَ وَزِيرٍ",
+          "transliteration": "ya man huwa rab-bum bila wazer"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ عَزِيزٌ بِلاَ ذُلٍّ",
+          "transliteration": "ya man huwa `azezum bila dhul"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ غَنِيٌّ بِلاَ فَقْرٍ",
+          "transliteration": "ya man huwa ghane-yum bila faq-r"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ مَلِكٌ بِلاَ عَزْلٍ",
+          "transliteration": "ya man huwa malikum bila `azl"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ مَوْصُوفٌ بِلاَ شَبِيهٍ",
+          "transliteration": "ya man huwa maw-sufum bila shabeh"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 75,
+      "titleEn": "To get high position",
+      "lines": [
+        {
+          "arapca": "يَا مَن ذِكْرُهُ شَرَفٌ لِّلذَّاكِرِينَ",
+          "transliteration": "ya man dhik-ruhu sharaful-lidh-dhakiren"
+        },
+        {
+          "arapca": "يَا مَن شُكْرُهُ فَوْزٌ لِّلشَّاكِرِينَ",
+          "transliteration": "ya man shuk-ruhu fawzul-lish-shakiren"
+        },
+        {
+          "arapca": "يَا مَنْ حَمْدُهُ عِزٌّ لِّلْحَامِدِينَ",
+          "transliteration": "ya man ham-duhu i`iz-zul-lil-hamiden"
+        },
+        {
+          "arapca": "يَا مَنْ طَاعَتُهُ نَجَاةً لِّلْمُطِيعِينَ",
+          "transliteration": "ya man ta`atuhu najatul-lil-mute'en"
+        },
+        {
+          "arapca": "يَا مَنْ بَابُهُ مَفْتُوحٌ لِّلطَّاِلبِينَ",
+          "transliteration": "ya mam babuhu maf-tuhul-lit-taliben"
+        },
+        {
+          "arapca": "يَا مَنْ سَبِيلُهُ وَاضِحٌ لِّلْمُنِيبِينَ",
+          "transliteration": "ya man sabeluhu wadhihul-lil-muneben"
+        },
+        {
+          "arapca": "يَا مَنْ آيَاتُهُ بُرْهَانٌ لِّلنَّاظِرِينَ",
+          "transliteration": "ya man a-yatuhu bur-hanul-lin-naziren"
+        },
+        {
+          "arapca": "يَا مَنْ كِتَابُهُ تَذْكِرَةً لِّلْمُتَّقِينَ",
+          "transliteration": "ya man kitabuhu tadhkiratul-lil-mut-taqen"
+        },
+        {
+          "arapca": "يَا مَن رِّزْقُهُ عُمُومٌ لِّلطَّائِعِينَ وَالْعَاصِينَ",
+          "transliteration": "ya mar-rizquhu u'mumul-lit-ta-ie'ena wal-a'asen"
+        },
+        {
+          "arapca": "يَا مْن رَّحْمَتُهُ قَرِيبٌ مِّنَ الْمُحْسِنِينَ",
+          "transliteration": "ya mar-rah-matuhu qarebum-minal-muh-sinen"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 76,
+      "titleEn": "To cure leprosy",
+      "lines": [
+        {
+          "arapca": "يَا مَن تَبَارَكَ اسْمُهُ",
+          "transliteration": "ya man tabarakas-muh"
+        },
+        {
+          "arapca": "يَا مَن تَعَالَى جَدُّهُ",
+          "transliteration": "ya man ta`aala jad-duh"
+        },
+        {
+          "arapca": "يَا مَن لا إِلَهَ غَيْرُهُ",
+          "transliteration": "ya mal-la ilaha ghayruh"
+        },
+        {
+          "arapca": "يَا مَن جَلَّ ثَنَاؤُهُ",
+          "transliteration": "ya man jal-la thana-uh"
+        },
+        {
+          "arapca": "يَا مَن تَقَدَّسَتْ أَسْمَاؤُهُ",
+          "transliteration": "ya man taqad-dasat as-ma-uh"
+        },
+        {
+          "arapca": "يَا مَن يَّدُومُ بَقَاؤُهُ",
+          "transliteration": "ya may-yadumu baqa-uh"
+        },
+        {
+          "arapca": "يَا مَنِ العَظَمَةُ بَهَاؤُهُ",
+          "transliteration": "ya manil-a'zamatu baha-uh"
+        },
+        {
+          "arapca": "يَا مَنِ الْكِبْرِيَاءُ رِدَاؤُهُ",
+          "transliteration": "ya manil-kib-ri-ya-u rida-uh"
+        },
+        {
+          "arapca": "يَا مَن لا تُحْصَى آلاؤُهُ",
+          "transliteration": "ya mal-la tuh-sa a-la-uh"
+        },
+        {
+          "arapca": "يَا مَن لا تُعَدُّ نَعْمَاؤُهُ",
+          "transliteration": "ya mal-la tua'd-du na`a-ma-uh"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 77,
+      "titleEn": "To liquidate debts",
+      "lines": [
+        {
+          "arapca": "اللَّهُمَّ إِنِّي أَسْألُكَ بِاسْمِكَ",
+          "transliteration": "allahumma in-ne as-aluka bis-mika"
+        },
+        {
+          "arapca": "يَا مُعِينُ يَا أَمِينُ",
+          "transliteration": "ya mue'enu ya amen"
+        },
+        {
+          "arapca": "يَا مُبِينُ يَا مَتِينُ",
+          "transliteration": "ya mubenu ya maten"
+        },
+        {
+          "arapca": "يَا مَكِينُ يَا رَشِيدُ",
+          "transliteration": "ya makenu ya rashed"
+        },
+        {
+          "arapca": "يَا حَمِيدُ يَا مَجِيدُ",
+          "transliteration": "ya hamedu ya majedu"
+        },
+        {
+          "arapca": "يَا شَدِيدُ يَا شَهِيدُ",
+          "transliteration": "ya shadedu ya shahed"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 78,
+      "titleEn": "To receive love",
+      "lines": [
+        {
+          "arapca": "يَا ذَا الْعَرْشِ الْمَجِيدِ",
+          "transliteration": "ya dhal-a'r-shil-majed"
+        },
+        {
+          "arapca": "يَا ذَا الْقَوْلِ السَّدِيدِ",
+          "transliteration": "ya dhal-qaw-lis-saded"
+        },
+        {
+          "arapca": "يَا ذَا الْفِعْلِ الرَّشِيدِ",
+          "transliteration": "ya dhal-fia'-lir-rashed"
+        },
+        {
+          "arapca": "يَا ذَا البَطْشِ الشَّدِيدِ",
+          "transliteration": "ya dhal-bat-shish-shaded"
+        },
+        {
+          "arapca": "يَا ذَا الوَعْدِ وَالوَعِيدِ",
+          "transliteration": "ya dhal-wa`a-di wal-wae'ed"
+        },
+        {
+          "arapca": "يَا مَنْ هُوَ الْوَلِيُّ الحَمِيدُ",
+          "transliteration": "ya man hual-wale-yul-hamed"
+        },
+        {
+          "arapca": "يَا مَنْ هُوَ فَعَّالٌ لِّمَا يُرِيدُ",
+          "transliteration": "ya man huwa f-a'-alul-lima yured"
+        },
+        {
+          "arapca": "يَا مَنْ هُوَ قَرِيبٌ غَيْرُ بَعِيدٍ",
+          "transliteration": "ya man huwa q-rebun ghayru bae'ed"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ عَلَى كُلِّ شَیْ‏ءٍ شَهِيدٌ،",
+          "transliteration": "ya man huwa `ala kul-li shay-in shahed"
+        },
+        {
+          "arapca": "يَا مَنْ هُوَ لَيْسَ بِظَلاَّمٍ لِّلْعَبِيدِ",
+          "transliteration": "ya man huwa laysa bizal-lamil-lil-a'bed"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 79,
+      "titleEn": "To seek freedom",
+      "lines": [
+        {
+          "arapca": "يَا مَن لا شَرِيكَ لَهُ وَلاوَزَيرَ،",
+          "transliteration": "ya mal-la shareka lahu wa-la wazayir"
+        },
+        {
+          "arapca": "يَا مَن لا شَبِيهَ لَهُ وَلا نَظِيرَ",
+          "transliteration": "ya mal-la shabeha lahu wa-la nazer"
+        },
+        {
+          "arapca": "َيَا خَاِلقَ الشَّمْسِ وَالْقَمَرِ الْمُنِيرِ،",
+          "transliteration": "ya khaliqash-sham-si wal-qamaril-muner"
+        },
+        {
+          "arapca": "يَا مُغْنِيَ الْبَائِسِ الْفَقِيرِ",
+          "transliteration": "ya mugh-ni-yal-ba-isil-faqer"
+        },
+        {
+          "arapca": "يَا رَازِقَ الطِّفْلِ الصَّغِيرِ",
+          "transliteration": "ya r-aziqat-tif-lis-sagher"
+        },
+        {
+          "arapca": "يَا رَاحِمَ الشَّيْخِ الْكَبِيرِ",
+          "transliteration": "ya r-ahimash-shaykhil-kaber"
+        },
+        {
+          "arapca": "يَا جَابِرَ العَظْمِ الكَسِيرِ،",
+          "transliteration": "ya jabiral-a'zmil-kaser"
+        },
+        {
+          "arapca": "يَا عِصْمَةَ الْخَائِفِ الْمُسْتَجِيرِ",
+          "transliteration": "ya i`is-matal-kha-ifil-mus-tajer"
+        },
+        {
+          "arapca": "يَا مَنْ هُوَ بِعِبَادِهِ خَبَيِرٌ بَصِيرٌ،",
+          "transliteration": "ya man huwa bi-i`ibadihi khabayirum baser"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ عَلَى كُلِّ شَیْ‏ءٍ قَدِيرٌ",
+          "transliteration": "ya man huwa `ala kul-li shay-in qader"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 80,
+      "titleEn": "To seek prosperity",
+      "lines": [
+        {
+          "arapca": "يَا ذَا الْجُودِ وَالنِّعَمِ",
+          "transliteration": "ya dhal-judi wan-nia'm"
+        },
+        {
+          "arapca": "يَا ذَا الْفَضْلِ وَالْكَرَمِ",
+          "transliteration": "ya dhal-fadhli wal-karam"
+        },
+        {
+          "arapca": "يَا خَاِلقَ اللَّوْحِ وَالْقَلَمِ",
+          "transliteration": "ya khaliqal-law-hi wal-qalam"
+        },
+        {
+          "arapca": "يَا بَارِئَ الذَّرِّ وَ النَّسَمِ",
+          "transliteration": "ya bari-adh-dhar-ri wn-nasam"
+        },
+        {
+          "arapca": "يَا ذَا الْبَأْسِ وَالنِّقَمِ",
+          "transliteration": "ya dhal-ba-si wan-niqam"
+        },
+        {
+          "arapca": "يَا مُلْهِمَ الْعَرَبِ وَالْعَجَمِ",
+          "transliteration": "ya mul-himal-a'rabi wal-a'jam"
+        },
+        {
+          "arapca": "يَا كَاشِفَ الضُرِّ وَالأَلَمِ",
+          "transliteration": "ya kashifadhur-ri wal-alam"
+        },
+        {
+          "arapca": "يَا عَالِمَ السِّرِّ وَالهِمَمِ",
+          "transliteration": "ya `aalimas-sir-ri wal-himam"
+        },
+        {
+          "arapca": "يَا رَبَّ الْبَيْتِ وَالْحَرَمِ",
+          "transliteration": "ya rab-bal-bayti wal-haram"
+        },
+        {
+          "arapca": "يَا مَنْ خَلَقَ الأَشْيَاءَ مِنَ الْعَدَمِ",
+          "transliteration": "ya man khalaqal-ash-ya-a minal-a'dam"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 81,
+      "titleEn": "To cure migraine",
+      "lines": [
+        {
+          "arapca": "اللَّهُمَّ إِنِّي أَسْألُكَ بِاسْمِكَ",
+          "transliteration": "allahumma in-ne as-aluka bis-mika"
+        },
+        {
+          "arapca": "يَا فَاعِلُ يَا جَاعِلُ",
+          "transliteration": "ya fai`ilu ya ja-i`ilu"
+        },
+        {
+          "arapca": "يَا قَابِلُ يَا كَامِلُ",
+          "transliteration": "ya qabilu ya kamil"
+        },
+        {
+          "arapca": "يَا فَاصِلُ يَا وَاصِلُ",
+          "transliteration": "ya fasilu ya wasil"
+        },
+        {
+          "arapca": "يَا عَادِلُ يَا غَاِلبُ",
+          "transliteration": "ya `aadilu ya ghalib"
+        },
+        {
+          "arapca": "يَا طَاِلبُ يَا وَاهِبُ",
+          "transliteration": "ya talibu ya wahib"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 82,
+      "titleEn": "To cure ulcer",
+      "lines": [
+        {
+          "arapca": "يَا مَنْ أَنْعَمَ بِطَوْلِهِ",
+          "transliteration": "ya man an-a'ma bitaw-lih"
+        },
+        {
+          "arapca": "يَا مَنْ أَكْرَمَ بِجُودِهِ",
+          "transliteration": "ya man ak-rama bijudih"
+        },
+        {
+          "arapca": "يَا مَن جَادَ بِلُطْفِهِ",
+          "transliteration": "ya man jada bilut-fih"
+        },
+        {
+          "arapca": "يَا مَن تَعَزَّزَ بِقُدْرَتِهِ",
+          "transliteration": "ya man ta`az-zaza biqud-ratih"
+        },
+        {
+          "arapca": "يَا مَن قَدَّرَ بِحِكْمَتِهِ",
+          "transliteration": "ya man qad-dara bihik-matih"
+        },
+        {
+          "arapca": "يَا مَنْ حَكَمَ بِتَدْبِيرِهِ",
+          "transliteration": "ya man hakama bitad-berih"
+        },
+        {
+          "arapca": "يَا مَن دَبَّرَ بِعِلْمِهِ",
+          "transliteration": "ya man dab-bara bi-i`il-mih"
+        },
+        {
+          "arapca": "يَا مَن تَجَاوَزَ بِحِلْمِهِ",
+          "transliteration": "ya man tajawaza bihil-mih"
+        },
+        {
+          "arapca": "يَا مَن دَنَا فِي عُلُوِّهِ",
+          "transliteration": "ya man dana fe u'lu-wih"
+        },
+        {
+          "arapca": "يَا مَنْ عَلاَ فِي دُنُوِّهِ",
+          "transliteration": "ya man `ala fe dunu-wih"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 83,
+      "titleEn": "To cure backache",
+      "lines": [
+        {
+          "arapca": "يَا مَن يَّخْلُقُ مَا يَشَاءُ",
+          "transliteration": "ya may-yakh-luqu ma yasha-u"
+        },
+        {
+          "arapca": "يَا مَن يَّفْعَلُ مَا يَشَاءُ",
+          "transliteration": "ya may-yaf-a'lu ma yasha-u"
+        },
+        {
+          "arapca": "يَا مَن يَّهْدِي مَن يَّشَاءُ",
+          "transliteration": "ya may-yah-de may-yasha-u"
+        },
+        {
+          "arapca": "يَا مَن يُّضِلُّ مَن يَّشَاءُ",
+          "transliteration": "ya may-yudhil-lu may-yasha-u"
+        },
+        {
+          "arapca": "يَا مَن يُّعَذِّبُ مَن يَّشَاءُ",
+          "transliteration": "ya may-yua'dh-dhibu may-yasha-u"
+        },
+        {
+          "arapca": "يَا مَن يَّغْفِرُ لِمَن يَّشَاءُ",
+          "transliteration": "ya may-yagh-firu limay-yasha-u"
+        },
+        {
+          "arapca": "يَا مَن يُّعِزُّ مَن يَّشَاءُ",
+          "transliteration": "ya may-yui`iz-zu may-yasha-u"
+        },
+        {
+          "arapca": "يَا مَن يُّذِلُّ مَن يَّشَاءُ",
+          "transliteration": "ya may-yudhil-lu may-yasha-u"
+        },
+        {
+          "arapca": "يَا مَن يُّصَوِّرُ فِي الأَرْحَامِ مَا يَشَاءُ",
+          "transliteration": "ya may-yusaw-wiru fil-ar-hami ma yasha-u"
+        },
+        {
+          "arapca": "يَا مَن يَّخْتَصُّ بِرَحْمَتِهِ مَن يَّشَاءُ",
+          "transliteration": "ya may-yakh-tas-su birah-matihi may-yasha-u"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 84,
+      "titleEn": "To cure pain the ribs",
+      "lines": [
+        {
+          "arapca": "يَا مَن لَّمْ يَتَّخِذْ صَاحِبَةً وَّلاوَلَداً",
+          "transliteration": "ya mal-lam yat-takhidh sahibataw-wa-la walada"
+        },
+        {
+          "arapca": "يَّا مَن جَعَلَ لِكُلِّ شَیْ‏ءٍ قَدْراً",
+          "transliteration": "ya man ja`ala likul-li shay-in qad-ra"
+        },
+        {
+          "arapca": "يَّا مَن لا يُشْرِكُ فِي حُكْمِهِ أَحَداً",
+          "transliteration": "ya mal-la yush-riku fe huk-mehi ahada"
+        },
+        {
+          "arapca": "يَّا مَن جَعَلَ الْمَلائِكَةَ رُسُلاً",
+          "transliteration": "ya man ja`alal-mala-ikata rusulan"
+        },
+        {
+          "arapca": "يَّا مَن جَعَلَ فِي السَّمَاءِ بُرُوجاً",
+          "transliteration": "ya man ja`ala fis-sama-i burujan"
+        },
+        {
+          "arapca": "يَّا مَن جَعَلَ الأَرْضَ قَرَاراً",
+          "transliteration": "ya man ja`alal-ar-dha qarara"
+        },
+        {
+          "arapca": "يَّا مَنْ خَلَقَ مِنَ الْمَاءِ بَشَراً",
+          "transliteration": "ya man khalaqa minal-ma-i bashara"
+        },
+        {
+          "arapca": "يَّا مَن جَعَلَ لِكُلِّ شَیْ‏ءٍ أَمَداً",
+          "transliteration": "ya man ja`ala likul-li shay-in amada"
+        },
+        {
+          "arapca": "يَّا مَنْ أَحَاطَ بِكُلِّ شَیْ‏ءٍ عِلْماً",
+          "transliteration": "ya man ahata bikul-li shay-in i`il-ma"
+        },
+        {
+          "arapca": "يَّا مَنْ أَحْصَى كُلَّ شَیْ‏ءٍ عَدَداً",
+          "transliteration": "ya man ah-sa kul-la shay-in `adada"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 85,
+      "titleEn": "To cure pain in the waist",
+      "lines": [
+        {
+          "arapca": "اللَّهُمَّ إِنِّي أَسْألُكَ بِاسْمِكَ",
+          "transliteration": "allahumma in-ne as-aluka bis-mika"
+        },
+        {
+          "arapca": "يَا أَوَّلُ يَا آخِرُ",
+          "transliteration": "ya aw-walu ya a-khir"
+        },
+        {
+          "arapca": "يَا ظَاهِرُ يَا بَاطِنُ",
+          "transliteration": "ya zahiru ya batin"
+        },
+        {
+          "arapca": "يَا بَرُّ يَا حَقُّ",
+          "transliteration": "ya bar-ru ya haq-qu"
+        },
+        {
+          "arapca": "يَا فَرْدُ يَا وِتْرُ",
+          "transliteration": "ya far-du ya wit-r"
+        },
+        {
+          "arapca": "يَا صَمَدُ يَا سَرْمَدُ",
+          "transliteration": "ya samadu ya sar-mad"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 86,
+      "titleEn": "To cure spleen ailments",
+      "lines": [
+        {
+          "arapca": "يَا خَيْرَ مَعْرُوفٍ عُرِفَ",
+          "transliteration": "ya khayra ma`a-rufin u'rifa"
+        },
+        {
+          "arapca": "يَا أَفْضَلَ مَعْبُودٍ عُبِدَ",
+          "transliteration": "ya af-dhala ma`a-budin u'bid"
+        },
+        {
+          "arapca": "يَا أَجَلَّ مَشْكُورٍ شُكِرَ",
+          "transliteration": "ya ajal-la mash-kurin shukir"
+        },
+        {
+          "arapca": "يَا أَعَزَّ مَذْكُورٍ ذُكِرَ",
+          "transliteration": "ya a`az-za madhkurin dhukir"
+        },
+        {
+          "arapca": "يَا أَعْلَى مَحْمُودٍ حُمِدَ",
+          "transliteration": "ya a`a-la mah-mudin humid"
+        },
+        {
+          "arapca": "يَا أَقْدَمَ مَوْجُودٍ طُلِبَ",
+          "transliteration": "ya aq-dama maw-judin tulib"
+        },
+        {
+          "arapca": "يَا أَرْفَعَ مَوْصُوفٍ وُصِفَ",
+          "transliteration": "ya ar-fa`a maw-sufiw-wusif"
+        },
+        {
+          "arapca": "يَا أَكْبَرَ مَقْصُودٍ قُصِدَ",
+          "transliteration": "ya ak-bara maq-sudin qusid"
+        },
+        {
+          "arapca": "يَا أَكْرَمَ مَسْؤُولٍ سُئِلَ",
+          "transliteration": "ya ak-rama mas-ulin su-il"
+        },
+        {
+          "arapca": "يَا أَشْرَفَ مَحْبُوبٍ عُلِمَ",
+          "transliteration": "ya ash-rafa mah-bubin u'lim"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 87,
+      "titleEn": "To cure headache",
+      "lines": [
+        {
+          "arapca": "يَا حَبِيبَ الْبَاكِينَ",
+          "transliteration": "ya habebal-baken"
+        },
+        {
+          "arapca": "يَا سَيِّدَ المُتَوَكِّلِينَ",
+          "transliteration": "ya say-yidal-mutawak-kilen"
+        },
+        {
+          "arapca": "يَا هَادِيَّ الْمُضِلِّينَ",
+          "transliteration": "ya hadi-yal-mudhil-len"
+        },
+        {
+          "arapca": "يَا وَلِيَّ الْمُؤْمِنِينَ",
+          "transliteration": "ya wale-yal-mu-minen"
+        },
+        {
+          "arapca": "يَا أَنِيسَ الذَّاكِرِينَ",
+          "transliteration": "ya anesadh-dhakiren"
+        },
+        {
+          "arapca": "يَا مَفْزَعَ الْمَلْهُوفِينَ",
+          "transliteration": "ya mafza`al-mal-hufen"
+        },
+        {
+          "arapca": "يَا مُنجِي الصَّادِقِينَ",
+          "transliteration": "ya munji-yas-sadiqen"
+        },
+        {
+          "arapca": "يَا أَقْدَرَ القَادِرِينَ",
+          "transliteration": "ya aq-daral-qadiren"
+        },
+        {
+          "arapca": "يَا أَعْلَمَ العَالِمِينَ",
+          "transliteration": "ya a`a-lamal-a'alimen"
+        },
+        {
+          "arapca": "يَا إِلَهَ الْخَلْقِ أَجْمَعِينَ",
+          "transliteration": "ya ilaha al-khal-qi aj-mae'en"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 88,
+      "titleEn": "To cure pain in forehead",
+      "lines": [
+        {
+          "arapca": "يَا مَنْ عَلاَ فَقَهَرَ",
+          "transliteration": "ya man `ala faqahar"
+        },
+        {
+          "arapca": "يَا مَن مَّلَكَ فَقَدَرَ",
+          "transliteration": "ya mam-malaka faqadar"
+        },
+        {
+          "arapca": "يَا مَنْ بَطَنَ فَخَبَرَ",
+          "transliteration": "ya mam batana fakhabara"
+        },
+        {
+          "arapca": "يَا مَنْ عُبِدَ فَشَكَرَ",
+          "transliteration": "ya man u'bida fashakara"
+        },
+        {
+          "arapca": "يَا مَنْ عُصِي فَغَفَرَ",
+          "transliteration": "ya man u'siya faghafar"
+        },
+        {
+          "arapca": "يَا مَن لا تَحْوِيهِ الْفِكَرُ",
+          "transliteration": "ya mal-la tah-wehi al-fikar"
+        },
+        {
+          "arapca": "يَا مَن لا يُدْرِكُهُ بَصَرٌ",
+          "transliteration": "ya mal-la yud-rikuhu basar"
+        },
+        {
+          "arapca": "يَّا مَن لا يَخْفَى عَلَيْهِ أثَرٌ",
+          "transliteration": "ya mal-la yakh-fa `ailayhi athar"
+        },
+        {
+          "arapca": "يَا رَازِقَ الْبَشَرِ",
+          "transliteration": "ya raziqa al-bashar"
+        },
+        {
+          "arapca": "يَا مُقَدِّرَ كُلِّ قَدَرٍ",
+          "transliteration": "ya muqad-dira kul-li qadar"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 89,
+      "titleEn": "To cure urinary incontinence",
+      "lines": [
+        {
+          "arapca": "اللَّهُمَّ إِنِّي أَسْألُكَ بِاسْمِكَ",
+          "transliteration": "allahumma in-ne as-aluka bis-mika"
+        },
+        {
+          "arapca": "يَا حَافِظُ يَا بَارِئُ",
+          "transliteration": "ya hafizu ya bari"
+        },
+        {
+          "arapca": "يَا ذَارِئُ يَا بَاذِخُ",
+          "transliteration": "ya dhari-u ya badhikh"
+        },
+        {
+          "arapca": "يَا فَارِجُ يَا فَاتِحُ",
+          "transliteration": "ya fariju ya fatih"
+        },
+        {
+          "arapca": "يَا كَاشِفُ يَا ضَامِنُ",
+          "transliteration": "ya kashifu ya dhamin"
+        },
+        {
+          "arapca": "يَا آمِرُ يَا نَاهِي",
+          "transliteration": "ya a-miru ya nahe"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 90,
+      "titleEn": "To cure pain in navel",
+      "lines": [
+        {
+          "arapca": "يَا مَن لا يَعْلَمُ الْغَيْبَ إِلاَّ هُوَ",
+          "transliteration": "ya mal-la ya`a-lamul-ghayba illa huwa"
+        },
+        {
+          "arapca": "يَا مَن لا يَصْرِفُ السُّوءَ إِلاَّ هُوَ",
+          "transliteration": "ya mal-la yas-rifus-suo-a illa huwa"
+        },
+        {
+          "arapca": "يَا مَن لا يَخْلُقُ الْخَلْقَ إِلاَّ هُوَ",
+          "transliteration": "ya mal-la yakh-luqul-khal-qa illa huwa"
+        },
+        {
+          "arapca": "يَا مَن لا يَغْفِرُ الذَّنْبَ إِلاَّ هُوَ",
+          "transliteration": "ya mal-la yagh-firudh-dham-ba illa huwa"
+        },
+        {
+          "arapca": "يَا مَن لا يُتِمُّ النِّعْمَةَ إِلاَّ هُوَ",
+          "transliteration": "ya mal-la yutimmun-nia'-mata illa huwa"
+        },
+        {
+          "arapca": "يَا مَن لا يُقَلِّبُ الْقُلُوبَ إِلاَّ هُوَ",
+          "transliteration": "ya mal-la yuqal-libul-quluba illa huwa"
+        },
+        {
+          "arapca": "يَا مَن لا يُدَبِّرُ الأَمْرَ إِلاَّ هُو",
+          "transliteration": "ya mal-la yudab-birul-am-ra illa hu"
+        },
+        {
+          "arapca": "يَا مَن لا يُنَزِّلُ الْغَيْثَ إِلاَّ هُوَ",
+          "transliteration": "ya mal-la yunaz-zilul-ghaytha illa huwa"
+        },
+        {
+          "arapca": "يَا مَن لا يَبْسُطُ الرِّزْقَ إِلاَّ هُوَ",
+          "transliteration": "ya mal-la yab-sutur-rizqa illa huwa"
+        },
+        {
+          "arapca": "يَا مَن لا يُحْيِي الْمَوْتَى إِلاَّ هُوَ",
+          "transliteration": "ya mal-la yuh-yel-maw-ta illa huwa"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 91,
+      "titleEn": "To remove stone from bladder",
+      "lines": [
+        {
+          "arapca": "يَا مُعِينَ الضُّعَفَاءِ",
+          "transliteration": "ya mue'enadh-dhua'fa-i"
+        },
+        {
+          "arapca": "يَا صَاحِبَ الْغُرَبَاءِ",
+          "transliteration": "ya sahibal-ghuraba-i"
+        },
+        {
+          "arapca": "يَا نَاصِرَ الأَوْلِيَاءِ",
+          "transliteration": "ya nasiral-aw-li-ya-i"
+        },
+        {
+          "arapca": "يَا قَاهِرَ الأَعْدَاءِ",
+          "transliteration": "ya qahiral-a`a-da-i"
+        },
+        {
+          "arapca": "يَا رَافِعَ السَّمَاءِ",
+          "transliteration": "ya rafia's-sama-i"
+        },
+        {
+          "arapca": "يَا أَنِيسَ الأَصْفِيَاءِ",
+          "transliteration": "ya anesal-as-fi-ya-i"
+        },
+        {
+          "arapca": "يَا حَبِيبَ الأَتْقِيَاءِ",
+          "transliteration": "ya habebal-at-qi-ya-i"
+        },
+        {
+          "arapca": "يَا كَنزَ الْفُقَرَاءِ",
+          "transliteration": "ya kanzal-fuqara-i"
+        },
+        {
+          "arapca": "يَا إِلَهَ الأَغْنِيَاءِ",
+          "transliteration": "ya ilhal-agh-ni-ya-i"
+        },
+        {
+          "arapca": "يَا أَكْرَمَ الْكُرَمَاءِ",
+          "transliteration": "ya ak-ramal-kurama-i"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 92,
+      "titleEn": "To cure piles",
+      "lines": [
+        {
+          "arapca": "يَا كَافِياً مِّن كُلِّ شَیْ‏ءٍ",
+          "transliteration": "ya kafiyam-min kul-li shay"
+        },
+        {
+          "arapca": "يَّا قَائِماً عَلَى كُلِّ شَیْ‏ءٍ",
+          "transliteration": "ya qa-iman `ala kul-li shay"
+        },
+        {
+          "arapca": "يَّا مَن لا يُشْبِهُهُ شَيْءٌ",
+          "transliteration": "ya mal-la yush-bihuhu shay"
+        },
+        {
+          "arapca": "يَّا مَن لا يَزِيدُ فِي مُلْكِهِ شَيْءٌ",
+          "transliteration": "ya mal-la yazedu fe mul-kihi shay"
+        },
+        {
+          "arapca": "يَّا مَن لا يَخْفَى عَلَيْهِ شَيْءٌ",
+          "transliteration": "ya mal-la yakh-fa `ailayhi shay"
+        },
+        {
+          "arapca": "يَّا مَن لا يَنقُصُ مِنْ خَزَائِنِهِ شَيْءٌ",
+          "transliteration": "ya mal-la yanqusu min khaza-inihi shay"
+        },
+        {
+          "arapca": "يَّا مَن لَّيْسَ كَمِثْلِهِ شَيْءٌ",
+          "transliteration": "ya mal-laysa kamith-lihi shay"
+        },
+        {
+          "arapca": "يَّا مَن لا يَعْزُبُ عَنْ عِلْمِهِ شَيْءٌ",
+          "transliteration": "ya mal-la ya`a-zubu `an i`il-mihi shay"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ خَبِيرٌ بِكُلِّ شَیْ‏ءٍ",
+          "transliteration": "ya man huwa kha-berum bikul-li shay"
+        },
+        {
+          "arapca": "يَّا مَن وَّسِعَتْ رَحْمَتُهُ كُلَّ شَیْ‏ءٍ",
+          "transliteration": "ya maw-wasia't rah-matuhu kul-la shay"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 93,
+      "titleEn": "To cure ulcers",
+      "lines": [
+        {
+          "arapca": "اللَّهُمَّ إِنِّي أَسْألُكَ بِاسْمِكَ",
+          "transliteration": "allahumma in-ne as-aluka bis-mika"
+        },
+        {
+          "arapca": "يَا مُكْرِمُ يَا مُطْعِمُ",
+          "transliteration": "ya muk-rimu ya mut-i`im"
+        },
+        {
+          "arapca": "يَا مُنْعِمُ يَا مُعْطِي",
+          "transliteration": "ya mun-i`imu ya mua'-te"
+        },
+        {
+          "arapca": "يَا مُغْنِي يَا مُقْنِي",
+          "transliteration": "ya mugh-ne ya muq-ne"
+        },
+        {
+          "arapca": "يَا مُفْنِي يَا مُحْيِي",
+          "transliteration": "ya muf-ne ya muh-ye"
+        },
+        {
+          "arapca": "يَا مُرْضِي يَا مُنجِي",
+          "transliteration": "ya mur-dhe ya munje"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 94,
+      "titleEn": "To cure nose ailments",
+      "lines": [
+        {
+          "arapca": "يَا أَوَّلَ كُلِّ شَیْ‏ءٍ وَّآخِرَهُ",
+          "transliteration": "ya aw-wala kul-li shayiw-wa a-khirah"
+        },
+        {
+          "arapca": "يَا إِلَهَ كُلِّ شَیْ‏ءٍ وَّمَلِيكَهُ",
+          "transliteration": "ya ilaha kul-li shayiw-wa malekah"
+        },
+        {
+          "arapca": "يَا رَبَّ كُلِّ شَیْ‏ءٍ وَّصَانِعَهُ",
+          "transliteration": "ya rab-ba kul-li shayiw-wa sania'h"
+        },
+        {
+          "arapca": "يَا بَارِئَ كُلِّ شَیْ‏ءٍ وَّخَاِلقَهُ",
+          "transliteration": "ya ba-ria kul-li shayiw-wa khaliqah"
+        },
+        {
+          "arapca": "يَا قَابِضَ كُلِّ شَیْ‏ءٍ وَّبَاسِطَهُ",
+          "transliteration": "ya qabidha kul-li shayiw-wa basitah"
+        },
+        {
+          "arapca": "يَا مُبْدِئَ كُلِّ شَیْ‏ءٍ وَّمُعِيدَهُ",
+          "transliteration": "ya mubdia kul-li shayiw-wa mua'ydah"
+        },
+        {
+          "arapca": "يَا مُنشِئَ كُلِّ شَیْ‏ءٍ وَّمُقَدِّرَهُ",
+          "transliteration": "ya munshiwa kul-li shayiw-wa muqad-dirah"
+        },
+        {
+          "arapca": "يَا مُكَوِّنَ كُلِّ شَیْ‏ءٍ وَّمُحَوِّلَهُ",
+          "transliteration": "ya mukaw-wina kul-li shayiw-wa muhaw-wilah"
+        },
+        {
+          "arapca": "يَا مُحْيِي كُلِّ شَیْ‏ءٍ وَّمُمِيتَهُ",
+          "transliteration": "ya muh-ye kul-li shayiw-wa mumetah"
+        },
+        {
+          "arapca": "يَا خَاِلقَ كُلِّ شَیْ‏ءٍ وَّوَارِثَهُ",
+          "transliteration": "ya khaliqa kul-li shayiw-wa warithah"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 95,
+      "titleEn": "To cure stomachache",
+      "lines": [
+        {
+          "arapca": "يَا خَيْرَ ذَاكِرٍ وَّمَذْكُورٍ",
+          "transliteration": "ya khayra dhakiriw-wa madhkur"
+        },
+        {
+          "arapca": "يَّا خَيْرَ شَاكِرٍ وَّمَشْكُورٍ",
+          "transliteration": "ya khayra shakiriw-wa mash-kur"
+        },
+        {
+          "arapca": "يَّا خَيْرَ حَامِدٍ وَّمَحْمُودٍ",
+          "transliteration": "ya khayra hamidiw-wa mah-mud"
+        },
+        {
+          "arapca": "يَّا خَيْرَ شَاهِدٍ وَّمَشْهُودٍ",
+          "transliteration": "ya khayra shahidiw-wa mash-hud"
+        },
+        {
+          "arapca": "يَّا خَيْرَ دَاعٍ وَّمَدْعُوٍّ",
+          "transliteration": "ya khayra dai`iw-wa mad-o'o-win"
+        },
+        {
+          "arapca": "يَّا خَيْرَ مُجِيبٍ وَّمُجَابٍ",
+          "transliteration": "ya khayra mujebiw-wa mujab"
+        },
+        {
+          "arapca": "يَّا خَيْرَ مُؤْنِسٍ وَّأَنِيسٍ",
+          "transliteration": "ya khayra mu-nisiw-wa anes"
+        },
+        {
+          "arapca": "يَّا خَيْرَ صَاحِبٍ وَّجَلِيسٍ",
+          "transliteration": "ya khayra sahibiw-wa jales"
+        },
+        {
+          "arapca": "يَّا خَيْرَ مَقْصُودٍ وَّمَطْلُوبٍ",
+          "transliteration": "ya khayra maq-sudiw-wa mat-lub"
+        },
+        {
+          "arapca": "يَّا خَيْرَ حَبِيبٍ وَّمَحْبُوبٍ",
+          "transliteration": "ya khayra habebiw-wa mah-bub"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 96,
+      "titleEn": "To cure knee pain",
+      "lines": [
+        {
+          "arapca": "يَا مَنْ هُوَ لِمَن دَعَاهُ مُجِيبٌ",
+          "transliteration": "ya man huwa liman da`aahu mujeb"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ لِمَنْ أَطَاعَهُ حَبِيبٌ",
+          "transliteration": "ya man huwa liman ata`ahu habeb"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ إِلَى مَنْ أَحَبَّهُ قَرِيبٌ",
+          "transliteration": "ya man huwa ila man ahab-bahu qareb"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ بِمَنِ اسْتَحْفَظَهُ رَقِيبٌ",
+          "transliteration": "ya man huwa biman-s-tah-fazahu raqeb"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ بِمَن رَّجَاهُ كَرِيمٌ",
+          "transliteration": "ya man huwa bimar-rajahu karem"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ بِمَنْ عَصَاهُ حَلِيمٌ",
+          "transliteration": "ya man huwa biman `asahu halem"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ فِي عَظَمَتِهِ رَحِيمٌ",
+          "transliteration": "ya man huwa fe `azamatihi rahem"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ فِي حِكْمَتِهِ عَظِيمٌ",
+          "transliteration": "ya man huwa fe hik-matihi `azem"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ فِي إِحْسَانِهِ قَدِيمٌ",
+          "transliteration": "ya man huwa fe ih-sanihi qadem"
+        },
+        {
+          "arapca": "يَّا مَنْ هُوَ بِمَنْ أَرَادَهُ عَلِيمٌ",
+          "transliteration": "ya man huwa biman aradahu `alem"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 97,
+      "titleEn": "To cure throat pain",
+      "lines": [
+        {
+          "arapca": "اللَّهُمَّ إِنِّي أَسْألُكَ بِاسْمِكَ",
+          "transliteration": "allahumma in-ne as-aluka bis-mika"
+        },
+        {
+          "arapca": "يَا مُسَبِّبُ يَا مُرَغِّبُ",
+          "transliteration": "ya musab-bibu ya muragh-hib"
+        },
+        {
+          "arapca": "يَا مُقَلِّبُ يَا مُعَقِّبُ يَا مُرَتِّبُ",
+          "transliteration": "ya muqal-libu ya mua'q-qibu ya murat-tib"
+        },
+        {
+          "arapca": "يَا مُخَوِّفُ يَا مُحَذِّرُ يَا مُذَكِّرُ",
+          "transliteration": "ya mukhaw-wifu ya muhadh-dhiru ya mudhak-kir"
+        },
+        {
+          "arapca": "يَا مُسَخِّرُ يَا مُغَيِّرُ",
+          "transliteration": "ya musakh-hiru ya mughay-yir"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 98,
+      "titleEn": "To seek fulfillment of ligitimate desires",
+      "lines": [
+        {
+          "arapca": "يَا مَنْ عِلْمُهُ سَابِقٌ",
+          "transliteration": "ya man i`il-muhu sabiq"
+        },
+        {
+          "arapca": "يَّا مَن وَّعْدُهُ صَادِقٌ",
+          "transliteration": "ya maw-wa`a-duhu sadiq"
+        },
+        {
+          "arapca": "يَّا مَن لُّطْفُهُ ظَاهِرٌ",
+          "transliteration": "ya mal-lut-fuhu zahir"
+        },
+        {
+          "arapca": "يَّا مَنْ أَمْرُهُ غَاِلبٌ",
+          "transliteration": "ya man am-ruhu ghalib"
+        },
+        {
+          "arapca": "يَّا مَن كِتَابُهُ مُحْكَمٌ",
+          "transliteration": "ya man kitabuhu muh-kam"
+        },
+        {
+          "arapca": "يَّا مَن قَضَاؤُه كَائِنٌ",
+          "transliteration": "ya man qadha-uh ka-in"
+        },
+        {
+          "arapca": "يَّا مَن قُرْآنُهُ مَجِيدٌ",
+          "transliteration": "ya man qur-a-nuhu majed"
+        },
+        {
+          "arapca": "يَّا مَن مُّلْكُهُ قَدِيمٌ",
+          "transliteration": "ya mam-mul-kuhu qadem"
+        },
+        {
+          "arapca": "يَّا مَن فَضْلُهُ عَمِيمٌ",
+          "transliteration": "ya man fadhluhu `amem"
+        },
+        {
+          "arapca": "يَّا مَن عَرْشُهُ عَظِيمٌ",
+          "transliteration": "ya man `ar-shuhu `azem"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 99,
+      "titleEn": "To cure pain in legs",
+      "lines": [
+        {
+          "arapca": "يَا مَن لا يَشْغَلُهُ سَمْعٌ عَن سَمْعٍ",
+          "transliteration": "ya mal-la yash-ghaluhu sam-u'n `an sam-i`in"
+        },
+        {
+          "arapca": "يَّا مَن لا يَمْنَعُهُ فِعْلٌ عَن فِعْلٍ",
+          "transliteration": "ya mal-la yam-nau'hu fi-a'-lun `an fia'-l"
+        },
+        {
+          "arapca": "يَّا مَن لا يُلْهِيهِ قَوْلٌ عَن قَوْلٍ",
+          "transliteration": "ya mal-la yul-hehi qaw-lun `an qaw-lin"
+        },
+        {
+          "arapca": "يَّا مَن لا يُغَلِّطُهُ سُؤَالٌ عَن سُؤَالٍ",
+          "transliteration": "ya mal-la yughal-lituhu sualun `an sual"
+        },
+        {
+          "arapca": "يَّا مَن لا يَحْجُبُهُ شَيْءٌ عَن شَیْ‏ءٍ",
+          "transliteration": "ya mal-la yah-jubuhu shayun `an shay"
+        },
+        {
+          "arapca": "يَّا مَن لا يُبْرِمُهُ إِلْحَاحُ الْمُلِحِّينَ",
+          "transliteration": "ya mal-la yub-rimuhu il-hahul-mulih-hen"
+        },
+        {
+          "arapca": "يَا مَنْ هُوَ غَايَةُ مُرَادِ الْمُرِيدِينَ",
+          "transliteration": "ya man huwa ghayatu muradil-mureden"
+        },
+        {
+          "arapca": "يَا مَنْ هُوَ مُنتَهَى هِمَمِ الْعَارِفِينَ",
+          "transliteration": "ya man huwa muntaha himamil-a'arifen"
+        },
+        {
+          "arapca": "يَا مَنْ هُوَ مُنتَهَى طَلَبِ الطَّاِلبِينَ",
+          "transliteration": "ya man huwa muntaha talabit-taliben"
+        },
+        {
+          "arapca": "يَا مَن لا يَخْفَى عَلَيْهِ ذَرَّةٌ فِي الْعَالَمِينَ",
+          "transliteration": "ya mal-la yakh-fa `ailayhi dhar-ratun fel-a'alamen"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    },
+    {
+      "bab": 100,
+      "titleEn": "To cure thigh pain",
+      "lines": [
+        {
+          "arapca": "يَا حَلِيماً لا يَعْجَلُ",
+          "transliteration": "ya halemal-la ya`a-jal"
+        },
+        {
+          "arapca": "يَا جَوَاداً لا يَبْخَلُ",
+          "transliteration": "ya jawadal-la yab-khal"
+        },
+        {
+          "arapca": "يَا صَادِقاً لا يُخْلِفُ",
+          "transliteration": "ya sadiqal-la yukh-lif"
+        },
+        {
+          "arapca": "يَا وَهَّاباً لا يَمَلُّ",
+          "transliteration": "ya wah-habal-la yamal-l"
+        },
+        {
+          "arapca": "يَا قَاهِراً لا يُغْلَبُ",
+          "transliteration": "ya qahiral-la yugh-lab"
+        },
+        {
+          "arapca": "يَا عَظِيماً لا يُوصَفُ",
+          "transliteration": "ya `azemal-la yusaf"
+        },
+        {
+          "arapca": "يَا عَدْلاً لا يَحِيفُ",
+          "transliteration": "ya `ad-lal-la yahefu"
+        },
+        {
+          "arapca": "يَا غَنِيّاً لا يَفْتَقِرُ",
+          "transliteration": "ya ghane-yal-la yaf-taqir"
+        },
+        {
+          "arapca": "يَا كَبِيراً لا يَصْغُرُ",
+          "transliteration": "ya kaberal-la yas-ghur"
+        },
+        {
+          "arapca": "يَا حَافِظاً لا يَغْفَلُ",
+          "transliteration": "ya hafizal-la yagh-fal"
+        },
+        {
+          "arapca": "سُبْحَانَكَ يَا لا إلَهَ إلاّ أنْتَ",
+          "transliteration": "subhanaka ya la ilaha illa anta"
+        },
+        {
+          "arapca": "الغَوْثَ الغَوْثَ",
+          "transliteration": "al-ghawth al-ghawth"
+        },
+        {
+          "arapca": "خَلِّصْنا مِنَ النّارِ يا رَبِّ.",
+          "transliteration": "khallisna minan-nari ya rabb"
+        }
+      ]
+    }
+  ]
+}

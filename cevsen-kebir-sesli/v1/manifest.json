@@ -1,0 +1,716 @@
+{
+  "id": "cevsen-kebir-sesli",
+  "title": "Cevşen-i Kebîr (Sesli)",
+  "version": "v1",
+  "reciter": "Halwachi",
+  "babCount": 100,
+  "source": {
+    "text": "https://www.duas.org/data_v2/dua-jawshan-kabeer.json",
+    "timing": "https://www.duas.org/data_v2/dua-jawshan-kabeer-timing.json",
+    "audio": "https://mp3.duas.org/Ramdhan%20Special/dua-jawshan-kabeer-halwachi.mp3",
+    "reciter": "Halwachi",
+    "note": "Kaynak yalnızca hazırlık içindir; uygulama GitHub içeriğini kullanır."
+  },
+  "babs": [
+    {
+      "bab": 1,
+      "fileName": "001.mp3",
+      "startMs": 32161,
+      "endMs": 63888,
+      "durationMs": 31727
+    },
+    {
+      "bab": 2,
+      "fileName": "002.mp3",
+      "startMs": 63888,
+      "endMs": 105246,
+      "durationMs": 41358
+    },
+    {
+      "bab": 3,
+      "fileName": "003.mp3",
+      "startMs": 105246,
+      "endMs": 144279,
+      "durationMs": 39033
+    },
+    {
+      "bab": 4,
+      "fileName": "004.mp3",
+      "startMs": 144279,
+      "endMs": 192948,
+      "durationMs": 48669
+    },
+    {
+      "bab": 5,
+      "fileName": "005.mp3",
+      "startMs": 192948,
+      "endMs": 226811,
+      "durationMs": 33863
+    },
+    {
+      "bab": 6,
+      "fileName": "006.mp3",
+      "startMs": 226811,
+      "endMs": 285425,
+      "durationMs": 58614
+    },
+    {
+      "bab": 7,
+      "fileName": "007.mp3",
+      "startMs": 285425,
+      "endMs": 327213,
+      "durationMs": 41788
+    },
+    {
+      "bab": 8,
+      "fileName": "008.mp3",
+      "startMs": 327213,
+      "endMs": 371385,
+      "durationMs": 44172
+    },
+    {
+      "bab": 9,
+      "fileName": "009.mp3",
+      "startMs": 371385,
+      "endMs": 402581,
+      "durationMs": 31196
+    },
+    {
+      "bab": 10,
+      "fileName": "010.mp3",
+      "startMs": 402581,
+      "endMs": 446323,
+      "durationMs": 43742
+    },
+    {
+      "bab": 11,
+      "fileName": "011.mp3",
+      "startMs": 446323,
+      "endMs": 492996,
+      "durationMs": 46673
+    },
+    {
+      "bab": 12,
+      "fileName": "012.mp3",
+      "startMs": 492996,
+      "endMs": 531177,
+      "durationMs": 38181
+    },
+    {
+      "bab": 13,
+      "fileName": "013.mp3",
+      "startMs": 531177,
+      "endMs": 561436,
+      "durationMs": 30259
+    },
+    {
+      "bab": 14,
+      "fileName": "014.mp3",
+      "startMs": 561436,
+      "endMs": 608983,
+      "durationMs": 47547
+    },
+    {
+      "bab": 15,
+      "fileName": "015.mp3",
+      "startMs": 608983,
+      "endMs": 653676,
+      "durationMs": 44693
+    },
+    {
+      "bab": 16,
+      "fileName": "016.mp3",
+      "startMs": 653676,
+      "endMs": 703215,
+      "durationMs": 49539
+    },
+    {
+      "bab": 17,
+      "fileName": "017.mp3",
+      "startMs": 703215,
+      "endMs": 734573,
+      "durationMs": 31358
+    },
+    {
+      "bab": 18,
+      "fileName": "018.mp3",
+      "startMs": 734573,
+      "endMs": 785718,
+      "durationMs": 51145
+    },
+    {
+      "bab": 19,
+      "fileName": "019.mp3",
+      "startMs": 785718,
+      "endMs": 839463,
+      "durationMs": 53745
+    },
+    {
+      "bab": 20,
+      "fileName": "020.mp3",
+      "startMs": 839463,
+      "endMs": 874864,
+      "durationMs": 35401
+    },
+    {
+      "bab": 21,
+      "fileName": "021.mp3",
+      "startMs": 874864,
+      "endMs": 903750,
+      "durationMs": 28886
+    },
+    {
+      "bab": 22,
+      "fileName": "022.mp3",
+      "startMs": 903750,
+      "endMs": 949802,
+      "durationMs": 46052
+    },
+    {
+      "bab": 23,
+      "fileName": "023.mp3",
+      "startMs": 949802,
+      "endMs": 992588,
+      "durationMs": 42786
+    },
+    {
+      "bab": 24,
+      "fileName": "024.mp3",
+      "startMs": 992588,
+      "endMs": 1032503,
+      "durationMs": 39915
+    },
+    {
+      "bab": 25,
+      "fileName": "025.mp3",
+      "startMs": 1032503,
+      "endMs": 1064611,
+      "durationMs": 32108
+    },
+    {
+      "bab": 26,
+      "fileName": "026.mp3",
+      "startMs": 1064611,
+      "endMs": 1108982,
+      "durationMs": 44371
+    },
+    {
+      "bab": 27,
+      "fileName": "027.mp3",
+      "startMs": 1108982,
+      "endMs": 1150345,
+      "durationMs": 41363
+    },
+    {
+      "bab": 28,
+      "fileName": "028.mp3",
+      "startMs": 1150345,
+      "endMs": 1202102,
+      "durationMs": 51757
+    },
+    {
+      "bab": 29,
+      "fileName": "029.mp3",
+      "startMs": 1202102,
+      "endMs": 1232157,
+      "durationMs": 30055
+    },
+    {
+      "bab": 30,
+      "fileName": "030.mp3",
+      "startMs": 1232157,
+      "endMs": 1277148,
+      "durationMs": 44991
+    },
+    {
+      "bab": 31,
+      "fileName": "031.mp3",
+      "startMs": 1277148,
+      "endMs": 1319990,
+      "durationMs": 42842
+    },
+    {
+      "bab": 32,
+      "fileName": "032.mp3",
+      "startMs": 1319990,
+      "endMs": 1351422,
+      "durationMs": 31432
+    },
+    {
+      "bab": 33,
+      "fileName": "033.mp3",
+      "startMs": 1351422,
+      "endMs": 1399982,
+      "durationMs": 48560
+    },
+    {
+      "bab": 34,
+      "fileName": "034.mp3",
+      "startMs": 1399982,
+      "endMs": 1435815,
+      "durationMs": 35833
+    },
+    {
+      "bab": 35,
+      "fileName": "035.mp3",
+      "startMs": 1435815,
+      "endMs": 1485645,
+      "durationMs": 49830
+    },
+    {
+      "bab": 36,
+      "fileName": "036.mp3",
+      "startMs": 1485645,
+      "endMs": 1517348,
+      "durationMs": 31703
+    },
+    {
+      "bab": 37,
+      "fileName": "037.mp3",
+      "startMs": 1517348,
+      "endMs": 1571605,
+      "durationMs": 54257
+    },
+    {
+      "bab": 38,
+      "fileName": "038.mp3",
+      "startMs": 1571605,
+      "endMs": 1624292,
+      "durationMs": 52687
+    },
+    {
+      "bab": 39,
+      "fileName": "039.mp3",
+      "startMs": 1624292,
+      "endMs": 1671741,
+      "durationMs": 47449
+    },
+    {
+      "bab": 40,
+      "fileName": "040.mp3",
+      "startMs": 1671741,
+      "endMs": 1702461,
+      "durationMs": 30720
+    },
+    {
+      "bab": 41,
+      "fileName": "041.mp3",
+      "startMs": 1702461,
+      "endMs": 1752372,
+      "durationMs": 49911
+    },
+    {
+      "bab": 42,
+      "fileName": "042.mp3",
+      "startMs": 1752372,
+      "endMs": 1802214,
+      "durationMs": 49842
+    },
+    {
+      "bab": 43,
+      "fileName": "043.mp3",
+      "startMs": 1802214,
+      "endMs": 1866092,
+      "durationMs": 63878
+    },
+    {
+      "bab": 44,
+      "fileName": "044.mp3",
+      "startMs": 1866092,
+      "endMs": 1896533,
+      "durationMs": 30441
+    },
+    {
+      "bab": 45,
+      "fileName": "045.mp3",
+      "startMs": 1896533,
+      "endMs": 1944367,
+      "durationMs": 47834
+    },
+    {
+      "bab": 46,
+      "fileName": "046.mp3",
+      "startMs": 1944367,
+      "endMs": 1993922,
+      "durationMs": 49555
+    },
+    {
+      "bab": 47,
+      "fileName": "047.mp3",
+      "startMs": 1993922,
+      "endMs": 2035567,
+      "durationMs": 41645
+    },
+    {
+      "bab": 48,
+      "fileName": "048.mp3",
+      "startMs": 2035567,
+      "endMs": 2078350,
+      "durationMs": 42783
+    },
+    {
+      "bab": 49,
+      "fileName": "049.mp3",
+      "startMs": 2078350,
+      "endMs": 2111349,
+      "durationMs": 32999
+    },
+    {
+      "bab": 50,
+      "fileName": "050.mp3",
+      "startMs": 2111349,
+      "endMs": 2170475,
+      "durationMs": 59126
+    },
+    {
+      "bab": 51,
+      "fileName": "051.mp3",
+      "startMs": 2170475,
+      "endMs": 2207476,
+      "durationMs": 37001
+    },
+    {
+      "bab": 52,
+      "fileName": "052.mp3",
+      "startMs": 2207476,
+      "endMs": 2259632,
+      "durationMs": 52156
+    },
+    {
+      "bab": 53,
+      "fileName": "053.mp3",
+      "startMs": 2259632,
+      "endMs": 2294500,
+      "durationMs": 34868
+    },
+    {
+      "bab": 54,
+      "fileName": "054.mp3",
+      "startMs": 2294500,
+      "endMs": 2343901,
+      "durationMs": 49401
+    },
+    {
+      "bab": 55,
+      "fileName": "055.mp3",
+      "startMs": 2343901,
+      "endMs": 2403685,
+      "durationMs": 59784
+    },
+    {
+      "bab": 56,
+      "fileName": "056.mp3",
+      "startMs": 2403685,
+      "endMs": 2453724,
+      "durationMs": 50039
+    },
+    {
+      "bab": 57,
+      "fileName": "057.mp3",
+      "startMs": 2453724,
+      "endMs": 2486278,
+      "durationMs": 32554
+    },
+    {
+      "bab": 58,
+      "fileName": "058.mp3",
+      "startMs": 2486278,
+      "endMs": 2539781,
+      "durationMs": 53503
+    },
+    {
+      "bab": 59,
+      "fileName": "059.mp3",
+      "startMs": 2539781,
+      "endMs": 2595917,
+      "durationMs": 56136
+    },
+    {
+      "bab": 60,
+      "fileName": "060.mp3",
+      "startMs": 2595917,
+      "endMs": 2643082,
+      "durationMs": 47165
+    },
+    {
+      "bab": 61,
+      "fileName": "061.mp3",
+      "startMs": 2643082,
+      "endMs": 2674429,
+      "durationMs": 31347
+    },
+    {
+      "bab": 62,
+      "fileName": "062.mp3",
+      "startMs": 2674429,
+      "endMs": 2728079,
+      "durationMs": 53650
+    },
+    {
+      "bab": 63,
+      "fileName": "063.mp3",
+      "startMs": 2728079,
+      "endMs": 2784589,
+      "durationMs": 56510
+    },
+    {
+      "bab": 64,
+      "fileName": "064.mp3",
+      "startMs": 2784589,
+      "endMs": 2821400,
+      "durationMs": 36811
+    },
+    {
+      "bab": 65,
+      "fileName": "065.mp3",
+      "startMs": 2821400,
+      "endMs": 2854988,
+      "durationMs": 33588
+    },
+    {
+      "bab": 66,
+      "fileName": "066.mp3",
+      "startMs": 2854988,
+      "endMs": 2912244,
+      "durationMs": 57256
+    },
+    {
+      "bab": 67,
+      "fileName": "067.mp3",
+      "startMs": 2912244,
+      "endMs": 2973262,
+      "durationMs": 61018
+    },
+    {
+      "bab": 68,
+      "fileName": "068.mp3",
+      "startMs": 2973262,
+      "endMs": 3031293,
+      "durationMs": 58031
+    },
+    {
+      "bab": 69,
+      "fileName": "069.mp3",
+      "startMs": 3031293,
+      "endMs": 3062039,
+      "durationMs": 30746
+    },
+    {
+      "bab": 70,
+      "fileName": "070.mp3",
+      "startMs": 3062039,
+      "endMs": 3118639,
+      "durationMs": 56600
+    },
+    {
+      "bab": 71,
+      "fileName": "071.mp3",
+      "startMs": 3118639,
+      "endMs": 3169711,
+      "durationMs": 51072
+    },
+    {
+      "bab": 72,
+      "fileName": "072.mp3",
+      "startMs": 3169711,
+      "endMs": 3215756,
+      "durationMs": 46045
+    },
+    {
+      "bab": 73,
+      "fileName": "073.mp3",
+      "startMs": 3215756,
+      "endMs": 3246909,
+      "durationMs": 31153
+    },
+    {
+      "bab": 74,
+      "fileName": "074.mp3",
+      "startMs": 3246909,
+      "endMs": 3302537,
+      "durationMs": 55628
+    },
+    {
+      "bab": 75,
+      "fileName": "075.mp3",
+      "startMs": 3302537,
+      "endMs": 3369310,
+      "durationMs": 66773
+    },
+    {
+      "bab": 76,
+      "fileName": "076.mp3",
+      "startMs": 3369310,
+      "endMs": 3414132,
+      "durationMs": 44822
+    },
+    {
+      "bab": 77,
+      "fileName": "077.mp3",
+      "startMs": 3414132,
+      "endMs": 3446481,
+      "durationMs": 32349
+    },
+    {
+      "bab": 78,
+      "fileName": "078.mp3",
+      "startMs": 3446481,
+      "endMs": 3491830,
+      "durationMs": 45349
+    },
+    {
+      "bab": 79,
+      "fileName": "079.mp3",
+      "startMs": 3491830,
+      "endMs": 3546993,
+      "durationMs": 55163
+    },
+    {
+      "bab": 80,
+      "fileName": "080.mp3",
+      "startMs": 3546993,
+      "endMs": 3592612,
+      "durationMs": 45619
+    },
+    {
+      "bab": 81,
+      "fileName": "081.mp3",
+      "startMs": 3592612,
+      "endMs": 3624493,
+      "durationMs": 31881
+    },
+    {
+      "bab": 82,
+      "fileName": "082.mp3",
+      "startMs": 3624493,
+      "endMs": 3672941,
+      "durationMs": 48448
+    },
+    {
+      "bab": 83,
+      "fileName": "083.mp3",
+      "startMs": 3672941,
+      "endMs": 3720550,
+      "durationMs": 47609
+    },
+    {
+      "bab": 84,
+      "fileName": "084.mp3",
+      "startMs": 3720550,
+      "endMs": 3781135,
+      "durationMs": 60585
+    },
+    {
+      "bab": 85,
+      "fileName": "085.mp3",
+      "startMs": 3781135,
+      "endMs": 3810938,
+      "durationMs": 29803
+    },
+    {
+      "bab": 86,
+      "fileName": "086.mp3",
+      "startMs": 3810938,
+      "endMs": 3856591,
+      "durationMs": 45653
+    },
+    {
+      "bab": 87,
+      "fileName": "087.mp3",
+      "startMs": 3856591,
+      "endMs": 3900327,
+      "durationMs": 43736
+    },
+    {
+      "bab": 88,
+      "fileName": "088.mp3",
+      "startMs": 3900327,
+      "endMs": 3948063,
+      "durationMs": 47736
+    },
+    {
+      "bab": 89,
+      "fileName": "089.mp3",
+      "startMs": 3948063,
+      "endMs": 3979646,
+      "durationMs": 31583
+    },
+    {
+      "bab": 90,
+      "fileName": "090.mp3",
+      "startMs": 3979646,
+      "endMs": 4035703,
+      "durationMs": 56057
+    },
+    {
+      "bab": 91,
+      "fileName": "091.mp3",
+      "startMs": 4035703,
+      "endMs": 4077573,
+      "durationMs": 41870
+    },
+    {
+      "bab": 92,
+      "fileName": "092.mp3",
+      "startMs": 4077573,
+      "endMs": 4132255,
+      "durationMs": 54682
+    },
+    {
+      "bab": 93,
+      "fileName": "093.mp3",
+      "startMs": 4132255,
+      "endMs": 4163822,
+      "durationMs": 31567
+    },
+    {
+      "bab": 94,
+      "fileName": "094.mp3",
+      "startMs": 4163822,
+      "endMs": 4220940,
+      "durationMs": 57118
+    },
+    {
+      "bab": 95,
+      "fileName": "095.mp3",
+      "startMs": 4220940,
+      "endMs": 4269287,
+      "durationMs": 48347
+    },
+    {
+      "bab": 96,
+      "fileName": "096.mp3",
+      "startMs": 4269287,
+      "endMs": 4331611,
+      "durationMs": 62324
+    },
+    {
+      "bab": 97,
+      "fileName": "097.mp3",
+      "startMs": 4331611,
+      "endMs": 4366227,
+      "durationMs": 34616
+    },
+    {
+      "bab": 98,
+      "fileName": "098.mp3",
+      "startMs": 4366227,
+      "endMs": 4414521,
+      "durationMs": 48294
+    },
+    {
+      "bab": 99,
+      "fileName": "099.mp3",
+      "startMs": 4414521,
+      "endMs": 4477006,
+      "durationMs": 62485
+    },
+    {
+      "bab": 100,
+      "fileName": "100.mp3",
+      "startMs": 4477006,
+      "endMs": 4549304,
+      "durationMs": 72298
+    }
+  ]
+}
