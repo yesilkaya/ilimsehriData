@@ -1,0 +1,143 @@
+{
+  "id": "sahifa-fatimiya-dua-on-saturday",
+  "title": "Dua of Sayeda Fatima (sa) for Saturday",
+  "category": "dua",
+  "description": "",
+  "imam": "Lady Fatima Zahra (sa)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-on-saturday.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/Fatima/fatima27.mp3",
+    "reciter": "fatima27"
+  },
+  "reciter": "fatima27",
+  "version": "1-eee0b9a27fb3",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 114842,
+  "purposes": [],
+  "recommendedDays": [
+    "saturday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-fatimiyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua of Sayeda Fatima (sa) for Saturday",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ افْتَحْ لَنَا خَزَائِنَ رَحْمَتِكَ،",
+          "transliteration": "allaahummaf tah lanaa khazaa-ena rahmateka,",
+          "translationEn": "O God, open for us the treasures of mercy",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ هَبْ لَنَا اللّٰهُمَّ رَحْمَةً لَا تُعَذِّبُنَا بَعْدَهَا فِيْ الدُّنْيَا وَ الْاٰخِرَةِ،",
+          "transliteration": "wa hab lanal laahumma rahmatan laa to-a’zzebonaa ba’dahaa fid dunyaa wal aakherate,",
+          "translationEn": "and bestow upon us that mercy, after which there is no chastisement whether in the world or the hereafter",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ ارْزُقْنَا مِنْ فَضْلِكَ الْوَاسِعِ رِزْقًا حَلَالًا طَيِّبًا،",
+          "transliteration": "war zuqnaa min fazlekal waase-e’ rizqan halaalan tayyeban",
+          "translationEn": "Through your vast favors bestow upon us lawful and pure sustenance",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ لَا تُحْوِجْنَا، وَ لَا تُفْقِرْنَا اِلٰى اَحَدٍ سِوَاكَ،",
+          "transliteration": "wa laa tohwijnaa, wa laa tufqirnaa elaa ahadin sewaaka",
+          "translationEn": "and other than Yourself, do not make us needful of anyone.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ زِدْنَا بِذٰلِكَ شُكْرًا وَ اِلَيْكَ فَقْرًا وَ فَاقَةً",
+          "transliteration": "wa zidnaa be-zaaleka shukran wa elayka faqran wa faaqatan",
+          "translationEn": "Increase our thankfulness and keep us in need of You and Poor in front of You",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ بِكَ عَمَّنْ سِوَاكَ غِنًى وَ تَعَفُّفًا.",
+          "transliteration": "wa beka a’mman sewaaka ghenan wa ta-a’ffofan",
+          "translationEn": "and make us needless and respectable to everyone other than You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ وَسِّعْ عَلَيْنَا فِيْ الدُّنْيَا،",
+          "transliteration": "allaahumma wasse’ a’laynaa fid dunyaa,",
+          "translationEn": "O God, bestow us wideness in the world",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ اِنَّا نَعُوْذُ بِكَ اَنْ تَزْوِيَ وَجْهَكَ عَنَّا فِيْ حَالٍ،",
+          "transliteration": "allaahumma innaa na-o’ozo beka an tazweya wajhaka a’nnaa fee haalin",
+          "translationEn": ". O master, we seek your refuge from that You should turn away from us at any time,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ نَحْنُ نَرْغَبُ اِلَيْكَ فِيْهِ.",
+          "transliteration": "wa nahno narghabo elayka feehe.",
+          "translationEn": "while we address You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَ اٰلِ مُحَمَّدٍ،",
+          "transliteration": "allaahumma salle a’laa mohammadin wa aale mohammadin,",
+          "translationEn": "O God, bless Muhammad and the progeny of Muhammad,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اَعْطِنَا مَا تُحِبُّ،",
+          "transliteration": "wa a-a’tenaa maa tohibbo,",
+          "translationEn": ", and bestow on us all that You like,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اجْعَلْهُ لَنَا قُوَّةً فِيْمَا تُحِبُّ، يَا اَرْحَمَ الرَّاحِمِيْنَ.",
+          "transliteration": "waj a’lho lanaa quwwatan feemaa tohibbo, yaa arhamar raahemeen.",
+          "translationEn": "and make it for us strength in what You like, O the most merciful of the merciful ones.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

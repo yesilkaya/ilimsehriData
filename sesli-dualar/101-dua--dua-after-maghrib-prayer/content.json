@@ -1,0 +1,42 @@
+{
+  "id": "101-dua--dua-after-maghrib-prayer",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "The following Dua is recommended to be recited after Magrib Prayer:",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-1ede834fdc66",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua after Maghrib Prayer",
+      "lines": [
+        {
+          "arabic": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ. اَللّٰهُمَّ اِنِّیْ اَسْاَلُكَ مُوجِبَاتِ رَحْمَتِكَ وَ عَزَائِمَ مَغْفِرَتِكَ وَ النَّجَاةَ مِنَ النَّارِ وَ مِنْ کُلِّ بَلِيَّةٍ وَ الْفَوْزَ بِالْجَنَّةِ وَ الرِّضْوَانَ فِیْ دَارِ السَّلاَمِ وَ جِوَارِ نَبِّيِّكَ مُحَمَّدٍ عَلَيْهِ وَآلِهِ السَّلاَمُ اَللّٰهُمَّ مَا بِنَا مِنْ نِعْمَةٍ فَمِنْكَ لآَ اِلٰهَ اِلاَّ اَنْتَ اَسْتَغْفِرُكَ وَ اَتُوْبُ اِلَيْكَ.",
+          "transliteration": "Bismillaahir rahmaanir raheem. Allaahumma innee as-aloka moojebaate rahmateka wa 'azaaema maghferateka wan najaata menan naare wa min kulle baliyyatin wal fawza bil jannate war rizwaana fee daaris salaame wa jewaare nabiyyeka Muhammadin 'alayhe wa aalehis salaamo Allaahumma maa benaa min ni'matin faminka laa elaaha illaa anta astaghferoka wa atoobo elayka.",
+          "translationEn": "In the name of Allah the most Beneficent, the Merciful. O Allah I beseech Thee for the causes of Thy Mercy the right of Thy pardon: safety from every sin; the benefit from every virtue; salvation from (Hell) Fire and every Calamity; achievement of the Paradise and (Thy) Pleasure in the abode of peace; and the proximity of thy prophet Mohammed and his purified progeny peace be on all of them. O Allah! Whatever bounties we have all are from Thee there is no deity except Thee; I beseech Thy forgiveness and turn unto thee.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

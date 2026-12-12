@@ -1,0 +1,98 @@
+{
+  "id": "sahifa-fatimiya-dua-for-fever",
+  "title": "Dua of Sayeda Fatima (sa) for safety from fever",
+  "category": "dua",
+  "description": "Du`a' al-nur—a prayer that Lady Fatimah al-Zahra' (`a) taught to Salman. It is reported in Muhaj al Dawat by sayyid bin Tawus. A feverish person is recommended to say repeatedly in mornings and evenings.The Holy Prophet had given this dua'a to his daughter with instruction that whoso recites it daily,in the morning and evening, remains safe from fever.",
+  "imam": "Lady Fatima Zahra (sa)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-for-fever.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/Misc%20Duas/Noor.mp3",
+    "reciter": "Noor"
+  },
+  "reciter": "Noor",
+  "version": "1-133176796d49",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 114599,
+  "purposes": [
+    "sifa"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-fatimiyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua of Sayeda Fatima (sa) for safety from fever",
+      "lines": [
+        {
+          "arabic": "اَللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+          "transliteration": "Allahumma salli 'ala Muhammadin wa ali Muhammad,",
+          "translationEn": "O Allah, (please do) send blessings to Muhammad and the Household of Muhammad,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "‏ بِسْمِ اللهِ‏ النُّوْرِ بِسْمِ اللهِ نُوْرِ النُّوْرِ",
+          "transliteration": "Bismillahin-nur, Bismillahi nurin-nur,",
+          "translationEn": "in the name of Allah, the light,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "بِسْمِ اللهِ نُورٌ عَلٰى نُوْرٍ بِسْمِ اللهِ الَّذِيْ هُوَ مُدَبِّرُ الْاُمُوْرِ",
+          "transliteration": "Bismillahi nurun 'ala nur, Bismillahil-ladhi huwa mudabbirul-umur,",
+          "translationEn": "in the name of Allah, the light, the light,in the name of Allah, who is He who manages all affairs,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "بِسْمِ اللهِ الَّذِيْ خَلَقَ النُّوْرَ مِنَ النُّوْرِ",
+          "transliteration": "Bismillahil-ladhi khalaqan-nura minan-nur,",
+          "translationEn": "In the. name of Allah who created light from light.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَلْحَمْدُ لِلهِ الَّذِيْ خَلَقَ النُّوْرَ مِنَ النُّوْرِ وَ اَنْزَلَ النُّوْرَ عَلَى الطُّوْرِ فِيْ‏ كِتَابٍ مَسْطُوْرٍ. فِيْ رَقٍّ مَنْشُوْرٍ بِقَدَرٍ مَقْدُوْرٍ عَلٰى نَبِيٍّ مَحْبُوْرٍ",
+          "transliteration": "Al-hamdu lillahil-ladhi khalaqan-nura minan-nur, wa anzalan-nura 'alat-tur, fi kitabin mastur, fi raqqim manshur, bi-qadarim maqdur, 'ala nabiyyim mahbur,",
+          "translationEn": "Praise be to Allah who created light from light, and sent down light on the mountain (Tur), in between the inscribed book, in the parchment unrolled, by a means well-determined, on the (Holy) Prophet, the giver of glad tidings.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَلْحَمْدُ لِلهِ الَّذِيْ هُوَ بِالْعِزِّ مَذْكُوْرٌ وَ بِالْفَخْرِ مَشْهُوْرٌ وَ عَلَى السَّرَّاءِ وَ الضَّرَّاءِ مَشْكُوْرٌ",
+          "transliteration": "Al-hamdu lillahil-ladhi huwa bil-'izzi madhkur, wa bil-fakhri mashhur, wa 'alas-sarra'i wad-darra'i mashkur,",
+          "translationEn": "Praise be to Allah; it is He who is remembered with the highest of the high attributes, who is known to be the most glorious.In joy and happiness, in sand distress, He (alone) is thankfully praised.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ صَلَّى اللهُ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَ آلِهِ الطَّاهِرِيْنَ",
+          "transliteration": "Wa salla-llahu 'ala sayyidina Muhammadin wa alihit-tahirin.",
+          "translationEn": "Blessings of Allah be on our master, Muhammad, and on his pure children.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

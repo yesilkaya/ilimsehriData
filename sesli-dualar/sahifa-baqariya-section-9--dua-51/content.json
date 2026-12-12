@@ -1,0 +1,42 @@
+{
+  "id": "sahifa-baqariya-section-9--dua-51",
+  "title": "Ya man La Yahtaju ila at-Tafsir (Sahifa Baqariya : Dua 51)",
+  "category": "dua",
+  "description": "(Partial / Incomplete Dua - Text truncated in source.)",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-9.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-4ab65c738fc7",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Ya man La Yahtaju ila at-Tafsir (Sahifa Baqariya : Dua 51)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ يَا مَنْ لَا يَحْتَاجُ إِلَى التَّفْسِيرِ …",
+          "transliteration": "Allāhumma yā man lā yaḥtāju ilā at‑tafsīr …",
+          "translationEn": "O Allah, O One who does not require explanation …",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

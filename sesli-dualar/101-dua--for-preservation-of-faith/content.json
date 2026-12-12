@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--for-preservation-of-faith",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "A man saw the Holy Prophet (s.a.w.a.) many a time in his dreams. Every time he requests the Holy Prophet (s.a.w.a.) to advise him what to do so that he might leave this world with his faith intact. The Holy Prophet (s.a.w.a.) in reply advised him to recite the following Dua every day.",
+  "imam": "Prophet Muhammad (saw)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-379778302131",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "huzur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For preservation of faith",
+      "lines": [
+        {
+          "arabic": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ. يَا اَللهُ يَا اَللهُ يَا اَللهُ اَلْاَمَانُ اَلْاَمَانُ اَلْاَمَانُ مِنْ زَوَالِ الْاِيْمَانِ يَا دَآئِمَ الْمَعْرُوْفِ يَا قَدِيْمَ الْاِحْسَانِ وَ يَا هَادِيَ الْمُضِلِّيْنَ اِيَّاكَ نَعْبُدُ وَ اِيَّاكَ نَسْتَعِيْنُ وَ صَلَّي اللهُ عَلٰي خَيْرِ خَلْقِهٖ مُحَمَّدٍ وَآلِهٖ اَجْمَعِيْنَ.",
+          "transliteration": "Bismillaahir rahmaanir raheem. Yaa Allaahu yaa Allaahu yaa Allaahu al-amaano al-amaano al-amaano min zawaalil eemaane yaa daaa-emal ma'roofe yaa qadeemal ehsaan yaa haadeyal mozilleena iyyaaka na'bodo wa iyyaaka nasta'een wa sallal laaho 'alaa khayre khalqehi Muhammadin wa aalehi ajma'een.",
+          "translationEn": "In the name of Allah the Beneficent the Merciful O Allah! O Allah! O Allah! The Security, the Security the Security from the vanishment of the faith. O the Eternally Known! O the Eternally Obliging and O the Guide of those gone astray, Thee alone do we worship and of Thee (only) do we seek help. May Allah's blessings be upon His best creation Mohammed and all his (pure) progeny.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

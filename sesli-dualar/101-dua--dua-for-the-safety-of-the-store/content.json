@@ -1,0 +1,45 @@
+{
+  "id": "101-dua--dua-for-the-safety-of-the-store",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "It is stated in Fiqh ar-Reza, when one packs something with care, wants to keep it safely, then one should recite Ayatul Kursi and one can write Ayatul Kursi and the following Dua and keep it inside, the package. This will keep that merchandise safe from all accidents.",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-dd00b37da793",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "rizik",
+    "korunma"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for the safety of the store",
+      "lines": [
+        {
+          "arabic": "وَ جَعَلْنَا مِنْۢ بَيْنِ اَيْدِيْهِمْ سَدًّا وَّ مِنْ خَلْفِهِمْ سَدًَّا فَاَغْشَيْنَاهُمْ فَهُمْ لاَ يُبْصِرُوْنَ. لَا ضَيْعَةَ عَلٰي مَا حَفِظَهُ اللهُ. فَاِنْ تَوَلَّوْا فَقُلْ حَسْبِىَ اللهُ، لَآ اِلٰهَ اِلاَّ هُوَ، عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيْمِ.",
+          "transliteration": "Wa ja'alnaa mim bayna aydeehim saddawn wa min khalfehim saddan fa-aghshaynaahum fahum laa yubseroon. Laa zay'ata 'alaa maa hafezahul laaho. Fa-in tawallaw faqul hasbeyal laahu, laa elaaha illaa howa, 'alayhe tawakkalto wa howa rabbul 'arshil 'azeem.",
+          "translationEn": "We have set a wall before them and another behind and have closed the gap from above. They can think of nothing. That thing cannot be lost whose protector is Allah. And if after this they do not see in the right direction then say Allah is enough for me. Allah, there is no god but He! I rely on Him and he is the Lord of the Arsh-e-Azeem (Quran)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "101-dua--for-avoiding-bad-thoughts-and-temptation",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "In another tradition it is stated that a person complained to Imam Ja'far-e-Sadiq (a.s.) that bad thoughts and temptations from the devil have enveloped his whole being the Imam asked him to keep his hand on his heart and recite three times the following Dua :",
+  "imam": "Imam Jafar Sadiq (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-b93459f3f3cd",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "korunma",
+    "huzur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For avoiding bad thoughts and temptation",
+      "lines": [
+        {
+          "arabic": "بِسْمِ اللَّهِ وَ بِاللَّهِ اَللّٰهُمَّ مَنَنْتَ عَلَيَّ بِالْإِيمَانِ وَ أَوْدَعْتَنِي الْقُرْآنَ وَ رَزَقْتَنِيْ صِيَامَ شَهْرِ رَمَضَانَ فَامْنُنْ عَلَيَّ بِالرَّحْمَةِ وَ الرِّضْوَانِ وَ الرَّأْفَةِ وَ الْغُفْرَانِ وَ تَمَامِ مَا أَوْلَيْتَنِيْ مِنَ النِّعَمِ وَ الْإِحْسَانِ يَا حَنَّانُ يَا مَنَّانُ يَا دَائِمُ يَا رَحْمٰنُ سُبْحَانَكَ وَ لَيْسَ لِي أَحَدٌ سِوَاكَ سُبْحَانَكَ أَعُوْذُ بِكَ بَعْدَ هٰذِهِ الْكَرَامَاتِ مِنَ الْهَوَانِ وَ أَسْأَلُكَ أَنْ تُجْلِيَ عَنْ قَلْبِي الْأَحْزَانِ.",
+          "transliteration": "Bismillaahi wa billaahi Allaahumma mananta 'alayya bil-eemaane wa awda'tanil Qur'aana wa razaqtanee seyaama shahre Ramadaana fam-nun 'alayya bir-rahmate war-rizwaane war-raafate wal-ghufraane wa tamaame maa awlaytanee menan ne'ame wal-ehsaane yaa hannaano yaa mannaano yaa daa-emo yaa rahmaano subhaanaka wa laysa lee ahadun sewaaka subhaanaka a'oozo beka ba'da haazehil karaamaate menal hawaane wa as-aloka an tujleya 'an qalbil ahzaane.",
+          "translationEn": "I begin with the name of Allah and rely on Him O Allah by giving me faith Thou hast obliged me unto Thou. Thou hast made responsible for Qur'an-e-Majeed and presented me with the fasts of Ramazan. Make me now the centre of all Thy Kindness. Charity, good Benefactor! O the doer of Kindness. Charity, good will, rewards and obligations and O the great art pure and purified and I seek. Thy refuge from my downfall after showering me with these gifts and respect and pray you to alleviate those doubts superstitions and grief which are crowding on me and send innumerable durood on Hazrat Mohammad (s.a.w.a.) and his offspring (Ahle Bayt). ## According to a tradition from Imam Ja'far-e-Sadiq (a.s.) ## If a person is afraid of his stare affecting anything, he should recite three times:",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَا شَاءَ اللَّهُ لَا حَوْلَ وَ لَا قُوَّةَ إِلَّا بِاللَّهِ",
+          "transliteration": "Maa shaa Allaahu laa hawla wa laa quwwata illaa billaahi.",
+          "translationEn": "Whatever Allah wishes it happens. There is no power and strength except with Allah, the Grand the Great.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

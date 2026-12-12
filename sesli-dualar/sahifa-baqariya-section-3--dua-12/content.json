@@ -1,0 +1,62 @@
+{
+  "id": "sahifa-baqariya-section-3--dua-12",
+  "title": "Dua al-Tawhid - Ya Ahad Ya Samad (Sahifa Baqariya : Dua 12)",
+  "category": "dua",
+  "description": "(Completion implied from Sūrat al‑Ikhlāṣ.)",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-3.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-48e68d42c006",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "huzur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua al-Tawhid - Ya Ahad Ya Samad (Sahifa Baqariya : Dua 12)",
+      "lines": [
+        {
+          "arabic": "يَا أَحَدُ يَا صَمَدُ",
+          "transliteration": "Yā Aḥad, yā Ṣamad",
+          "translationEn": "O One, O Eternal Refuge.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا مَنْ لَمْ يَلِدْ وَلَمْ يُولَدْ",
+          "transliteration": "Yā man lam yalid wa lam yūlad",
+          "translationEn": "O One who neither begets nor is begotten.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَمْ يَكُنْ لَهُ …",
+          "transliteration": "Wa lam yakun lahu …",
+          "translationEn": "And there is none comparable to Him …",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

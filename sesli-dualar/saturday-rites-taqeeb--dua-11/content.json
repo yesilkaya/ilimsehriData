@@ -1,0 +1,613 @@
+{
+  "id": "saturday-rites-taqeeb--dua-11",
+  "title": "Cumartesi dua ve ziyaretleri",
+  "category": "dua",
+  "description": "",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/saturday-rites-taqeeb.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/saturday-isteaz.mp3",
+    "reciter": "saturday isteaz"
+  },
+  "reciter": "saturday isteaz",
+  "version": "1-c53e5f391704",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 312137,
+  "purposes": [
+    "korunma"
+  ],
+  "recommendedDays": [
+    "saturday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Saturday Dua to Seek Protection",
+      "lines": [
+        {
+          "arabic": "‏ أُعِيذُ نَفْسِي بِاللهِ الَّذِي‏ لا إِلهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ",
+          "transliteration": "u'eedhu nafsee bil-laahil-ladhee laa ilaaha illaa huwal-hayyul-qayyoom",
+          "translationEn": "I seek protection for myself in Allah, whom There is no god except Him, the living, the Everlasting.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "‏ لاَ تَأْخُذُهُ سِنَةٌ وَلاَ نَوْمٌ",
+          "transliteration": "laa ta'khudhuhuu sinatuw-wa laa nawm",
+          "translationEn": "Neither slumber overtakes Him nor sleep.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الأَرْضِ",
+          "transliteration": "lahoo maa fis-samaawaati wa maa fil-ard",
+          "translationEn": "To Him belongs everything in the heavens and everything on earth.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَن ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلاَّ بِإِذْنِهِ",
+          "transliteration": "man dhal-ladhee yashfa'u 'indahoo illaa bi-idhnih",
+          "translationEn": "Who is he that can intercede with Him except with His permission?",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ",
+          "transliteration": "ya'lamu maa bayna aydeehim wa maa khalfahum",
+          "translationEn": "He knows what is before them and what is behind them,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلاَّ بِمَا شَاء",
+          "transliteration": "wa laa yuheetoona bi-shay'im-min 'ilmihee illaa bimaa shaa'",
+          "translationEn": "and they cannot grasp any of His knowledge except as He wills.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالأَرْضَ",
+          "transliteration": "wasi'a kursiyyuhus-samaawaati wal-ard",
+          "translationEn": "His Throne extends over the heavens and the earth,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ يَؤُودُهُ حِفْظُهُمَا وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+          "transliteration": "wa laa ya'ooduhoo hifzuhumaa wa huwal-'aliyyul-'azeem",
+          "translationEn": "and their preservation does not burden Him. He is the Highest, the Great.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "---",
+          "transliteration": "---",
+          "translationEn": "<b>Then you read Al-Fatiha, Al-Naas, Al-Falaq, and Al-Tawheed; then repeat the following :</b>",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "كَذَلِكَ اللهُ رَبُّنَا وَ سَيِّدُنَا وَ مَوْلَانَا",
+          "transliteration": "kadhaalikal-laahu rabbunaa wa sayyidunaa wa mawlaanaa",
+          "translationEn": "Allah, the One, the Refuge, has not begotten and has not been begotten,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لَا إِلَهَ إِلَّا هُوَ نُورُ النُّورِ وَ مُدَبِّرُ الْأُمُورِ",
+          "transliteration": "laa ilaaha illaa huwa noorun-noori wa mudabbirul-umoor",
+          "translationEn": "and equal to Him is not anyone, Light of the Light and the Regulator of affairs,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "نُورُ السَّماواتِ وَ الْأَرْضِ",
+          "transliteration": "noorus-samaawaati wal-ard",
+          "translationEn": "the Light of the heavens and the earth.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَثَلُ نُورِهِ كَمِشْكاةٍ فِيها مِصْباحٌ الْمِصْباحُ",
+          "transliteration": "mathalu noorihee ka-mishkaatin feehaa misbaahun al-misbaahu",
+          "translationEn": "The likeness of His Light is as a niche wherein is a lamp,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فِي زُجاجَةٍ الزُّجاجَةُ كَأَنَّها كَوْكَبٌ دُرِّيٌّ",
+          "transliteration": "fee zujaajah az-zujaajatu ka-annahaa kawkabun durriyyuy",
+          "translationEn": "the lamp in a glass, the glass as it were a glittering star",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يُوقَدُ مِنْ شَجَرَةٍ مُبارَكَةٍ زَيْتُونَةٍ",
+          "transliteration": "yooqadu min shajaratim-mubaarakatin zaytoonatil",
+          "translationEn": "kindled from a Blessed Tree, an olive",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لا شَرْقِيَّةٍ وَ لا غَرْبِيَّةٍ",
+          "transliteration": "laa sharqiyyatiw-wa laa gharbiyyah",
+          "translationEn": "that is neither of the East nor of the West,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَكادُ زَيْتُها يُضِيءُ وَ لَوْ لَمْ تَمْسَسْهُ نارٌ",
+          "transliteration": "yakaadu zaytuhaa yudee'u wa law lam tamsas-hu naar",
+          "translationEn": "whose oil well nigh would shine, even if no fire touched it.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "نُورٌ عَلى‏ نُورٍ يَهْدِي اللهُ لِنُورِهِ مَنْ يَشاءُ",
+          "transliteration": "noorun 'alaa nooriy-yahdil-laahu li-noorihee may-yashaa'",
+          "translationEn": "Light upon Light God guides to His Light whom He will.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ يَضْرِبُ اللهُ الْأَمْثالَ لِلنَّاسِ",
+          "transliteration": "wa yadribul-laahul-amthaala lin-naas",
+          "translationEn": "And God strikes similitudes for men,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اللهُ بِكُلِّ شَيْءٍ عَلِيمٌ‏",
+          "transliteration": "wal-laahu bi-kulli shay'in 'aleem",
+          "translationEn": "and God has knowledge of everything.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "الَّذِي‏ خَلَقَ السَّماواتِ وَ الْأَرْضَ",
+          "transliteration": "alladhee khalaqas-samaawaati wal-arda",
+          "translationEn": "He created the heavens and the earth",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "بِالْحَقِّ وَ يَوْمَ يَقُولُ كُنْ فَيَكُونُ",
+          "transliteration": "bil-haqqi wa yawma yaqoolu kun fa-yakoon",
+          "translationEn": "by truth and the day, He says, Be, and it is",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "قَوْلُهُ الْحَقُّ وَ لَهُ الْمُلْكُ يَوْمَ يُنْفَخُ فِي الصُّورِ",
+          "transliteration": "qawluhul-haqqu wa lahul-mulku yawma yunfakhu fis-soor",
+          "translationEn": "His saying is the truth, and to Him belongs the kingdom on the day when the trumpet are blown",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "عالِمُ الْغَيْبِ وَ الشَّهادَةِ وَ هُوَ الْحَكِيمُ الْخَبِيرُ",
+          "transliteration": "'aalimul-ghaybi wash-shahaadati wa huwal-hakeemul-khabeer",
+          "translationEn": "He is the Knower of the unseen and the witnessed, and He is the All-wise, the All-Aware.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "الَّذِي خَلَقَ سَبْعَ سَماواتٍ طِباقاً وَ مِنَ الْأَرْضِ",
+          "transliteration": "alladhee khalaqa sab'a samaawaatin tibaaqaw-wa minal-ardi",
+          "translationEn": "He created seven heavens, and they are like the earth.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مِثْلَهُنَّ يَتَنَزَّلُ الْأَمْرُ بَيْنَهُنَّ",
+          "transliteration": "mithlahunna yatanazzalul-amru baynahunna",
+          "translationEn": "Therefore, the Command descends through them so;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لِتَعْلَمُوا أَنَّ اللهَ عَلى‏ كُلِّ شَيْءٍ قَدِيرٌ",
+          "transliteration": "li-ta'lamoo annal-laaha 'alaa kulli shay'in qadeer",
+          "translationEn": "that you may know that God is capable of everything.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ أَنَّ اللهَ قَدْ أَحاطَ بِكُلِّ شَيْ‏ءٍ عِلْماً",
+          "transliteration": "wa annal-laaha qad ahaata bi-kulli shay'in 'ilmaa",
+          "translationEn": "And that God Encompasses everything in knowledge",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ أَحْصى‏ كُلَّ شَيْءٍ عَدَداً",
+          "transliteration": "wa ahsaa kulla shay'in 'adadaa",
+          "translationEn": "and has numbered everything in numbers.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "(وَ مِنْ شَرِّ كُلِّ ذِي شَرِّ مُعْلِنٍ بِهِ أَوْ مُسِرٍّ (مُسْتَتِرٍ",
+          "transliteration": "wa min sharri kulli dhee sharrim-mu'linim-bihee aw musirrim-mustatir",
+          "translationEn": "(I seek protection) from; the evil of everything possessed of evil, whether openly or secretly,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ مِنْ شَرِّ الْجِنَّةِ وَ الْبَشَرِ",
+          "transliteration": "wa min sharril-jinnati wal-bashar",
+          "translationEn": "the evil of jinn and man,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ مِنْ شَرِّ مَا يَظْهَرُ بِاللَّيْلِ وَ يَكْمُنُ بِالنَّهَارِ",
+          "transliteration": "wa min sharri maa yazharu bil-layli wa yakmunu bin-nahaar",
+          "translationEn": "and the evil of what flies at night and rests during the day,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ مِنْ شَرِّ طَوَارِقِ اللَّيْلِ وَ النَّهَارِ",
+          "transliteration": "wa min sharri tawariqil-layli wan-nahaar",
+          "translationEn": "and from the evils of the night and day",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ مِنْ شَرِّ مَا يَنْزِلُ الْحَمَّامَاتِ وَ الْحُشُوشَ",
+          "transliteration": "wa min sharri maa yanzilul-hammaamaati wal-hushoosh",
+          "translationEn": "and from the evils of that which descends into the bathrooms and the lawn",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ الْخَرَابَاتِ وَ الْأَوْدِيَةَ وَ الصَّحَارِيَ",
+          "transliteration": "wal-kharaabaati wal-awdiyata was-sahaaree",
+          "translationEn": "and the evil which lives in; ruins, valleys, desserts,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ الغِيَاضَ وَ الشَّجَرَ وَ يَكُونُ فِي الْأَنْهَارِ",
+          "transliteration": "wal-ghiyaada wash-shajara wa yakoonu feel-anhaar",
+          "translationEn": "jungles and trees, and from that which is in rivers.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ أُعِيذُ نَفْسِي وَ مَنْ يَعْنِينِي أَمْرُهُ بِالله",
+          "transliteration": "wa u'eedhu nafsee wa may-ya'neenee amruhoo bil-laah",
+          "translationEn": "I seek the protection of Allah,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ِ‏ مالِكَ الْمُلْكِ تُؤْتِي الْمُلْكَ مَنْ تَشاءُ",
+          "transliteration": "maalikal-mulki tu'til-mulka man tashaa'",
+          "translationEn": "Master of the Kingdom, You give the Kingdom to whom Your wilt",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ تَنْزِعُ الْمُلْكَ مِمَّنْ تَشاءُ",
+          "transliteration": "wa tanzi'ul-mulka mimman tashaa'",
+          "translationEn": "and seizest the Kingdom from whom You wilt.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ تُعِزُّ مَنْ تَشاءُ وَ تُذِلُّ مَنْ تَشاءُ",
+          "transliteration": "wa tu'izzu man tashaa'u wa tudhillu man tashaa'",
+          "translationEn": "You honor whomever you will and humiliate whomever you will",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "بِيَدِكَ الْخَيْرُ إِنَّكَ عَلى‏ كُلِّ شَيْ‏ءٍ قَدِيرٌ",
+          "transliteration": "bi-yadikal-khayru innaka 'alaa kulli shay'in qadeer",
+          "translationEn": "In Your hand is the good. You are influential over everything.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "تُولِجُ اللَّيْلَ فِي النَّهارِ وَ تُولِجُ النَّهارَ فِي اللَّيْلِ",
+          "transliteration": "toolijul-layla feen-nahaari wa toolijun-nahaara feel-layl",
+          "translationEn": "You make the night to enter into the day, and You make the day to enter into the night.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ تُخْرِجُ الْحَيَّ مِنَ الْمَيِّتِ وَ تُخْرِجُ الْمَيِّتَ مِنَ الْحَيِّ",
+          "transliteration": "wa tukhrijul-hayya minal-mayyiti wa tukhrijul-mayyita minal-hayy",
+          "translationEn": "You bring forth the living from the dead and the dead from the living",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ تَرْزُقُ مَنْ تَشاءُ بِغَيْرِ حِسابٍ",
+          "transliteration": "wa tarzuqu man tashaa'u bi-ghayri hisaab",
+          "translationEn": "and provide whomsoever wilt without reckoning.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "‏ لَهُ مَقالِيدُ السَّماواتِ وَ الْأَرْضِ",
+          "transliteration": "lahoo maqaaleedus-samaawaati wal-ard",
+          "translationEn": "To Him belong the keys of the heavens and the earth.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَبْسُطُ الرِّزْقَ لِمَنْ يَشاءُ",
+          "transliteration": "yabsutur-rizqa limay-yashaa'",
+          "translationEn": "He stretches out His provision to whom He will.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ يَقْدِرُ إِنَّهُ بِكُلِّ شَيْ‏ءٍ عَلِيمٌ",
+          "transliteration": "wa yaqdiru innahoo bi-kulli shay'in 'aleem",
+          "translationEn": "Indeed He has knowledge of everything.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "‏ خَلَقَ الْأَرْضَ وَ السَّماواتِ الْعُلى",
+          "transliteration": "khalaqal-arda was-samaawaatil-'ulaa",
+          "translationEn": "(I seek protection) from the One Who created the earth and the high heavens.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "‏ الرَّحْمنُ عَلَى الْعَرْشِ اسْتَوى‏",
+          "transliteration": "ar-rahmaanu 'alal-'arshis-tawaa",
+          "translationEn": "The All-compassionate seated himself upon the Throne.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لَهُ ما فِي السَّماواتِ وَ ما فِي الْأَرْضِ",
+          "transliteration": "lahoo maa fis-samaawaati wa maa feel-ard",
+          "translationEn": "To Him belongs all that is in the heavens, earth,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ ما بَيْنَهُما وَ ما تَحْتَ الثَّرى‏",
+          "transliteration": "wa maa baynahumaa wa maa tahtath-tharaa",
+          "translationEn": "all that is between them, and all that is underneath the soil.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ إِنْ تَجْهَرْ بِالْقَوْلِ فَإِنَّهُ يَعْلَمُ السِّرَّ وَ أَخْفى‏ اللهُ",
+          "transliteration": "wa in tajhar bil-qawli fa-innahoo ya'lamus-sirra wa akhfaa allaahu",
+          "translationEn": "You be loud in Your speech, yet surely He knows the secret and that still more hidden.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لا إِلهَ إِلَّا هُوَ لَهُ الْأَسْماءُ الْحُسْنى‏ لَهُ الْخَلْقُ وَ الْأَمْرُ",
+          "transliteration": "laa ilaaha illaa huwa lahul-asmaa'ul-husnaa lahul-khalqu wal-amr",
+          "translationEn": "Allah-there is no god save He. To Him belong the Most New Beautiful Names, creation, and the Command.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُنْزِلُ التَّوْرَاةِ وَ الْإِنْجِيلِ وَ الزَّبُورِ وَ الْفُرْقَانِ الْعَظِيمُ",
+          "transliteration": "munzilut-tawraati wal-injeeli waz-zaboori wal-furqaanil-'azeem",
+          "translationEn": "The revealer of the Torah, the Gospels (al-Injil), the Zabur, and the Mighty Furqan,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مِنْ شَرِّ كُلِّ طَاغٍ وَ بَاغٍ وَ نَافِثٍ وَ شَيْطَانٍ",
+          "transliteration": "min sharri kulli taaghiw-wa baaghiw-wa naafithiw-wa shaytaan",
+          "translationEn": "from the evil of every tyrant and oppressor, demon,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ سُلْطَانٍ وَ سَاحِرٍ وَ كَاهِنٍ وَ نَاظِرٍ وَ طَارِقٍ",
+          "transliteration": "wa sultaaniw-wa saahiriw-wa kaahiniw-wa naaziriw-wa taariq",
+          "translationEn": "ruler, enchanter, soothsayer, watcher, nocturnal visitor,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ مُتَحَرِّكٍ وَ سَاكِنٍ وَ مُتَكَلِّمٍ وَ سَاكِتٍ",
+          "transliteration": "wa mutaharrikiw-wa saakiniw-wa mutakallimiw-wa saakit",
+          "translationEn": "everything moving or still, and speaking and silent,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ نَاطِقٍ وَ صَامِتٍ وَ مُتَخَيِّلٍ وَ مُتَمَثِّلٍ",
+          "transliteration": "wa naatiqiw-wa saamitiw-wa mutakhayyiliw-wa mutamaththil",
+          "translationEn": "and speaking, and silent, and imaginary and assimilated",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ مُتَلَوِّنٍ‏) وَ مُحْتَقِرٍ (وَ مُتَجَبِّرٍ) وَ نَسْتَجِيرُ )",
+          "transliteration": "wa mutalawwiniw-wa muhtaqariw-wa mutajabbir, wa nastajeeru",
+          "translationEn": "apparent, changeable, or varying.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "بِاللهِ حِرْزِنَا وَ نَاصِرِنَا وَ مُونِسِنَا وَ هُوَ يَدْفَعُ عَنَّا",
+          "transliteration": "bil-laahi hirzinaa wa naasirinaa wa moonisinaa wa huwa yadfa'u 'annaa",
+          "translationEn": "Glory be to Allah, your Protector and Helper, and Solace. He will defend you.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لَا شَرِيكَ لَهُ وَ لَا مُعِزَّ لِمَنْ أَذَلَّ",
+          "transliteration": "laa shareeka lahoo wa laa mu'izza liman adhalla",
+          "translationEn": "He has no partner. There is no one to elevate the one.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ لَا مُذِلَّ لِمَنْ أَعَزَّ وَ هُوَ الْواحِدُ الْقَهَّارُ",
+          "transliteration": "wa laa mudhilla liman a'azza wa huwal-waahidul-qahhaar",
+          "translationEn": "He abases nor anyone to abase the one He elevates. He is the One, the Subduer,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ صَلَّى اللهُ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+          "transliteration": "wa sallal-laahu 'alaa sayyidinaa muhammad",
+          "translationEn": "and may Allah's peace be upon our master Muhammad",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ آلِهِ الطَّاهِرِينَ‏ المصدر",
+          "transliteration": "wa aalihit-taahireen",
+          "translationEn": "and his pure family.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

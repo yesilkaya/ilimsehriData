@@ -1,0 +1,125 @@
+{
+  "id": "sahifa-fatimiya-dua-on-thursday",
+  "title": "Dua of Sayeda Fatima (sa) for Thursday",
+  "category": "dua",
+  "description": "",
+  "imam": "Lady Fatima Zahra (sa)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-on-thursday.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/Fatima/fatima3.mp3",
+    "reciter": "fatima3"
+  },
+  "reciter": "fatima3",
+  "version": "1-9c38302c55ff",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 129558,
+  "purposes": [],
+  "recommendedDays": [
+    "thursday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-fatimiyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua of Sayeda Fatima (sa) for Thursday",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ اِنِّيْ اَسْاَلُكَ الْهُدٰى وَ التُّقٰى،",
+          "transliteration": "allaahumma innee as-alukal-hudaa wat-tuqaa",
+          "translationEn": "O God, I ask You for guidance and piety,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ الْعَفَافَ وَ الْغِنٰى،",
+          "transliteration": "wal-'afaafa wal-ghinaa",
+          "translationEn": "and I am hopeful for chastity and needlessness.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ الْعَمَلَ بِمَا تُحِبُّ وَ تَرْضٰى،",
+          "transliteration": "wal-'amala bimaa tuhibbu wa tardaa",
+          "translationEn": "And I seek every that act, which is liked and approved by You",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ اِنِّيْ اَسْاَلُكَ مِنْ قُوَّتِكَ لِضَعْفِنَا،",
+          "transliteration": "allaahumma innee as-aluka min quwwatika li-da'finaa",
+          "translationEn": "O God, I ask You from your strength for our weakness",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ مِنْ غِنَاكَ لِفَقْرِنَا وَ فَاقَتِنَا،",
+          "transliteration": "wa min ghinaaka li-faqrinaa wa faaqatinaa",
+          "translationEn": "and your needlessness for our poverty and hunger",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ مِنْ حِلْمِكَ وَ عِلْمِكَ لِجَهْلِنَا",
+          "transliteration": "wa min hilmika wa 'ilmika li-jahlinaa",
+          "translationEn": "and your forbearance and knowledge for our ignorance.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَ اٰلِ مُحَمَّدٍ،",
+          "transliteration": "allaahumma salli 'alaa muhammadiw-wa aali muhammad",
+          "translationEn": "O Allah, bless Muhammad and the progeny of Muhammad",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اَعِنَّا عَلٰى شُكْرِكَ وَ ذِكْرِكَ وَ طَاعَتِكَ وَ عِبَادَتِكَ،",
+          "transliteration": "wa a'innaa 'alaa shukrika wa dhikrik",
+          "translationEn": "and help us in your thankfulness and remembrance and obedience and worship",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "بِرَحْمَتِكَ يَا اَرْحَمَ الرَّاحِمِيْنَ.‏",
+          "transliteration": "wa taa'atika wa 'ibaadatik",
+          "translationEn": "O the most merciful of the merciful ones.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "",
+          "transliteration": "bi-rahmatika yaa arhamar-raahimeen",
+          "translationEn": "",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

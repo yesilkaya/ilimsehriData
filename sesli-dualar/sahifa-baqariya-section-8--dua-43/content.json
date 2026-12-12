@@ -1,0 +1,42 @@
+{
+  "id": "sahifa-baqariya-section-8--dua-43",
+  "title": "Dua for the Provision of the Family of Muhammad (Sahifa Baqariya : Dua 43)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-8.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-bc99ed9f2839",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for the Provision of the Family of Muhammad (Sahifa Baqariya : Dua 43)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ اجْعَلْ رِزْقَ آلِ مُحَمَّدٍ قُوتًا",
+          "transliteration": "Allāhumma ijʿal rizqa āli Muḥammad qūtan",
+          "translationEn": "O Allah, make the sustenance of the family of Muḥammad sufficient provision.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

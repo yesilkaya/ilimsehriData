@@ -1,0 +1,56 @@
+{
+  "id": "101-dua--for-easy-and-safe-delivery-of-child",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "The editor of Tibbul Aimma has stated from Imam Mohammad Baqir (a.s.) that a person approached him and told the Imam that his wife was on the verge of death on account of delivery. The Imam (a.s.) asked him to go back immediately and read the following Dua: Whenever he would recite this, his wife will be relieved.",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-fb88f1bbce99",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "korunma",
+    "evlilik",
+    "evlat",
+    "vefat"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For easy and safe delivery of child",
+      "lines": [
+        {
+          "arabic": "فَاَجَآءَ هَا الْمَخَاضُ اِلٰى جِذْعِ النَّخْلَةِ، قَالَتْ يَالَيْتَنِىْ مِتُّ قَبْلَ هٰذَا وَ كُنْتُ نَسْيًا مَّنْسِيًّا. فَنَادَاهَا مِنْ تَحْتِهَآ اَلاَّ تَحْزَنِىْ قَدْ جَعَلَ رَبُّكِ تَحْتَكِ سَرِيًّا. وَ هُزِّىْٓ اِلَيْكِ بِجِذْعِ النَّخْلَةِ تُسَاقِطْ عَلَيْكِ رُطَبًا جَنِيًّا.",
+          "transliteration": "Fajaa'ahal makhaazo elaa jidh'in nakhlate, qaalat yaa laytanee mitto qabla haazaa wa kunto nasyam mansiyyaa. Fa-naadaahaa min tahtihaa allaa tahzanee qad ja'ala rabboke tahtake sariyyaa. Wa huzzee elayke bi-jidh'in nakhlate tosaaqit 'alayke rotaban janiyyaa.",
+          "translationEn": "And the throes (of child birth) forced her to betake herself unto the trunk of a palm tree. She said, \"O! Had I died before this, and had been lost in oblivion totally forgotten!\" Then (a voice) called out unto her from beneath her, \"Grieve not thou, verily Thy Lord hath caused from beneath thee. (To flow) a stream!\" And shale towards thee the trunk of the palm tree in will drop on the dates fresh (and) ripe: And say loudly:",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَاللهُ اَخْرَجَكُمْ مِّنْۢ بُطُوْنِ اُمَّهَاتِكُمْ لاَ تَعْلَمُوْنَ شَيْئًا، وَّ جَعَلَ لَكُمُ السَّمْعَ وَالْاَبْصَارَ وَالْاَفْئِدَةً، لَعَلَّكُمْ تَشْكُرُوْنَ. كَذٰلِكَ اُخْرُجْ أَيُّهَا الطَّلْقُ اُخْرُجْ بِإِذْنِ اللَّهِ .",
+          "transliteration": "Wallaaho akhrajakum mim botoone ummahaatekum laa ta'lamoona shay'an, wa ja'ala lakomus sam'a wal-absaara wal-af-edata, la'allakum tashkoroon. Kazaaleka ukhruj ayyohat talqo ukhruj be-iznil laahe.",
+          "translationEn": "Allah has taken you out from your mother's womb when you were quite ignorant and he endowed you with the sense of hearing sight and determined for you the ways of thinking so that you should bow in thanks to Him. Let the pains of birth be removed by permission of Allah.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

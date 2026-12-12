@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--dua-for-safeguard-from-drowning-burning",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "For safeguard from drowning/burning the following Dua been narrated by Hazrat Ali (a.s.) This should be recited off and on and particularly at the time of such danger.",
+  "imam": "Imam Ali (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-c4f96d4a9be6",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "korunma"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for safeguard from Drowning / Burning",
+      "lines": [
+        {
+          "arabic": "اِنَّ وَلِىِّىَ اللهُ الَّذِىْ نَزَّلَ الْكِتَابَ، وَ هُوَ يَتَوَلَّى الصَّالِحِيْنَ. وَ مَا قَدَرُوْا اللهَ حَقَّ قَدْرِهٖ، وَ الْاَرْضُ جَمِيْعًا قَبْضَتُهٗ يَوْمَ الْقِيَامَةِ وَ السَّمٰوَاتُ مَطْوِيَّاتٌۢ بِيَمِيْنِهٖ، سُبْحَانَهٗ وَ تَعَالٰى عَمَّا يُشْرِكُوْنَ.",
+          "transliteration": "Inna waliyyeyal laahul lazee nazzalal ketaaba, wa howa yatawallas saaleheen. Wa maa qadarul laaha haqqa qadrehi, wal-arzo jamee'an qabzatohu yawmal qeyaamate was-samaawaato matwiyyaatum be-yameenehi, subhaanahu wa ta'aalaa 'ammaa yushrekoon.",
+          "translationEn": "In the name of Allah the Most Beneficent the merciful. Verily my Protector is Allah, who sent down the Book (Quran) and He guardeth the virtuous ones. They have esteemed not Allah as is His due; While the whole earth shall be in His grip on the Day of Judgement and heavens rolled up (shall be) in his right hand: Hallowed is He, and Exalted is He, high above what they associate (with Him).",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

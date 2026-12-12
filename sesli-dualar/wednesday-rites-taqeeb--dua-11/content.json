@@ -1,0 +1,215 @@
+{
+  "id": "wednesday-rites-taqeeb--dua-11",
+  "title": "Çarşamba dua ve ziyaretleri",
+  "category": "ziyaret",
+  "description": "",
+  "imam": "Imam Ali Reza (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/wednesday-rites-taqeeb.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/Special-wed-ziyarat-Imam-razaas.mp3",
+    "reciter": "Special wed ziyarat Imam razaas"
+  },
+  "reciter": "Special wed ziyarat Imam razaas",
+  "version": "1-013786af0c4e",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 183192,
+  "purposes": [],
+  "recommendedDays": [
+    "wednesday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Wednesday Ziyarat of Imam Ali Ridha (as)",
+      "lines": [
+        {
+          "arabic": "اَلسَّلَامُ عَلَى الرِّضَا الْمُرْتَضٰى سَـمِيِّ سَيِّدِ الْوَصِيِّيْنَ",
+          "transliteration": "As-salāmu ʿalā ar-Riḍā al-Murtaḍā samiyyi sayyidi al-waṣiyyīn",
+          "translationEn": "Peace be upon al-Riḍā, the chosen, namesake of the master of successors",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اِمَامِ الْمُتَّقِيْنَ خَلِيْفَةِ الرَّحْمٰنِ وَ اِمَامِ اَهْلِ الْقُرْآنِ",
+          "transliteration": "Wa imāmi al-muttaqīn khalīfati ar-Raḥmān wa imāmi ahl al-Qurʾān",
+          "translationEn": "And the leader of the God-conscious, the vicegerent of the Most Merciful, and the Imam of the people of the Qur’an",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ صَاحِبِ التَّاْوِيْلِ وَ مَعْدِنِ الْفُرْقَانِ",
+          "transliteration": "Wa ṣāḥibi at-taʾwīl wa maʿdini al-furqān",
+          "translationEn": "And the possessor of interpretation and the معدن of discernment",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ حَامِلِ التَّوْرَاةِ وَ الْاِنْـجِيْلِ وَ اِفْنَاءِ الْـخَبِيْثَاتِ وَ الْاَبَاطِيْلِ",
+          "transliteration": "Wa ḥāmili at-Tawrāt wa al-Injīl wa ifnāʾi al-khabīthāt wa al-abāṭīl",
+          "translationEn": "And the bearer of the Torah and the Gospel, and the destroyer of impurities and falsehoods",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ الْقَائِلِ الْفَاعِلِ وَ الْـحَاكِمِ الْعَادِلِ وَ الصَّادِقِ الْبَرِّ",
+          "transliteration": "Wa al-qāʾili al-fāʿil wa al-ḥākimi al-ʿādil wa aṣ-ṣādiqi al-barr",
+          "translationEn": "And the one who speaks and acts, the just ruler, the truthful and righteous",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ الْـحَائِزِ الْفَخْرِ جَدُّهٗ سَيِّدُ النَّبِيِّيْنَ",
+          "transliteration": "Wa al-ḥāʾizi al-fakhr jaddahu sayyidu an-nabiyyīn",
+          "translationEn": "And the possessor of honor, whose grandfather is the master of the prophets",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اَبُوْهُ سَيِّدُ الْوَصِيِّيْنَ وَ اِلَيْهِ مَآبُ الْاَوَّلِيْنَ وَ الْآخِرِيْنَ",
+          "transliteration": "Wa abūhu sayyidu al-waṣiyyīn wa ilayhi maʾābu al-awwalīn wa al-ākhirīn",
+          "translationEn": "And whose father is the master of the successors, and to him is the return of the first and the last",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَلسَّلَامُ عَلَيْكَ يَا اَبَا الْـحَسَنِ عَلِيَّ بْنَ مُوسَى الرِّضَا",
+          "transliteration": "As-salāmu ʿalayka yā Abā al-Ḥasan ʿAlīyya ibn Mūsā ar-Riḍā",
+          "translationEn": "Peace be upon you, O Abā al-Ḥasan, ʿAlī son of Mūsā al-Riḍā",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ رَحْمَةُ اللهِ وَ بَرَكَاتُهٗ اَللّٰهُمَّ صَلِّ عَلٰى مُـحَمَّدٍ",
+          "transliteration": "Wa raḥmatullāhi wa barakātuh Allāhumma ṣalli ʿalā Muḥammad",
+          "translationEn": "And the mercy of Allah and His blessings. O Allah, send blessings upon Muhammad",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ عَلٰى اٰلِ مُـحَمَّدٍ وَ كَمَا اَكْرَمْتَهٗ بِـمُحَمَّدٍ رَسُوْلِكَ",
+          "transliteration": "Wa ʿalā āli Muḥammad wa kamā akramtahu bi-Muḥammad rasūlik",
+          "translationEn": "And upon the family of Muhammad, as You honored him through Muhammad Your Messenger",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ جَعَلْتَهٗ فِيْ الْـحَقِّ دَلِيْلَكَ فَدَعَا اِلٰى سَبِيْلِكَ",
+          "transliteration": "Wa jaʿaltahu fī al-ḥaqq dalīlak fadaʿā ilā sabīlik",
+          "translationEn": "And You made him, in truth, Your guide, so he called to Your path",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "بِالْـحِكْمَةِ وَ الْمَوْعِظَةِ الْـحَسَنَةِ",
+          "transliteration": "Bil-ḥikmati wa al-mawʿiẓati al-ḥasanah",
+          "translationEn": "With wisdom and good exhortation",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَاَكْمِلْ لَهُ الْعَهْدَ وَ تَـمِّمْ لَهُ الْوَعْدَ",
+          "transliteration": "Fa akmil lahu al-ʿahd wa tammim lahu al-waʿd",
+          "translationEn": "So complete for him the covenant and fulfill for him the promise",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اَيِّدْهُ وَ ذُرِّيَّتَهٗ وَ اَوْلِيَآئَهٗ بِالنَّصْرِ وَ الْـجُنْدِ",
+          "transliteration": "Wa ayyidhu wa dhurriyyatahu wa awliyāʾahu bin-naṣr wa al-jund",
+          "translationEn": "And support him, his progeny, and his allies with help and armies",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لِيُخَلِّصَ الدِّيْنَ بِالْـجِدِّ فَيَعْمَلَ فِيْ ذٰلِكَ بِالْـجَهْدِ",
+          "transliteration": "Li-yukhalliṣa ad-dīn bil-jidd fayaʿmala fī dhālika bil-jahd",
+          "translationEn": "So that he may purify the religion with seriousness and strive therein with effort",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ يُصَيِّرَ لَكَ الدِّيْنَ خَالِصًا وَ الْـحَمْدَ تَامًّا",
+          "transliteration": "Wa yuṣayyira laka ad-dīn khāliṣan wa al-ḥamd tāmmā",
+          "translationEn": "And make the religion purely for You and the praise complete",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ صَلِّ عَلَيْهِ حَيًّا وَ مَيِّتًا",
+          "transliteration": "Allāhumma ṣalli ʿalayhi ḥayyan wa mayyitā",
+          "translationEn": "O Allah, send blessings upon him, living and deceased",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ عَـجِّلْ فَرَجَنَا بِهٖ وَ بِالْوَصِيِّ مِنْ بَعْدِهٖ",
+          "transliteration": "Wa ʿajjil farajanā bihī wa bil-waṣiyy min baʿdih",
+          "translationEn": "And hasten our relief through him and through the successor after him",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ انْصُرْهُ عَلٰى اَهْلِ طَاعَةِ الشَّيْطَانِ",
+          "transliteration": "Wa anṣurhu ʿalā ahl ṭāʿati ash-shayṭān",
+          "translationEn": "And grant him victory over the people who obey Satan",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اَعْزِزْ بِهِ الْاِيْـمَانَ وَ اَذْلِلْ بِهِ الشَّيْطَانَ",
+          "transliteration": "Wa aʿziz bihi al-īmān wa adh-lil bihi ash-shayṭān",
+          "translationEn": "And strengthen the faith through him and humiliate Satan",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

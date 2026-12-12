@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--for-offering-thanks-for-the-bounties-bestowed-by-allah",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "He who recites the following Dua seven times daily it is as if he has thanked for the past and futures bounties.",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-40d307fcd390",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "sukur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For offering thanks for the bounties bestowed by Allah",
+      "lines": [
+        {
+          "arabic": "اَلْحَمْدُ لِلَّهِ عَلٰى كُلِّ نِعْمَةٍ كَانَتْ أَوْ هِيَ كَائِنَةٌ",
+          "transliteration": "Alhamddo lillaahi 'alaa kulle ne'matin kaanat awheya kaa-enatun.",
+          "translationEn": "All praise is due to Allah for every past bounty and every nature (bounty).",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "sahifa-baqariya-section-9--dua-49",
+  "title": "Dua for Acceptance of Supplication (Sahifa Baqariya : Dua 49)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-9.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-b3e5b5f9a380",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for Acceptance of Supplication (Sahifa Baqariya : Dua 49)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ لَا تَحْجُبْ دُعَائِي عَنْكَ",
+          "transliteration": "Allāhumma lā taḥjub duʿāʾī ʿank",
+          "translationEn": "O Allah, do not veil my supplication from You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَا تَرُدَّ مَسْأَلَتِي",
+          "transliteration": "Wa lā tarudda masʾalatī",
+          "translationEn": "And do not reject my request.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَا تُخَيِّبْ أَمَلِي",
+          "transliteration": "Wa lā tukhayyib amalī",
+          "translationEn": "And do not disappoint my hope.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

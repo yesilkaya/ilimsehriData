@@ -1,0 +1,631 @@
+{
+  "id": "ramadan-sahar-dua-baha",
+  "title": "Baha (Sahur) Duası",
+  "category": "dua",
+  "description": "Sahur vaktinde okunan Baha duası.",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/ramadan-sahar-dua-baha.json",
+    "timing": "https://www.duas.org/data_v2/ramadan-sahar-dua-baha-timing.json",
+    "audio": "https://mp3.duas.org/Ramdhan%20Special/Ram_Baha_Naqvi.mp3",
+    "reciter": "Ram Baha Naqvi"
+  },
+  "reciter": "Ram Baha Naqvi",
+  "version": "1-af6230c539c0",
+  "hasTiming": true,
+  "hasAudio": true,
+  "durationMs": 497058,
+  "purposes": [
+    "huzur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [
+    "ramadan"
+  ],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua Baha - Dua e sahar (commencing the fast)",
+      "lines": [
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ بَهَائِكَ بِأَبْهَاهُ",
+          "transliteration": "allahumma inni as'aluka min baha'ika bi-abhahu",
+          "translationEn": "O Allah, I ask You to give me from Your brilliance at its most splendrous,",
+          "startMs": 29240,
+          "endMs": 37733,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكُلُّ بَهَائِكَ بَهِيٌّ",
+          "transliteration": "wa kullu baha'ika bahiyyun",
+          "translationEn": "and all Your glories are radiantly brilliant.",
+          "startMs": 37733,
+          "endMs": 42305,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ بِبَهَائِكَ كُلِّهِ",
+          "transliteration": "allahumma inni as'aluka bibaha'ika kullihi",
+          "translationEn": "O Allah, I beseech You in the name of all Your glories.",
+          "startMs": 42305,
+          "endMs": 49290,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ جَمَالِكَ بِأَجْمَلِهِ",
+          "transliteration": "allahumma inni as'aluka min jamalika bi-ajmalihi",
+          "translationEn": "O Allah, I ask You to grant me from Your beauty at its utmost ,",
+          "startMs": 49290,
+          "endMs": 56395,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكُلُّ جَمَالِكَ جَمِيلٌ",
+          "transliteration": "wa kullu jamalika jamilun",
+          "translationEn": "and all Your beauties are beautiful.",
+          "startMs": 56395,
+          "endMs": 61537,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ بِجَمَالِكَ كُلِّهِ",
+          "transliteration": "allahumma inni as'aluka bijamalika kullihi",
+          "translationEn": "O Allah, I beseech You by all Your beauties.",
+          "startMs": 61537,
+          "endMs": 67975,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ جَلالِكَ بِأَجَلِّهِ",
+          "transliteration": "allahumma inni as'aluka min jalalika bi-ajallihi",
+          "translationEn": "O Allah, I ask You to give me from Your majesty that gives grandeur,",
+          "startMs": 67975,
+          "endMs": 76378,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكُلُّ جَلالِكَ جَلِيلٌ",
+          "transliteration": "wa kullu jalalika jalilun",
+          "translationEn": "and all Your majestic powers are majestic.",
+          "startMs": 76378,
+          "endMs": 80932,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ بِجَلاَلِكَ كُلِّهِ",
+          "transliteration": "allahumma inni as'aluka bijalalika kullehi",
+          "translationEn": "O Allah, I beseech You in the name of all Your majesty.",
+          "startMs": 80932,
+          "endMs": 87652,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ عَظَمَتِكَ بِأَعْظَمِهَا",
+          "transliteration": "allahumma inni as'aluka min `azamatika bi-a`zamiha",
+          "translationEn": "O Allah, I ask You to give me from Your greatness at its greatest,",
+          "startMs": 87652,
+          "endMs": 95223,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكُلُّ عَظَمَتِكَ عَظِيمَةٌ",
+          "transliteration": "wa kullu `azamatika `azimatun",
+          "translationEn": "and all Your greatness are great.",
+          "startMs": 95223,
+          "endMs": 100466,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ بِعَظَمَتِكَ كُلِّهَا",
+          "transliteration": "allahumma inni as'aluka bi`azamatika kulliha",
+          "translationEn": "O Allah, I beseech You in the name of all Your greatness.",
+          "startMs": 100466,
+          "endMs": 107424,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ نُورِكَ بِأَنْوَرِهِ",
+          "transliteration": "allahumma inni as'aluka min nurika bi-anwarihi",
+          "translationEn": "O Allah, I beseech You to give me from Your light at its utmost luminosity,",
+          "startMs": 107424,
+          "endMs": 115060,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكُلُّ نُورِكَ نَيِّرٌ",
+          "transliteration": "wa kullu nurika nayyirun",
+          "translationEn": "and all Your Light is luminious.",
+          "startMs": 115060,
+          "endMs": 119543,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ بِنُورِكَ كُلِّهِ",
+          "transliteration": "allahumma inni as'aluka binurika kullihi",
+          "translationEn": "O Allah, I beseech You by all Your Light.",
+          "startMs": 119543,
+          "endMs": 125734,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ رَحْمَتِكَ بِأَوْسَعِهَا",
+          "transliteration": "allahumma inni as'aluka min rahmatika bi-awsa`iha",
+          "translationEn": "O Allah, I ask You to give me from Your mercy at its utmost inclusiveness,",
+          "startMs": 125734,
+          "endMs": 133859,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكُلُّ رَحْمَتِكَ وَاسِعَةٌ",
+          "transliteration": "wa kullu rahmatika wasi`atun",
+          "translationEn": "and all Your mercy is inclusive.",
+          "startMs": 133859,
+          "endMs": 138103,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ بِرَحْمَتِكَ كُلِّهَا",
+          "transliteration": "allahumma inni as'aluka birahmatika kulliha",
+          "translationEn": "O Allah, I beseech You by all your mercy.",
+          "startMs": 138103,
+          "endMs": 145221,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ كَلِمَاتِكَ بِأَتَمِّهَا",
+          "transliteration": "allahumma inni as'aluka min kalimatika bi-atammiha",
+          "translationEn": "O Allah, I ask You to give me from Your Words at their utmost completeness,",
+          "startMs": 145221,
+          "endMs": 154849,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكُلُّ كَلِمَاتِكَ تَامَّةٌ",
+          "transliteration": "wa kullu kalimatika tammatun",
+          "translationEn": "and all Your words are complete",
+          "startMs": 154849,
+          "endMs": 161443,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ بِكَلِمَاتِكَ كُلِّهَا",
+          "transliteration": "allahumma inni as'aluka bikalimatika kulliha",
+          "translationEn": "O Allah, I beseech You by all Your Words.",
+          "startMs": 161443,
+          "endMs": 168839,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ كَمَالِكَ بِأَكْمَلِهِ",
+          "transliteration": "allahumma inni as'aluka min kamalika bi-akmalihi",
+          "translationEn": "O Allah, I ask You to give me from Your perfections at their utmost perfectness",
+          "startMs": 168839,
+          "endMs": 177013,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكُلُّ كَمَالِكَ كَامِلٌ",
+          "transliteration": "wa kullu kamalika kamilun",
+          "translationEn": "and all Your perfections are perfect.",
+          "startMs": 177013,
+          "endMs": 181900,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ بِكَمَالِكَ كُلِّهِ",
+          "transliteration": "allahumma inni as'aluka bikamalika kullihi",
+          "translationEn": "O Allah, I beseech You by all Your perfections.",
+          "startMs": 181900,
+          "endMs": 187923,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ أَسْمَائِكَ بِأَكْبَرِهَا",
+          "transliteration": "allahumma inni as'aluka min asma'ika bi-akbariha",
+          "translationEn": "O Allah, I ask You to give me from Your Names the greatest of them ,",
+          "startMs": 187923,
+          "endMs": 199056,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكُلُّ أَسْمَائِكَ كَبِيرَةٌ",
+          "transliteration": "wa kullu asma'ika kabiratun",
+          "translationEn": "and all Your Names are great.",
+          "startMs": 199056,
+          "endMs": 204787,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ بِأَسْمَائِكَ كُلِّهَا",
+          "transliteration": "allahumma inni as'aluka bi-asma'ika kulliha",
+          "translationEn": "O Allah, I beseech You by all Your Names.",
+          "startMs": 204787,
+          "endMs": 212937,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ عِزَّتِكَ بِأَعَزِّهَا",
+          "transliteration": "allahumma inni as'aluka min `izzatika bi-a`azziha",
+          "translationEn": "O Allah, I beseech You to give me from Your might at its mightiest,",
+          "startMs": 212937,
+          "endMs": 221135,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكُلُّ عِزَّتِكَ عَزِيزَةٌ",
+          "transliteration": "wa kullu `izzatika `azizatun",
+          "translationEn": "and all Your might is mighty.",
+          "startMs": 221135,
+          "endMs": 225614,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ بِعِزِّتِكَ كُلِّهَا",
+          "transliteration": "allahumma inni as'aluka bi`izzatika kulliha",
+          "translationEn": "O Allah, I beseech You by all your might.",
+          "startMs": 225614,
+          "endMs": 233126,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ مَشِيئَتِكَ بِأَمْضَاهَا",
+          "transliteration": "allahumma inni as'aluka min mashi'atika bi-amdaha",
+          "translationEn": "O Allah, I ask You to give me from Your Will at its utmost effectualness",
+          "startMs": 233126,
+          "endMs": 242900,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكُلُّ مَشِيئَتِكَ مَاضِيَةٌ",
+          "transliteration": "wa kullu mashi'atika madiyatun",
+          "translationEn": "and all Your willing is effectual.",
+          "startMs": 242900,
+          "endMs": 247142,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ بِمَشِيئَتِكَ كُلِّهَا",
+          "transliteration": "allahumma inni as'aluka bimashi'atika kulliha",
+          "translationEn": "O Allah, I beseech You by all Your Will.",
+          "startMs": 247142,
+          "endMs": 255004,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ قُدْرَتِكَ بِٱلْقُدْرَةِ ٱلَّتِي ٱسْتَطَلْتَ بِهَا عَلَىٰ كُلِّ شَيْءٍ",
+          "transliteration": "allahumma inni as'aluka min qudratika bilqudrati allati istatalta biha `ala kulli shay'in",
+          "translationEn": "O Allah, I ask You to give me from Your that omnipotence which controls everything,",
+          "startMs": 255004,
+          "endMs": 267773,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكُلُّ قُدْرَتِكَ مُسْتَطِيلَةٌ",
+          "transliteration": "wa kullu qudratika mustatilatun",
+          "translationEn": "and all your powers are prevailing.",
+          "startMs": 267773,
+          "endMs": 272654,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ بِقُدْرَتِكَ كُلِّهَا",
+          "transliteration": "allahumma inni as'aluka biqudratika kulliha",
+          "translationEn": "O Allah, I beseech You by all Your omnipotence.",
+          "startMs": 272654,
+          "endMs": 280722,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ عِلْمِكَ بِأَنْفَذِهِ",
+          "transliteration": "allahumma inni as'aluka min `ilmika bi-anfadhihi",
+          "translationEn": "O Allah, I ask You to give me from Your knoweledge at its utmost pervasiveness,",
+          "startMs": 280722,
+          "endMs": 288041,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكُلُّ عِلْمِكَ نَافِذٌ",
+          "transliteration": "wa kullu `ilmika nafidhun",
+          "translationEn": "and all Your knowledge is pervasive.",
+          "startMs": 288041,
+          "endMs": 292357,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ بِعِلْمِكَ كُلِّهِ",
+          "transliteration": "allahumma inni as'aluka bi`ilmika kullihi",
+          "translationEn": "O Allah, I beseech You all by Your knowledge.",
+          "startMs": 292357,
+          "endMs": 299290,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ قَوْلِكَ بِأَرْضَاهُ",
+          "transliteration": "allahumma inni as'aluka min qawlika bi-ardahu",
+          "translationEn": "O Allah, I ask You grant me from Your most admirable of sayings,",
+          "startMs": 299290,
+          "endMs": 305885,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكُلُّ قَوْلِكَ رَضِيٌّ",
+          "transliteration": "wa kullu qawlika radiyyun",
+          "translationEn": "and all Your sayings are admirable.",
+          "startMs": 305885,
+          "endMs": 309585,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ بِقَوْلِكَ كُلِّهِ",
+          "transliteration": "allahumma inni as'aluka biqawlika kullihi",
+          "translationEn": "O Allah, I beseech You by all Your sayings.",
+          "startMs": 309585,
+          "endMs": 315332,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ مَسَائِلِكَ بِأَحَبِّهَا إِلَيْكَ",
+          "transliteration": "allahumma inni as'aluka min masa'ilika bi-ahabbiha ilayka",
+          "translationEn": "O Allah, I beseech You to grant me from the most cherished of requests made to You",
+          "startMs": 315332,
+          "endMs": 327206,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكُلُّ مَسَائِلِكَ إِلَيْكَ حَبِيبَةٌ",
+          "transliteration": "wa kullu masa'ilika ilayka habibatun",
+          "translationEn": "and all requests made to you are cherished.",
+          "startMs": 327206,
+          "endMs": 332033,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ بِمَسَائِلِكَ كُلِّهَا",
+          "transliteration": "allahumma inni as'aluka bimasa'ilika kulliha",
+          "translationEn": "O Allah, I beseech You by all requests made to You.",
+          "startMs": 332033,
+          "endMs": 340583,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ شَرَفِكَ بِأَشْرَفِهِ",
+          "transliteration": "allahumma inni as'aluka min sharafika bi-ashrafihi",
+          "translationEn": "O Allah, I ask You to give me from Your dignity at its noblest,",
+          "startMs": 340583,
+          "endMs": 347887,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكُلُّ شَرَفِكَ شَرِيفٌ",
+          "transliteration": "wa kullu sharafika sharifun",
+          "translationEn": "and all Your dignity is noble.",
+          "startMs": 347887,
+          "endMs": 352732,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ بِشَرَفِكَ كُلِّهِ",
+          "transliteration": "allahumma inni as'aluka bisharafika kullihi",
+          "translationEn": "O Allah, I beseech You by all Your dignity.",
+          "startMs": 352732,
+          "endMs": 359065,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ سُلْطَانِكَ بِأَدْوَمِهِ",
+          "transliteration": "allahumma inni as'aluka min sultanika bi-adwamihi",
+          "translationEn": "O Allah, I ask You to grant me from Your most enduring authority,",
+          "startMs": 359065,
+          "endMs": 367819,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكُلُّ سُلْطَانِكَ دَائِمٌ",
+          "transliteration": "wa kullu sultanika da'imun",
+          "translationEn": "and all Your authority is enduring.",
+          "startMs": 367819,
+          "endMs": 373897,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ بِسُلْطَانِكَ كُلِّهِ",
+          "transliteration": "allahumma inni as'aluka bisultanika kullihi",
+          "translationEn": "O Allah, I beseech You by all Your authority.",
+          "startMs": 373897,
+          "endMs": 379509,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ مُلْكِكَ بِأَفْخَرِهِ",
+          "transliteration": "allahumma inni as'aluka min mulkika bi-afkharihi",
+          "translationEn": "O Allah, I ask You to grant me from Your kingdom at its utmost magnificence,",
+          "startMs": 379509,
+          "endMs": 388038,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكُلُّ مُلْكِكَ فَاخِرٌ",
+          "transliteration": "wa kullu mulkika fakhirun",
+          "translationEn": "and all Your kingdom is magnificent.",
+          "startMs": 388038,
+          "endMs": 391859,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ بِمُلْكِكَ كُلِّهِ",
+          "transliteration": "allahumma inni as'aluka bimulkika kullihi",
+          "translationEn": "O Allah, I beseech You by Your entire kingdom.",
+          "startMs": 391859,
+          "endMs": 398296,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ عُلُوِّكَ بِأَعْلاهُ",
+          "transliteration": "allahumma inni as'aluka min `uluwwika bi-a`lahu",
+          "translationEn": "O Allah, I ask You to grant me from Your highness at its utmost sublimity",
+          "startMs": 398296,
+          "endMs": 405806,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكُلُّ عُلُوِّكَ عَالٍ",
+          "transliteration": "wa kullu `uluwwika `alin",
+          "translationEn": "and all Your eminence is sublime.",
+          "startMs": 405806,
+          "endMs": 410863,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ بِعُلُوِّكَ كُلِّهِ",
+          "transliteration": "allahumma inni as'aluka bi`uluwwika kullihi",
+          "translationEn": "O Allah, I beseech You by all Your highness.",
+          "startMs": 410863,
+          "endMs": 416723,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ مَنِّكَ بِأَقْدَمِهِ",
+          "transliteration": "allahumma inni as'aluka min mannika bi-aqdamihi",
+          "translationEn": "O Allah, I ask You to grant me from Your earliest of favours,",
+          "startMs": 416723,
+          "endMs": 424649,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكُلُّ مَنِّكَ قَدِيمٌ",
+          "transliteration": "wa kullu mannika qadimun",
+          "translationEn": "and all Your bounties are pre eternal.",
+          "startMs": 424649,
+          "endMs": 429291,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ بِمَنِّكَ كُلِّهِ",
+          "transliteration": "allahumma inni as'aluka bimannika kullihi",
+          "translationEn": "O Allah, I beseech You by all Your bounties.",
+          "startMs": 429291,
+          "endMs": 435126,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ آيَاتِكَ بِأَكْرَمِهَا",
+          "transliteration": "allahumma inni as'aluka min ayatika bi-akramiha",
+          "translationEn": "O Allah, I ask You to grant me noblest of Your signs which gives out freely,",
+          "startMs": 435126,
+          "endMs": 444528,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكُلُّ آيَاتِكَ كَرِيمَةٌ",
+          "transliteration": "wa kullu ayatika karimatun",
+          "translationEn": "and all Your signs are noble.",
+          "startMs": 444528,
+          "endMs": 449179,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ بآيَاتِكَ كُلِّهَا",
+          "transliteration": "allahumma inni as'aluka bi-ayatika kulliha",
+          "translationEn": "O Allah, I beseech You by of all Your signs.",
+          "startMs": 449179,
+          "endMs": 457667,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ بِمَا أَنْتَ فِيهِ مِنَ ٱلشَّأْنِ وَٱلْجَبَرُوتِ",
+          "transliteration": "allahumma inni as'aluka bima anta fihi min alshsha'ni waljabaruti",
+          "translationEn": "O Allah, I ask You to give me whereby You exercises absolute authority and power,",
+          "startMs": 457667,
+          "endMs": 467110,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَسْأَلُكَ بِكُلِّ شَأْنٍ وَحْدَهُ وَجَبَرُوتٍ وَحْدَهَا",
+          "transliteration": "wa as'aluka bikulli sha'nin wahdahu wa jabarutin wahdaha",
+          "translationEn": "I beseech You by the works that engage You and Your prepotency, by every single work and every single prepotency.",
+          "startMs": 467110,
+          "endMs": 477949,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ بِمَا تُجِيبُنِي بِهِ حِينَ أَسْأَلُكَ فَأَجِبْنِي يَا اللَّهُ",
+          "transliteration": "allahumma inni as'aluka bima tujibuni bihi hina as'aluka fa-ajibni ya allahu",
+          "translationEn": "O Allah, I beseech You by that whereby You will answer my supplication So answer me, O Allah!",
+          "startMs": 477949,
+          "endMs": 497058,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

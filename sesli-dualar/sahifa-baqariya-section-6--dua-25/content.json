@@ -1,0 +1,45 @@
+{
+  "id": "sahifa-baqariya-section-6--dua-25",
+  "title": "Makarim al-Akhlaq - Ya Hashiya al-Izzi Qulub (Sahifa Baqariya : Dua 25)",
+  "category": "dua",
+  "description": "(Partial / Incomplete Dua - Text truncated in source.)",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-6.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-4f5bc350af43",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "hacet",
+    "huzur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Makarim al-Akhlaq - Ya Hashiya al-Izzi Qulub (Sahifa Baqariya : Dua 25)",
+      "lines": [
+        {
+          "arabic": "يَا حَاشِيَ الْعِزِّ قُلُوبَ أَهْلِ التَّقْوَى، وَيَا مُتَوَلِّيَهُمْ بِحُسْنِ سَرَائِرِهِمْ …",
+          "transliteration": "Yā ḥāshiya al‑ʿizzi qulūba ahl at‑taqwā, wa yā mutawallīyahum bi‑ḥusni sarāʾirihim …",
+          "translationEn": "O One who encompasses with might the hearts of the people of taqwā, O One who takes charge of them through the goodness of their inner states …",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

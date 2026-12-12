@@ -1,0 +1,3743 @@
+{
+  "id": "ziyarat-jamia-kabeera",
+  "title": "Camia-i Kebîre Ziyareti",
+  "category": "ziyaret",
+  "description": "Camia-i Kebîre ziyareti.",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/ziyarat-jamia-kabeera.json",
+    "timing": "https://www.duas.org/data_v2/ziyarat-jamia-kabeera-timing.json",
+    "audio": "https://mp3.duas.org/ziyarah%20jamia%20-%20hojarat.mp3",
+    "reciter": "ziyarah jamia hojarat"
+  },
+  "reciter": "ziyarah jamia hojarat",
+  "version": "1-3c02812a9260",
+  "hasTiming": true,
+  "hasAudio": true,
+  "durationMs": 1173120,
+  "purposes": [],
+  "recommendedDays": [
+    "friday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 11,
+    "status": "partial"
+  },
+  "sections": [
+    {
+      "title": "Ziyarat Jamia - Kabeera",
+      "lines": [
+        {
+          "arabic": "اَلسَّلاَمُ عَلَيْكُمْ يَا أَهْلَ بَيْتِ ٱلنُّبُوَّةِ",
+          "transliteration": "alssalamu `alaykum ya ahla bayti alnnubuwwati",
+          "translationEn": "Peace be upon you, O Household of Prophethood,",
+          "startMs": 12393,
+          "endMs": 17194,
+          "meal": "Selam olsun size ey Peygamber'in Ehl-i Beyt'i, risalet'in karargâhı, meleklerin uğradığı kimseler; vahyin iniş yeri, rahmet madeni, ilim hazinelerinin kaynakları, hilimin nihayeti, bağışın kökü, ümmetlerin yöneticileri, iyilerin mücevheri, seçkinlerin direği, kulların önderleri, beldelerin temel taşları, iman kapıları, Rahman'ın emanetdarları, Peygamber'in öz soyu, ilahi elçilerin göz nuru ve resullerin yakınları; Allah'ın rahmet ve bereketi sizin üzerinize olsun.\r\nSelam olsun sizlere ey hidayet imamları,  karanlıkların nurları, takvanın parlak nişaneleri, kamil akıl ve bilinç sahipleri, halkın sığınakları, peygamberlerin varisleri, üstün örnekler, güzel davetçiler, Allah'ın dünya ve ahiret ehline ve ilk mahluklara olan hüccetleri; Allah'ın rahmet ve bereketi sizin üzerinize olsun.",
+          "mealStatus": "matched"
+        },
+        {
+          "arabic": "وَمَوْضِعَ ٱلرِّسَالَةِ",
+          "transliteration": "wa mawdi`a alrrisalati",
+          "translationEn": "location of the Divine mission,",
+          "startMs": 17194,
+          "endMs": 20255,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمُخْتَلَفَ ٱلْمَلاَئِكَةِ",
+          "transliteration": "wa mukhtalafa almala'ikati",
+          "translationEn": "frequently visited by the angels,",
+          "startMs": 20255,
+          "endMs": 24191,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَهْبِطَ ٱلْوَحْيِ",
+          "transliteration": "wa mahbita alwahyi",
+          "translationEn": "destination of the Divine revelation,",
+          "startMs": 24191,
+          "endMs": 25519,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَعْدِنَ ٱلرَّحْمَةِ",
+          "transliteration": "wa ma`dina alrrahmati",
+          "translationEn": "core of mercy,",
+          "startMs": 25519,
+          "endMs": 26680,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَخُزَّانَ ٱلْعِلْمِ",
+          "transliteration": "wa khuzzana al`ilmi",
+          "translationEn": "hoarders of knowledge,",
+          "startMs": 26680,
+          "endMs": 29064,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمُنْتَهَىٰ ٱلْحِلْمِ",
+          "transliteration": "wa muntaha alhilmi",
+          "translationEn": "ultimate degree of forbearance,",
+          "startMs": 29064,
+          "endMs": 30295,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأُصُولَ ٱلْكَرَمِ",
+          "transliteration": "wa usula alkarami",
+          "translationEn": "origins of generosity,",
+          "startMs": 30295,
+          "endMs": 33016,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَقَادَةَ ٱلْأُمَمِ",
+          "transliteration": "wa qadata al-umami",
+          "translationEn": "leaders of all nations,",
+          "startMs": 33016,
+          "endMs": 34344,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَوْلِيَاءَ ٱلنِّعَمِ",
+          "transliteration": "wa awliya'a alnni`ami",
+          "translationEn": "sustainers of bounties,",
+          "startMs": 34344,
+          "endMs": 36855,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعَنَاصِرَ ٱلْأَبْرَارِ",
+          "transliteration": "wa `anasira al-abrari",
+          "translationEn": "foundations of the dutiful,",
+          "startMs": 36855,
+          "endMs": 39018,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَدَعَائِمَ ٱلْأَخْيَارِ",
+          "transliteration": "wa da`a'ima al-akhyari",
+          "translationEn": "pillars of the upright,",
+          "startMs": 39018,
+          "endMs": 41567,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَسَاسَةَ ٱلْعِبَادِ",
+          "transliteration": "wa sasata al`ibadi",
+          "translationEn": "maintainers of the servants (of Allah),",
+          "startMs": 41567,
+          "endMs": 43122,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَرْكَانَ ٱلْبِلاَدِ",
+          "transliteration": "wa arkana albiladi",
+          "translationEn": "props of the lands,",
+          "startMs": 43122,
+          "endMs": 45743,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَبْوَابَ ٱلْإِيـمَانِ",
+          "transliteration": "wa abwaba al-imani",
+          "translationEn": "doors to true faith,",
+          "startMs": 45743,
+          "endMs": 47527,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأُمَنَاءَ ٱلرَّحْمٰنِ",
+          "transliteration": "wa umana'a alrrahmani",
+          "translationEn": "trustees of the All-beneficent (Allah),",
+          "startMs": 47527,
+          "endMs": 50264,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَسُلاَلَةَ ٱلنَّبِيِّينَ",
+          "transliteration": "wa sulalata alnnabiyyina",
+          "translationEn": "descendants of the Prophets,",
+          "startMs": 50264,
+          "endMs": 52368,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَصَفْوَةَ ٱلْمُرْسَلِينَ",
+          "transliteration": "wa safwata almursalina",
+          "translationEn": "choice of the Messengers,",
+          "startMs": 52368,
+          "endMs": 54600,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعِتْرَةَ خِيَرَةِ رَبِّ ٱلْعَالَمِينَ",
+          "transliteration": "wa `itrata khiyarati rabbi al`alamina",
+          "translationEn": "and offspring of the select of the Lord of the worlds.",
+          "startMs": 54600,
+          "endMs": 57975,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَرَحْمَةُ ٱللَّهِ وَبَرَكَاتُهُ",
+          "transliteration": "wa rahmatu allahi wa barakatuhu",
+          "translationEn": "Allah’s mercy and blessings, too, be upon you (all).",
+          "startMs": 57975,
+          "endMs": 61708,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَلسَّلاَمُ عَلَىٰ أَئِمَّةِ ٱلْهُدَىٰ",
+          "transliteration": "alssalamu `ala a'immati alhuda",
+          "translationEn": "Peace be upon the directors of right guidance,",
+          "startMs": 61708,
+          "endMs": 64745,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَصَابِيحِ ٱلدُّجَىٰ",
+          "transliteration": "wa masabihi aldduja",
+          "translationEn": "the lanterns in darkness,",
+          "startMs": 64745,
+          "endMs": 67240,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَعْلاَمِ ٱلتُّقَىٰ",
+          "transliteration": "wa a`lami alttuqa",
+          "translationEn": "the patterns of piety,",
+          "startMs": 67240,
+          "endMs": 69136,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَذَوِي ٱلنُّهَىٰ",
+          "transliteration": "wa dhawi alnnuha",
+          "translationEn": "the owners of understanding,",
+          "startMs": 69136,
+          "endMs": 70817,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأُوْلِي ٱلْحِجَىٰ",
+          "transliteration": "wa uli alhija",
+          "translationEn": "the endued with thought,",
+          "startMs": 70817,
+          "endMs": 72456,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكَهْفِ ٱلْوَرَىٰ",
+          "transliteration": "wa kahfi alwara",
+          "translationEn": "the havens for the peoples,",
+          "startMs": 72456,
+          "endMs": 74239,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَوَرَثَةِ ٱلْأَنْبِيَاءِ",
+          "transliteration": "wa warathati al-anbiya'i",
+          "translationEn": "the inheritors of the Prophets,",
+          "startMs": 74239,
+          "endMs": 76673,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلْمَثَلِ ٱلْأَعْلَىٰ",
+          "transliteration": "walmathali al-a`la",
+          "translationEn": "the perfect specimen,",
+          "startMs": 76673,
+          "endMs": 78639,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلدَّعْوَةِ ٱلْحُسْنَىٰ",
+          "transliteration": "waldda`wati alhusna",
+          "translationEn": "the most excellent call,",
+          "startMs": 78639,
+          "endMs": 80695,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَحُجَجِ ٱللَّهِ عَلَىٰ أَهْلِ ٱلدُّنْيَا",
+          "transliteration": "wa hujaji allahi `ala ahli alddunya",
+          "translationEn": "and the arguments of Allah against the inhabitants of the world,",
+          "startMs": 80695,
+          "endMs": 83536,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلْآخِرَةِ وَٱلْأُولَىٰ",
+          "transliteration": "wal-akhirati wal-ula",
+          "translationEn": "the Hereafter, and the former world.",
+          "startMs": 83536,
+          "endMs": 86000,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَرَحْمَةُ ٱللَّهِ وَبَرَكَاتُهُ",
+          "transliteration": "wa rahmatu allahi wa barakatuhu",
+          "translationEn": "Allah’s mercy and blessings, too, be upon you (all).",
+          "startMs": 86000,
+          "endMs": 90185,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَلسَّلاَمُ عَلَىٰ مَحَالِّ مَعْرِفَةِ ٱللَّهِ",
+          "transliteration": "alssalamu `ala mahalli ma`rifati allahi",
+          "translationEn": "Peace be upon the exponents of the recognition of Allah,",
+          "startMs": 90185,
+          "endMs": 95280,
+          "meal": "Selam olsun sizlere ey Allah'ı tanımanın yolları ve Allah'ın bereketinin odakları, Allah'ın hikmetinin kaynakları, Allah'ın sırlarının koruyucuları, Allah'ın kitabının muhafızları ve Peygamber'in vasileri ve Resulullah'ın soyu; Allah'ın rahmet ve bereketi sizin üzerinize olsun.\r\nSelam olsun insanları Allah'a davet eden imamlara, rızasının kılavuzlarına, emrinde bulunanlara muhabbetinde son mertebeye erişenlere, ihsanla tevhidine sarılanlara, emir ve nehiylerini aşikar kılanlara ve emrine uyup Hak'tan önce bir şeyi dile getirmeyen tertemiz kullara; Allah'ın rahmet ve bereketi sizin üzerinize olsun.\r\nSelam olsun (Hakk'a) davet eden imamlara ve hidayetçi olan önderlere ve koruyucu ve destekçi velilere.\r\nSelam olsun siz zikir ehline, emir sahiplerine, Allah'ın yeryüzünde seçtiği halifelerine, O'nun seçkin kıldığı kendi hizbine, O'nun ilim çeşmelerine, O'nun hüccet ve nuruna, Allah'ın rahmet ve bereketi sizin üzerinize olsun.",
+          "mealStatus": "matched"
+        },
+        {
+          "arabic": "وَمَسَاكِنِ بَرَكَةِ ٱللَّهِ",
+          "transliteration": "wa masakini barakati allahi",
+          "translationEn": "the centers of Allah’s blessing,",
+          "startMs": 95280,
+          "endMs": 98135,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَعَادِنِ حِكْمَةِ ٱللَّهِ",
+          "transliteration": "wa ma`adini hikmati allahi",
+          "translationEn": "the essence of Allah’s wisdom,",
+          "startMs": 98135,
+          "endMs": 100897,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَحَفَظَةِ سِرِّ ٱللَّهِ",
+          "transliteration": "wa hafazati sirri allahi",
+          "translationEn": "the keepers of Allah’s secrets,",
+          "startMs": 100897,
+          "endMs": 103824,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَحَمَلَةِ كِتَابِ ٱللَّهِ",
+          "transliteration": "wa hamalati kitabi allahi",
+          "translationEn": "the bearers of Allah’s Book,",
+          "startMs": 103824,
+          "endMs": 106615,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَوْصِيَاءِ نَبِيِّ ٱللَّهِ",
+          "transliteration": "wa awsiya'i nabiyyi allahi",
+          "translationEn": "the successors of Allah’s Prophet,",
+          "startMs": 106615,
+          "endMs": 109495,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَذُرِّيَّةِ رَسُولِ ٱللَّهِ",
+          "transliteration": "wa dhurriyyati rasuli allahi",
+          "translationEn": "and the progeny of Allah’s Messenger,",
+          "startMs": 109495,
+          "endMs": 111695,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "صَلَّىٰ ٱللَّهُ عَلَيْهِ وَآلِهِ",
+          "transliteration": "salla allahu `alayhi wa alihi",
+          "translationEn": "may Allah send blessings upon him and his Household.",
+          "startMs": 111695,
+          "endMs": 115248,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَرَحْمَةُ ٱللَّهِ وَبَرَكَاتُهُ",
+          "transliteration": "wa rahmatu allahi wa barakatuhu",
+          "translationEn": "Allah’s mercy and blessings, too, be upon them.",
+          "startMs": 115248,
+          "endMs": 118471,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَلسَّلاَمُ عَلَىٰ ٱلدُّعَاةِ إِلَىٰ ٱللَّهِ",
+          "transliteration": "alssalamu `ala alddu`ati ila allahi",
+          "translationEn": "Peace be upon the callers to Allah,",
+          "startMs": 118471,
+          "endMs": 122689,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلْأَدِلاَّءِ عَلَىٰ مَرْضَاتِ ٱللَّهِ",
+          "transliteration": "wal-adilla'i `ala mardati allahi",
+          "translationEn": "the leaders to Allah’s pleasure,",
+          "startMs": 122689,
+          "endMs": 126688,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلْمُسْتَقِرِّينَ فِي أَمْرِ ٱللَّهِ",
+          "transliteration": "walmustaqirrina fi amri allahi",
+          "translationEn": "the abiders by Allah’s decree,",
+          "startMs": 126688,
+          "endMs": 130128,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلتَّامِّينَ فِي مَحَبَّةِ ٱللَّهِ",
+          "transliteration": "walttammina fi mahabbati allahi",
+          "translationEn": "the perfect in love for Allah,",
+          "startMs": 130128,
+          "endMs": 133911,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلْمُخْلِصِينَ فِي تَوْحِيدِ ٱللَّهِ",
+          "transliteration": "walmukhlisina fi tawhidi allahi",
+          "translationEn": "the sincere in professing Allah’s Oneness,",
+          "startMs": 133911,
+          "endMs": 137327,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلْمُظْهِرِينَ لِأَمْرِ ٱللَّهِ وَنَهْيِهِ",
+          "transliteration": "walmuzhirina li'amri allahi wa nahyihi",
+          "translationEn": "the manifesters of Allah’s orders and prohibitions,",
+          "startMs": 137327,
+          "endMs": 140375,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعِبَادِهِ ٱلْمُكْرَمِينَ",
+          "transliteration": "wa `ibadihi almukramina",
+          "translationEn": "and Allah’s honored bondmen",
+          "startMs": 140375,
+          "endMs": 143013,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلَّذِينَ لَا يَسْبِقُونَهُ بِٱلْقَوْلِ",
+          "transliteration": "alladhina la yasbiqunahu bilqawli",
+          "translationEn": "who speak not until He has spoken",
+          "startMs": 143013,
+          "endMs": 145711,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَهُمْ بِأَمْرِهِ يَعْمَلُونَ",
+          "transliteration": "wa hum bi'amrihi ya`maluna",
+          "translationEn": "and act by His command.",
+          "startMs": 145711,
+          "endMs": 149144,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَرَحْمَةُ ٱللَّهِ وَبَرَكَاتُهُ",
+          "transliteration": "wa rahmatu allahi wa barakatuhu",
+          "translationEn": "Allah’s mercy and blessings, too, be upon them.",
+          "startMs": 149144,
+          "endMs": 153264,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَلسَّلاَمُ عَلَىٰ ٱلْأَئِمَّةِ ٱلدُّعَاةِ",
+          "transliteration": "alssalamu `ala al-a'immati alddu`ati",
+          "translationEn": "Peace be upon the Imams, the heralds,",
+          "startMs": 153264,
+          "endMs": 155512,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلْقَادَةِ ٱلْهُدَاةِ",
+          "transliteration": "walqadati alhudati",
+          "translationEn": "the leaders, the guides,",
+          "startMs": 155512,
+          "endMs": 159729,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلسَّادَةِ ٱلْوُلاَةِ",
+          "transliteration": "walssadati alwulati",
+          "translationEn": "the chiefs, the authorities,",
+          "startMs": 159729,
+          "endMs": 162279,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلذَّادَةِ ٱلْحُمَاةِ",
+          "transliteration": "waldhdhadati alhumati",
+          "translationEn": "the defenders, the protectors,",
+          "startMs": 162279,
+          "endMs": 165992,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَهْلِ ٱلذِّكْرِ",
+          "transliteration": "wa ahli aldhdhikri",
+          "translationEn": "the people of the Reminder (i.e. the Qur'an),",
+          "startMs": 165992,
+          "endMs": 167831,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأُوْلِي ٱلْأَمْرِ",
+          "transliteration": "wa uli al-amri",
+          "translationEn": "the men in authority,",
+          "startMs": 167831,
+          "endMs": 168848,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَبَقِيَّةِ ٱللَّهِ وَخِيَرَتِهِ",
+          "transliteration": "wa baqiyyati allahi wa khiyaratihi",
+          "translationEn": "the left ones by Allah, His select,",
+          "startMs": 168848,
+          "endMs": 171176,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَحِزْبِهِ وَعَيْبَةِ عِلْمِهِ",
+          "transliteration": "wa hizbihi wa `aybati `ilmihi",
+          "translationEn": "His party, the case of His knowledge",
+          "startMs": 171176,
+          "endMs": 174257,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَحُجَّتِهِ وَصِرَاطِهِ",
+          "transliteration": "wa hujjatihi wa siratihi",
+          "translationEn": "His argument, His path,",
+          "startMs": 174257,
+          "endMs": 175879,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَنُورِهِ وَبُرْهَانِهِ",
+          "transliteration": "wa nurihi wa burhanihi",
+          "translationEn": "His light, and His proof.",
+          "startMs": 175879,
+          "endMs": 178824,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَرَحْمَةُ ٱللَّهِ وَبَرَكَاتُهُ",
+          "transliteration": "wa rahmatu allahi wa barakatuhu",
+          "translationEn": "Allah’s mercy and blessings, too, be upon them.",
+          "startMs": 178824,
+          "endMs": 182991,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَشْهَدُ أَنْ لَا إِلٰهَ إِلاَّ ٱللَّهُ",
+          "transliteration": "ashhadu an la ilaha illa allahu",
+          "translationEn": "I bear witness that there is no god save Allah;",
+          "startMs": 182991,
+          "endMs": 186157,
+          "meal": "Allah'ın kendi hakkında Şahadet ettiği gibi (ben de) Şahadet ederim ki, Allah'tan başka bir ilah yoktur, O tektir ve ortağı yoktur; nitekim melekler ve ilim sahibi yaratıkları da buna Şahadet etmekteler. O'ndan başka bir ilah yoktur; O güçlü ve hikmet sahibidir. Şahadet ederim ki, Muhammed O'nun seçkin kulu ve beğenilmiş elçisidir. Onu hidayet ve hak din üzere ve bütün dinlere galip gelsin diye göndermiştir; müşrikler bunu istemese de.\r\nYine Şehadet ederim ki, sizler değer ve hidayet sahibi masum imamlarsınız, Allah'a yakınlaştırılmış muttaki, sâdık, seçkin ve O'na itaat eden, O'nun emrini tamamen yerine getiren, O'nun iradesine uyan, ikramını kazanan önderlersiniz. Allah sizi bilerek seçmiş ve gaybının bilgisini size bahşetmiş, sırrını bilmekle sizi seçkin kılmış ve kendi kudretiyle sizi değerlendirmiştir. Kendi hidayetiyle size izzet kazandırmış ve kendi burhanıyla (mucize ve kerametleriyle) sizi özgün kılmıştır, kendi nurunu size bahşetmiş ve kendi ruhuyla sizi desteklemiştir, yeryüzünde sizlerin halife olmanızı kullarına hüccet ve dinine yardımcı olmanızı, sırrını koruyanlar, ilmini taşıyanlar ve hikmetinin emanetdarı, vahyinin açıklayıcıları, tevhidinin erkanı, yaratıklarına şahidler, kullarına nişaneler, beldesinde ışık ve yoluna delil olmanızı istemiştir.\r\nAllah sizleri sürçmelerden korumuş ve fitnelerden emanda kılmış, kirlerden temizlemiş ve her türlü pisliği sizlerden uzaklaştırmış, sizleri tertemiz kılmıştır.",
+          "mealStatus": "matched"
+        },
+        {
+          "arabic": "وَحْدَهُ لَا شَرِيكَ لَهُ",
+          "transliteration": "wahdahu la sharika lahu",
+          "translationEn": "One and Only and having no partner with Him",
+          "startMs": 186157,
+          "endMs": 188711,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "كَمَا شَهِدَ ٱللَّهُ لِنَفْسِهِ",
+          "transliteration": "kama shahida allahu linafsihi",
+          "translationEn": "just as Allah has testified to His Oneness",
+          "startMs": 188711,
+          "endMs": 191168,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَشَهِدَتْ لَهُ مَلاَئِكَتُهُ",
+          "transliteration": "wa shahidat lahu mala'ikatuhu",
+          "translationEn": "to which His angels",
+          "startMs": 191168,
+          "endMs": 194331,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأُوْلُو ٱلْعِلْمِ مِنْ خَلْقِهِ",
+          "transliteration": "wa ulu al`ilmi min khalqihi",
+          "translationEn": "and his knowledgeable creatures testify.",
+          "startMs": 194331,
+          "endMs": 196635,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لَا إِلٰهَ إِلاَّ هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+          "transliteration": "la ilaha illa huwa al`azizu alhakimu",
+          "translationEn": "There is no god save Him; the Almighty, the All-wise.",
+          "startMs": 196635,
+          "endMs": 202095,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَشْهَدُ أَنَّ مُحَمَّداً عَبْدُهُ ٱلْمُنْتَجَبُ",
+          "transliteration": "wa ashhadu anna muhammadan `abduhu almuntajabu",
+          "translationEn": "I also bear witness that Muhammad is His elect servant",
+          "startMs": 202095,
+          "endMs": 205747,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَرَسُولُهُ ٱلْمُرْتَضَىٰ",
+          "transliteration": "wa rasuluhu almurtada",
+          "translationEn": "and His approved Messenger.",
+          "startMs": 205747,
+          "endMs": 208396,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَرْسَلَهُ بِٱلْهُدَىٰ وَدِينِ ٱلْحَقِّ",
+          "transliteration": "arsalahu bilhuda wa dini alhaqqi",
+          "translationEn": "He sent him with right guidance and with the Religion of truth",
+          "startMs": 208396,
+          "endMs": 211543,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لِيُظْهِرَهُ عَلَىٰ ٱلدِّينِ كُلِّهِ",
+          "transliteration": "liyuzhirahu `ala alddini kullihi",
+          "translationEn": "that He may cause it to prevail over all religions",
+          "startMs": 211543,
+          "endMs": 213849,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَوْ كَرِهَ ٱلْمُشْرِكُونَ",
+          "transliteration": "wa law kariha almushrikuna",
+          "translationEn": "however much the idol-worshippers may be averse.",
+          "startMs": 213849,
+          "endMs": 217760,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَشْهَدُ أَنَّكُمُ ٱلْأَئِمَّةُ ٱلرَّاشِدُونَ",
+          "transliteration": "wa ashhadu annakum al-a'immatu alrrashiduna",
+          "translationEn": "I also bear witness that you all are the Imams, rightly guiding,",
+          "startMs": 217760,
+          "endMs": 221200,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلْمَهْدِيُّونَ ٱلْمَعْصُومُونَ",
+          "transliteration": "almahdiyyuna alma`sumuna",
+          "translationEn": "well-guided, infallible,",
+          "startMs": 221200,
+          "endMs": 223168,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلْمُكَرَّمُونَ ٱلْمُقَرَّبُونَ",
+          "transliteration": "almukarramuna almuqarrabuna",
+          "translationEn": "highly revered, drawn near (to Allah),",
+          "startMs": 223168,
+          "endMs": 225672,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلْمُتَّقُونَ ٱلصَّادِقُونَ",
+          "transliteration": "almuttaquna alssadiquna",
+          "translationEn": "pious, veracious,",
+          "startMs": 225672,
+          "endMs": 228792,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلْمُصْطَفَوْنَ ٱلْمُطيعُونَ لِلَّهِ",
+          "transliteration": "almustafawna almuti`una lillahi",
+          "translationEn": "well-chosen, obedient to Allah,",
+          "startMs": 228792,
+          "endMs": 231791,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلْقَوَّامُونَ بِأَمْرِهِ",
+          "transliteration": "alqawwamuna bi'amrihi",
+          "translationEn": "establishing His rule,",
+          "startMs": 231791,
+          "endMs": 234274,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلْعَامِلُونَ بِإِرَادَتِهِ",
+          "transliteration": "al`amiluna bi'iradatihi",
+          "translationEn": "putting into practice His will,",
+          "startMs": 234274,
+          "endMs": 236896,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلْفَائِزُونَ بِكَرَامَتِهِ",
+          "transliteration": "alfa'izuna bikaramatihi",
+          "translationEn": "and winning His honoring.",
+          "startMs": 236896,
+          "endMs": 239672,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "إِصْطَفَاكُمْ بِعِلْمِهِ",
+          "transliteration": "istafakum bi`ilmihi",
+          "translationEn": "He chose you on account of His (eternal) knowledge,",
+          "startMs": 239672,
+          "endMs": 241776,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱرْتَضَاكُمْ لِغَيْبِهِ",
+          "transliteration": "wartadakum lighaybihi",
+          "translationEn": "approved of you to maintain His unseen knowledge,",
+          "startMs": 241776,
+          "endMs": 244455,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱخْتَارَكُمْ لِسِرِّهِ",
+          "transliteration": "wakhtarakum lisirrihi",
+          "translationEn": "selected you to keep His secret,",
+          "startMs": 244455,
+          "endMs": 245920,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱجْتَبَاكُمْ بِقُدْرَتِهِ",
+          "transliteration": "wajtabakum biqudratihi",
+          "translationEn": "decided on you by means of His omnipotence,",
+          "startMs": 245920,
+          "endMs": 248471,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَعَزَّكُمْ بِهُدَاهُ",
+          "transliteration": "wa a`azzakum bihudahu",
+          "translationEn": "equipped you with His guidance,",
+          "startMs": 248471,
+          "endMs": 250847,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَخَصَّكُمْ بِبُرْهَانِهِ",
+          "transliteration": "wa khassakum biburhanihi",
+          "translationEn": "distinguished you with His clear proofs,",
+          "startMs": 250847,
+          "endMs": 253412,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱنْتَجَبَكُمْ لِنُورِهِ",
+          "transliteration": "wantajabakum linurihi",
+          "translationEn": "chose you to hold His Light,",
+          "startMs": 253412,
+          "endMs": 255295,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَيَّدَكُمْ بِرُوحِهِ",
+          "transliteration": "wa ayyadakum biruhihi",
+          "translationEn": "supported you with His Holy spirit,",
+          "startMs": 255295,
+          "endMs": 257679,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَرَضِيَكُمْ خُلَفَاءَ فِي أَرْضِهِ",
+          "transliteration": "wa radiyakum khulafa'a fi ardihi",
+          "translationEn": "and accepted you as vicegerents in His lands,",
+          "startMs": 257679,
+          "endMs": 260535,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَحُجَجاً عَلَىٰ بَرِيَّتِهِ",
+          "transliteration": "wa hujajan `ala bariyyatihi",
+          "translationEn": "arguments against His beings,",
+          "startMs": 260535,
+          "endMs": 263289,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَنْصَاراً لِدِينِهِ",
+          "transliteration": "wa ansaran lidinihi",
+          "translationEn": "supporters of His religion,",
+          "startMs": 263289,
+          "endMs": 265600,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَحَفَظَةً لِسِرِّهِ",
+          "transliteration": "wa hafazatan lisirrihi",
+          "translationEn": "keepers of His secret,",
+          "startMs": 265600,
+          "endMs": 267743,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَخَزَنَةً لِعِلْمِهِ",
+          "transliteration": "wa khazanatan li`ilmihi",
+          "translationEn": "hoarders of His knowledge,",
+          "startMs": 267743,
+          "endMs": 269830,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمُسْتَوْدَعاً لِحِكْمَتِهِ",
+          "transliteration": "wa mustawda`an lihikmatihi",
+          "translationEn": "stores of His wisdom,",
+          "startMs": 269830,
+          "endMs": 272248,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَتَرَاجِمَةً لِوَحْيِهِ",
+          "transliteration": "wa tarajimatan liwahyihi",
+          "translationEn": "interpreters of His revelation,",
+          "startMs": 272248,
+          "endMs": 274919,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَرْكَاناً لِتَوْحِيدِهِ",
+          "transliteration": "wa arkanan litawhidihi",
+          "translationEn": "pillars of the profession of His Oneness,",
+          "startMs": 274919,
+          "endMs": 277327,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَشُهَدَاءَ عَلَىٰ خَلْقِهِ",
+          "transliteration": "wa shuhada'a `ala khalqihi",
+          "translationEn": "witnesses on His creatures,",
+          "startMs": 277327,
+          "endMs": 279689,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَعْلاَماً لِعِبَادِهِ",
+          "transliteration": "wa a`laman li`ibadihi",
+          "translationEn": "signs for His servants,",
+          "startMs": 279689,
+          "endMs": 282760,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَنَاراً فِي بِلاَدِهِ",
+          "transliteration": "wa manaran fi biladihi",
+          "translationEn": "torches in His lands,",
+          "startMs": 282760,
+          "endMs": 285627,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَدِلاَّءَ عَلَىٰ صِرَاطِهِ",
+          "transliteration": "wa adilla'a `ala siratihi",
+          "translationEn": "and directors to His path.",
+          "startMs": 285627,
+          "endMs": 289056,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "عَصَمَكُمُ ٱللَّهُ مِنَ ٱلزَّلَلِ",
+          "transliteration": "`asamakum allahu min alzzalali",
+          "translationEn": "Allah has preserved you against slips,",
+          "startMs": 289056,
+          "endMs": 291850,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَآمَنَكُمْ مِنَ ٱلْفِتَنِ",
+          "transliteration": "wa amanakum min alfitani",
+          "translationEn": "secured you against seditious matters,",
+          "startMs": 291850,
+          "endMs": 294072,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَطَهَّرَكُمْ مِنَ ٱلدَّنَسِ",
+          "transliteration": "wa tahharakum min alddanasi",
+          "translationEn": "purified you from dirt,",
+          "startMs": 294072,
+          "endMs": 296687,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَذْهَبَ عَنْكُمُ ٱلرِّجْسَ",
+          "transliteration": "wa adhhaba `ankum alrrijsa",
+          "translationEn": "removed away from you uncleanness,",
+          "startMs": 296687,
+          "endMs": 298744,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَطَهَّرَكُمْ تَطْهِيراً",
+          "transliteration": "wa tahharakum tathiran",
+          "translationEn": "and purified you with a thorough purifying.",
+          "startMs": 298744,
+          "endMs": 302028,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَعَظَّمْتُمْ جَلاَلَهُ",
+          "transliteration": "fa`azzamtum jalalahu",
+          "translationEn": "So, you have glorified His majesty,",
+          "startMs": 302028,
+          "endMs": 303855,
+          "meal": "Siz de O'nun yüceliği karşısında tazim ettiniz, şanını yüce bildiniz, nimetini övdünüz ve O'nu sürekli andınız, ahdını muhkemleştirip kulluk bağını sağlamlaştırdınız ve O'nun rızası için açık ve gizlide müminlerin hayrına çalıştınız; hikmet ve güzel öğütle O'nun yoluna çağırdınız; O'nun rızası yolunda nefsinizden geçtiniz ve O'nun muhabbeti uğruna uğradıklarınıza sabrettiniz.\r\nNamazı dosdoğru kılıp zekatı verdiniz, marufa emredip münkerden sakındırdınız, Allah uğruna hakkıyla cihad edip O'nun davetini ilan ettiniz;",
+          "mealStatus": "matched"
+        },
+        {
+          "arabic": "وَأَكْبَرْتُمْ شَأْنَهُ",
+          "transliteration": "wa akbartum sha'nahu",
+          "translationEn": "declared great His magnificence,",
+          "startMs": 303855,
+          "endMs": 306097,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَجَّدْتُمْ كَرَمَهُ",
+          "transliteration": "wa majjadtum karamahu",
+          "translationEn": "glorified His nobility,",
+          "startMs": 306097,
+          "endMs": 307585,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَدَمْتُمْ ذِكْرَهُ",
+          "transliteration": "wa adamtum dhikrahu",
+          "translationEn": "perpetuated mentioning Him,",
+          "startMs": 307585,
+          "endMs": 309354,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَوَكَّدْتُمْ مِيثَاقَهُ",
+          "transliteration": "wa wakkadtum mithaqahu",
+          "translationEn": "consolidated His covenant,",
+          "startMs": 309354,
+          "endMs": 311863,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَحْكَمْتُمْ عَقْدَ طَاعَتِهِ",
+          "transliteration": "wa ahkamtum `aqda ta`atihi",
+          "translationEn": "made firm your pledge of obedience to Him,",
+          "startMs": 311863,
+          "endMs": 314416,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَنَصَحْتُمْ لَهُ فِي ٱلسِّرِّ وَٱلْعَلاَنِيَةِ",
+          "transliteration": "wa nasahtum lahu fi alssirri wal`alaniyati",
+          "translationEn": "acted sincerely to Him privately and publicly,",
+          "startMs": 314416,
+          "endMs": 318530,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَدَعَوْتُمْ إِلَىٰ سَبِيلِهِ",
+          "transliteration": "wa da`awtum ila sabilihi",
+          "translationEn": "called unto His way",
+          "startMs": 318530,
+          "endMs": 320687,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ",
+          "transliteration": "bilhikmati walmaw`izati alhasanati",
+          "translationEn": "with wisdom and fair admonition,",
+          "startMs": 320687,
+          "endMs": 321743,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَبَذَلْتُمْ أَنْفُسَكُمْ فِي مَرْضَاتِهِ",
+          "transliteration": "wa badhaltum anfusakum fi mardatihi",
+          "translationEn": "sacrificed yourselves for the sake of attaining His pleasure,",
+          "startMs": 321743,
+          "endMs": 327496,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَصَبَرْتُمْ عَلَىٰ مَا أَصَابَكُمْ فِي جَنْبِهِ",
+          "transliteration": "wa sabartum `ala ma asabakum fi janbihi",
+          "translationEn": "acted patiently towards what has befallen you for His sake,",
+          "startMs": 327496,
+          "endMs": 331840,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَقَمْتُمُ ٱلصَّلاَةَ",
+          "transliteration": "wa aqamtum alssalata",
+          "translationEn": "performed the prayers,",
+          "startMs": 331840,
+          "endMs": 333295,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَآتَيْتُمُ ٱلزَّكَاةَ",
+          "transliteration": "wa ataytum alzzakata",
+          "translationEn": "defrayed the poor-rate,",
+          "startMs": 333295,
+          "endMs": 335847,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَمَرْتُمْ بِٱلْمَعْرُوفِ",
+          "transliteration": "wa amartum bilma`rufi",
+          "translationEn": "enjoined the right,",
+          "startMs": 335847,
+          "endMs": 337552,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَنَهَيْتُمْ عَنِ ٱلْمُنْكَرِ",
+          "transliteration": "wa nahaytum `an almunkari",
+          "translationEn": "forbade the wrong,",
+          "startMs": 337552,
+          "endMs": 340463,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَجَاهَدْتُمْ فِي ٱللَّهِ حَقَّ جِهَادِهِ",
+          "transliteration": "wa jahadtum fi allahi haqqa jihadihi",
+          "translationEn": "and strived in the way of Allah as exactly as striving should be",
+          "startMs": 340463,
+          "endMs": 343871,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "حَتَّىٰ أَعْلَنْتُمْ دَعْوَتَهُ",
+          "transliteration": "hatta a`lantum da`watahu",
+          "translationEn": "until you made known His call,",
+          "startMs": 343871,
+          "endMs": 346536,
+          "meal": "Farzlarını açıkladınız ve hadleri (şer-i hüküm ve cezaları) ikame edip belirlenen hükümlerini beyan ettiniz; sünnetine uyup O'nun rızasına yöneldiniz, kaza ve takdiri O'na bıraktınız, geçmiş peygamberleri tasdik ettiniz. Öyleyse sizi bırakıp başkasına yönelen azar; size sarılan Hakk'a kavuşur, hakkınızı çiğneyen ise zevala uğrar.\r\nHak sizinledir ve sizdedir, sizdendir ve size yöneliktir, siz hakkın sahibi ve kaynağısınız.\r\nPeygamberlik mirası sizdedir, halk sizin kapınıza gelir ve onların hesabı sizin üzerinizdedir. Hakkı batıldan ayıracak kesin hüküm sizin yanınızdadır; Allah'ın nişaneleri sizdedir, O'nun hükümlerini bildirecek olan sizsiniz, O'nun nuru, açık delili sizin yanınızdadır. Emri size açıklanmıştır.\r\nSize dost olan Allah'a dost olur ve size düşman kesilen Allah'a düşman kesilir.",
+          "mealStatus": "matched"
+        },
+        {
+          "arabic": "وَبَيَّنْتُمْ فَرَائِضَهُ",
+          "transliteration": "wa bayyantum fara'idahu",
+          "translationEn": "rendered clear His obligations,",
+          "startMs": 346536,
+          "endMs": 348663,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَقَمْتُمْ حُدُودَهُ",
+          "transliteration": "wa aqamtum hududahu",
+          "translationEn": "executed His provisions,",
+          "startMs": 348663,
+          "endMs": 351416,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَنَشَرْتُمْ شَرَائِعَ أَحْكَامِهِ",
+          "transliteration": "wa nashartum shara'i`a ahkamihi",
+          "translationEn": "propagated for the enacted laws of Him,",
+          "startMs": 351416,
+          "endMs": 354602,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَسَنَنْتُمْ سُنَّتَهُ",
+          "transliteration": "wa sanantum sunnatahu",
+          "translationEn": "acted out His rules,",
+          "startMs": 354602,
+          "endMs": 356252,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَصِرْتُمْ فِي ذٰلِكَ مِنْهُ إِلَىٰ ٱلرِّضَا",
+          "transliteration": "wa sirtum fi dhalika minhu ila alrrida",
+          "translationEn": "attained His pleasure through carrying out all these matters,",
+          "startMs": 356252,
+          "endMs": 359639,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَسَلَّمْتُمْ لَهُ ٱلْقَضَاءَ",
+          "transliteration": "wa sallamtum lahu alqada'a",
+          "translationEn": "surrendered to His will,",
+          "startMs": 359639,
+          "endMs": 361855,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَصَدَّقْتُمْ مِنْ رُسُلِهِ مَنْ مَضَىٰ",
+          "transliteration": "wa saddaqtum min rusulihi man mada",
+          "translationEn": "and confirmed the truth of the past Messengers of Him.",
+          "startMs": 361855,
+          "endMs": 365045,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَٱلرَّاغِبُ عَنْكُمْ مَارِقٌ",
+          "transliteration": "falrraghibu `ankum mariqun",
+          "translationEn": "Therefore, whoever forsakes you is apostate,",
+          "startMs": 365045,
+          "endMs": 368192,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱللاَّزِمُ لَكُمْ لاَحِقٌ",
+          "transliteration": "wallazimu lakum lahiqun",
+          "translationEn": "whoever adheres to you will attain the destination,",
+          "startMs": 368192,
+          "endMs": 370344,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلْمُقَصِّرُ فِي حَقِّكُمْ زَاهِقٌ",
+          "transliteration": "walmuqassiru fi haqqikum zahiqun",
+          "translationEn": "and whoever fails to carry out the duties towards you will perish.",
+          "startMs": 370344,
+          "endMs": 373103,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلْحَقُّ مَعَكُمْ وَفيكُمْ",
+          "transliteration": "walhaqqu ma`akum wa fikum",
+          "translationEn": "Verily, the truth is always with you, amid you,",
+          "startMs": 373103,
+          "endMs": 374991,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمِنْكُمْ وَإِلَيْكُمْ",
+          "transliteration": "wa minkum wa ilaykum",
+          "translationEn": "from you, and to you.",
+          "startMs": 374991,
+          "endMs": 377296,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَنْتُمْ أَهْلُهُ وَمَعْدِنُهُ",
+          "transliteration": "wa antum ahluhu wa ma`dinuhu",
+          "translationEn": "You are the people and the core of it (i.e. the truth).",
+          "startMs": 377296,
+          "endMs": 379627,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمِيرَاثُ ٱلنُّبُوَّةِ عِنْدَكُمْ",
+          "transliteration": "wa mirathu alnnubuwwati `indakum",
+          "translationEn": "The inheritance of Prophethood is with you.",
+          "startMs": 379627,
+          "endMs": 382751,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَإِيَابُ ٱلْخَلْقِ إِلَيْكُمْ",
+          "transliteration": "wa iyabu alkhalqi ilaykum",
+          "translationEn": "The ultimate destination of the creatures is to you.",
+          "startMs": 382751,
+          "endMs": 385218,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَحِسَابُهُمْ عَلَيْكُمْ",
+          "transliteration": "wa hisabuhum `alaykum",
+          "translationEn": "Calling them to account is your mission.",
+          "startMs": 385218,
+          "endMs": 387336,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَفَصْلُ ٱلْخِطَابِ عِنْدَكُمْ",
+          "transliteration": "wa faslu alkhitabi `indakum",
+          "translationEn": "Decisive speech is with you.",
+          "startMs": 387336,
+          "endMs": 390144,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَآيَاتُ ٱللَّهِ لَدَيْكُمْ",
+          "transliteration": "wa ayatu allahi ladaykum",
+          "translationEn": "The verses of Allah is in your possession.",
+          "startMs": 390144,
+          "endMs": 392847,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعَزَائِمُهُ فِيكُمْ",
+          "transliteration": "wa `aza'imuhu fikum",
+          "translationEn": "His unavoidable decrees rely upon you.",
+          "startMs": 392847,
+          "endMs": 395144,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَنُورُهُ وَبُرْهَانُهُ عِنْدَكُمْ",
+          "transliteration": "wa nuruhu wa burhanuhu `indakum",
+          "translationEn": "His light and proof are with you.",
+          "startMs": 395144,
+          "endMs": 398200,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَمْرُهُ إِلَيْكُمْ",
+          "transliteration": "wa amruhu ilaykum",
+          "translationEn": "His authority is to you.",
+          "startMs": 398200,
+          "endMs": 400559,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَنْ وَالاَكُمْ فَقَدْ وَالَىٰ ٱللَّهَ",
+          "transliteration": "man walakum faqad wala allaha",
+          "translationEn": "Whoever declares loyalty to you has in fact declared loyalty to Allah,",
+          "startMs": 400559,
+          "endMs": 403936,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَنْ عَادَاكُمْ فَقَدْ عَادَىٰ ٱللَّهَ",
+          "transliteration": "wa man `adakum faqad `ada allaha",
+          "translationEn": "whoever shows enmity towards you has in fact shown enmity towards Allah,",
+          "startMs": 403936,
+          "endMs": 406740,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَنْ أَحَبَّكُمْ فَقَدْ أَحَبَّ ٱللَّهَ",
+          "transliteration": "wa man ahabbakum faqad ahabba allaha",
+          "translationEn": "whoever loves you has in fact loved Allah,",
+          "startMs": 406740,
+          "endMs": 410719,
+          "meal": "Sizi seven Allah'ı sever, size karşı kin besleyen Allah'a kin besler. Size sarılan Allah'a sarılır. Sağlam yol ve fena yurdunun şahitleri ve bekâ yurdunun şefaatçileri sizsiniz. Kesintisiz rahmet, korunmuş nişane, mahfuz emanet ve insanların imtihan edildikleri kapı sizsiniz. Kim size geldiyse kurtuldu ve size gelmeyen helak oldu.\r\nSiz, Allah'a doğru çağırıyorsunuz ve O'na yönlendiriyorsunuz, O'na iman edip O'na baş eğiyorsunuz, O'nun emrine uyup yoluna halkı irşat ediyorsunuz ve O'nun sözüyle hüküm veriyorsunuz.\r\nSizinle dostluk bağı kuran saadete erir ve size düşman olan ise kurtuluş yüzü görmez, sizi inkâr eden hüsrana uğrar ve sizden ayrı düşen sapıklığa duçar olur; size sarılan kurtulur, size sığınan güven kazanır, sizi tasdik eden selamete kavuşur, size uyan hidayete erişir; size tabi olanın cennettir yeri, size karşı gelenin cehennemdir yuvası; sizi inkâr eden küfre sapar, sizinle harbeden şirke düşer, sizi reddeden cehennemin en alt tabakasında yanar.",
+          "mealStatus": "matched"
+        },
+        {
+          "arabic": "وَمَنْ أَبْغَضَكُمْ فَقَدْ أَبْغَضَ ٱللَّهَ",
+          "transliteration": "wa man abghadakum faqad abghada allaha",
+          "translationEn": "whoever hates you has in fact hated Allah,",
+          "startMs": 410719,
+          "endMs": 414379,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَنِ ٱعْتَصَمَ بِكُمْ فَقَدِ ٱعْتَصَمَ بِٱللَّهِ",
+          "transliteration": "wa man i`tasama bikum faqad i`tasama billahi",
+          "translationEn": "and whoever holds fast to you has in fact held fast to Allah.",
+          "startMs": 414379,
+          "endMs": 418200,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَنْتُمُ ٱلصِّرَاطُ ٱلْأَقْوَمُ",
+          "transliteration": "antumu alssiratu al-aqwamu",
+          "translationEn": "You are the most straight path,( )",
+          "startMs": 418200,
+          "endMs": 421156,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَشُهَدَاءُ دَارِ ٱلْفَنَاءِ",
+          "transliteration": "wa shuhada'u dari alfana'i",
+          "translationEn": "the witnesses of this abode of extinction,",
+          "startMs": 421156,
+          "endMs": 423688,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَشُفَعَاءُ دَارِ ٱلْبَقَاءِ",
+          "transliteration": "wa shufa`a'u dari albaqa'i",
+          "translationEn": "the intercessors in the abode of permanence,",
+          "startMs": 423688,
+          "endMs": 426352,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلرَّحْمَةُ ٱلْمَوْصُولَةُ",
+          "transliteration": "walrrahmatu almawsulatu",
+          "translationEn": "the connected mercy,",
+          "startMs": 426352,
+          "endMs": 428497,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلآيَةُ ٱلْمَخْزُونَةُ",
+          "transliteration": "wal-ayatu almakhzunatu",
+          "translationEn": "the stored sign,",
+          "startMs": 428497,
+          "endMs": 430896,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلْأَمَانَةُ ٱلْمَحْفُوظَةُ",
+          "transliteration": "wal-amanatu almahfuzatu",
+          "translationEn": "the safeguarded deposit,",
+          "startMs": 430896,
+          "endMs": 433672,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلْبَابُ ٱلْمُبْتَلَىٰ بِهِ ٱلنَّاسُ",
+          "transliteration": "walbabu almubtala bihi alnnasu",
+          "translationEn": "and the door with which people are put to test.",
+          "startMs": 433672,
+          "endMs": 437255,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَنْ أَتَاكُمْ نَجَا",
+          "transliteration": "man atakum naja",
+          "translationEn": "Whoever comes to will have been saved",
+          "startMs": 437255,
+          "endMs": 439311,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَنْ لَمْ يَأْتِكُمْ هَلَكَ",
+          "transliteration": "wa man lam ya'tikum halaka",
+          "translationEn": "but whoever refrains from joining you will have perished.",
+          "startMs": 439311,
+          "endMs": 441657,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "إِلَىٰ ٱللَّهِ تَدْعُونَ",
+          "transliteration": "ila allahi tad`una",
+          "translationEn": "To Allah do you invite people,",
+          "startMs": 441657,
+          "endMs": 443628,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعَلَيْهِ تَدُلُّونَ",
+          "transliteration": "wa `alayhi tadulluna",
+          "translationEn": "towards him do you show the way,",
+          "startMs": 443628,
+          "endMs": 445808,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَبِهِ تُؤْمِنُونَ",
+          "transliteration": "wa bihi tu'minuna",
+          "translationEn": "in Him do you believe,",
+          "startMs": 445808,
+          "endMs": 447319,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَهُ تُسَلِّمُونَ",
+          "transliteration": "wa lahu tusallimuna",
+          "translationEn": "to Him do you submit,",
+          "startMs": 447319,
+          "endMs": 448824,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَبِأَمْرِهِ تَعْمَلُونَ",
+          "transliteration": "wa bi'amrihi ta`maluna",
+          "translationEn": "upon His command do you act,",
+          "startMs": 448824,
+          "endMs": 451391,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَإِلَىٰ سَبِيلِهِ تُرْشِدُونَ",
+          "transliteration": "wa ila sabilihi turshiduna",
+          "translationEn": "to His path do you direct,",
+          "startMs": 451391,
+          "endMs": 454756,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَبِقَوْلِهِ تَحْكُمُونَ",
+          "transliteration": "wa biqawlihi tahkumuna",
+          "translationEn": "and according to His saying do you judge.",
+          "startMs": 454756,
+          "endMs": 457904,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سَعَدَ مَنْ وَالاَكُمْ",
+          "transliteration": "sa`ada man walakum",
+          "translationEn": "Happy is he who is loyal to you,",
+          "startMs": 457904,
+          "endMs": 460303,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَهَلَكَ مَنْ عَادَاكُمْ",
+          "transliteration": "wa halaka man `adakum",
+          "translationEn": "desolate is he who forsakes you,",
+          "startMs": 460303,
+          "endMs": 462465,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَخَابَ مَنْ جَحَدَكُمْ",
+          "transliteration": "wa khaba man jahadakum",
+          "translationEn": "disappointed is he who denies you,",
+          "startMs": 462465,
+          "endMs": 465151,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَضَلَّ مَنْ فَارَقَكُمْ",
+          "transliteration": "wa dalla man faraqakum",
+          "translationEn": "straying off is he who separates himself from you,",
+          "startMs": 465151,
+          "endMs": 467359,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَفَازَ مَنْ تَمَسَّكَ بِكُمْ",
+          "transliteration": "wa faza man tamassaka bikum",
+          "translationEn": "winner is he who adheres to you,",
+          "startMs": 467359,
+          "endMs": 470140,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَمِنَ مَنْ لَجَأَ إِلَيْكُمْ",
+          "transliteration": "wa amina man laja' ilaykum",
+          "translationEn": "secured is he who resorts to you,",
+          "startMs": 470140,
+          "endMs": 472759,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَسَلِمَ مَنْ صَدَّقَكُمْ",
+          "transliteration": "wa salima man saddaqakum",
+          "translationEn": "saved is he who gives credence to you,",
+          "startMs": 472759,
+          "endMs": 475503,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَهُدِيَ مَنِ ٱعْتَصَمَ بِكُمْ",
+          "transliteration": "wa hudiya man i`tasama bikum",
+          "translationEn": "and rightly guided is he who takes shelter in you.",
+          "startMs": 475503,
+          "endMs": 478064,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَنِ ٱتَّبَعَكُمْ فَٱلْجَنَّةُ مَأْوَاهُ",
+          "transliteration": "man ittaba`akum faljannatu ma'wahu",
+          "translationEn": "As to whoever follows you, Paradise will be his abode.",
+          "startMs": 478064,
+          "endMs": 481687,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَنْ خَالَفَكُمْ فَٱلنَّارُ مَثْوَاهُ",
+          "transliteration": "wa man khalafakum falnnaru mathwahu",
+          "translationEn": "As to whoever dissents you, Hellfire will be his dwelling.",
+          "startMs": 481687,
+          "endMs": 486074,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَنْ جَحَدَكُمْ كَافِرٌ",
+          "transliteration": "wa man jahadakum kafirun",
+          "translationEn": "He who denies you is unbeliever,",
+          "startMs": 486074,
+          "endMs": 488659,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَنْ حَارَبَكُمْ مُشْرِكٌ",
+          "transliteration": "wa man harabakum mushrikun",
+          "translationEn": "he who makes war against you is polytheist,",
+          "startMs": 488659,
+          "endMs": 491210,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَنْ رَدَّ عَلَيْكُمْ فِي أَسْفَلِ دَرْكٍ مِنَ ٱلْجَحِيمِ",
+          "transliteration": "wa man radda `alaykum fi asfali darakin min aljahimi",
+          "translationEn": "and he who objects to you will be in the lowest tier of the burning fire.",
+          "startMs": 491210,
+          "endMs": 496408,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَشْهَدُ أَنَّ هٰذَا سَابِقٌ لَكُمْ فِيمَا مَضَىٰ",
+          "transliteration": "ashhadu anna hadha sabiqun lakum fima mada",
+          "translationEn": "I bear witness that all the previous was pre-decided for you",
+          "startMs": 496408,
+          "endMs": 500873,
+          "meal": "Şahadet ederim ki, bu ilahi irade önceden vardı ve bundan sonra da var olacaktır.\r\nŞahadet ederim ki, sizlerin ruhlarınız ve nurlarınız birdir; tertemiz ve pâksınız ve hep birbirinizdensiniz; Allah sizleri nur olarak yarattı ve arşın etrafına yerleştirdi; sonra Allah bizlere ihsanda bulunup, minnet edip, yücelmesini ve kendi isminin anılmasını istediği evlere yerleştirdi sizleri. Bizlerin size salât göndermemizi ve sizlerin velayetinizi taşımak nimetini yaratılışımız için esenlik ve nefsimiz için temizlik ve bizler için arınma ve günahlarımız için keffaret kıldı. Böylece bizler Allah indinde sizlerin faziletlerini itiraf edenler ve sizlerin ilahi makamınızı tastik edenler olarak tanındık. Allah'tan, sizleri hiç bir kimsenin ulaşamayacağı ve kimsenin sizinle  yarışamayacağı ve erişmeyi arzu edemeyeceği keramet kazananların en üstün mertebesine ulaştırmasını ve mukarreblerin en mükemmel makamına eriştirmesini ve mürsellerin en yüce derecelerine ulaştırmasını istiyorum. Öyle ki, sizin imamet makamınızın yüceliğini, mevkinizin azametini, şanınızın üstünlüğünü, nurunuzun tamlığını, menziletinizin güzelliğini, makamınızın sebatını, yerinizin şerefini Allah indindeki mertebenizi O'nun yanındaki değerinizi, O'na olan özelliğinizi ve O'na yakınlığınızı tanımayan, bilmeyen hiç bir mukarreb melek ve mürsel peygamber kalmasın. Bu makamınızı şahid, ne bir alim, ne bir cahil, ne bir mümin, ne bir facir, ne bir inat eden tağut, ne bir azgın şeytan ve ne de bu mertebeler arasında bilinç sahibi bir mahluk kalmasın.",
+          "mealStatus": "matched"
+        },
+        {
+          "arabic": "وَجَارٍ لَكُمْ فِيمَا بَقِيَ",
+          "transliteration": "wa jarin lakum fima baqiya",
+          "translationEn": "and it will continue in the future;",
+          "startMs": 500873,
+          "endMs": 503575,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَنَّ أَرْوَاحَكُمْ وَنُورَكُمْ",
+          "transliteration": "wa anna arwahakum wa nurakum",
+          "translationEn": "and that your souls, your light,",
+          "startMs": 503575,
+          "endMs": 506527,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَطينَتَكُمْ وَاحِدَةٌ",
+          "transliteration": "wa tinatakum wahidatun",
+          "translationEn": "and your form are the same;",
+          "startMs": 506527,
+          "endMs": 508319,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "طَابَتْ وَطَهُرَتْ",
+          "transliteration": "tabat wa tahurat",
+          "translationEn": "blessed and purified,",
+          "startMs": 508319,
+          "endMs": 509592,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "بَعْضُهَا مِنْ بَعْضٍ",
+          "transliteration": "ba`duha min ba`din",
+          "translationEn": "and one of the other.",
+          "startMs": 509592,
+          "endMs": 511631,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "خَلَقَكُمُ ٱللَّهُ أَنْوَاراً",
+          "transliteration": "khalaqakum allahu anwaran",
+          "translationEn": "Allah created you as lights;",
+          "startMs": 511631,
+          "endMs": 513760,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَجَعَلَكُمْ بِعَرْشِهِ مُحْدِقِينَ",
+          "transliteration": "faja`alakum bi`arshihi muhdiqina",
+          "translationEn": "He then made you observe from His Throne",
+          "startMs": 513760,
+          "endMs": 516736,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "حَتَّىٰ مَنَّ عَلَيْنَا بِكُمْ",
+          "transliteration": "hatta manna `alayna bikum",
+          "translationEn": "until He endued us with the favor of your existence (among us)",
+          "startMs": 516736,
+          "endMs": 519384,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَجَعَلَكُمْ فِي بُيُوتٍ",
+          "transliteration": "faja`alakum fi buyutin",
+          "translationEn": "and then placed you in houses",
+          "startMs": 519384,
+          "endMs": 521612,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَذِنَ ٱللَّهُ أَنْ تُرْفَعَ",
+          "transliteration": "adhina allahu an turfa`a",
+          "translationEn": "that He allowed to be raised",
+          "startMs": 521612,
+          "endMs": 523611,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَيُذْكَرَ فِيهَا ٱسْمُهُ",
+          "transliteration": "wa yudhkara fiha ismuhu",
+          "translationEn": "and to have His Name mentioned therein.",
+          "startMs": 523611,
+          "endMs": 525824,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَجَعَلَ صَلَوَاتِنَا عَلَيْكُمْ",
+          "transliteration": "wa ja`ala salatana `alaykum",
+          "translationEn": "He also decided our invocation of blessings upon you",
+          "startMs": 525824,
+          "endMs": 527744,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَا خَصَّنَا بِهِ مِنْ وِلاَيَتِكُمْ",
+          "transliteration": "wa ma khassana bihi min wilayatikum",
+          "translationEn": "and our loyalty to you",
+          "startMs": 527744,
+          "endMs": 530544,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "طِيباً لِخَلْقِنَا",
+          "transliteration": "tiban likhalqina",
+          "translationEn": "to be immaculacy of our creation,",
+          "startMs": 530544,
+          "endMs": 532719,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَطَهَارَةً لأَنْفُسِنَا",
+          "transliteration": "wa taharatan li'anfusina",
+          "translationEn": "purity of our souls,",
+          "startMs": 532719,
+          "endMs": 535124,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَتَزْكِيَةً لَنَا",
+          "transliteration": "wa tazkiyatan lana",
+          "translationEn": "refinement of our manners,",
+          "startMs": 535124,
+          "endMs": 537415,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكَفَّارَةً لِذُنُوبِنَا",
+          "transliteration": "wa kaffaratan lidhunubina",
+          "translationEn": "and forgiveness of our sins.",
+          "startMs": 537415,
+          "endMs": 540147,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَكُنَّا عِنْدَهُ مُسَلِّمِينَ بِفَضْلِكُمْ",
+          "transliteration": "fakunna `indahu musallimina bifadlikum",
+          "translationEn": "We have thus become, with Him, of those believing in your precedence",
+          "startMs": 540147,
+          "endMs": 544103,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَعْرُوفِينَ بِتَصْدِيقِنَا إِيَّاكُمْ",
+          "transliteration": "wa ma`rufina bitasdiqina iyyakum",
+          "translationEn": "and of those known for their giving credence to you.",
+          "startMs": 544103,
+          "endMs": 548231,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَبَلَغَ ٱللَّهُ بِكُمْ أَشْرَفَ مَحَلِّ ٱلْمُكَرَّمِينَ",
+          "transliteration": "fabalagha allahu bikum ashrafa mahalli almukarramina",
+          "translationEn": "Thus, Allah has raised you to the most principled place of the honored ones,",
+          "startMs": 548231,
+          "endMs": 552504,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَعْلَىٰ مَنَازِلِ ٱلْمُقَرَّبِينَ",
+          "transliteration": "wa a`la manazili almuqarrabina",
+          "translationEn": "the highest station of those drawn near to Him,",
+          "startMs": 552504,
+          "endMs": 555881,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَرْفَعَ دَرَجَاتِ ٱلْمُرْسَلِينَ",
+          "transliteration": "wa arfa`a darajati almursalina",
+          "translationEn": "and the loftiest ranks of the Messengers",
+          "startMs": 555881,
+          "endMs": 559304,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "حَيْثُ لَا يَلْحَقُهُ لاَحِقٌ",
+          "transliteration": "haythu la yalhaquhu lahiqun",
+          "translationEn": "where none can ever reach you,",
+          "startMs": 559304,
+          "endMs": 562071,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ يَفُوقُهُ فَائِقٌ",
+          "transliteration": "wa la yafuquhu fa'iqun",
+          "translationEn": "nor can anyone ever surpass you,",
+          "startMs": 562071,
+          "endMs": 564448,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ يَسْبِقُهُ سَابِقٌ",
+          "transliteration": "wa la yasbiquhu sabiqun",
+          "translationEn": "nor can anyone ever precede you,",
+          "startMs": 564448,
+          "endMs": 566458,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ يَطْمَعُ فِي إِدْرَاكِهِ طَامِعٌ",
+          "transliteration": "wa la yatma`u fi idrakihi tami`un",
+          "translationEn": "no can anyone ever look forward to reaching your positions;",
+          "startMs": 566458,
+          "endMs": 570071,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "حَتَّىٰ لَا يَبْقَىٰ مَلَكٌ مُقَرَّبٌ",
+          "transliteration": "hatta la yabqa malakun muqarrabun",
+          "translationEn": "therefore, no archangel,",
+          "startMs": 570071,
+          "endMs": 573487,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ نَبِيٌّ مُرْسَلٌ",
+          "transliteration": "wa la nabiyyun mursalun",
+          "translationEn": "commissioned Prophet,",
+          "startMs": 573487,
+          "endMs": 575775,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ صِدِّيقٌ وَلاَ شَهِيدٌ",
+          "transliteration": "wa la siddiqun wa la shahidun",
+          "translationEn": "a veracious one, a martyr,",
+          "startMs": 575775,
+          "endMs": 578311,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ عَالِمٌ وَلاَ جَاهِلٌ",
+          "transliteration": "wa la `alimun wa la jahilun",
+          "translationEn": "a knowledgeable one, an ignorant one,",
+          "startMs": 578311,
+          "endMs": 580791,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ دَنِيٌّ وَلاَ فَاضِلٌ",
+          "transliteration": "wa la daniyyun wa la fadilun",
+          "translationEn": "an inferior, a superior,",
+          "startMs": 580791,
+          "endMs": 583007,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ مُؤْمِنٌ صَالِحٌ",
+          "transliteration": "wa la mu'minun salihun",
+          "translationEn": "a righteous believer,",
+          "startMs": 583007,
+          "endMs": 585568,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ فَاجِرٌ طَالِحٌ",
+          "transliteration": "wa la fajirun talihun",
+          "translationEn": "a wicked sinner,",
+          "startMs": 585568,
+          "endMs": 588039,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ جَبَّارٌ عَنِيدٌ",
+          "transliteration": "wa la jabbarun `anidun",
+          "translationEn": "an obstinate tyrant,",
+          "startMs": 588039,
+          "endMs": 590463,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ شَيْطَانٌ مَرِيدٌ",
+          "transliteration": "wa la shaytanun maridun",
+          "translationEn": "a devilish rebel,",
+          "startMs": 590463,
+          "endMs": 592720,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ خَلْقٌ فِيمَا بَيْنَ ذٰلِكَ شَهِيدٌ",
+          "transliteration": "wa la khalqun fima bayna dhalika shahidun",
+          "translationEn": "or any other witnessing being among these classes—all of those",
+          "startMs": 592720,
+          "endMs": 597479,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "إِلاَّ عَرَّفَهُمْ جَلاَلَةَ أَمْرِكُمْ",
+          "transliteration": "illa `arrafahum jalalata amrikum",
+          "translationEn": "were informed by Allah about the majesty of your issue,",
+          "startMs": 597479,
+          "endMs": 600919,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعِظَمَ خَطَرِكُمْ",
+          "transliteration": "wa `izama khatarikum",
+          "translationEn": "the importance of your standing,",
+          "startMs": 600919,
+          "endMs": 602944,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكِبَرَ شَأْنِكُمْ",
+          "transliteration": "wa kibara sha'nikum",
+          "translationEn": "the greatness of your prestige,",
+          "startMs": 602944,
+          "endMs": 605240,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَتَمَامَ نُورِكُمْ",
+          "transliteration": "wa tamama nurikum",
+          "translationEn": "the thoroughness of your illumination,",
+          "startMs": 605240,
+          "endMs": 607128,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَصِدْقَ مَقَاعِدِكُمْ",
+          "transliteration": "wa sidqa maqa`idikum",
+          "translationEn": "the honesty of your position,",
+          "startMs": 607128,
+          "endMs": 609143,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَثَبَاتَ مَقَامِكُمْ",
+          "transliteration": "wa thabata maqamikum",
+          "translationEn": "the firmness of your stance,",
+          "startMs": 609143,
+          "endMs": 611296,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَشَرَفَ مَحَلِّكُمْ وَمَنْزِلَتِكُمْ عِنْدَهُ",
+          "transliteration": "wa sharafa mahallikum wa manzilatikum `indahu",
+          "translationEn": "the honor of your station and position with Him,",
+          "startMs": 611296,
+          "endMs": 613311,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكَرَامَتَكُمْ عَلَيْهِ",
+          "transliteration": "wa karamatakum `alayhi",
+          "translationEn": "your upstanding reputation with Him,",
+          "startMs": 613311,
+          "endMs": 617055,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَخَاصَّتَكُمْ لَدَيْهِ",
+          "transliteration": "wa khassatakum ladayhi",
+          "translationEn": "your special position with Him,",
+          "startMs": 617055,
+          "endMs": 618367,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَقُرْبَ مَنْزِلَتِكُمْ مِنْهُ",
+          "transliteration": "wa qurba manzilatikum minhu",
+          "translationEn": "and your close location to Him.",
+          "startMs": 618367,
+          "endMs": 623552,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "بِأَبِي أَنْتُمْ وَأُمَّي",
+          "transliteration": "bi'abi antum wa ummi",
+          "translationEn": "May my father, my mother,",
+          "startMs": 623552,
+          "endMs": 625336,
+          "meal": "Babam ve annem, ailem, malım ve yakınlarım size feda olsun; Allah'ı ve sonra sizleri şahid kılıyorum ki, ben size ve sizin inandıklarınıza iman etmişim, sizin düşmanınıza karşıyım ve sizin reddettiğiniz şeyleri ben de reddediyorum, sizin makamınıza arifim, size karşı gelenlerin sapıklıkta olduklarını biliyorum. Sizin dostlarınızın dostuyum, düşmanlarınızın düşmanıyım; sizin hakkınıza riayet edene ben de riayet ederim, sizinle savaşanla savaşırım, sizin hak bildiğinizi hak bilirim, sizin batıl bildiğinizi batıl bilirim; size itaat ediyorum, hakkınıza arifim ve fazliletinize ikrar ediyorum. İlminizi taşıyorum, ahdinize bağlıyım, sizlerin makamınızı inanıyorum, gelişinize iman ediyorum, dönüşünüzü tastik ediyorum, emrinizi bekliyorum, devletinizin arzusundayım, sözünüze bağlıyım, emrinize amel ediyorum, sizlere iltica etmişim, ziyaretinize gelmişim, kabrinize sığınmışım.",
+          "mealStatus": "matched"
+        },
+        {
+          "arabic": "وَأَهْلِي وَمَالِي وَأُسْرَتِي",
+          "transliteration": "wa ahli wa mali wa usrati",
+          "translationEn": "my kin, my property, and my family be ransoms for you.",
+          "startMs": 625336,
+          "endMs": 628175,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أُشْهِدُ ٱللَّهَ وَأُشْهِدُكُمْ",
+          "transliteration": "ushhidu allaha wa ushhidukum",
+          "translationEn": "I beseech Allah and I beseech you all to witness for me",
+          "startMs": 628175,
+          "endMs": 631368,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَنِّي مُؤْمِنٌ بِكُمْ وَبِمَا آمَنْتُمْ بِهِ",
+          "transliteration": "anni mu'minun bikum wa bima amantum bihi",
+          "translationEn": "that I believe in you all and in that in which you believe,",
+          "startMs": 631368,
+          "endMs": 634872,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "كَافِرٌ بَعَدُوِّكُمْ وَبِمَا كَفَرْتُمْ بِهِ",
+          "transliteration": "kafirun bi`aduwwikum wa bima kafartum bihi",
+          "translationEn": "I renounce your enemies and whatever you renounce,",
+          "startMs": 634872,
+          "endMs": 639167,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُسْتَبْصِرٌ بِشَأْنِكُمْ",
+          "transliteration": "mustabsirun bisha'nikum",
+          "translationEn": "I am fully aware of your matter",
+          "startMs": 639167,
+          "endMs": 641127,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَبِضَلاَلَةِ مَنْ خَالَفَكُمْ",
+          "transliteration": "wa bidalalati man khalafakum",
+          "translationEn": "and of the deviation of those who oppose you,",
+          "startMs": 641127,
+          "endMs": 643839,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُوَالٍ لَكُمْ وَلأَوْلِيَائِكُمْ",
+          "transliteration": "muwalin lakum wa li'awliya'ikum",
+          "translationEn": "I am loyalist to you and to your loyalists,",
+          "startMs": 643839,
+          "endMs": 647247,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُبْغِضٌ لأَعْدَائِكُمْ وَمُعَادٍ لَهُمْ",
+          "transliteration": "mubghidun li'a`da'ikum wa mu`adin lahum",
+          "translationEn": "I hate your enemies and I show enmity towards them,",
+          "startMs": 647247,
+          "endMs": 651671,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سِلْمٌ لِمَنْ سَالَمَكُمْ",
+          "transliteration": "silmun liman salamakum",
+          "translationEn": "I am at peace with those who make peace with you,",
+          "startMs": 651671,
+          "endMs": 654035,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَحَرْبٌ لِمَنْ حَارَبَكُمْ",
+          "transliteration": "wa harbun liman harabakum",
+          "translationEn": "I take the field against those who march against you,",
+          "startMs": 654035,
+          "endMs": 656535,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُحَقِّقٌ لِمَا حَقَّقْتُمْ",
+          "transliteration": "muhaqqiqun lima haqqaqtum",
+          "translationEn": "I accept as true that which you have decided as true,",
+          "startMs": 656535,
+          "endMs": 659343,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُبْطِلٌ لِمَا أَبْطَلْتُمْ",
+          "transliteration": "mubtilun lima abtaltum",
+          "translationEn": "I prove false that which you have decided as false,",
+          "startMs": 659343,
+          "endMs": 661719,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُطِيعٌ لَكُمْ",
+          "transliteration": "muti`un lakum",
+          "translationEn": "I am obedient to you,",
+          "startMs": 661719,
+          "endMs": 663625,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "عَارِفٌ بِحَقِّكُمْ",
+          "transliteration": "`arifun bihaqqikum",
+          "translationEn": "I recognize your right,",
+          "startMs": 663625,
+          "endMs": 665816,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُقِرٌّ بِفَضْلِكُمْ",
+          "transliteration": "muqirrun bifadlikum",
+          "translationEn": "I confess of your superiority,",
+          "startMs": 665816,
+          "endMs": 667899,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُحْتَمِلٌ لِعِلْمِكُمْ",
+          "transliteration": "muhtamilun li`ilmikum",
+          "translationEn": "I preserve your knowledge,",
+          "startMs": 667899,
+          "endMs": 669885,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُحْتَجِبٌ بِذِمَّتِكُمْ",
+          "transliteration": "muhtajibun bidhimmatikum",
+          "translationEn": "I take refuge under your protective shelter,",
+          "startMs": 669885,
+          "endMs": 672619,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُعْتَرِفٌ بِكُمْ",
+          "transliteration": "mu`tarifun bikum",
+          "translationEn": "I profess you,",
+          "startMs": 672619,
+          "endMs": 674406,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُؤْمِنٌ بِإِيَابِكُمْ",
+          "transliteration": "mu'minun bi'iyabikum",
+          "translationEn": "I believe in your coming back (to this world),",
+          "startMs": 674406,
+          "endMs": 676528,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُصَدِّقٌ بِرَجْعَتِكُمْ",
+          "transliteration": "musaddiqun biraj`atikum",
+          "translationEn": "I give credence to your return,",
+          "startMs": 676528,
+          "endMs": 679111,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُنْتَظِرٌ لأَمْرِكُمْ",
+          "transliteration": "muntazirun li'amrikum",
+          "translationEn": "I am awaiting your issue,",
+          "startMs": 679111,
+          "endMs": 681448,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُرْتَقِبٌ لِدَوْلَتِكُمْ",
+          "transliteration": "murtaqibun lidawlatikum",
+          "translationEn": "I am expecting your rule,",
+          "startMs": 681448,
+          "endMs": 683913,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "آخِذٌ بِقَوْلِكُمْ",
+          "transliteration": "akhidhun biqawlikum",
+          "translationEn": "I take in your sayings,",
+          "startMs": 683913,
+          "endMs": 686185,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "عَامِلٌ بِأَمْرِكُمْ",
+          "transliteration": "`amilun bi'amrikum",
+          "translationEn": "I carry out your orders,",
+          "startMs": 686185,
+          "endMs": 688619,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُسْتَجِيرٌ بِكُمْ",
+          "transliteration": "mustajirun bikum",
+          "translationEn": "I take shelter in you,",
+          "startMs": 688619,
+          "endMs": 690672,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "زَائِرٌ لَكُمْ",
+          "transliteration": "za'irun lakum",
+          "translationEn": "I make visits to you",
+          "startMs": 690672,
+          "endMs": 692359,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لاَئِذٌ عَائِذٌ بِقُبُورِكُمْ",
+          "transliteration": "la'idhun `a'idhun biquburikum",
+          "translationEn": "I resort to and seek protection in your graves,",
+          "startMs": 692359,
+          "endMs": 695032,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُسْتَشْفِعٌ إِلَىٰ ٱللَّهِ عَزَّ وَجَلَّ بِكُمْ",
+          "transliteration": "mustashfi`un ila allahi `azza wa jalla bikum",
+          "translationEn": "I seek your intercession for me with Allah the Almighty and All-majestic,",
+          "startMs": 695032,
+          "endMs": 698423,
+          "meal": "Sizi Allah azze ve celle indinde kendime şefaatçi kılmışım, sizin hürmetiniz için Allah'a yakın olmak istiyorum, her zaman her işimde kendi hacetlerimin, isteklerimin reva olması için sizleri (Allah huzurunda) aracı kılmışım; sırrınıza ve aşikar makamınıza iman etmişim, sizler hazır olanınıza da ve gaybette olanınıza da evvel ve sonuncunuza da iman etmişim ve bütün işleri sizlere havale etmişim, bütün hallerimde sizlere boyun eğmişim, kalbim sizlere teslim olmuştur; görüşüm size tabidir ve yardımım sizin için hazırdır. Umudum şudur ki, Allah sizin vasıtanızla dinini ihya eder ve sizleri kendi istediği günlerde geriye çevirir ve adaleti ikame etmek için sizleri yeryüzünde galip kılar. Ben sizinleyim, size desteğim, sizden başkasıyla değilim. Sizlere inanmışım ve sonuncunuzu da ilkinizi sevdiğim gibi severim.\r\nSizin hakkınızı inkâr eden, velayetinizden çıkan ve mirasınızı gasbeden, sizler hakkında şüpheye düşen ve sizden ayrılan düşmanlarınızdan, tağuttan ve şeytandan ve onların zalim hiziplerinden Allah'a sığınıyorum, Sizin dışınızda her vasıta ve önderden, ateşe çağıran imamlardan O'na sığınırım.",
+          "mealStatus": "matched"
+        },
+        {
+          "arabic": "وَمُتَقَرِّبٌ بِكُمْ إِلَيْهِ",
+          "transliteration": "wa mutaqarribun bikum ilayhi",
+          "translationEn": "I seek nearness to Him in your names,",
+          "startMs": 698423,
+          "endMs": 701221,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمُقَدِّمُكُمْ أَمَامَ طَلِبَتِي",
+          "transliteration": "wa muqaddimukum amama talibati",
+          "translationEn": "I provide you as my means for seeking fulfillment of my desires,",
+          "startMs": 701221,
+          "endMs": 704053,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَحَوَائِجِي وَإِرَادَتِي",
+          "transliteration": "wa hawa'iji wa iradati",
+          "translationEn": "needs, and wishes,",
+          "startMs": 704053,
+          "endMs": 706199,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فِي كُلِّ أَحْوَالِي وَأُمُورِي",
+          "transliteration": "fi kulli ahwali wa umuri",
+          "translationEn": "in all of my manners and affairs,",
+          "startMs": 706199,
+          "endMs": 710040,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُؤْمِنٌ بِسِرِّكُمْ وَعَلاَنِيَتِكُمْ",
+          "transliteration": "mu'minun bisirrikum wa `alaniyatikum",
+          "translationEn": "I believe in your invisibility, visibility,",
+          "startMs": 710040,
+          "endMs": 712935,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَشَاهِدِكُمْ وَغَائِبِكُمْ",
+          "transliteration": "wa shahidikum wa gha'ibikum",
+          "translationEn": "presence, absence,",
+          "startMs": 712935,
+          "endMs": 715931,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَوَّلِكُمْ وَآخِرِكُمْ",
+          "transliteration": "wa awwalikum wa akhirikum",
+          "translationEn": "first, and last of you;",
+          "startMs": 715931,
+          "endMs": 718759,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمُفَوِّضٌ فِي ذٰلِكَ كُلِّهِ إِلَيْكُمْ",
+          "transliteration": "wa mufawwidun fi dhalika kullihi ilaykum",
+          "translationEn": "and I confide all that to you",
+          "startMs": 718759,
+          "endMs": 723258,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمُسَلِّمٌ فِيهِ مَعَكُمْ",
+          "transliteration": "wa musallimun fihi ma`akum",
+          "translationEn": "and submit to all of it with you.",
+          "startMs": 723258,
+          "endMs": 726031,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَقَلْبِي لَكُمْ مُسَلِّمٌ",
+          "transliteration": "wa qalbi lakum musallimun",
+          "translationEn": "My heart is subservient to you,",
+          "startMs": 726031,
+          "endMs": 728431,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَرَأْيِي لَكُمْ تَبَعٌ",
+          "transliteration": "wa ra'yi lakum taba`un",
+          "translationEn": "my opinion is following yours,",
+          "startMs": 728431,
+          "endMs": 730519,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَنُصْرَتِي لَكُمْ مُعَدَّةٌ",
+          "transliteration": "wa nusrati lakum mu`addatun",
+          "translationEn": "and my support to you is all set",
+          "startMs": 730519,
+          "endMs": 733127,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "حَتَّىٰ يُحْيِيَ ٱللَّهُ تَعَالَىٰ دِينَهُ بِكُمْ",
+          "transliteration": "hatta yuhyiya allahu ta`ala dinahu bikum",
+          "translationEn": "until Allah the All-exalted restores His religion to life through you,",
+          "startMs": 733127,
+          "endMs": 736928,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَيَرُدَّكُمْ فِي أَيَّامِهِ",
+          "transliteration": "wa yaruddakum fi ayyamihi",
+          "translationEn": "brings you back again in His days,",
+          "startMs": 736928,
+          "endMs": 739631,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَيُظْهِرَكُمْ لِعَدْلِهِ",
+          "transliteration": "wa yuzhirakum li`adlihi",
+          "translationEn": "allows you to appear for (establishing) His justice,",
+          "startMs": 739631,
+          "endMs": 741848,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَيُمَكِّنَكُمْ فِي أَرْضِهِ",
+          "transliteration": "wa yumakkinakum fi ardihi",
+          "translationEn": "and gives you power to rule in His land.",
+          "startMs": 741848,
+          "endMs": 744320,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَمَعَكُمْ مَعَكُمْ",
+          "transliteration": "fama`akum ma`akum",
+          "translationEn": "So, I am (always) with you, with you,",
+          "startMs": 744320,
+          "endMs": 747801,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لَا مَعَ غَيْرِكُمْ",
+          "transliteration": "la ma`a ghayrikum",
+          "translationEn": "but not with any one other than you.",
+          "startMs": 747801,
+          "endMs": 750418,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "آمَنْتُ بِكُمْ",
+          "transliteration": "amantu bikum",
+          "translationEn": "I have full faith in you,",
+          "startMs": 750418,
+          "endMs": 751663,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَتَوَلَّيْتُ آخِرَكُمْ بِمَا تَوَلَّيْتُ بِهِ أَوَّلَكُمْ",
+          "transliteration": "wa tawallaytu akhirakum bima tawallaytu bihi awwalakum",
+          "translationEn": "and I declare my loyalty to the last of you just as I declared it to the first of you.",
+          "startMs": 751663,
+          "endMs": 756167,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَبَرِئْتُ إِلَىٰ ٱللَّهِ عَزَّ وَجَلَّ",
+          "transliteration": "wa bari'tu ila allahi `azza wa jalla",
+          "translationEn": "In the presence of Allah the Almighty and All-majestic, I repudiate",
+          "startMs": 756167,
+          "endMs": 759245,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مِنْ أَعْدَائِكُمْ",
+          "transliteration": "min a`da'ikum",
+          "translationEn": "your enemies,",
+          "startMs": 759245,
+          "endMs": 760863,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمِنَ ٱلْجِبْتِ وَٱلطَّاغُوتِ",
+          "transliteration": "wa min aljibti walttaghuti",
+          "translationEn": "all idols, false deities,",
+          "startMs": 760863,
+          "endMs": 763359,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلشَّيَاطِينِ وَحِزْبِهِمُ ٱلظَّالِمِينَ لَكُمْ",
+          "transliteration": "walshshayatini wa hizbihim alzzalimina lakumu",
+          "translationEn": "the devils, and their party who have wronged you,",
+          "startMs": 763359,
+          "endMs": 767024,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلْجَاحِدِينَ لِحَقِّكُمْ",
+          "transliteration": "aljahidina lihaqqikum",
+          "translationEn": "denied your rights,",
+          "startMs": 767024,
+          "endMs": 769872,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلْمَارِقِينَ مِنْ وِلاَيَتِكُمْ",
+          "transliteration": "walmariqina min wilayatikum",
+          "translationEn": "apostatized from your (divinely commissioned) leadership,",
+          "startMs": 769872,
+          "endMs": 772984,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلْغَاصِبِينَ لإِرْثِكُمْ",
+          "transliteration": "walghasibina li'irthikum",
+          "translationEn": "usurped your inheritance,",
+          "startMs": 772984,
+          "endMs": 775847,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلشَّاكِّينَ فِيكُمْ",
+          "transliteration": "alshshakkina fikum",
+          "translationEn": "arisen doubts about you,",
+          "startMs": 775847,
+          "endMs": 778456,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلْمُنْحَرِفِينَ عَنْكُمْ",
+          "transliteration": "almunharifina `ankum",
+          "translationEn": "and deviated from you,",
+          "startMs": 778456,
+          "endMs": 780895,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمِنْ كُلِّ وَلِيجَةٍ دُونَكُمْ",
+          "transliteration": "wa min kulli walijatin dunakum",
+          "translationEn": "and (I repudiate) any adherence to anyone other than you,",
+          "startMs": 780895,
+          "endMs": 783712,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكُلِّ مُطَاعٍ سِوَاكُمْ",
+          "transliteration": "wa kulli muta`in siwakum",
+          "translationEn": "any obeyed one save you,",
+          "startMs": 783712,
+          "endMs": 786839,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمِنَ ٱلْأَئِمَّةِ ٱلَّذِينَ يَدْعُونَ إِلَىٰ ٱلنَّارِ",
+          "transliteration": "wa min al-a'immati alladhina yad`una ila alnnari",
+          "translationEn": "and the leaders who call to Hellfire.",
+          "startMs": 786839,
+          "endMs": 791179,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَثَبَّتَنِيَ ٱللَّهُ أَبَداً مَا حَيِيتُ",
+          "transliteration": "fathabbataniya allahu abadan ma hayitu",
+          "translationEn": "May Allah make me firm forever as long as I am alive",
+          "startMs": 791179,
+          "endMs": 794439,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "عَلَىٰ مُوَالاَتِكُمْ",
+          "transliteration": "`ala muwalatikum",
+          "translationEn": "on loyalty to you,",
+          "startMs": 794439,
+          "endMs": 795839,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَحَبَّتِكُمْ وَدِينِكُمْ",
+          "transliteration": "wa mahabbatikum wa dinikum",
+          "translationEn": "love for you, and on your religion.",
+          "startMs": 795839,
+          "endMs": 798151,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَوَفَّقَنِي لِطَاعَتِكُمْ",
+          "transliteration": "wa waffaqani lita`atikum",
+          "translationEn": "May He grant me success in obedience to you,",
+          "startMs": 798151,
+          "endMs": 800415,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَرَزَقَنِي شَفَاعَتَكُمْ",
+          "transliteration": "wa razaqani shafa`atakum",
+          "translationEn": "endue me with your intercession,",
+          "startMs": 800415,
+          "endMs": 803072,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَجَعَلَنِي مِنْ خِيَارِ مَوَالِيكُمْ",
+          "transliteration": "wa ja`alani min khiyari mawalikum",
+          "translationEn": "make me of the best of your loyalists",
+          "startMs": 803072,
+          "endMs": 806104,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلتَّابِعِينَ لِمَا دَعَوْتُمْ إِلَيْهِ",
+          "transliteration": "alttabi`ina lima da`awtum ilayhi",
+          "translationEn": "who carry out all that to which you have called,",
+          "startMs": 806104,
+          "endMs": 808978,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَجَعَلَنِي مِمَّنْ يَقْتَصُّ آثَارَكُمْ",
+          "transliteration": "wa ja`alani mimman yaqtassu atharakum",
+          "translationEn": "and make me of those who are tracking your footsteps,",
+          "startMs": 808978,
+          "endMs": 812560,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَيَسْلُكُ سَبِيلَكُمْ",
+          "transliteration": "wa yasluku sabilakum",
+          "translationEn": "taking your path,",
+          "startMs": 812560,
+          "endMs": 815047,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَيَهْتَدِي بِهُدَاكُمْ",
+          "transliteration": "wa yahtadi bihudakum",
+          "translationEn": "following your guidance,",
+          "startMs": 815047,
+          "endMs": 817895,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَيُحْشَرُ فِي زُمْرَتِكُمْ",
+          "transliteration": "wa yuhsharu fi zumratikum",
+          "translationEn": "(and those who are) resurrected in your group,",
+          "startMs": 817895,
+          "endMs": 820296,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَيَكِرُّ فِي رَجْعَتِكُمْ",
+          "transliteration": "wa yakirru fi raj`atikum",
+          "translationEn": "given the chance to appear again in your Return,",
+          "startMs": 820296,
+          "endMs": 822519,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَيُمَلَّكُ فِي دَوْلَتِكُمْ",
+          "transliteration": "wa yumallaku fi dawlatikum",
+          "translationEn": "given authority in your administration,",
+          "startMs": 822519,
+          "endMs": 825336,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَيُشَرَّفُ فِي عَافِيَتِكُمْ",
+          "transliteration": "wa yusharrafu fi `afiyatikum",
+          "translationEn": "honored to live under your sound supervision,",
+          "startMs": 825336,
+          "endMs": 828591,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَيُمَكَّنُ فِي أَيَّامِكُمْ",
+          "transliteration": "wa yumakkanu fi ayyamikum",
+          "translationEn": "given power in your days,",
+          "startMs": 828591,
+          "endMs": 831392,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَتَقِرُّ عَيْنُهُ غَداً بِرُؤْيَتِكُمْ",
+          "transliteration": "wa taqirru `aynuhu ghadan biru'yatikum",
+          "translationEn": "and having their eyes delighted by seeing you in the morrow.",
+          "startMs": 831392,
+          "endMs": 835399,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "بِأَبِي أَنْتُمْ وَأُمِّي",
+          "transliteration": "bi'abi antum wa ummi",
+          "translationEn": "May my father, mother,",
+          "startMs": 835399,
+          "endMs": 837568,
+          "meal": "Babam, annem, kendim, ailem ve malım size feda olsun, sizin anınız diğer anılarla, isimleriniz diğer isimlerle, bedeniniz diğer bedenlerle, ruhunuz diğer ruhlarla, eserleriniz diğer eserlerledir ve kabirleriniz diğer kabirlerin yanısıradır; oysa sizin isimleriniz ne tatlıdır! Ve nefisleriniz ne değerli ve makamınız ne büyük, mertebeniz ne yüksek ve ahdiniz ne de sağlamdır! Ve va'dınız ne de doğrudur, kelamınız nurdur, emriniz olgunluk, vasiyetiniz takvadır, işiniz hayır, adaletiniz ihsan, yaratılışınız kerem ve büyüklük; şanınız hak, doğruluk ve yumuşaklıktır; sözünüz kesin hükümdür, görüşünüz ilim, hilim ve bilinçtir (yakindir).\r\nHayırdan söz edildiğinde, hayırın başlangıcı, kökü, dalı, kaynağı, barınak ve sonucu sizin olduğunuz görülür.\r\nBabam, annem ve kendim size feda olayım; sizi nasıl öveyim ve karşılaştığınız güzel imtahanları sayayım; Allah sizin sebebinizle bizi zilletten çıkardı, kederlerimizi giderdi, helak olmanın ve ateşin eşiğinde iken bizi kurtardı.",
+          "mealStatus": "matched"
+        },
+        {
+          "arabic": "وَنَفْسِي وَأَهْلِي وَمَالِي",
+          "transliteration": "wa nafsi wa ahli wa mali",
+          "translationEn": "soul, family, and possessions be ransoms for you.",
+          "startMs": 837568,
+          "endMs": 840000,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَنْ أَرَادَ ٱللَّهَ بَدَأَ بِكُمْ",
+          "transliteration": "man arada allaha bada'a bikum",
+          "translationEn": "Whoever desires for Allah should begin with you,",
+          "startMs": 840000,
+          "endMs": 843175,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَنْ وَحَّدَهُ قَبِلَ عَنْكُمْ",
+          "transliteration": "wa man wahhadahu qabila `ankum",
+          "translationEn": "whoever professes His Oneness should accept your instructions,",
+          "startMs": 843175,
+          "endMs": 845992,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَنْ قَصَدَهُ تَوَجَّهَ بِكُمْ",
+          "transliteration": "wa man qasadahu tawajjaha bikum",
+          "translationEn": "and whoever heads for Him should make you the means to Him.",
+          "startMs": 845992,
+          "endMs": 849063,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَوَالِيَّ لَا أُحْصِي ثَنَائَكُمْ",
+          "transliteration": "mawaliyya la uhsi thana'akum",
+          "translationEn": "O my masters, I cannot count your merits",
+          "startMs": 849063,
+          "endMs": 852431,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ أَبْلُغُ مِنَ ٱلْمَدْحِ كُنْهَكُمْ",
+          "transliteration": "wa la ablughu min almadhi kunhakum",
+          "translationEn": "and I cannot attain the utmost of praise of you",
+          "startMs": 852431,
+          "endMs": 856103,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمِنَ ٱلْوَصْفِ قَدْرَكُمْ",
+          "transliteration": "wa min alwasfi qadrakum",
+          "translationEn": "and the utmost of the description of your actual value,",
+          "startMs": 856103,
+          "endMs": 858367,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَنْتُمْ نُورُ ٱلْأَخْيَارِ",
+          "transliteration": "wa antum nuru al-akhyari",
+          "translationEn": "since you are the light of the upright ones,",
+          "startMs": 858367,
+          "endMs": 861272,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَهُدَاةُ ٱلْأَبْرَارِ",
+          "transliteration": "wa hudatu al-abrari",
+          "translationEn": "the guides of the pious ones,",
+          "startMs": 861272,
+          "endMs": 863287,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَحُجَجُ ٱلْجَبَّارِ",
+          "transliteration": "wa hujaju aljabbari",
+          "translationEn": "and the arguments of the Supreme Lord.",
+          "startMs": 863287,
+          "endMs": 865358,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "بِكُمْ فَتَحَ ٱللَّهُ",
+          "transliteration": "bikum fataha allahu",
+          "translationEn": "With you has Allah begun creation",
+          "startMs": 865358,
+          "endMs": 867576,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَبِكُمْ يَخْتِمُ",
+          "transliteration": "wa bikum yakhtimu",
+          "translationEn": "and with you will He seal it.",
+          "startMs": 867576,
+          "endMs": 869095,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَبِكُمْ يُنَزِّلُ ٱلْغَيْثَ",
+          "transliteration": "wa bikum yunazzilu alghaytha",
+          "translationEn": "For your sake does He pour down rain,",
+          "startMs": 869095,
+          "endMs": 872007,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَبِكُمْ يُمْسِكُ ٱلسَّمَاءَ أَنْ تَقَعَ عَلَىٰ ٱلْأَرْضِ إِلاَّ بِإِذْنِهِ",
+          "transliteration": "wa bikum yumsiku alssama'a an taqa`a `ala al-ardi illa bi'idhnihi",
+          "translationEn": "for your sake does He withhold the heavens from falling on the earth except by His permission,",
+          "startMs": 872007,
+          "endMs": 878639,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَبِكُمْ يُنَفِّسُ ٱلْهَمَّ",
+          "transliteration": "wa bikum yunaffisu alhamma",
+          "translationEn": "and out of consideration for you does He dismiss agonies",
+          "startMs": 878639,
+          "endMs": 880896,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَيَكْشِفُ ٱلضُّرَّ",
+          "transliteration": "wa yakshifu alddurra",
+          "translationEn": "and relieves harms.",
+          "startMs": 880896,
+          "endMs": 882690,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعِنْدَكُمْ مَا نَزَلَتْ بِهِ رُسُلُهُ",
+          "transliteration": "wa `indakum ma nazalat bihi rusuluhu",
+          "translationEn": "In your possession is all that which His Messengers brought down",
+          "startMs": 882690,
+          "endMs": 885929,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَهَبَطَتْ بِهِ مَلاَئِكَتُهُ",
+          "transliteration": "wa habatat bihi mala'ikatuhu",
+          "translationEn": "and with which His angels descended.",
+          "startMs": 885929,
+          "endMs": 888752,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَإِلَىٰ جَدِّكُمْ بُعِثَ ٱلرُّوحُ الأَمِينُ",
+          "transliteration": "wa ila jaddikum bu`itha alrruhu al-aminu",
+          "translationEn": "To your forefather( ) was the Honest Spirit sent.",
+          "startMs": 888752,
+          "endMs": 892112,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "آتَاكُمُ ٱللَّهُ مَا لَمْ يُؤْتِ أَحَداً مِنَ ٱلْعَالَمِينَ",
+          "transliteration": "atakum allahu ma lam yu'ti ahadan min al`alamina",
+          "translationEn": "Allah has given you that which He has not given to any one all over the worlds.",
+          "startMs": 892112,
+          "endMs": 898191,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "طَأْطَأَ كُلُّ شَرِيفٍ لِشَرَفِكُمْ",
+          "transliteration": "ta'ta'a kullu sharifin lisharafikum",
+          "translationEn": "All highborn ones nod down their heads before your noble lineage,",
+          "startMs": 898191,
+          "endMs": 902047,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَبَخَعَ كُلُّ مُتَكَبِّرٍ لِطَاعَتِكُمْ",
+          "transliteration": "wa bakha`a kullu mutakabbirin lita`atikum",
+          "translationEn": "all arrogant ones submit to the obedience to you,",
+          "startMs": 902047,
+          "endMs": 906087,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَخَضَعَ كُلُّ جَبَّارٍ لِفَضْلِكُمْ",
+          "transliteration": "wa khada`a kullu jabbarin lifadlikum",
+          "translationEn": "all insolent oppressors succumb to your excellence,",
+          "startMs": 906087,
+          "endMs": 909479,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَذَلَّ كُلُّ شَيْءٍ لَكُمْ",
+          "transliteration": "wa dhalla kullu shay'in lakum",
+          "translationEn": "all things are humiliated before you,",
+          "startMs": 909479,
+          "endMs": 912227,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَشْرَقَتِ ٱلْأَرْضُ بِنُورِكُمْ",
+          "transliteration": "wa ashraqat al-ardu binurikum",
+          "translationEn": "the earth has been lit up with your light,",
+          "startMs": 912227,
+          "endMs": 914967,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَفَازَ ٱلْفَائِزُونَ بِوِلاَيَتِكُمْ",
+          "transliteration": "wa faza alfa'izuna biwilayatikum",
+          "translationEn": "and the winners have attained triumph due to their loyalty to you.",
+          "startMs": 914967,
+          "endMs": 918880,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "بِكُمْ يُسْلَكُ إِلَىٰ ٱلرِّضْوَانِ",
+          "transliteration": "bikum yuslaku ila alrridwani",
+          "translationEn": "Through you can the way to Paradise be taken",
+          "startMs": 918880,
+          "endMs": 922143,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعَلَىٰ مَنْ جَحَدَ وِلاَيَتَكُمْ غَضَبُ ٱلرَّحْمٰنِ",
+          "transliteration": "wa `ala man jahada wilayatakum ghadabu alrrahmani",
+          "translationEn": "and the ire of the All-beneficent is poured on whoever has denied your (divinely commissioned) leadership.",
+          "startMs": 922143,
+          "endMs": 927280,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "بِأَبِي أَنْتُمْ وَأُمِّي",
+          "transliteration": "bi'abi antum wa ummi",
+          "translationEn": "May my father, mother,",
+          "startMs": 927280,
+          "endMs": 929551,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَنَفْسِي وَأَهْلِي وَمَالِي",
+          "transliteration": "wa nafsi wa ahli wa mali",
+          "translationEn": "soul, family, and possessions be ransoms for you.",
+          "startMs": 929551,
+          "endMs": 932111,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ذِكْرُكُمْ فِي ٱلذَّاكِرِينَ",
+          "transliteration": "dhikrukum fi aldhdhakirina",
+          "translationEn": "your mention is within the mention of others.",
+          "startMs": 932111,
+          "endMs": 934383,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَسْمَاؤُكُمْ فِي ٱلْأَسْمَاءِ",
+          "transliteration": "wa asma'ukum fi al-asma'i",
+          "translationEn": "Your names are called along with other names.",
+          "startMs": 934383,
+          "endMs": 936687,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَجْسَادُكُمْ فِي ٱلْأَجْسَادِ",
+          "transliteration": "wa ajsadukum fi al-ajsadi",
+          "translationEn": "Your figures appear among other figures.",
+          "startMs": 936687,
+          "endMs": 939684,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَرْوَاحُكُمْ فِي ٱلْأَرْوَاحِ",
+          "transliteration": "wa arwahukum fi al-arwahi",
+          "translationEn": "Your souls are among other souls.",
+          "startMs": 939684,
+          "endMs": 941637,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَنْفُسُكُمْ فِي ٱلنُّفُوسِ",
+          "transliteration": "wa anfusukum fi alnnufusi",
+          "translationEn": "Your selves are among other selves.",
+          "startMs": 941637,
+          "endMs": 943815,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَآثَارُكُمْ فِي ٱلآثَارِ",
+          "transliteration": "wa atharukum fi al-athari",
+          "translationEn": "Your traditions are among other traditions.",
+          "startMs": 943815,
+          "endMs": 946626,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَقُبُورُكُمْ فِي ٱلْقُبُورِ",
+          "transliteration": "wa quburukum fi alquburi",
+          "translationEn": "Your graves are among other graves.",
+          "startMs": 946626,
+          "endMs": 949496,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَمَا أَحْلىٰ أَسْمَاءَكُمْ",
+          "transliteration": "fama ahla asma'akum",
+          "translationEn": "But how gracious your names are!",
+          "startMs": 949496,
+          "endMs": 951499,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَكْرَمَ أَنْفُسَكُمْ",
+          "transliteration": "wa akrama anfusakum",
+          "translationEn": "How noble your souls are!",
+          "startMs": 951499,
+          "endMs": 953313,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَعْظَمَ شَأْنَكُمْ",
+          "transliteration": "wa a`zama sha'nakum",
+          "translationEn": "How superior your affairs are!",
+          "startMs": 953313,
+          "endMs": 955520,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَجَلَّ خَطَرَكُمْ",
+          "transliteration": "wa ajalla khatarakum",
+          "translationEn": "How majestic your stations are!",
+          "startMs": 955520,
+          "endMs": 957647,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَوْفَىٰ عَهْدَكُمْ",
+          "transliteration": "wa awfa `ahdakum",
+          "translationEn": "How dependable your covenants are!",
+          "startMs": 957647,
+          "endMs": 959479,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَصْدَقَ وَعْدَكُمْ",
+          "transliteration": "wa asdaqa wa`dakum",
+          "translationEn": "How truthful your promises are!",
+          "startMs": 959479,
+          "endMs": 961616,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "كَلاَمُكُمْ نُورٌ",
+          "transliteration": "kalamukum nurun",
+          "translationEn": "Your words are illumination.",
+          "startMs": 961616,
+          "endMs": 963735,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَمْرُكُمْ رُشْدٌ",
+          "transliteration": "wa amrukum rushdun",
+          "translationEn": "Your affairs are (leading to) orthodoxy.",
+          "startMs": 963735,
+          "endMs": 965161,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَوَصِيَّتُكُمُ التَّقْوَىٰ",
+          "transliteration": "wa wasiyyatukum alttaqwa",
+          "translationEn": "Your precepts are piety.",
+          "startMs": 965161,
+          "endMs": 967855,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَفِعْلُكُمُ ٱلْخَيْرُ",
+          "transliteration": "wa fi`lukum alkhayru",
+          "translationEn": "Your deeds are all good.",
+          "startMs": 967855,
+          "endMs": 969672,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعَادَتُكُمُ ٱلإِحْسَانُ",
+          "transliteration": "wa `adatukum al-ihsanu",
+          "translationEn": "Your habits are charity.",
+          "startMs": 969672,
+          "endMs": 972055,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَسَجِيَّتُكُمُ ٱلْكَرَمُ",
+          "transliteration": "wa sajiyyatukum alkaramu",
+          "translationEn": "Your nature is generosity.",
+          "startMs": 972055,
+          "endMs": 974376,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَشَأْنُكُمُ ٱلْحَقُّ",
+          "transliteration": "wa sha'nukum alhaqqu",
+          "translationEn": "Your issue is truth,",
+          "startMs": 974376,
+          "endMs": 976111,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلصِّدْقُ وَٱلرِّفْقُ",
+          "transliteration": "walssidqu walrrifqu",
+          "translationEn": "honesty, and lenience.",
+          "startMs": 976111,
+          "endMs": 977568,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَقَوْلُكُمْ حُكْمٌ وَحَتْمٌ",
+          "transliteration": "wa qawlukum hukmun wa hatmun",
+          "translationEn": "Your words are judgments and decisiveness.",
+          "startMs": 977568,
+          "endMs": 980063,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَرَأْيُكُمْ عِلْمٌ وَحِلْمٌ وَحَزْمٌ",
+          "transliteration": "wa ra'yukum `ilmun wa hilmun wa hazmun",
+          "translationEn": "Your views are (based upon) knowledge, temperance, and forethought.",
+          "startMs": 980063,
+          "endMs": 983104,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "إِنْ ذُكِرَ ٱلْخَيْرُ كُنْتُمْ أَوَّلَهُ",
+          "transliteration": "in dhukira alkhayru kuntum awwalahu",
+          "translationEn": "Whenever goodness is mentioned, you are its initiation,",
+          "startMs": 983104,
+          "endMs": 986607,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَصْلَهُ وَفَرْعَهُ",
+          "transliteration": "wa aslahu wa far`ahu",
+          "translationEn": "origin, branch,",
+          "startMs": 986607,
+          "endMs": 988311,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَعْدِنَهُ وَمَأْوَاهُ وَمُنْتَهَاهُ",
+          "transliteration": "wa ma`dinahu wa ma'wahu wa muntahahu",
+          "translationEn": "essence, center, and ultimate.",
+          "startMs": 988311,
+          "endMs": 990160,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "بِأَبِي أَنْتُمْ وَأُمِّي وَنَفْسِي",
+          "transliteration": "bi'abi antum wa ummi wa nafsi",
+          "translationEn": "May my father, mother, and soul be ransoms for you.",
+          "startMs": 990160,
+          "endMs": 994863,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "كَيْفَ أَصِفُ حُسْنَ ثَنَائِكُمْ",
+          "transliteration": "kayfa asifu husna thana'ikum",
+          "translationEn": "How shall I describe the excellence of your merits",
+          "startMs": 994863,
+          "endMs": 997679,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأُحْصِي جَمِيلَ بَلاَئِكُمْ",
+          "transliteration": "wa uhsi jamila bala'ikum",
+          "translationEn": "and define the beauty of your conferrals?",
+          "startMs": 997679,
+          "endMs": 1000503,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَبِكُمْ أَخْرَجَنَا ٱللَّهُ مِنَ ٱلذُّلِّ",
+          "transliteration": "wa bikum akhrajana allahu min aldhdhulli",
+          "translationEn": "It is on account of you that Allah has pulled us out of degradation,",
+          "startMs": 1000503,
+          "endMs": 1003463,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَفَرَّجَ عَنَّا غَمَرَاتِ ٱلْكُرُوبِ",
+          "transliteration": "wa farraja `anna ghamarati alkurubi",
+          "translationEn": "removed from us the clutches of hardships,",
+          "startMs": 1003463,
+          "endMs": 1008247,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَنْقَذَنَا مِنْ شَفَا جُرُفِ ٱلْهَلَكَاتِ",
+          "transliteration": "wa anqadhana min shafa jurufi alhalakati",
+          "translationEn": "and saved us from the brink of the pit of perditions",
+          "startMs": 1008247,
+          "endMs": 1012256,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمِنَ ٱلنَّارِ",
+          "transliteration": "wa min alnnari",
+          "translationEn": "and from the Fire.",
+          "startMs": 1012256,
+          "endMs": 1014335,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "بِأَبِي أَنْتُمْ وَأُمِّي وَنَفْسِي",
+          "transliteration": "bi'abi antum wa ummi wa nafsi",
+          "translationEn": "May my father, mother, and soul be ransoms for you.",
+          "startMs": 1014335,
+          "endMs": 1016850,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "بِمُوَالاَتِكُمْ عَلَّمَنَا ٱللَّهُ مَعَالِمَ دِينِنَا",
+          "transliteration": "bimuwalatikum `allamana allahu ma`alima dinina",
+          "translationEn": "Through our loyalty to your leadership, Allah has taught us the features of our religion",
+          "startMs": 1016850,
+          "endMs": 1021879,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَصْلَحَ مَاكَانَ فَسَدَ مِنْ دُنْيَانَا",
+          "transliteration": "wa aslaha ma kana fasada min dunyana",
+          "translationEn": "and has set aright the spoiled items of our worldly lives.",
+          "startMs": 1021879,
+          "endMs": 1025967,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَبِمُوَالاَتِكُمْ تَمَّتِ ٱلْكَلِمَةُ",
+          "transliteration": "wa bimuwalatikum tammat alkalimatu",
+          "translationEn": "Through our loyalty to your leadership, the Word has been perfected,",
+          "startMs": 1025967,
+          "endMs": 1029331,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعَظُمَتِ ٱلنِّعْمَةُ",
+          "transliteration": "wa `azumat alnni`matu",
+          "translationEn": "the grace has become great,",
+          "startMs": 1029331,
+          "endMs": 1031296,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَائْتَلَفَتِ ٱلْفُرْقَةُ",
+          "transliteration": "wa'talafat alfurqatu",
+          "translationEn": "and the discord has turned into alliance.",
+          "startMs": 1031296,
+          "endMs": 1033504,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَبِمُوَالاَتِكُمْ تُقْبَلُ ٱلطَّاعَةُ ٱلْمُفْتَرَضَةُ",
+          "transliteration": "wa bimuwalatikum tuqbalu altta`atu almuftaradatu",
+          "translationEn": "Through our loyalty to your leadership, the obligatory obedience (to Allah) is accepted.",
+          "startMs": 1033504,
+          "endMs": 1037887,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَكُمُ ٱلْمَوَدَّةُ ٱلْوَاجِبَةُ",
+          "transliteration": "wa lakum almawaddatu alwajibatu",
+          "translationEn": "To you alone are the obligatory affection,",
+          "startMs": 1037887,
+          "endMs": 1040792,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلدَّرَجَاتُ ٱلرَّفِيعَةُ",
+          "transliteration": "walddarajatu alrrafi`atu",
+          "translationEn": "the elevated ranks,",
+          "startMs": 1040792,
+          "endMs": 1043184,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلْمَقَامُ ٱلْمَحْمُودُ",
+          "transliteration": "walmaqamu almahmudu",
+          "translationEn": "the praiseworthy standing,",
+          "startMs": 1043184,
+          "endMs": 1045616,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلْمَكَانُ ٱلْمَعْلُومُ عِنْدَ ٱللَّهِ عَزَّ وَجَلَّ",
+          "transliteration": "walmakanu alma`lumu `inda allahi `azza wa jalla",
+          "translationEn": "the renowned station with Allah the Almighty and All-majestic,",
+          "startMs": 1045616,
+          "endMs": 1049591,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلْجَاهُ ٱلْعَظِيمُ",
+          "transliteration": "waljahu al`azimu",
+          "translationEn": "the topmost prestige,",
+          "startMs": 1049591,
+          "endMs": 1052336,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلشَّأْنُ ٱلْكَبِيرُ",
+          "transliteration": "walshsha'nu alkabiru",
+          "translationEn": "the supreme station,",
+          "startMs": 1052336,
+          "endMs": 1054495,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلشَّفَاعَةُ ٱلْمَقْبُولَةُ",
+          "transliteration": "walshshafa`atu almaqbulatu",
+          "translationEn": "and the admitted intercession.",
+          "startMs": 1054495,
+          "endMs": 1057159,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "رَبَّنَا آمَنَّا بِمَا أَنْزَلْتَ",
+          "transliteration": "rabbana amanna bima anzalta",
+          "translationEn": "O our Lord, we believe in that which You have sent down",
+          "startMs": 1057159,
+          "endMs": 1060031,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱتَّبَعْنَا ٱلرَّسُولَ",
+          "transliteration": "wattaba`na alrrasula",
+          "translationEn": "and we follow the Messenger;",
+          "startMs": 1060031,
+          "endMs": 1061863,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَٱكْتُبْنَا مَعَ ٱلشَّاهِدِينَ",
+          "transliteration": "faktubna ma`a alshshahidina",
+          "translationEn": "so, write our names among those who bear witness.",
+          "startMs": 1061863,
+          "endMs": 1064588,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا",
+          "transliteration": "rabbana la tuzigh qulubana ba`da idh hadaytana",
+          "translationEn": "Our Lord, cause not our hearts to stray after You have guided us,",
+          "startMs": 1064588,
+          "endMs": 1069111,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً",
+          "transliteration": "wa hab lana min ladunka rahmatan",
+          "translationEn": "and bestow upon us mercy from Your Presence.",
+          "startMs": 1069111,
+          "endMs": 1071783,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "إِنَّكَ أَنْتَ ٱلْوَهَّابُ",
+          "transliteration": "innaka anta alwahhabu",
+          "translationEn": "Lo! You, only You, are the Bestower.",
+          "startMs": 1071783,
+          "endMs": 1074796,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ رَبِّنَا",
+          "transliteration": "subhana rabbina",
+          "translationEn": "Glory be to our Lord",
+          "startMs": 1074796,
+          "endMs": 1076535,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "إِنْ كَانَ وَعْدُ رَبِّنَا لَمَفْعُولاًَ",
+          "transliteration": "in kana wa`du rabbina lamaf`ulan",
+          "translationEn": "for in fact the promise of our Lord immediately takes effect.",
+          "startMs": 1076535,
+          "endMs": 1080015,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا وَلِيَّ ٱللَّهِ",
+          "transliteration": "ya waliyya allahi",
+          "translationEn": "O vicegerent of Allah!( )",
+          "startMs": 1080015,
+          "endMs": 1082802,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "إِنَّ بَيْنِي وَبيْنَ ٱللَّهِ عَزَّ وَجَلَّ ذُنُوباً",
+          "transliteration": "inna bayni wa bayna allahi `azza wa jalla dhunuban",
+          "translationEn": "There stand between me and Allah the Almighty and All-majestic, sins",
+          "startMs": 1082802,
+          "endMs": 1087791,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لَا يَأْتِي عَلَيْهَا إِلَّا رِضَاكُمْ",
+          "transliteration": "la ya'ti `alayha illa ridakum",
+          "translationEn": "that cannot be demolished except by attaining your satisfaction.",
+          "startMs": 1087791,
+          "endMs": 1091263,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَبِحَقِّ مَنِ ٱئْتَمَنَكُمْ عَلَىٰ سِرِّهِ",
+          "transliteration": "fabihaqqi man i'tamanakum `ala sirrihi",
+          "translationEn": "Therefore, [I beseech you] in the name of the One Who has entrusted you with His secret,",
+          "startMs": 1091263,
+          "endMs": 1094791,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱسْتَرْعَاكُمْ أَمْرَ خَلْقِهِ",
+          "transliteration": "wastar`akum amra khalqihi",
+          "translationEn": "assigned you to supervise the affairs of His creatures,",
+          "startMs": 1094791,
+          "endMs": 1097687,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَقَرَنَ طَاعَتَكُمْ بِطَاعَتِهِ",
+          "transliteration": "wa qarana ta`atakum bita`atihi",
+          "translationEn": "and attached the obedience to Him with the obedience to you,",
+          "startMs": 1097687,
+          "endMs": 1100807,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لَمَّا ٱسْتَوْهَبْتُمْ ذُنُوبِي",
+          "transliteration": "lamma istawhabtum dhunubi",
+          "translationEn": "to (please) endue me with the favor of absolving my sins",
+          "startMs": 1100807,
+          "endMs": 1104319,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكُنْتُمْ شُفَعَائِي",
+          "transliteration": "wa kuntum shufa`a'i",
+          "translationEn": "and to be my intercessors,",
+          "startMs": 1104319,
+          "endMs": 1106863,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَإِنِّي لَكُمْ مُطِيعٌ",
+          "transliteration": "fa'inni lakum muti`un",
+          "translationEn": "for I am obedient to you.",
+          "startMs": 1106863,
+          "endMs": 1108113,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَنْ أَطَاعَكُمْ فَقَدْ أَطَاعَ ٱللَّهَ",
+          "transliteration": "man ata`akum faqd ata`a allaha",
+          "translationEn": "He who obeys you has in fact obeyed Allah,",
+          "startMs": 1108113,
+          "endMs": 1112844,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَنْ عَصَاكُمْ فَقَدْ عَصَىٰ ٱللَّهَ",
+          "transliteration": "wa man `asakum faqad `asa allaha",
+          "translationEn": "he who disobeys you has in fact disobeyed Allah,",
+          "startMs": 1112844,
+          "endMs": 1115592,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَنْ أَحَبَّكُمْ فَقَدْ أَحَبَّ ٱللَّهَ",
+          "transliteration": "wa man ahabbakum faqad ahabba allaha",
+          "translationEn": "he who loves you has in fact loved Allah,",
+          "startMs": 1115592,
+          "endMs": 1119890,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَنْ أَبْغَضَكُمْ فَقَدْ أَبْغَضَ ٱللَّهَ",
+          "transliteration": "wa man abghadakum faqad abghada allaha",
+          "translationEn": "and he who hates you has in fact hated Allah.",
+          "startMs": 1119890,
+          "endMs": 1122578,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي لَوْ وَجَدْتُ شُفَعَاءَ",
+          "transliteration": "allahumma inni law wajadtu shufa`a'a",
+          "translationEn": "O Allah, had I known interceders",
+          "startMs": 1122578,
+          "endMs": 1126351,
+          "meal": "Allah'ım! Eğer ben Muhammed ve onun seçkin ve beğenilmiş Ehl-i Beyt'inden sana daha yakın olan birisini bilseydim onu sana şefaatçi kılardım. Öyleyse kendi üzerine farz kıldığın onların hakkı hürmetine Sen'den istiyorum ki ben, onları ve onların haklarını tanıyanlardan kıl ve onların şefaatiyle merhamete kavuşanlardan kıl. Sen merhametlilerin en merhametlisisin. Ey Allah! Muhammed ve onun pâk Ehl-i Beyt'ine rehmet ve çok selam gönder. Allah bize yeter, O ne güzel sahiptir.",
+          "mealStatus": "matched"
+        },
+        {
+          "arabic": "أَقْرَبَ إِلَيْكَ مِنْ مُحَمِّد وَأَهْلِ بَيْتِهِ",
+          "transliteration": "aqraba ilayka min muhammadin wa ahli baytihi",
+          "translationEn": "that are closer to You than Muhammad and his Household",
+          "startMs": 1126351,
+          "endMs": 1130088,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلْأَخْيَارِ ٱلْأَئِمَّةِ ٱلْأَبْرَارِ",
+          "transliteration": "al-akhyari al-a'immati al-abrari",
+          "translationEn": "the virtuous and pious Imams,",
+          "startMs": 1130088,
+          "endMs": 1133847,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لَجَعَلْتُهُمْ شُفَعَائِي",
+          "transliteration": "laja`altuhum shufa`a'i",
+          "translationEn": "I would have chosen them as my intercessors.",
+          "startMs": 1133847,
+          "endMs": 1136359,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَبِحَقِّهِمُ ٱلَّذِي أَوْجَبْتَ لَهُمْ عَلَيْكَ",
+          "transliteration": "fabihaqqihim alladhi awjabta lahum `alayka",
+          "translationEn": "So, [I beseech You] in the name of their Right that You have made obligatory upon You,",
+          "startMs": 1136359,
+          "endMs": 1139968,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَسْأَلُكَ أَنْ تُدْخِلَنِي فِي جُمْلَةِ ٱلْعَارِفِينَ بِهِمْ وَبِحَقِّهِمْ",
+          "transliteration": "as'aluka an tudkhilani fi jumlati al`arifina bihim wa bihaqqihim",
+          "translationEn": "(please) include me with the group of those who recognize their Right and them",
+          "startMs": 1139968,
+          "endMs": 1146184,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَفِي زُمْرَةِ ٱلْمَرْحُومِينَ بِشَفَاعَتِهِمْ",
+          "transliteration": "wa fi zumrati almarhumina bishafa`atihim",
+          "translationEn": "and with the assembly of those who are shown mercy owing to their (i.e. Muhammad and his Household) intercession.",
+          "startMs": 1146184,
+          "endMs": 1151079,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "إِنَّكَ أَرْحَمُ ٱلرَّاحِمِينَ",
+          "transliteration": "innaka arhamu alrrahimina",
+          "translationEn": "Verily, You are the most merciful of all those who show mercy.",
+          "startMs": 1151079,
+          "endMs": 1153351,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَصَلَّىٰ ٱللَّهُ عَلَىٰ مُحَمَّدٍ وَآلِهِ ٱلطَّاهِرينَ",
+          "transliteration": "wa salla allahu `ala muhammadin wa alihi alttahirina",
+          "translationEn": "May Allah send blessings upon Muhammad and his immaculate Household",
+          "startMs": 1153351,
+          "endMs": 1158132,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَسَلَّمَ تَسْلِيماً كَثِيراً",
+          "transliteration": "wa sallama tasliman kathiran",
+          "translationEn": "and send His thorough peace upon them.",
+          "startMs": 1158132,
+          "endMs": 1161696,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَحَسْبُنَا ٱللَّهُ وَنِعْمَ ٱلْوَكِيلُ",
+          "transliteration": "wa hasbuna allahu wa ni`ma alwakilu",
+          "translationEn": "Allah is Sufficient for us! Most Excellent is He in Whom we trust.",
+          "startMs": 1161696,
+          "endMs": 1173120,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

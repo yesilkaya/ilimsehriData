@@ -1,0 +1,183 @@
+{
+  "id": "sahifa-baqariya-section-1",
+  "title": "Instruction Block",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-1.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-e4e79f9ce1f2",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Tasbih of Allah - Subhanal Khaliq (Sahifa Baqariya : Dua 1)",
+      "lines": [
+        {
+          "arabic": "سُبْحَانَ الْخَالِقِ الْبَارِئِ",
+          "transliteration": "Subḥānaal khāliqialbāriʾ",
+          "translationEn": "Glory be to the Creator, the Originator.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ الْقَادِرِ الْمُقْتَدِرِ",
+          "transliteration": "Subḥānaal qādirial muqtadir",
+          "translationEn": "Glory be to the All Powerful, the Absolutely Sovereign.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ الْبَاعِثِ الْوَارِثِ",
+          "transliteration": "Subḥānaalbāʿithialwārith",
+          "translationEn": "Glory be to the One who resurrects and inherits all.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ مَنْ خَضَعَتْ لَهُ الْأَشْيَاءُ",
+          "transliteration": "Subḥānamankhaḍaʿatlahual‑ashyāʾ",
+          "translationEn": "Glory be to the One to whom all things submit.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ مَنْ يُسَبِّحُ الرَّعْدُ بِحَمْدِهِ، وَالْمَلَائِكَةُ مِنْ خِيفَتِهِ",
+          "transliteration": "Subḥānamanyusabbiḥuar‑raʿdubi‑ḥamdih,wal‑malāʾikatuminkhīfatih",
+          "translationEn": "Glory be to the One whom thunder glorifies with His praise, and the angels out of awe of Him.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ اللَّهِ الْعَظِيمِ وَبِحَمْدِهِ",
+          "transliteration": "SubḥānaAllāhial‑ʿaẓīmwabi‑ḥamdih",
+          "translationEn": "Glory be to Allah, the Magnificent, and all praise is His.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Subhana man Huwa Baqin La Yafna (Sahifa Baqariya : Dua 2)",
+      "lines": [
+        {
+          "arabic": "سُبْحَانَ مَنْ هُوَ بَاقٍ لَا يَفْنَى",
+          "transliteration": "Subḥānamanhuwabāqinlāyafnā",
+          "translationEn": "Glory be to the One who remains and never perishes.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ مَنْ هُوَ عَالِمٌ...",
+          "transliteration": "Subḥānamanhuwaʿālim...",
+          "translationEn": "Glory be to the One who is All‑Knowing…",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Tasbih al-Tawhid - Subhana man lam Yazal (Sahifa Baqariya : Dua 3)",
+      "lines": [
+        {
+          "arabic": "سُبْحَانَ مَنْ لَمْ يَزَلْ وَلَا يَزَالُ فَرْدًا صَمَدًا لَمْ يَتَّخِذْ صَاحِبَةً وَلَا وَلَدًا",
+          "transliteration": "Subḥānamanlamyazalwalāyazālufardanṣamadan,lamyattakhidhṣāḥibatanwalāwaladan",
+          "translationEn": "Glory be to the One who has always been and will always be—the One, the Eternal Refuge—who has not taken a companion nor a child.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Qunut with Turbat al-Husayn (for Healing) (Sahifa Baqariya : Dua 4)",
+      "lines": [
+        {
+          "arabic": "سُبْحَانَ اللَّهِ مَلِكِ السَّمَاوَاتِ السَّبْعِ وَالْأَرَضِينَ السَّبْعِ وَمَا فِيهِنَّ وَمَا بَيْنَهُنَّ",
+          "transliteration": "SubḥānaAllāhimalikias‑samāwātias‑sabʿwaal‑arāḍīnaas‑sabʿ,wamāfīhinnawamābaynahunna",
+          "translationEn": "Glory be to Allah, the King of the seven heavens and the seven earths, and all that is within them and between them.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ رَبِّ الْعَرْشِ الْعَظِيمِ",
+          "transliteration": "Subḥānarabbial‑ʿarshial‑ʿaẓīm",
+          "translationEn": "Glory be to the Lord of the Mighty Throne.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَصَلَّى اللَّهُ عَلَى مُحَمَّدٍ وَآلِهِ",
+          "transliteration": "WaṣallāAllāhuʿalāMuḥammadinwaālihi",
+          "translationEn": "May Allah send blessings upon Muhammad and his family.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَسَلَّمَ تَسْلِيمًا",
+          "transliteration": "Wasallamataslīman",
+          "translationEn": "And grant them perfect peace.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَسَلَامٌ عَلَى الْمُرْسَلِينَ",
+          "transliteration": "Wasalāmunʿalāal‑mursalīn",
+          "translationEn": "Peace be upon the messengers.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+          "transliteration": "Wal‑ḥamdulillāhirabbial‑ʿālamīn",
+          "translationEn": "And all praise belongs to Allah, Lord of all worlds.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

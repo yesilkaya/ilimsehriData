@@ -1,0 +1,170 @@
+{
+  "id": "sunday-rites-taqeeb--dua-10",
+  "title": "Pazar dua ve ziyaretleri",
+  "category": "dua",
+  "description": "",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sunday-rites-taqeeb.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/saturday-tasbih.mp3",
+    "reciter": "saturday tasbih"
+  },
+  "reciter": "saturday tasbih",
+  "version": "1-3dd4464568ec",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 178077,
+  "purposes": [],
+  "recommendedDays": [
+    "saturday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Sunday Tasbih",
+      "lines": [
+        {
+          "arabic": "سُبْحَانَ مَنْ مَلَأَ الدَّهْرَ قُدْسُهُ",
+          "transliteration": "subhaana mam-mala'ad-dahra qudsuh",
+          "translationEn": "Glory be to him, who fulfilled the time with his holiness.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ مَنْ يَغْشَى الْأَبَدَ نُورُهُ",
+          "transliteration": "subhaana may-yaghshal-abada nooruh",
+          "translationEn": "Glory be to him, who his light covers the unlimited times.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ مَنْ أَشْرَقَ كُلَّ شَيْ‏ءٍ ضَوْؤُهُ",
+          "transliteration": "subhaana man ashraqa kulla shay'in daw'uh",
+          "translationEn": "Glory be to you who his light shines upon everything.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ مَنْ يُدَانُ بِدِينِهِ كُلُّ دِينٍ وَ لَا يُدَانُ بِغَيْرِ دِينِهِ",
+          "transliteration": "subhaana may-yudaanu bi-deenihee kullu deeniw-wa laa yudaanu bi-ghayri deenih",
+          "translationEn": "Glory be to him who every religion has admitted to his religion and do not admit to others.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ مَنْ قَدَرَ بِقُدْرَتِهِ كُلَّ قَدَرٍ وَ لَا يَقْدِرُ أَحَدٌ قَدْرَهُ",
+          "transliteration": "subhaana man qadara bi-qudratihee kulla qadariw-wa laa yaqdiru ahadun qadrah",
+          "translationEn": "Glory be to him who decreed with his power every fate, and no one can decree his fate.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ مَنْ لَا يُوصَفُ عِلْمُهُ",
+          "transliteration": "subhaana mal-laa yoosafu 'ilmuh",
+          "translationEn": "Glory be to him who; His knowledge can not be described.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ مَنْ لَا يَعْتَدِي عَلَى أَهْلِ مَمْلَكَتِهِ",
+          "transliteration": "subhaana mal-laa ya'tadee 'alaa ahli mamlakatih",
+          "translationEn": "Glory be to Him Who does not transgress against the inhabitants of his Kingdom!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ مَنْ لَا يَأْخُذُ أَهْلَ الْأَرْضِ بِأَلْوَانِ الْعَذَابِ",
+          "transliteration": "subhaana mal-laa ya'khudhu ahlal-ardi bi-alwaanil-'adhaab",
+          "translationEn": "Glory be to him who does not chastise the people of the earth with various punishments.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ الرَّءُوفِ الرَّحِيمِ",
+          "transliteration": "subhaanar-ra'oofir-raheem",
+          "translationEn": "Glory be to Him who is kind and Merciful.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ مَنْ هُوَ مُطَّلِعٌ عَلَى خَزَائِنِ الْقُلُوبِ",
+          "transliteration": "subhaana man huwa muttali'un 'alaa khazaa'inil-quloob",
+          "translationEn": "Glory be to him who is aware of the hearts' treasuries.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ مَنْ يُحْصِي عَدَدَ الذُّنُوبِ",
+          "transliteration": "subhaana may-yuhsee 'adadadh-dhunoob",
+          "translationEn": "Glory be to Him Who knows the exact count of the sins!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ مَنْ لَا تَخْفَى عَلَيْهِ خَافِيَةٌ فِي الْأَرْضِ وَ لَا فِي السَّمَاءِ",
+          "transliteration": "subhaana mal-laa takhfaa 'alayhi khaafiyatun feel-ardi wa laa fees-samaa'",
+          "translationEn": "Glory be to him who does not deceive those who do everything in secret, in earth or heavens.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ رَبِّيَ الْوَدُودِ",
+          "transliteration": "subhaana rabbiyal-wadood",
+          "translationEn": "Glory be to the Loving Lord!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ الْفَرْدِ الْوَتْرِ",
+          "transliteration": "subhaanal-fardil-watr",
+          "translationEn": "Glory be to the Unique Single!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ الْعَظِيمِ الْأَعْظَمِ‏",
+          "transliteration": "subhaanal-'azeemil-a'zam",
+          "translationEn": "Glory be to the Greatest Great!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

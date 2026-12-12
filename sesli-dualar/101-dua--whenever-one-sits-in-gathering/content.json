@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--whenever-one-sits-in-gathering",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "According to Imam Ja'far-e-Sadiq (a.s.) God has asked the son of Adam to remember Him in the gathering, which is a lot better than his gathering. In another tradition the Imam (a.s.) has stated The God has said that a person who remembered by Him in the gathering of Angles. According to Imam Muhammed Baqir (a.s.) A person who wants to give a full account and be rewarded on the Day of Judgement, should recite the following ayats (verses) wherever he sits in a gathering.",
+  "imam": "Imam Jafar Sadiq (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-d65f10272822",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "evlat"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Whenever one sits in gathering",
+      "lines": [
+        {
+          "arabic": "سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُوْنَ. وَ سَلَامٌ عَلَى الْمُرْسَلِيْنَ. وَالْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِيْنَ.",
+          "transliteration": "Subhaana rabbeka rabbil 'izzate 'ammaa yasefoon. Wa salaamun 'alal mursaleena. Wal hamdo lillaahi rabbil 'aalameen.",
+          "translationEn": "Hallowed is thy Lord, the Lord of Majesty, far above from that which they ascribe (unto Him) And peace be upon the prophet. And all praise is God's the Lord of the worlds.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

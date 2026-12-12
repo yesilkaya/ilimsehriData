@@ -1,0 +1,45 @@
+{
+  "id": "101-dua--dua-for-all-night-ibadat",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "The Holy prophet (s.a.w.a.) Said, \"Whoever recites the following verses of Surah Aal-e-Imraan (3: 190-194) every night then he gets the reward of the whole night's Ibadat.",
+  "imam": "Prophet Muhammad (saw)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-f1bb831df2e4",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "ahiret",
+    "huzur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for all Night Ibadat",
+      "lines": [
+        {
+          "arabic": "اِنَّ فِىْ خَلْقِ السَّمَاوَاتِ وَالْاَرْضِ وَاخْتِلاَفِ الَّيْلِ وَالنَّهَارِ لَاٰيَاتٍ لّاُِولِى الْاَلْبَابِ. الَّذِيْنَ يَذْكُرُوْنَ اللهَ قِيَامًا وَّ قُعُوْدًا وَّ عَلٰي جُنُوْبِهِمْ وَ يَتَفَكَّرُوْنَ فِى خَلْقِ السَّمَاوَاتِ وَالْاَرْضِ، رَبَّنَا مَا خَلَقْتَ هٰذَا بَاطِلاً، سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ. رَبَّنَآ اِنَّكَ مَنْ تُدْخِلِ النَّارَ فَقَدْ اَخْزَيْتَهٗ، وَمَا لِلظَّالِمِيْنَ مِنْ اَنْصَارٍ. رَبَّنَآ اِنَّنَا سَمِعْنَا مُنَادٍيًا يُّنَادِىْ لِلْاِيْمَانِ اَنْ اٰمِنُوْا بِرَبِّكُمْ فَاٰمَنَّا، رَبَّنَا فَاغْفِرْ لَنَا ذُنُوْبَنَا وَ كَفِّرْعَنَّا سَيِّاٰتِنَا وَ تَوَفَّنَا مَعَ الْاَبْرَارِ. رَبَّنَا وَ اٰتِنَا مَا وَعَدْتَّنَا عَلٰي رُسُلِكَ وَلاَ تُخْزِنَا يَوْمَ الْقِيَامَةِ، اِنَّكَ لاَ تُخْلِفُ الْمِيْعَادَ.",
+          "transliteration": "Inna fee khalqis samaawaate wal-arze wakhtelaafil layle wan-nahaare la-aayaatil le-oolil albaab. Allazeena yazkoroonal laaha qiyaaman wa qu'oodan wa 'alaa jonoobehim wa yatafakkaroona fee khalqis samaawaate wal-arze, rabbanaa maa khalaqta haazaa baatelaa, subhaanaka faqenaa 'azaaban naar. Rabbanaa innaka man tudkhelin naara faqad akhzaytahu, wa maa liz-zaalemeena min ansaar. Rabbanaa innanaa same'naa monaadeyayn yonaadee lil-eemaane an aamenoo be-rabbekum fa-aamannnaa, rabbanaa fagh-fir lanaa zonoobanaa wa kaffir 'annaa sayye-aatenaa wa tawaffanaa ma'al abraar. Rabbanaa wa aatenaa maa wa'adtanaa 'alaa rosoleka wa laa tukhzenaa yawmal qeyaamate, innaka laa tukhleful me'aad.",
+          "translationEn": "Verily, in the creations of the heavens and the earth and the alternation of the night and day, there are signs for men who possess wisdom. Those who remember Allah standing and sitting and reclining on their sides and think (seriously) in die creation of the heaven and the earth: saying O Our Lord! Thou hast not created (all) this in vain! Glory be to Thee! Save us then from the torment of the (Hell) fire. O Our Lord! Whomsoever Thou causeth to enter the (Hell) fire, surely Thou hast put him to disgrace: there is not, for the unjust, any of the helpers, O Our Lord! We have indeed heard the voice of a crier (Prophet), calling (us) unto faith, saying Believe ye in your Lord! And we did believe. Our Lord! Therefore Forgive us then our sins and remove away from us our evil deeds, and cause us to die with die virtuous ones. O Our Lord! And give us what Thou didst promise us through Thy messengers, and disgrace us not on the Day of Resurrection: Verily, Thou breakest not Thy Promise.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "sahifa-baqariya-section-7--dua-35",
+  "title": "Dua for Protection from All Directions (Sahifa Baqariya : Dua 35)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-7.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-7d40e1813d73",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for Protection from All Directions (Sahifa Baqariya : Dua 35)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ وَمِنْ خَلْفِي",
+          "transliteration": "Allāhumma iḥfaẓnī min bayni yadayya wa min khalfī",
+          "translationEn": "O Allah, protect me from before me and from behind me.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعَنْ يَمِينِي وَعَنْ شِمَالِي وَمِنْ فَوْقِي",
+          "transliteration": "Wa ʿan yamīnī wa ʿan shimālī wa min fawqī",
+          "translationEn": "From my right and from my left, and from above me.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي",
+          "transliteration": "Wa aʿūdhu bi‑ʿaẓamatika an ughtāla min taḥtī",
+          "translationEn": "And I seek refuge in Your Majesty from being taken unaware from beneath me.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

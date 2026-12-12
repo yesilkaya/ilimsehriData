@@ -1,0 +1,53 @@
+{
+  "id": "sahifa-baqariya-section-3--dua-10",
+  "title": "Sana - Innaka Tara wa La Tura (Sahifa Baqariya : Dua 10)",
+  "category": "dua",
+  "description": "(Partial / Incomplete Dua - Text truncated in source.)",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-3.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-824d83dfb08e",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "huzur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Sana - Innaka Tara wa La Tura (Sahifa Baqariya : Dua 10)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنَّكَ تَرى وَلَا تُرى",
+          "transliteration": "Allāhumma innaka tarā wa lā turā",
+          "translationEn": "O Allah, indeed You see and are not seen.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَنْتَ بِالْمَنْظَرِ الْأَعْلَى ...",
+          "transliteration": "Wa anta bi‑l‑manẓari al‑aʿlā ...",
+          "translationEn": "And You are in the highest station of perception …",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

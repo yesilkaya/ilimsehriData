@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--dua-to-be-recited-at-the-time-of-going-to-market",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "According to Imam Muhammad Baqir (a.s.) if a person goes to the market in the morning and afternoons and says: When he reaches the market, then God will appoint an angel look after him and his merchandise until he returns home. That angel says, \"Today you have saved yourself from the mischief of the market and those frequent it and you have gained their good will\".",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-36e3c739a1bc",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "rizik"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua to be Recited at the Time of Going to Market",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ اِنِّيْۤ اَسْئَلُكَ مِنْ خِيْرِهَا وَ خَيْرِ اَهْلِهَا.",
+          "transliteration": "Allaahumma innee as-aloka min khayrehaa wa khayre ahlehaa.",
+          "translationEn": "O Allah! I seek you benefits for this bazar and those who through it.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

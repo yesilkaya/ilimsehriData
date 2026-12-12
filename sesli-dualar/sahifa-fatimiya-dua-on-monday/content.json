@@ -1,0 +1,89 @@
+{
+  "id": "sahifa-fatimiya-dua-on-monday",
+  "title": "Dua of Sayeda Fatima (sa) for Monday",
+  "category": "dua",
+  "description": "",
+  "imam": "Lady Fatima Zahra (sa)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-on-monday.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/Fatima/fatima29.mp3",
+    "reciter": "fatima29"
+  },
+  "reciter": "fatima29",
+  "version": "1-0082d8906842",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 69420,
+  "purposes": [],
+  "recommendedDays": [
+    "monday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-fatimiyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua of Sayeda Fatima (sa) for Monday",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ اِنِّيْ اَسْاَلُكَ قُوَّةً فِيْ عِبَادَتِكَ،",
+          "transliteration": "allaahumma innee as-aloka quwwatan fee e’baadateka",
+          "translationEn": "O God, I ask You for the strength to worship (You),",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ تَبَصُّرًا فِيْ كِتَابِكَ،",
+          "transliteration": "wa tabassoran fee ketaabeka,",
+          "translationEn": "insight of book (Quran),",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ فَهْمًا فِيْ حُكْمِكَ،",
+          "transliteration": "wa fahman fee hukmeka,",
+          "translationEn": "cognizance of religious laws",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَ اٰلِ مُحَمَّدٍ،",
+          "transliteration": "allaahumma salle a’laa mohammadin wa aale mohammadin,",
+          "translationEn": "O Allah, bless Muhammad and the progeny of Muhammad",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ لَا تَجْعَلِ الْقُرْاٰنَ بِنَا مَاحِلًا وَ الصِّرَاطَ زَائِلًا،",
+          "transliteration": "wa laa taj-a’lil quraana benaa maahelan was seraata zaaelan,",
+          "translationEn": "and do not make the Quran distant from us and the Siraat as downfall for us",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ومُحَمَّدًا ﷺ عَنَّا مُوَلِّيًا.",
+          "transliteration": "wa mohammadan sallal laaho a’layhe wa aalehi a’nnaa mowalleyan.",
+          "translationEn": "and His Eminence, Muhammad as one, who turns away from us.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--for-all-purposes",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "There is a tradition in the book al-Kafi that Mohammad bin Muslim said, \"Once I asked one of the Imams to teach me some Dua for the fulfilment of desire.\" And Imam (a.s.) said, \"Why are you unware of \"Adoa al-Ilhaah\" why don't you recite it for your purpose?\" I asked, \"Which is it?\" And Imam (a.s.) recited the following Dua: Recite Durood and humbly supplicate before Almighty; InshaAllah your desire will be surely fulfilled",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-481ac39fc621",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "hacet"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For all purposes",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ رَبَّ السَّمَاوَاتِ السَّبْعِ وَ مَا بَيْنَهُنَّ وَ رَبَّ الْعَرْشِ الْعَظِيْمِ وَ رَبَّ جَبْرَئِيْلَ وَ مِيْكَـائِيْلَ وَ إِسْرَافِيْلَ وَ رَبَّ الْقُرْآنِ الْعَظِيْمِ وَ رَبَّ مُحَمَّدٍ خَاتَمِ النَّبِيِّيْنَ إِنِّي أَسْأَلُكَ بِالَّذِيْ تَقُوْمُ بِهِ السَّمَآءَ وَ بِهٖ تَقُوْمُ الْأَرْضَ وَ بِهٖ تُفَرِّقُ بَيْنَ الْجَمْعِ وَ بِهٖ تَجْمَعُ بَيْنَ الْمُتَفَرِّقِ وَ بِهٖ تَرْزُقُ الْأَحْيَآءَ وَ بِهٖ أَحْصَيْتَ عَدَدَ الرِّمَالِ وَ وَزْنَ الْجِبَالِ وَ كَيْلَ الْبُحُوْرِ.",
+          "transliteration": "Allaahumma rabbas samaawaatis sab'i wa maa baynahunna wa rabbal 'arshil 'azeeme wa rabba jabra-eela wa Meekaa'eela wa israafeela wa rabbal qur-aanil 'azeeme wa rabba Muhammadin khaatamin nabiyyeena innee as-aloka bil-lazee taqoomo behis samaaa-a wa behi taqoomul arza wa behi tofarreqo baynal jam'e wa behi tajma'o baynal motafarreqe wa behitarzoqul ahyaaa-a wa behi ahsayta 'adadar remaale wa waznal jebaale wa kaylal bohoore.",
+          "translationEn": "O Allah! the Lord of the seven heavens and whatever is between them the Lord of the Great throne; the Lord of Jibraeel, Meekaeel and Israfeel; the lord of the Great Quran; and the Lord of Muhammad the seal of the Prophets. I beseech Thee through Him by whose command the gathering is dispersed, and the scattered are gathered; the living are provided subsistence, the number of sand particles is counted, the weight of the mountains (is known) and the quantity of the Ocean water (is comprehended).",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

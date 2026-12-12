@@ -1,0 +1,42 @@
+{
+  "id": "101-dua--dua-for-not-getting-afraid-in-sleep",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "According to Imam Ja'far-e-Sadiq (a.s.) A person who gets afraid in sleep should recite the following ten times before going to bed. And should recite Tasbeeh of Hazrat Fatimah (a.s.) It is quoted in Tibbul Aimma that such a person should also recite ayatul Kursi and Qul Howallah .",
+  "imam": "Imam Jafar Sadiq (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-93bb581ba718",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for not getting afraid in sleep",
+      "lines": [
+        {
+          "arabic": "لَا إِلٰهَ إِلَّا اللَّهُ وَحْدَهٗ لَا شَرِيْكَ لَهٗ لَهُ الْمُلْكُ وَ لَهُ الْحَمْدُ يُحْيِيْ وَ يُمِيْتُ وَ يُمِيْتُ وَ يُحْيِيْ وَ هُوَ حَيٌّ لَا يَمُوْتُ",
+          "transliteration": "Laa elaaha illal laaho wahdahu laa sahreeka lahu lahul mulko wa lahul hamdo yohyee wa yomeeto wa yomeeto wa yohyee wa howa hayyun laa yamooto.",
+          "translationEn": "There is no Lord except Allah: He is such a One Who has no partner and holds the power of the life and death of His creatures and Himself is such a Being Who never dies.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "sahifa-baqariya-section-5--dua-21",
+  "title": "Dua of Self-Humility and Divine Worthiness (Sahifa Baqariya : Dua 21)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-5.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-a4bb0d670ba1",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "bagislanma",
+    "hacet"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua of Self-Humility and Divine Worthiness (Sahifa Baqariya : Dua 21)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنْ تُعَذِّبْنِي فَأَهْلُ ذٰلِكَ أَنَا",
+          "transliteration": "Allāhumma in tuʿadhdhibnī fa‑ahl dhālika anā",
+          "translationEn": "O Allah, if You punish me — then I am deserving of that.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَإِنْ تَغْفِرْ لِي فَأَهْلُ ذٰلِكَ أَنْتَ",
+          "transliteration": "Wa in taghfir lī fa‑ahl dhālika anta",
+          "translationEn": "And if You forgive me — then You are deserving of that.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

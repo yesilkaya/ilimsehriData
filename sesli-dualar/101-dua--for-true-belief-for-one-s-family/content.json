@@ -1,0 +1,46 @@
+{
+  "id": "101-dua--for-true-belief-for-one-s-family",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "If the following Dua is recited once every Wajib (obligatory) prayer his wife and children will become true believers.",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-49f2378dd673",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "evlilik",
+    "evlat",
+    "huzur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For true belief for one's family",
+      "lines": [
+        {
+          "arabic": "رَبَّنَا هَبْ لَنَا مِنْ اَزْوَاجِنَا وَ ذُرِّيَّاتِنَا قُرَّةَ اَعْيُنٍ وَّ اجْعَلْنَا لِلْمُتَّقِيْنَ اِمَامًا.",
+          "transliteration": "Rabbanaa hab lanaa min azwaajenaa wa zurriyyaatenaa qurrata a'yunin waj'alnaa lil-muttaqeena emaamaa.",
+          "translationEn": "O our Lord! Grant us from our wives and our offsprings, the joy of our eyes, and make us for the pious ones.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1257 @@
+{
+  "id": "dua-yastasheer",
+  "title": "Dua Yastasheer",
+  "category": "dua",
+  "description": "Imam `Ali Amir al-Mu'minin (`a) said, “The Messenger of Allah (`a) taught me this supplication and ordered me to say it under all circumstances - sorrow and joy.",
+  "imam": "Imam Ali (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/dua-yastasheer.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/Dua%20Yastasheer%20-%20Dr%20Usama.mp3",
+    "reciter": "Dua Yastasheer Dr Usama"
+  },
+  "reciter": "Dua Yastasheer Dr Usama",
+  "version": "1-8fc5b0248186",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 441809,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-aleviyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua Yastasheer",
+      "lines": [
+        {
+          "arabic": "الْحَمْدُ لِلَّهِ ٱلَّذِي",
+          "transliteration": "alhamdu lillahi alladhi",
+          "translationEn": "All praise is due to Allah.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لاَ إِلٰهَ إِلاَّ هُوَ",
+          "transliteration": "la ilaha illa huwa",
+          "translationEn": "There is no god but He,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلْمَلِكُ ٱلْحَقُّ ٱلْمُبِينُ",
+          "transliteration": "almaliku alhaqqu almubinu",
+          "translationEn": "the True, Manifest King.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلْمُدَبِّرُ بِلاَ وَزِيرٍ",
+          "transliteration": "almudabbiru bila wazirin",
+          "translationEn": "He is the Administrator without any minister",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ خَلْقٍ مِنْ عِبَادِهِ يَسْتَشِيرُ",
+          "transliteration": "wa la khalqin min `ibadihi yastashiru",
+          "translationEn": "and without consultation with any of his slaves.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلاوَّلُ غَيْرُ مَوْصُوفٍ",
+          "transliteration": "al-awwalu ghayru mawsufin",
+          "translationEn": "He is the First Who cannot be described.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلْبَاقِي بَعْدَ فَنَاءِ ٱلْخَلْقِ",
+          "transliteration": "walbaqi ba`da fana'i alkhalqi",
+          "translationEn": "He is Eternal after the annihilation of all creatures.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلْعَظِيمُ ٱلرُّبُوبِيَّةِ",
+          "transliteration": "al`azimu alrrububiyyati",
+          "translationEn": "He is the greatest Cherisher,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "نُورُ ٱلسَّمَاوَاتِ وَٱلارَضِينَ",
+          "transliteration": "nuru alssamawati wal-aradina",
+          "translationEn": "the Light of the heavens and the earth",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَفَاطِرُهُمَا وَمُبْتَدِعُهُمَا",
+          "transliteration": "wa fatiruhuma wa mubtadi`uhuma",
+          "translationEn": "and their Creator and Maker out of nothing.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "بِغَيْرِ عَمَدٍ خَلَقَهُمَا وَفَتَقَهُمَا فَتْقاً",
+          "transliteration": "bighayri `amadin khalaqahuma wa fataqahuma fatqan",
+          "translationEn": "He created both of them and separated them with a proper separation;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَقَامَتِ ٱلسَّمَاوَاتِ طَائِعَاتٍ بِامْرِهِ",
+          "transliteration": "faqamat alssamawatu ta'i`atin bi-amrihi",
+          "translationEn": "the heavens hence became stable in obedience to His command",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱسْتَقَرَّتِ ٱلارَضُونَ بِاوْتَادِهَا فَوْقَ ٱلْمَاءِ",
+          "transliteration": "wastaqarrat al-araduna bi-awtadiha fawqa alma'i",
+          "translationEn": "and the earths became fixed on the surface of the water with their pegs.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ثُمَّ عَلاَ رَبُّنَا فِي ٱلسَّمَاوَاتِ ٱلْعُلَىٰ",
+          "transliteration": "thumma `ala rabbuna fi alssamawati al`ula",
+          "translationEn": "Then, our Lord subdued the high heavens,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلرَحْمٰنُ عَلىٰ ٱلْعَرْشِ ٱسْتَوَىٰ",
+          "transliteration": "alrrahmanu `ala al`arshi istawa",
+          "translationEn": "the All-beneficent, ruled from the Throne.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لَهُ مَا فِي ٱلسَّمَاوَاتِ وَٱلارْضِ",
+          "transliteration": "lahu ma fi alssamawati wa ma fi al-ardi",
+          "translationEn": "Everything that is in the heavens and in the earth,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَا بَيْنَهُمَا وَمَا تَحْتَ ٱلثَّرَىٰ",
+          "transliteration": "wa ma baynahuma wa ma tahta alththara",
+          "translationEn": "and in between them and what is below the earth belongs to Him.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَانَاْ اشْهَدُ بِانَّكَ انتَ ٱللَّهُ",
+          "transliteration": "fa-ana ash-hadu bi'annaka anta allahu",
+          "translationEn": "So, I bear witness that You are verily Allah;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لاَ رَافِعَ لِمَا وَضَعْتَ",
+          "transliteration": "la rafi`a lima wada`ta",
+          "translationEn": "there is none to elevate what You may lower,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ وَاضِعَ لِمَا رَفَعْتَ",
+          "transliteration": "wa la wadi`a lima rafa`ta",
+          "translationEn": "none to lower what You may elevate,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ مُعِزَّ لِمَنْ اذْلَلْتَ",
+          "transliteration": "wa la mu`izza liman adhlalta",
+          "translationEn": "no one to exalt him whom You leave in disgrace,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ مُذِلَّ لِمَنْ اعْزَزْتَ",
+          "transliteration": "wa la mudhilla liman a`zazta",
+          "translationEn": "no one to bring into disgrace him whom You exalt,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ مَانِعَ لِمَا اعْطَيْتَ",
+          "transliteration": "wa la mani`a lima a`tayta",
+          "translationEn": "no one to prevent him upon whom You bestow Your favor,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ مُعْطِيَ لِمَا مَنَعْتَ",
+          "transliteration": "wa la mu`tiya lima mana`ta",
+          "translationEn": "and no one to bestow anything which You may withhold.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَانتَ ٱللَّهُ لاَ إِلٰهَ إِلاَّ انتَ",
+          "transliteration": "wa anta allahu la ilaha illa anta",
+          "translationEn": "You are Allah, there is no god but You;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "إِذْ لَمْ تَكُنْ سَمَاءٌ مَبْنِيَّةً",
+          "transliteration": "kunta idh lam takun sama'un mabniyyatun",
+          "translationEn": "You existed when there was neither stable sky,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ ارْضٌ مَدْحِيَّةً",
+          "transliteration": "wa la ardun madhiyyatun",
+          "translationEn": "nor broad earth,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ شَمْسٌ مُضِيئَةً",
+          "transliteration": "wa la shamsun mudi'atun",
+          "translationEn": "nor brilliant sun,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ لَيْلٌ مَظْلِمٌ",
+          "transliteration": "wa la laylun muzlimun",
+          "translationEn": "nor dark night,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ نَهَارٌ مُضِيءٌ",
+          "transliteration": "wa la naharun mudi'un",
+          "translationEn": "nor bright day",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ بَحْرٌ لُجِّيٌّ",
+          "transliteration": "wa la bahrun lujjiyyun",
+          "translationEn": "nor vast ocean,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ جَبَلٌ رَاسٍ",
+          "transliteration": "wa la jabalun rasin",
+          "translationEn": "nor stable mountain,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ نَجْمٌ سَارٍ",
+          "transliteration": "wa la najmun sarin",
+          "translationEn": "nor revolving planet,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ قَمَرٌ مُنِيرٌ",
+          "transliteration": "wa la qamarun munirun",
+          "translationEn": "nor luminous moon,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ رِيحٌ تَهُبُّ",
+          "transliteration": "wa la rihun tahubbu",
+          "translationEn": "nor blowing wind,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ سَحَابٌ يَسْكُبُ",
+          "transliteration": "wa la sahabun yaskubu",
+          "translationEn": "nor raining cloud,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ بَرْقٌ يَلْمَعُ",
+          "transliteration": "wa la barqun yalma`u",
+          "translationEn": "nor flashing lightning,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ رَعْدٌ يُسَبِّحُ",
+          "transliteration": "wa la ra`dun yusabbihu",
+          "translationEn": "nor praising thunder,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ رُوحٌ تَنَفَّسُ",
+          "transliteration": "wa la ruhun tanaffasu",
+          "translationEn": "nor breathing soul,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ طَائِرٌ يَطِيرُ",
+          "transliteration": "wa la ta'irun yatiru",
+          "translationEn": "nor flying bird,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ نَارٌ تَتَوَقَّدُ",
+          "transliteration": "wa la narun tatawaqqadu",
+          "translationEn": "nor blazing fire,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ مَاءٌ يَطَّرِدُ",
+          "transliteration": "wa la ma'un yattaridu",
+          "translationEn": "nor flowing water.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "كُنتَ قَبْلَ كُلِّ شَيْءٍ",
+          "transliteration": "kunta qabla kulli shay'in",
+          "translationEn": "You existed before the existence of all things,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكَوَّنتَ كُلَّ شَيْءٍ",
+          "transliteration": "wa kawwanta kulla shay'in",
+          "translationEn": "You created everything,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَقَدَرْتَ عَلَىٰ كُلِّ شَيْءٍ",
+          "transliteration": "wa qadarta `ala kulli shay'in",
+          "translationEn": "had power over everything,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱبْتَدَعْتَ كُلَّ شَيْءٍ",
+          "transliteration": "wabtada`ta kulla shay'in",
+          "translationEn": "and originated everything.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَاغْنَيْتَ وَافْقَرْتَ",
+          "transliteration": "wa aghnayta wa afqarta",
+          "translationEn": "You enriched some and reduced others to poverty,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَامَتَّ وَاحْيَيْتَ",
+          "transliteration": "wa amatta wa ahyayta",
+          "translationEn": "caused some to die and brought others to life,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَاضْحَكْتَ وَابْكَيْتَ",
+          "transliteration": "wa adhakta wa abkayta",
+          "translationEn": "and made some laugh and others weep.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعَلَىٰ ٱلْعَرْشِ ٱستَوَيْتَ",
+          "transliteration": "wa `ala al`arshi istawayta",
+          "translationEn": "Verily, You rule from the Throne.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَتَبَارَكْتَ يَا اللَّهُ وَتَعَالَيْتَ",
+          "transliteration": "fatabarakta ya allahu wa ta`alayta",
+          "translationEn": "Blessed and Exalted be You, O Allah.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "انتَ ٱللَّهُ ٱلَّذِي لاَ إِلٰهَ إِلاَّ انتَ",
+          "transliteration": "anta allahu alladhi la ilaha illa anta",
+          "translationEn": "You are Allah save Whom there is no god;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلْخَلاَّقُ ٱلْمُعِينُ",
+          "transliteration": "alkhallaqu almu`inu",
+          "translationEn": "the Creator and Supporter.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "امْرُكَ غَاِلبٌ",
+          "transliteration": "amruka ghalibun",
+          "translationEn": "Your Decree is overpowering,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعِلْمُكَ نَافِذً",
+          "transliteration": "wa `ilmuka nafidhun",
+          "translationEn": "Your Knowledge is operative,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكَيْدُكَ غَرِيبٌ",
+          "transliteration": "wa kayduka gharibun",
+          "translationEn": "Your strategy is wonderful,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَوَعْدُكَ صَادِقٌ",
+          "transliteration": "wa wa`duka sadiqun",
+          "translationEn": "Your promise is fulfilled,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَقَوْلُكَ حَقٌّ",
+          "transliteration": "wa qawluka haqqun",
+          "translationEn": "Your saying is true,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَحُكْمُكَ عَدْلٌ",
+          "transliteration": "wa hukmuka `adlun",
+          "translationEn": "Your judgment is fair,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكَلاَمُكَ هُدىٰ",
+          "transliteration": "wa kalamuka hudan",
+          "translationEn": "Your words are right guidance,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَوَحْيُكَ نُورٌ",
+          "transliteration": "wa wahyuka nurun",
+          "translationEn": "Your Revelation is light,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَرَحْمَتُكَ وَاسِعَةً",
+          "transliteration": "wa rahmatuka wasi`atun",
+          "translationEn": "Your mercy is all-inclusive,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعَفْوُكَ عَظِيمٌ",
+          "transliteration": "wa `afwuka `azimun",
+          "translationEn": "Your forgiveness is superb,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَفَضْلُكَ كَثِيرٌ",
+          "transliteration": "wa fadluka kathirun",
+          "translationEn": "Your grace is excessive,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعَطَاؤُكَ جَزِيلٌ",
+          "transliteration": "wa `ata'uka jazilun",
+          "translationEn": "Your gift is most abundant,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَحَبْلُكَ مَتِينٌ",
+          "transliteration": "wa habluka matinun",
+          "translationEn": "Your cord is strong,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَإِمْكَانُكَ عَتِيدٌ",
+          "transliteration": "wa imkanuka `atidun",
+          "translationEn": "Your ability is ever ready,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَجَارُكَ عَزِيزٌ",
+          "transliteration": "wa jaruka `azizun",
+          "translationEn": "Your protégé is supported,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَبَاسُكَ شَدِيدٌ",
+          "transliteration": "wa ba'suka shadidun",
+          "translationEn": "Your prowess is strong,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَكْرُكَ مَكِيدٌ",
+          "transliteration": "wa makruka makidun",
+          "translationEn": "and Your stratagem is entrapping.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "انتَ يَارَبِّ مَوْضِعُ كُلِّ شَكْوَىٰ",
+          "transliteration": "anta ya rabbi mawdi`u kulli shakwa",
+          "translationEn": "You, O my Lord, are the target of all complaints,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَحَاضِرُ كُلِّ مَلإٍ",
+          "transliteration": "wa hadiru kulli mala'in",
+          "translationEn": "the present in all gatherings,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَشَاهِدُ كُلِّ نَجْوَىٰ",
+          "transliteration": "wa shahidu kulli najwa",
+          "translationEn": "the witness of all confidential talks,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُنتَهَىٰ كُلِّ حَاجَةٍ",
+          "transliteration": "muntaha kulli hajatin",
+          "translationEn": "the ultimate goal of all requests,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُفَرِّجُ كُلِّ حُزْنٍ",
+          "transliteration": "mufarriju kulli huznin",
+          "translationEn": "the expeller of all sorrows,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "غِنَىٰ كُلِّ مِسْكِينٍ",
+          "transliteration": "ghina kulli miskinin",
+          "translationEn": "the affluence of every needy,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "حِصْنُ كُلِّ هَارِبٍ",
+          "transliteration": "hisnu kulli haribin",
+          "translationEn": "the stronghold for every refugee,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "امَانُ كُلِّ خَائِفٍ",
+          "transliteration": "amanu kulli kha'ifin",
+          "translationEn": "the security of every fearful,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "حِرْزُ ٱلضُّعَفَاءِ",
+          "transliteration": "hirzu alddu`afa'i",
+          "translationEn": "the shield of the weak,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "كَنْزُ ٱلْفُقَرَاءِ",
+          "transliteration": "kanzu alfuqara'i",
+          "translationEn": "the treasure for the indigent,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُفَرِّجُ ٱلْغَمَّاءِ",
+          "transliteration": "mufarriju alghamma'i",
+          "translationEn": "the destroyer of grief,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُعِينُ ٱلصَّالِحِينَ",
+          "transliteration": "mu`inu alssalihina",
+          "translationEn": "and the helper of the righteous.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ذٰلِكَ ٱللَّهُ رَبُّنَا لاَ إِلٰهَ إِلاَّ هُوَ",
+          "transliteration": "dhalika allahu rabbuna la ilaha illa huwa",
+          "translationEn": "Such is Allah, our Lord. There is no god but He.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "تَكْفِي مِنْ عِبَادِكَ مَنْ تَوَكَّلَ عَلَيْكَ",
+          "transliteration": "takfi min `ibadika man tawakkala `alayka",
+          "translationEn": "You satisfy such of Your slaves as trust in You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَانتَ جَارُ مَنْ لاَذَ بِكَ وَتَضَرَّعَ إِلَيْكَ",
+          "transliteration": "wa anta jaru man ladha bika wa tadarra`a ilayka",
+          "translationEn": "You are the protector of him who has recourse to You and implore You,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "عِصْمَةُ مَنِ ٱعْتَصَمَ بِكَ",
+          "transliteration": "`ismatu man i`tasama bika",
+          "translationEn": "the haven of him who seeks Your haven,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "نَاصِرُ مَنِ ٱنتَصَرَ بِكَ",
+          "transliteration": "nasiru man intasara bika",
+          "translationEn": "the supporter of him who looks up to You support,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "تَغْفِرُ ٱلذُّنُوبُ لِمَنِ ٱسْتَغْفَرَكَ",
+          "transliteration": "taghfiru aldhdhunuba liman istaghfaraka",
+          "translationEn": "the forgiver of sins of him who begs Your forgiveness,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "جَبَّارُ ٱلْجَبَابِرَةِ",
+          "transliteration": "jabbaru aljababirati",
+          "translationEn": "the Compeller of the tyrants,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "عَظِيمُ ٱلْعُظَمَاءِ",
+          "transliteration": "`azimu al`uzama'i",
+          "translationEn": "the Most Grand of the grand,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "كَبِيرُ ٱلْكُبَرَاءِ",
+          "transliteration": "kabiru alkubara'i",
+          "translationEn": "the Most Great of the great,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سَيِّدُ ٱلسَّادَاتِ",
+          "transliteration": "sayyidu alssadati",
+          "translationEn": "the Master of masters,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَوْلَىٰ ٱلْمَوَالِي",
+          "transliteration": "mawla almawali",
+          "translationEn": "the Lord of lords,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "صَرِيخُ ٱلْمُسْتَصْرِخِينَ",
+          "transliteration": "sarikhu almustasrikhina",
+          "translationEn": "the Succor of the grieved,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُنَفِّسٌ عَنِ ٱلْمَكْرُوبِينَ",
+          "transliteration": "munaffisun `an almakrubina",
+          "translationEn": "the Reliever of the aggrieved,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُجِيبُ دَعْوَةِ ٱلْمُضْطَرِّينَ",
+          "transliteration": "mujibu da`wati almudtarrina",
+          "translationEn": "the Responder to the calls of the distressed,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اسْمَعُ ٱلسَّامِعِينَ",
+          "transliteration": "asma`u alssami`ina",
+          "translationEn": "the most hearing of the hearers,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ابْصَرُ ٱلنَّاظِرِينَ",
+          "transliteration": "absaru alnnazirina",
+          "translationEn": "the most-seeing of all observers,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "احْكَمُ ٱلْحَاكِمِينَ",
+          "transliteration": "ahkamu alhakimina",
+          "translationEn": "the justest of all judges,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اسْرَعُ ٱلَحَاسِبِينَ",
+          "transliteration": "asra`u alhasibina",
+          "translationEn": "the quickest in reckoning,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ارْحَمُ ٱلرَّاحِمِينَ",
+          "transliteration": "arhamu alrrahimina",
+          "translationEn": "the most merciful of all the merciful,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "خَيْرُ ٱلْغَافِرِينَ",
+          "transliteration": "khayru alghafirina",
+          "translationEn": "the best of all forgivers,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "قَاضِي حَوَائِجِ ٱلْمُؤْمِنِينَ",
+          "transliteration": "qadi hawa'iji almu'minina",
+          "translationEn": "the satisfier of the needs of the faithful,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُغِيثُ ٱلصَّالِحِينَ",
+          "transliteration": "mughithu alssalihina",
+          "translationEn": "and the succorer of the righteous.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "انتَ ٱللَّهُ لاَ إِلٰهَ إِلاَّ انتَ",
+          "transliteration": "anta allahu la ilaha illa anta",
+          "translationEn": "You are Allah, there is no god but You,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "رَبُّ ٱلْعَالَمِينَ",
+          "transliteration": "rabbu al`alamina",
+          "translationEn": "the Lord of the worlds.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "انتَ ٱلْخَاِلقُ وَانَا ٱلْمَخْلُوقُ",
+          "transliteration": "anta alkhaliqu wa ana almakhluqu",
+          "translationEn": "You are the Creator and I am a creature,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَانتَ ٱلْمَاِلكُ وَانَا ٱلْمَمْلُوكُ",
+          "transliteration": "wa anta almaliku wa ana almamluku",
+          "translationEn": "You are the Master and I am a servant,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَانتَ ٱلرَّبُّ وَانَا ٱلْعَبْدُ",
+          "transliteration": "wa anta alrrabbu wa ana al`abdu",
+          "translationEn": "You are the Lord and I am a slave,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَانتَ ٱلرَّازِقُ وَانَا ٱلْمَرْزُوقُ",
+          "transliteration": "wa anta alrraziqu wa ana almarzuqu",
+          "translationEn": "You are the Provider while I am provided with sustenance,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَانتَ ٱلْمُعْطِي وَانَا ٱلسَّائِلُ",
+          "transliteration": "wa anta almu`ti wa ana alssa'ilu",
+          "translationEn": "You are the Giver while I am a beggar,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَانتَ ٱلْجَوَادُ وَانَا ٱلْبَخِيلُ",
+          "transliteration": "wa anta aljawadu wa ana albakhilu",
+          "translationEn": "You are the Generous while I am a miser,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَانتَ ٱلْقَوِيُّ وَانَا ٱلضَّعِيفُ",
+          "transliteration": "wa anta alqawiyyu wa ana aldda`ifu",
+          "translationEn": "You are the Mighty while I am weak,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَانتَ ٱلْعَزِيزُ وَانَا ٱلذَّلِيلُ",
+          "transliteration": "wa anta al`azizu wa ana aldhdhalilu",
+          "translationEn": "You are the Noble while I am humble,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَانتَ ٱلْغَنِيُّ وَانَا ٱلْفَقِيـرُ",
+          "transliteration": "wa anta alghaniyyu wa ana alfaqiru",
+          "translationEn": "You are the Independent while I am needy,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَانتَ ٱلسَّيِّدُ وَانَا ٱلْعَبْدُ",
+          "transliteration": "wa anta alssayyidu wa ana al`abdu",
+          "translationEn": "You are the Master while I am slave,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَانتَ ٱلْغَافِرُ وَانَا ٱلْمُسِيْءُ",
+          "transliteration": "wa anta alghafiru wa ana almusi'u",
+          "translationEn": "You are the Forgiver of sins while I am sinful,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَانتَ ٱلْعَالِمُ وَانَا ٱلْجَاهِلُ",
+          "transliteration": "wa anta al`alimu wa ana aljahilu",
+          "translationEn": "You are the Omniscient while I am ignorant,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَانتَ ٱلْحَلِيمُ وَانَا ٱلْعَجُولُ",
+          "transliteration": "wa anta alhalimu wa ana al`ajulu",
+          "translationEn": "You are the forbearing while I am hasty,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَانتَ ٱلرَّحْمٰنُ وَانَا ٱلْمَرْحُومُ",
+          "transliteration": "wa anta alrrahmanu wa ana almarhumu",
+          "translationEn": "You are the All-Merciful and I lack mercy,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَانتَ ٱلْمُعَافِي وَانَا ٱلْمُبْتَلَىٰ",
+          "transliteration": "wa anta almu`afi wa ana almubtala",
+          "translationEn": "You are the Healer but I am involved in suffering,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَانتَ ٱلْمُجِيبُ وَانَا ٱلْمُضْطَرُّ",
+          "transliteration": "wa anta almujibu wa ana almudtarru",
+          "translationEn": "and You are the Responder and I am the distressed.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَانَا اشْهَدُ بِانَّكَ انتَ ٱللَّهُ",
+          "transliteration": "wa ana ash-hadu bi'annaka anta allahu",
+          "translationEn": "I bear witness that You are verily Allah,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لاَ إِلٰهَ إِلاَّ انتَ",
+          "transliteration": "la ilaha illa anta",
+          "translationEn": "there is no god but You,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلْمُعْطِي عِبَادَكَ بِلاَ سُؤَالٍ",
+          "transliteration": "almu`ti `ibadaka bila su'alin",
+          "translationEn": "You bestow favors upon Your slaves before they beseech them.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَاشْهَدُ بِانَّكَ انتَ ٱللَّهُ",
+          "transliteration": "wa ash-hadu bi'annaka anta allahu",
+          "translationEn": "I bear witness that You are verily Allah,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلْوَاحِدُ ٱلاحَدُ ٱلْمُتَفَرِّدُ ٱلصَّمَدُ ٱلْفَرْدُ",
+          "transliteration": "alwahidu al-ahadu almutafarridu alssamadu alfardu",
+          "translationEn": "the One, the Peerless, the Unique, the Independent, the Single,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَإِلَيْكَ ٱلْمَصِيرُ",
+          "transliteration": "wa ilayka almasiru",
+          "translationEn": "and to You is the return.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَصَلَّىٰ ٱللَّهُ عَلَىٰ مُحَمَّدٍ وَاهْلِ بَيْتِهِ ٱلطَّيِّبِينَ ٱلطَّاهِرِينَ",
+          "transliteration": "wa salla allahu `ala muhammadin wa ahli baytihi alttayyibina alttahirina",
+          "translationEn": "May the blessings of Allah be upon Muhammad and his Household, the immaculate and pure.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱغْفِرْ لِي ذُنُوبِي",
+          "transliteration": "waghfir li dhunubi",
+          "translationEn": "Forgive my sins,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱسْتُرْ عَلَيَّ عُيُوبِي",
+          "transliteration": "wastur `alayya `uyubi",
+          "translationEn": "keep my faults concealed,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱفْتَحْ لِي مِنْ لَدُنْكَ رَحْمَةً وَرِزْقاً وَاسِعاً",
+          "transliteration": "waftah li min ladunka rahmatan wa rizqan wasi`an",
+          "translationEn": "and extend to me Your special and bounteous sustenance.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا ارْحَمَ ٱلرَّاحِمِينَ",
+          "transliteration": "ya arhama alrrahimina",
+          "translationEn": "O most Merciful of all those who show mercy!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَالَمِينَ",
+          "transliteration": "walhamdu lillahi rabbi al`alamina",
+          "translationEn": "All praise be to Allah, the Lord of the worlds.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَحَسْبُنَا ٱللَّهُ وَنِعْمَ ٱلْوَكِيلُ",
+          "transliteration": "wa hasbuna allahu wa ni`ma alwakilu",
+          "translationEn": "Allah is the Sufficient to us and excellent Protector is He.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِٱللَّهِ ٱلْعَلِيِّ ٱلْعَظِيمِ",
+          "transliteration": "wa la hawla wa la quwwata illa billahi al`aliyyi al`azimi",
+          "translationEn": "There is neither might nor power but with Allah, the All-high, the All-great.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

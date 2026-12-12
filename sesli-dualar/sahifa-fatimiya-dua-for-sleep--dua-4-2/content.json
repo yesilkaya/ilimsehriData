@@ -1,0 +1,44 @@
+{
+  "id": "sahifa-fatimiya-dua-for-sleep--dua-4-2",
+  "title": "Dua of Sayeda Fatima (sa) for preventing nightmares",
+  "category": "dua",
+  "description": "",
+  "imam": "Lady Fatima Zahra (sa)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-for-sleep.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-9fb5e9e478e5",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "sifa"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-fatimiyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua of Sayeda Fatima (sa) for preventing nightmares",
+      "lines": [
+        {
+          "arabic": "اَعُوْذُ بِمَا عَاذَتْ بِهٖ مَلَائِكَةُ اللهِ الْمُقَرَّبُوْنَ، وَ اَنْبِيَاءُ اللهِ الْمُرْسَلُوْنَ، وَ عِبَادُهُ اللهِ الصَّالِحُونَ، مِنْ شَرِّ رُؤْيَايَ الَّتِيْ رَاَيْتُ: اَنْ تَضُرَّنِيْ فِيْ دِيْنِيْ وَ دُنْيَايَ.‏",
+          "transliteration": "a-o’ozo bemaa a’azat behi malaa-ekatul laahil moqarraboona, wa anbeyaa-ul laahil mursaloona, wa e’baadul laahis saalehoona, min sharre roayaayal latee ra-ayto: an tazurranee fee deenee wa dunyaaya.",
+          "translationEn": "I seek refuge of the one, whose refuge is sought by the proximate angels, prophets, messengers, and the righteous from the mischief of the dreams that I see: that prove harmful in the world and the hereafter.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

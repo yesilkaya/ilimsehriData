@@ -1,0 +1,45 @@
+{
+  "id": "101-dua--for-getting-a-child-2",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "One who has lost all hope of begetting a child should frequently recite the following verse. Allah will mercifully grant one child.",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-13a284a3a4b8",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "evlat",
+    "sikinti"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For Getting A Child (2)",
+      "lines": [
+        {
+          "arabic": "رَبِّ هَبْ لِىْ مِنْ لَّدُنْكَ ذُرِّيَّةً طَيِّبَةً، اِنَّكَ سَمِيْعُ الدُّعَآءِ",
+          "transliteration": "Rabbe hab lee mil ladunka zurriyyatan tayyebatan, innaka samee'ud du'aa'a.",
+          "translationEn": "Lord! Grant me from unto Thee a good offspring: Verily, Thou art the Hearer of Prayer.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

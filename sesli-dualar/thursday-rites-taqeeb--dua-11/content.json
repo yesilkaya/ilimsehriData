@@ -1,0 +1,199 @@
+{
+  "id": "thursday-rites-taqeeb--dua-11",
+  "title": "Perşembe dua ve ziyaretleri",
+  "category": "dua",
+  "description": "",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/thursday-rites-taqeeb.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/monday-isteaz.mp3",
+    "reciter": "monday isteaz"
+  },
+  "reciter": "monday isteaz",
+  "version": "1-d991ef9a9597",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 117168,
+  "purposes": [
+    "korunma"
+  ],
+  "recommendedDays": [
+    "thursday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Thursday Dua to Seek Protection",
+      "lines": [
+        {
+          "arabic": "أُعِيذُ نَفْسِي‏ بِرَبِّ الْمَشارِقِ وَ الْمَغارِبِ",
+          "transliteration": "u'eedhu nafsee bi-rabbil-mashaariqi wal-maghaarib",
+          "translationEn": "I seek protection for myself in the Lord of the East and the West",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "‏ مِنْ كُلِّ شَيْطَانٍ مَارِدٍ وَ قَائِمٍ وَ قَاعِدٍ وَ عَدُوٍّ وَ حَاسِدٍ",
+          "transliteration": "min kulli shaytaanim-maarid, wa qaa'imin wa qaa'id, wa 'aduwwin wa haasid",
+          "translationEn": "from the evil of every rebellious, standing, sitting, envious.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ مُعَانِدٍ وَ يُنَزِّلُ عَلَيْكُمْ مِنَ السَّماءِماءً",
+          "transliteration": "wa mu'aanid, wa yunazzilu 'alaykum minas-samaa'i maa'aa",
+          "translationEn": "Refractory demon and We send down on you water from heaven,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لِيُطَهِّرَكُمْ بِهِ وَ يُذْهِبَ عَنْكُمْ رِجْزَ الشَّيْطانِ",
+          "transliteration": "liyutahhirakum bihee wa yudh-hiba 'ankum rijzash-shaytaan",
+          "translationEn": "to purify you thereby, to put away from you the defilement of Satan",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ لِيَرْبِطَ عَلى‏ قُلُوبِكُمْ وَ يُثَبِّتَ بِهِ الْأَقْدامَ‏",
+          "transliteration": "wa liyarbita 'alaa quloobikum wa yuthabbita bihil-aqdaam",
+          "translationEn": "and to strengthen your hearts, and to make firm your feet.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ارْكُضْ بِرِجْلِكَ",
+          "transliteration": "urkud bi-rijlik",
+          "translationEn": "Stamp Your foot!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "هذا مُغْتَسَلٌ بارِدٌ وَ شَرابٌ‏",
+          "transliteration": "haadhaa mughtasalum-baariduw-wa sharaab",
+          "translationEn": "This is a washing-place cool for drinking.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ أَنْزَلْنا مِنَ السَّماءِ ماءً طَهُوراً لِنُحْيِيَ بِهِ بَلْدَةً مَيْتاً",
+          "transliteration": "wa anzalnaa minas-samaa'i maa'an tahooral-linuhyiya bihee baldatam-maytaa",
+          "translationEn": "And We sent down from heaven pure water to revive dead land,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ نُسْقِيَهُ مِمَّا خَلَقْنا أَنْعاماً وَ أَناسِيَّ كَثِيراً",
+          "transliteration": "wa nusqiyahoo mimmaa khalaqnaa an'aamaw-wa anaasiyya katheeraa",
+          "translationEn": "and give to drink of it what We created, many cattle and men.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "الْآنَ خَفَّفَ اللهُ عَنْكُمْ‏",
+          "transliteration": "al-aana khaffafal-laahu 'ankum",
+          "translationEn": "Now God has lightened it for you.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ذلِكَ تَخْفِيفٌ مِنْ رَبِّكُمْ وَ رَحْمَةٌ يُرِيدُ اللهُ",
+          "transliteration": "dhaalika takhfeefum-mir-rabbikum wa rahmah, yureedul-laah",
+          "translationEn": "So that a lightening granted you by your Lord and the mercy that Allah desires",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَنْ يُخَفِّفَ عَنْكُمْ‏ فَسَيَكْفِيكَهُمُ اللهُ",
+          "transliteration": "an yukhaffifa 'ankum, fa-sayakfeekahumul-laah",
+          "translationEn": "to lighten things for you, God will suffice you for them.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ هُوَ السَّمِيعُ الْعَلِيمُ‏",
+          "transliteration": "wa huwas-samee'ul-'aleem",
+          "translationEn": "He is the All-hearer and the All-knower.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لا إِلهَ إِلَّا اللهُ‏ وَ اللهُ غالِبٌ عَلى‏ أَمْرِهِ‏",
+          "transliteration": "laa ilaaha illal-laahu wal-laahu ghaalibun 'alaa amrih",
+          "translationEn": "There is no power except with Allah, no conqueror except Allah. God prevails in His purpose.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لَا إِلَهَ إِلَّا اللهُ مُحَمَّدٌ رَسُولُ اللهِ",
+          "transliteration": "laa ilaaha illal-laahu muhammadur-rasoolul-laah",
+          "translationEn": "There is no God save Allah; Muhammad is the Messenger of Allah,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "صَلَّى اللهُ عَلَيْهِ وَ آلِهِ",
+          "transliteration": "sallal-laahu 'alayhi wa aalih",
+          "translationEn": "blessings of Allah be on him and his family.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَعُوذُ بِعِزَّةِ اللهِ وَ أَعُوذُ بِقُدْرَةِ اللهِ",
+          "transliteration": "a'oodhu bi-'izzatil-laahi wa a'oodhu bi-qudratil-laah",
+          "translationEn": "I seek refuge in the might of Allah and I seek refuge in the power of Allah",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ أَعُوذُ بِرَسُولِهِ صَلَّى اللهُ عَلَيْهِ وَ آلِهِ وَ سَلَّمَ تَسْلِيماً",
+          "transliteration": "wa a'oodhu bi-rasoolihee sallal-laahu 'alayhi wa aalihee wa sallama tasleemaa",
+          "translationEn": "and I seek refuge in His Messenger, may Allah bless him and his family and may He salute them with thorough salutation.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

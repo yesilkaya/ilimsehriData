@@ -1,0 +1,45 @@
+{
+  "id": "sahifa-baqariya-section-5--dua-24",
+  "title": "Praise in Entirety and Detail (Sahifa Baqariya : Dua 24)",
+  "category": "dua",
+  "description": "(Partial / Incomplete Dua - Text truncated in source.)",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-5.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-c48bec80967a",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "bagislanma",
+    "hacet"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Praise in Entirety and Detail (Sahifa Baqariya : Dua 24)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ رَبَّنَا لَكَ الْحَمْدُ كُلُّهُ جُمْلَتُهُ وَتَفْصِيلُهُ …",
+          "transliteration": "Allāhumma rabbanā laka al‑ḥamdu kulluhu jumlatuhu wa tafṣīluh …",
+          "translationEn": "O Allah, our Lord, to You belongs all praise — in its entirety and in its detail …",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--dua-for-avoiding-bad-dreams",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "In Kitab-e-Tibbul Aimma Hazrat Ali (a.s.) has stated that if a child cries a lot or a woman is afraid in her dreams or a person cannot sleep in the nights then the following ayat should be recited.",
+  "imam": "Imam Ali (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-a18a62d47c9f",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "evlat"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for avoiding bad dreams",
+      "lines": [
+        {
+          "arabic": "فَضَرَبْنَا عَلٰى اٰذَانِهِمْ فِى الْكَهْفِ سِنِيْنَ عَدَدًا. ثُمَّ بَعَثْنَاهُمْ لِنَعْلَمَ اَىُّ الْحِزْبَيْنِ اَحْصٰى لِمَا لَبِثُوْآ اَمَدًا.",
+          "transliteration": "Fa-zarabnaa 'alaa aazaanehim fil kahfe seneena 'adadaa. Summa ba'asnaahum le-na'lama ayyul hizbayne ahsaa lemaa labesoo amadaa.",
+          "translationEn": "Then we did set a seal on their ears for a number of years, then We raised them up that We might Know (i.e. ...show) which of the two parties reckoneth best the duration of their stay.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

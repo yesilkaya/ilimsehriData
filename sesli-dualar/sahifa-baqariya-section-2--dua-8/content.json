@@ -1,0 +1,116 @@
+{
+  "id": "sahifa-baqariya-section-2--dua-8",
+  "title": "Praise of Divine Omnipotence (Ayat al-Kursi framing) (Sahifa Baqariya : Dua 8)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-2.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-68a729794039",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "sukur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Praise of Divine Omnipotence (Ayat al-Kursi framing) (Sahifa Baqariya : Dua 8)",
+      "lines": [
+        {
+          "arabic": "الْحَمْدُ لِلَّهِ مُحَيِّثِ الْحَيْثِ، وَمُكَيِّفِ الْكَيْفِ، وَمُؤَيِّنِ الْأَيْنِ",
+          "transliteration": "Al‑ḥamdu lillāhi muḥayyithi al‑ḥayth, wa mukayyifi al‑kayf, wa muʾayyini al‑ayn",
+          "translationEn": "All praise belongs to Allah — the One who determines the “where,” defines the “how,” and assigns the “place.”",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "الْحَمْدُ لِلَّهِ الَّذِي لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ",
+          "transliteration": "Al‑ḥamdu lillāhi alladhī lā taʾkhudhuhu sinatun wa lā nawm",
+          "translationEn": "All praise belongs to Allah — the One whom neither drowsiness overtakes nor sleep.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ",
+          "transliteration": "Lahu mā fī as‑samāwāti wa mā fī al‑arḍ",
+          "translationEn": "To Him belongs whatever is in the heavens and whatever is on the earth.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ",
+          "transliteration": "Man dhā alladhī yashfaʿu ʿindahu illā bi‑idhnih",
+          "translationEn": "Who is it that can intercede with Him except by His permission?",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ",
+          "transliteration": "Yaʿlamu mā bayna aydīhim wa mā khalfahum",
+          "translationEn": "He knows what is before them and what is behind them.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ",
+          "transliteration": "Wa lā yuḥīṭūna bi‑shayʾin min ʿilmihi illā bi‑mā shāʾ",
+          "translationEn": "They do not encompass anything of His knowledge except what He wills.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ",
+          "transliteration": "Wasiʿa kursiyyuhu as‑samāwāti wa al‑arḍ",
+          "translationEn": "His Kursī extends over the heavens and the earth.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَا يَؤُودُهُ حِفْظُهُمَا",
+          "transliteration": "Wa lā yaʾūduhu ḥifẓuhumā",
+          "translationEn": "Preserving them does not burden Him.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+          "transliteration": "Wa huwa al‑ʿaliyyu al‑ʿaẓīm",
+          "translationEn": "And He is the Most High, the Magnificent.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--dua-for-increasing-memory",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "It has been told by the Holy Prophet (s.a.w.a.) to Hazrat Ameerul Momineen (a.s.) that if he want to keep in his mind whatever he listens, he should recites the following Dua after each prayer.",
+  "imam": "Prophet Muhammad (saw), Imam Ali (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-a07c92220065",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "huzur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for Increasing Memory",
+      "lines": [
+        {
+          "arabic": "سُبْحَانَ مَنْ لَا يَعْتَدِي عَلٰى أَهْلِ مَمْلَكَتِهٖ سُبْحَانَ مَنْ لَا يَأْخُذُ أَهْلَ الْأَرْضِ بِأَلْوَانِ الْعَذَابِ سُبْحَانَ الرَّءُوْفِ الرَّحِيْمِ اَللّٰهُمَّ اجْعَلْ لِي فِي قَلْبِيْ نُوراً وَ بَصَراً وَ فَهْماً وَ عِلْماً إِنَّكَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ .",
+          "transliteration": "Subhaana man laa ya'tadee 'alaa ahle mamlakatehi subhaana man laa yaakhozo ahlal arze be-alwaanil 'azaabe subhaanar raoofir raheem Allaahummaj'al lee fee qalbee nooran wa basaran wa fahman wa 'ilman innaka 'alaa kulle shay'in qadeer.",
+          "translationEn": "In the name of Allah the Beneficent, and the Merciful. Glory be to be him who does not oppress His subject Glory be to him who does not chastise the people of the earth with various punishments. Glory be to Him who is kind (and) Merciful O my Lord establish in my mind, light insight wisdom and knowledge indeed you have power on everything.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

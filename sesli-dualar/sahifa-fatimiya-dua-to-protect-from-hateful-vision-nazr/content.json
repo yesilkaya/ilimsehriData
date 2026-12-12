@@ -1,0 +1,81 @@
+{
+  "id": "sahifa-fatimiya-dua-to-protect-from-hateful-vision-nazr",
+  "title": "Dua of Sayeda Fatima (sa) to protect from hateful vision (nazr)",
+  "category": "dua",
+  "description": "",
+  "imam": "Lady Fatima Zahra (sa)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-to-protect-from-hateful-vision-nazr.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-aae8b71233a0",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "korunma",
+    "sikinti"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-fatimiyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua of Sayeda Fatima (sa) to protect from hateful vision (nazr)",
+      "lines": [
+        {
+          "arabic": "أَعُوذُ بِمَا عَاذَتْ بِهِ مَلَائِكَةُ اللهِ الْمُقَرَّبُونَ",
+          "transliteration": "A'oodhu bimaa 'aadhat bihee malaa'ikatul-laahil-muqarraboon",
+          "translationEn": "I seek refuge from what the close angels sought refuge",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ أَنْبِيَاءُ اللهِ الْمُرْسَلُونَ",
+          "transliteration": "wa ambiyaa'ul-laahil-mursaloon",
+          "translationEn": "and the sent Prophets of Allah",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ عِبَادُ اللهِ الصَّالِحُونَ",
+          "transliteration": "wa 'ibaadul-laahis-saalihoon",
+          "translationEn": "and the virtuous servants of Allah",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مِنْ شَرِّ رُؤْيَايَ الَّتِي رَأَيْتُ",
+          "transliteration": "min sharri ru'yaayal-latee ra'ayt",
+          "translationEn": "from the evil of the vision that I saw",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَنْ تَضُرَّنِي فِي دِينِي وَ دُنْيَايَ",
+          "transliteration": "an tadurranee fee deenee wa dunyaay",
+          "translationEn": "[I seek refuge] that it may harm me in my religion and my world.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

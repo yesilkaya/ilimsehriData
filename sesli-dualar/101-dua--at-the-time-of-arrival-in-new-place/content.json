@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--at-the-time-of-arrival-in-new-place",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "Another tradition states that the Holy Prophet (s.a.w.a.) asked Hazrat Ali (a.s.) to recite the following Dua when alighting on a destination that he may avail of all the benefits of the place and remain safe from its mischief.",
+  "imam": "Prophet Muhammad (saw), Imam Ali (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-a0b71ed7285f",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "korunma"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "At the time of arrival in new place",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ أَنْزِلْنِيْ مُنْزَلًا مُبَارَكًا وَ أَنْتَ خَيْرُ الْمُنْزِلِيْنَ.",
+          "transliteration": "Allaahumma anzilnee munzalan mobaarakan wa anta khayrul munzeleen.",
+          "translationEn": "O Allah make my arrival over here rewarding, for Thou art the best host and care-taker.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

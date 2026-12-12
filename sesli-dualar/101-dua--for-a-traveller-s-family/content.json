@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--for-a-traveller-s-family",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "According to the Holy Prophet (s.a.w.a.) the best care-taker of your family, who will look after them while your are travelling is, that at the time of departure you should offer two rak'at prayers and recite:",
+  "imam": "Prophet Muhammad (saw)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-73fd5ec406b0",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "korunma"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For a traveller's family",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّيْ أَسْتَوْدِعُكَ نَفْسِيْ وَ أَهْلِيْ وَ مَالِيْ وَ دِيْنِيْ وَ دُنْيَايَ وَ آخِرَتِيْ وَ أَمَانَتِيْ وَ خَوَاتِيْمَ عَمَلِيْ",
+          "transliteration": "Allaahumma innee astaw-de'oka nafsee wa ahlee wa maalee wa deenee wa dunyaaya wa aakheratee wa amaanatee wa khawaateema 'amalee.",
+          "translationEn": "O Allah! I leave unto Thy care my life, my wife and children, my merchandise, my generation, my world here and hereafter, deposits under my custody and place my end of life Thy hands.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

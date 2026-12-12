@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--for-wealth-and-prosperity",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "Whoever recites the following sacred names of Allah 12000 (12 thousand) times in one sitting and does not talk during recitation. Insha Allah the person will become rich and affluent 400 sage personages have said that they were proper destitute, but become rich by reciting these holy names",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-6ec677448c8e",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "rizik"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For wealth & prosperity (1)",
+      "lines": [
+        {
+          "arabic": "يَا قَوِيُّ يَا غَنِيُّ يَا وَلِيُّ يَا مَلِيُّ.",
+          "transliteration": "Yaa qawiyyo yaa ghaniyyo wa waliyyo wa maliyyo.",
+          "translationEn": "O Mighty; O Self -Sufficient; O Guardian; O Absolute Authority.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

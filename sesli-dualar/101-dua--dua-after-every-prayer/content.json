@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--dua-after-every-prayer",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "Hazrat Imam Mohammed Baqir (a.s.) says. \"Whoever recites the following Dua thrice after finishing the prayer and without having moved, Allah will pardon all his sins even if these be as many as the foams of the sea.",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-548d422d5afd",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "bagislanma"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua after every prayer",
+      "lines": [
+        {
+          "arabic": "اَسْتَغْفَرُوْ ا اللهَ الَّذِيْ لَا اَلٰهَ اِلاَّ هُوَ الْحَيُّ الْقَيُّوْمُ ذُوْ الْجَلَالِ وَ الْاِكْرَامِ وَ اَتُوْبُ اِلَيْهِ.",
+          "transliteration": "Astaghferul laahal lazee laa elaaha illaa howal hayyul qayyoomo zul jalaale wal ikraame wa atoobo elayhe.",
+          "translationEn": "I seek forgiveness of Allah Who, there is no deity other than He, the Ever-Living the Self-Subsistent the Glorious and the Gracious. I turn unto Him (repentant)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

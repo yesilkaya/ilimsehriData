@@ -1,0 +1,107 @@
+{
+  "id": "sahifa-fatimiya-dua-on-wednesday",
+  "title": "Dua of Sayeda Fatima (sa) for Wednesday",
+  "category": "dua",
+  "description": "",
+  "imam": "Lady Fatima Zahra (sa)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-on-wednesday.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/Fatima/fatima31.mp3",
+    "reciter": "fatima31"
+  },
+  "reciter": "fatima31",
+  "version": "1-9be0903f59fd",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 74438,
+  "purposes": [],
+  "recommendedDays": [
+    "wednesday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-fatimiyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua of Sayeda Fatima (sa) for Wednesday",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ احْرُسْنَا بِعَيْنِكَ الَّتِيْ لَا تَنَامُ،",
+          "transliteration": "allaahummah rusnaa be-a’ynekal latee laa tanaamo",
+          "translationEn": "O God, protect us through the eyes that never sleep",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ رُكْنِكَ الَّذِيْ لَا يُرَامُ،",
+          "transliteration": "wa ruknekal lazee laa yoraamo,",
+          "translationEn": "and through that support, which no one can reach.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ بِاَسْمَائِكَ الْعِظَامِ،",
+          "transliteration": "wa be-asmaa-ekal e’zaame,",
+          "translationEn": "And through your great names,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ صَلِّ عَلٰى مُحَمَّدٍ وَ اٰلِهٖ،",
+          "transliteration": "wa salle a’laa mohammadin wa aalehi,",
+          "translationEn": "O God, have mercy on Muhammad and the progeny of Muhammad",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ احْفَظْ عَلَيْنَا مَا لَوْ حَفِظَهٗ",
+          "transliteration": "wah faz a’laynaa maa law hafezahu",
+          "translationEn": "and keep this faith of ours safe. Which if it had been secured by anyone else, it would have been destroyed",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "غَيْرُكَ ضَاعَ وَ اسْتُرْ عَلَيْنَا مَا لَوْ سَتَرَهٗ غَيْرُكَ شَاعَ،",
+          "transliteration": "ghayroka zaa-a’ was tur a’laynaa maa law satarahu ghayroka shaa-a’,",
+          "translationEn": "And conceal our defect. If anyone other than You had concealed them, they would have been divulged",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اجْعَلْ كُلَّ ذٰلِكَ لَنَا مِطْوَاعًا اِنَّكَ سَمِيْعُ الدُّعَاءِ،",
+          "transliteration": "waj a’l kulla zaaleka lanaa mitwaa-a’n innaka samee-u’d do-a’a-e,",
+          "translationEn": "and make all those things subservient to us, as indeed You are the one, who hears the supplications,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "قَرِيْبٌ مُجِيْبٌ.‏",
+          "transliteration": "qareebun mojeebun.",
+          "translationEn": "nearest to the servants and one who accepts their plea.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

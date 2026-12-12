@@ -1,0 +1,69 @@
+{
+  "id": "sahifa-baqariya-section-7--dua-32",
+  "title": "Supplication for All Good (Immediate and Delayed) (Sahifa Baqariya : Dua 32)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-7.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-8a9b7a7f6424",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Supplication for All Good (Immediate and Delayed) (Sahifa Baqariya : Dua 32)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ مِنَ الْخَيْرِ كُلِّهِ عَاجِلِهِ وَآجِلِهِ",
+          "transliteration": "Allāhumma innī asʾaluka mina al‑khayri kullih, ʿājilihi wa ājilihi",
+          "translationEn": "O Allah, I ask You for all good — its immediate and its delayed.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمْ",
+          "transliteration": "Mā ʿalimtu minhu wa mā lam aʿlam",
+          "translationEn": "What I know of it and what I do not know.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَعُوذُ بِكَ مِنَ الشَّرِّ كُلِّهِ عَاجِلِهِ وَآجِلِهِ",
+          "transliteration": "Wa aʿūdhu bika mina ash‑sharri kullih, ʿājilihi wa ājilihi",
+          "translationEn": "And I seek refuge in You from all evil — its immediate and its delayed.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمْ",
+          "transliteration": "Mā ʿalimtu minhu wa mā lam aʿlam",
+          "translationEn": "What I know of it and what I do not know.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

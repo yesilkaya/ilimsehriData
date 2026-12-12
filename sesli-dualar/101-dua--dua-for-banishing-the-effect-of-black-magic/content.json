@@ -1,0 +1,45 @@
+{
+  "id": "101-dua--dua-for-banishing-the-effect-of-black-magic",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "The recitation of the following Dua is useful for complete removal of the effect, of black magic. It may also be recited for curing headache in which case the reciter should blow his breath on the forehead of the patient.",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-7ef617e9afa0",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "sifa",
+    "korunma"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for Banishing the Effect of Black Magic",
+      "lines": [
+        {
+          "arabic": "اَعُوْذُ بِعِزَّةِ الله وَ قُدْرَةِ اللهِ وَ قُوَّةِ اللهِ وَ عَظَمَةِ اللهِ وَ بُرْهَانِ اللهِ وَ سُلْطَانِ اللهِ وَ كَنَفِ اللهِ وَ جَوَارِ اللهِ وَ اَمَانِ اللهِ وَ حِرْزِ اللهِ وَ صُنْعِ اللهِ وَ كِبْرِيَآءِ اللهِ وَ نَظَرِ اللهِ وَ بَهَآءِ اللهِ وَ جَلاَلِ اللهِ وَ كَمَالِ اللهِ وَ جَمَالِ اللهِ لَآ اِلٰهَ اِلاَّ اللهُ مُحَمَّدٌ رَّسُوْلُ اللهِ مِنْ شَرِّ مَا اَجِدُ.",
+          "transliteration": "A'oozo be-'izzatil laahe wa qudratil laahe wa quwwatil laahe wa 'azamatil laahe wa burhaanil laahe wa sultaanil laahe wa kanafil laahe wa jawaaril laahe wa amaanil laahe wa hirzil laahe wa sun'il laahe wa kibreyaaa-il laahe wa nazaril laahe wa bahaaa-il laahe wa jalaalil laahe wa kamaalil laahe wa jamaalil laahe laa elaaha illal laaho mohammadur rasoolul laahe min sharre maa ajedo.",
+          "translationEn": "In the name of Allah the Beneficent and the Merciful. I seek protection against evil, I find around me through the honour of Allah and the might of Allah and the strength of Allah and the grandeur of Allah and the proof of Allah and the Supremacy as Allah and the protection by Allah and the succour of Allah and the safe guard by Allah and the fortification by Allah and safe guard by Allah and the pride of Allah and superintendence of Allah and the splendour of Allah and the majesty of Allah and the perfection of Allah and the glory of Allah and through \"Laa elaaha illal laah Mohammadun Rusoolul laah,\" (i.e. there is no deity but Allah. Muhammad, Allah's blessings and peace be upon him and his holy posterity, is the Messenger of Allah.)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

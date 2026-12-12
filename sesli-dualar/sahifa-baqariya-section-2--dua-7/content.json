@@ -1,0 +1,44 @@
+{
+  "id": "sahifa-baqariya-section-2--dua-7",
+  "title": "Praise upon Saving a Soul from the Fire (Sahifa Baqariya : Dua 7)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-2.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-e1e5b6d0226d",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "sukur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Praise upon Saving a Soul from the Fire (Sahifa Baqariya : Dua 7)",
+      "lines": [
+        {
+          "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَنْجَى بِي الْيَوْمَ نَسَمَةً مِنَ النَّارِ",
+          "transliteration": "Al‑ḥamdu lillāhi alladhī anjā bī al‑yawma nasamatan mina an‑nār",
+          "translationEn": "All praise belongs to Allah — who has saved through me today a soul from the Fire.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

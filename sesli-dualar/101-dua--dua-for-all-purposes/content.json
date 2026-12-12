@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--dua-for-all-purposes",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "The following is recommended to be recited off and on for all purpose. This is an experienced Dua in Persian Poem. It is very effective to be free from the needs of other",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-27de25684647",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "hacet"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for all purposes",
+      "lines": [
+        {
+          "arabic": "یا رب تو چنان کن که پریشان نشوم / محتاج برادران و خویشان نشوم / بی منت مخلوق مرا روزی ده / تا از در تو بر در ایشان نروم",
+          "transliteration": "Yaa rabb tu chenaan kun ke pareshaan nashawam / Mohtaaj-e- biraadaraan-o-khishaan nashawam / Bi minnat-e-makhlooq maraa rozi deh / Taa az dar tu bar dar-e-eeshaan narawam",
+          "translationEn": "O Lord! Do provide such a cause for me that I may not be perturbed and perplexed; I may stand in need of my brothers and relatives (and acquaintances) Provide me sustenance without the obligation of Thy creatures; So that I may not have to leave Thy door and go to their.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

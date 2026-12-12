@@ -1,0 +1,211 @@
+{
+  "id": "sahifa-baqariya-section-9",
+  "title": "Section Part",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-9.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-37b28bde9972",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Supplication by the Greatest Name (Ism al-A'zam) (Sahifa Baqariya : Dua 46)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ بِاسْمِكَ الْعَظِيمِ الْأَعْظَمِ",
+          "transliteration": "Allāhumma innī asʾaluka bi‑ismika al‑ʿaẓīmi al‑aʿẓam",
+          "translationEn": "O Allah, I ask You by Your Great, Greatest Name.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "الَّذِي إِذَا دُعِيتَ بِهِ أَجَبْتَ",
+          "transliteration": "Alladhī idhā duʿīta bihi ajabta",
+          "translationEn": "The One by which, when You are called, You respond.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَإِذَا سُئِلْتَ بِهِ أَعْطَيْتَ",
+          "transliteration": "Wa idhā suʾilta bihi aʿṭayta",
+          "translationEn": "And when You are asked, You give.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَنْ تَقْضِيَ لِي حَاجَتِي",
+          "transliteration": "An taqḍiya lī ḥājatī",
+          "translationEn": "That You fulfill for me my need.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Supplication in Neediness and Divine Mercy (Sahifa Baqariya : Dua 47)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَفْتَقِرُ إِلَيْكَ وَأَنْتَ غَنِيٌّ عَنِّي",
+          "transliteration": "Allāhumma innī aftaqiru ilayk wa anta ghaniyyun ʿannī",
+          "translationEn": "O Allah, I am in need of You, while You are independent of me.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَإِنْ لَمْ تَقْضِ حَاجَتِي فَمَنْ يَقْضِيهَا؟",
+          "transliteration": "Fa‑in lam taqḍi ḥājatī fa‑man yaqḍīhā?",
+          "translationEn": "If You do not fulfill my need, then who will fulfill it?",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَإِنْ لَمْ تَرْحَمْنِي فَمَنْ يَرْحَمُنِي؟",
+          "transliteration": "Wa in lam tarḥamnī fa‑man yarḥamnī?",
+          "translationEn": "And if You do not have mercy on me, then who will have mercy on me?",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Dua for Relief from Distress and Grief (Kashif al-Ghamm) (Sahifa Baqariya : Dua 48)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ يَا فَارِجَ الْهَمِّ وَيَا كَاشِفَ الْغَمِّ",
+          "transliteration": "Allāhumma yā fārija al‑hamm wa yā kāshifa al‑ghamm",
+          "translationEn": "O Allah, O Reliever of distress, O Remover of grief.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَيَا مُجِيبَ دَعْوَةِ الْمُضْطَرِّينَ",
+          "transliteration": "Wa yā mujība daʿwati al‑muḍṭarrīn",
+          "translationEn": "O Responder to the supplication of the distressed.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ارْحَمْنِي وَاقْضِ حَاجَتِي",
+          "transliteration": "Irḥamnī wa iqḍi ḥājatī",
+          "translationEn": "Have mercy on me and fulfill my need.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Dua for Acceptance of Supplication (Sahifa Baqariya : Dua 49)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ لَا تَحْجُبْ دُعَائِي عَنْكَ",
+          "transliteration": "Allāhumma lā taḥjub duʿāʾī ʿank",
+          "translationEn": "O Allah, do not veil my supplication from You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَا تَرُدَّ مَسْأَلَتِي",
+          "transliteration": "Wa lā tarudda masʾalatī",
+          "translationEn": "And do not reject my request.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَا تُخَيِّبْ أَمَلِي",
+          "transliteration": "Wa lā tukhayyib amalī",
+          "translationEn": "And do not disappoint my hope.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Supplication in Constriction and Helplessness (Sahifa Baqariya : Dua 50)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ حَاجَةً قَدْ ضَاقَتْ بِهَا صُدُورِي",
+          "transliteration": "Allāhumma innī asʾaluka ḥājah qad ḍāqat bihā ṣudūrī",
+          "translationEn": "O Allah, I ask You for a need — my chest has become constricted because of it.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَقَلَّتْ فِيهَا حِيلَتِي وَضَعُفَتْ عَنْهَا قُوَّتِي",
+          "transliteration": "Wa qallat fīhā ḥīlatī wa ḍaʿufat ʿanhā quwwatī",
+          "translationEn": "My means regarding it have diminished, and my strength concerning it has weakened.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَاقْضِهَا لِي يَا رَبَّ الْعَالَمِينَ",
+          "transliteration": "Faqḍihā lī yā Rabba al‑ʿālamīn",
+          "translationEn": "So fulfill it for me, O Lord of all worlds.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Ya man La Yahtaju ila at-Tafsir (Sahifa Baqariya : Dua 51)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ يَا مَنْ لَا يَحْتَاجُ إِلَى التَّفْسِيرِ …",
+          "transliteration": "Allāhumma yā man lā yaḥtāju ilā at‑tafsīr …",
+          "translationEn": "O Allah, O One who does not require explanation …",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

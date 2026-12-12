@@ -1,0 +1,51 @@
+{
+  "id": "sahifa-baqariya-section-7--dua-36",
+  "title": "Dua for Preservation of Senses and Health (Sahifa Baqariya : Dua 36)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-7.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-5b40c05f9ec0",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for Preservation of Senses and Health (Sahifa Baqariya : Dua 36)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ مَتِّعْنِي بِسَمْعِي وَبَصَرِي وَقُوَّتِي مَا أَحْيَيْتَنِي",
+          "transliteration": "Allāhumma mattiʿnī bi‑samʿī wa baṣarī wa quwwatī mā aḥyaytanī",
+          "translationEn": "O Allah, grant me enjoyment through my hearing, my sight, and my strength so long as You keep me alive.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَاجْعَلْهُ الْوَارِثَ مِنِّي",
+          "transliteration": "Wa ijʿalhu al‑wāritha minnī",
+          "translationEn": "And make it the inheritor from me.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

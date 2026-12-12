@@ -1,0 +1,377 @@
+{
+  "id": "friday-rites-taqeeb--dua-43",
+  "title": "Cuma dua ve ziyaretleri",
+  "category": "ziyaret",
+  "description": "",
+  "imam": "Imam Mahdi (atfs)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/friday-rites-taqeeb.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/friday-ziyarat-imammahdi-as.mp3",
+    "reciter": "friday ziyarat imammahdi as"
+  },
+  "reciter": "friday ziyarat imammahdi as",
+  "version": "1-292e08fc811e",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 185376,
+  "purposes": [],
+  "recommendedDays": [
+    "friday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Friday Ziyarat of 12th Imam (atfs)",
+      "lines": [
+        {
+          "arabic": "اَلسَّلاَمُ عَلَيْكَ يَا حُجَّةَ ٱللَّهِ فِي أَرْضِهِ",
+          "transliteration": "alssalamu `alayka ya hujjata allahi fi ardihi",
+          "translationEn": "Peace be upon you, O argument of Allah in His lands!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَلسَّلاَمُ عَلَيْكَ يَا عَيْنَ ٱللَّهِ فِي خَلْقِهِ",
+          "transliteration": "alssalamu `alayka ya `ayna allahi fi khalqihi",
+          "translationEn": "Peace be upon you, O sight of Allah on His creatures!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَلسَّلاَمُ عَلَيْكَ يَا نُورَ ٱللَّهِ",
+          "transliteration": "alssalamu `alayka ya nura allahi",
+          "translationEn": "Peace be upon you, O light of Allah",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلَّذِي يَهْتَدِي بِهِ ٱلْمُهْتَدُونَ",
+          "transliteration": "alladhi yahtadi bihi almuhtaduna",
+          "translationEn": "by which those who have been guided [to the true guidance] are guided",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَيُفَرَّجُ بِهِ عَنِ ٱلْمُؤْمِنِينَ",
+          "transliteration": "wa yufarraju bihi `an almu'minina",
+          "translationEn": "and by which the believers are relieved!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَلسَّلاَمُ عَلَيْكَ أَيُّهَا ٱلْمُهَذَّبُ ٱلْخَائِفُ",
+          "transliteration": "alssalamu `alayka ayyuha almuhadhdhabu alkha'ifu",
+          "translationEn": "Peace be upon you, O polite and fearful!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَلسَّلاَمُ عَلَيْكَ أَيُّهَا ٱلْوَلِيُّ ٱلنَّاصِحُ",
+          "transliteration": "alssalamu `alayka ayyuha alwaliyyu alnnasihu",
+          "translationEn": "Peace be upon you, O sincere patron!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَلسَّلاَمُ عَلَيْكَ يَا سَفِينَةَ ٱلنَّجَاةِ",
+          "transliteration": "alssalamu `alayka ya safinata alnnajati",
+          "translationEn": "Peace be upon you, O ark of salvation!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَلسَّلاَمُ عَلَيْكَ يَا عَيْنَ ٱلْحَيَاةِ",
+          "transliteration": "alssalamu `alayka ya `ayna alhayati",
+          "translationEn": "Peace be upon you, O essence of life!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَلسَّلاَمُ عَلَيْكَ",
+          "transliteration": "alssalamu `alayka",
+          "translationEn": "Peace be upon you.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "صَلَّىٰ ٱللَّهُ عَلَيْكَ",
+          "transliteration": "salla allahu `alayka",
+          "translationEn": "May Allah send blessings to you",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعَلَىٰ آلِ بَيْتِكَ",
+          "transliteration": "wa `ala ali baytika",
+          "translationEn": "and upon your Household,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلطَّيِّبينَ ٱلطَّاهِرِينَ",
+          "transliteration": "alttayyibina alttahirina",
+          "translationEn": "the pure and immaculate.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَلسَّلاَمُ عَلَيْكَ",
+          "transliteration": "alssalamu `alayka",
+          "translationEn": "Peace be upon you.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "عَجَّلَ ٱللَّهُ لَكَ مَا وَعَدَكَ",
+          "transliteration": "`ajjala allahu laka ma wa`adaka",
+          "translationEn": "May Allah hasten that which He has promised you;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مِنَ ٱلنَّصْرِ وَظُهُورِ ٱلأَمْرِ",
+          "transliteration": "mina alnnasri wa zuhuri al-amri",
+          "translationEn": "namely, victory and prevalence of your authority.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَلسَّلاَمُ عَلَيْكَ يَا مَوْلاَيَ",
+          "transliteration": "alssalamu `alayka ya mawlaya",
+          "translationEn": "Peace be upon you, O my master.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَنَا مَوْلاَكَ",
+          "transliteration": "ana mawlaka",
+          "translationEn": "I am a servant of you",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "عَارِفٌ بِأُولاَكَ وَأُخْرَاكَ",
+          "transliteration": "`arifun bi'ulaka wa ukhraka",
+          "translationEn": "and I recognize the first and the last of your affair.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَتَقَرَّبُ إِلَىٰ ٱللَّهِ تَعَالَىٰ بِكَ وَبِآلِ بَيْتِكَ",
+          "transliteration": "ataqarrabu ila allahi ta`ala bika wa bi-ali baytika",
+          "translationEn": "I seek nearness to Allah, the Exalted, through your Household and you",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَنْتَظِرُ ظُهُورَكَ وَظُهُورَ ٱلْحَقِّ عَلَىٰ يَدَيْكَ",
+          "transliteration": "wa antaziru zuhuraka wa zuhura alhaqqi `ala yadayka",
+          "translationEn": "and I am expecting your advent and the prevalence of the truth at your hands.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَسْأَلُ ٱللَّهَ أَنْ يُصَلِّيَ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+          "transliteration": "wa as'alu allaha an yusalliya `ala muhammadin wa ali muhammadin",
+          "translationEn": "And I beseech Allah to send blessings to Muhammad and the Household of Muhammad,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَنْ يَجْعَلَنِي مِنَ ٱلمُنْتَظِرِينَ لَكَ",
+          "transliteration": "wa an yaj`alani mina almuntazirina laka",
+          "translationEn": "and to include me with those who are expecting you,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلتَّابِعِينَ وَٱلنَّاصِرِينَ لَكَ عَلَىٰ أَعْدَائِكَ",
+          "transliteration": "walttabi`ina walnnasirina laka `ala a`da'ika",
+          "translationEn": "those who follow you and support you against your enemies,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلْمُسْتَشْهَدِينَ بَيْنَ يَدَيْكَ فِي جُمْلَةِ أَوْلِيَائِكَ",
+          "transliteration": "walmustash-hadina bayna yadayka fi jumlati awliya'ika",
+          "translationEn": "and those who will be martyred in front of you in the group of your loyalists.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا مَوْلاَيَ يَا صَاحِبَ ٱلزَّمَانِ",
+          "transliteration": "ya mawlaya ya sahiba alzzamani",
+          "translationEn": "O my master, O Patron of the Age!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "صَلَوَاتُ ٱللَّهِ عَلَيْكَ",
+          "transliteration": "salawatu allahi `alayka",
+          "translationEn": "May Allah’s blessings be upon you",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعَلَىٰ آلِ بَيْتِكَ",
+          "transliteration": "wa `ala ali baytika",
+          "translationEn": "and upon your Household.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "هٰذَا يَوْمُ ٱلْجُمُعَةِ",
+          "transliteration": "hadha yawmu aljumu`ati",
+          "translationEn": "Today is Friday,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَهُوَ يَوْمُكَ ٱلْمُتَوَقَّعُ فِيهِ ظُهُورُكَ",
+          "transliteration": "wa huwa yawmuka almutawaqqa`u fihi zuhuruka",
+          "translationEn": "which is your day on which your advent is expected",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلْفَرَجُ فِيهِ لِلْمُؤْمِنِينَ عَلَىٰ يَدَيْكَ",
+          "transliteration": "walfaraju fihi lilmu'minina `ala yadayka",
+          "translationEn": "to bring about relief to the believers at your hands,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَقَتْلُ ٱلْكَافِرِينَ بِسَيْفِكَ",
+          "transliteration": "wa qatlu alkafirina bisayfika",
+          "translationEn": "and killing of the disbelievers with your sword.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَنَا يَا مَوْلاَيَ فِيهِ ضَيْفُكَ وَجَارُكَ",
+          "transliteration": "wa ana ya mawlaya fihi dayfuka wa jaruka",
+          "translationEn": "On this day, O my master, I am your guest and in your vicinity",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَنْتَ يَا مَوْلاَيَ كَرِيمٌ مِنْ أَوْلاَدِ ٱلْكِرَامِ",
+          "transliteration": "wa anta ya mawlaya karimun min awladi alkirami",
+          "translationEn": "and you, my master, are generous and the descendant of the generous people,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَاْمُورٌ بِٱلضِّيَافَةِ وَٱلإِجَارَةِ",
+          "transliteration": "wa ma'murun bilddiyafati wal-ijarati",
+          "translationEn": "and you are commanded to receive your guests and neighbors hospitably;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَأَضِفْنِي وَأَجِرْنِي",
+          "transliteration": "fa-adifni wa ajirni",
+          "translationEn": "so, receive me as your guest and neighbor.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "صَلَوَاتُ ٱللَّهِ عَلَيْكَ",
+          "transliteration": "salawatu allahi `alayka",
+          "translationEn": "May Allah’s blessings be upon you",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعَلىٰ أَهْلِ بَيْتِكَ ٱلطَّاهِرينَ",
+          "transliteration": "wa `ala ahli baytika alttahirina",
+          "translationEn": "and upon your Household, the immaculate.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

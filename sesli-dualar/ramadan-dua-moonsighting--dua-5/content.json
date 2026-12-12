@@ -1,0 +1,98 @@
+{
+  "id": "ramadan-dua-moonsighting--dua-5",
+  "title": "Syeda Fatima (sa) Dua - Ramadan Moonsighting",
+  "category": "dua",
+  "description": "Syeda Fatima (sa) Dua(35 sahifa) moonsighting Ramadhan month",
+  "imam": "Lady Fatima Zahra (sa)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/ramadan-dua-moonsighting.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/Ramdhan%20Special/Rammoon5.mp3",
+    "reciter": "Rammoon5"
+  },
+  "reciter": "Rammoon5",
+  "version": "1-807e3fdc0606",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 75442,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [
+    "ramadan"
+  ],
+  "collectionId": "sahifa-fatimiyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Syeda Fatima (sa) Dua - Ramadan Moonsighting",
+      "lines": [
+        {
+          "arabic": "رَبُّنَا وَ رَبُّكَ اللَّهُ رَبُّ الْعَالَمِينَ",
+          "transliteration": "Rabbunā wa-Rabbuka Allāhu Rabbu l-ʿālamīn",
+          "translationEn": "Our Lord and your Lord is Allah, Lord of the worlds",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اللَّهُمَّ اجْعَلْهُ عَلَيْنَا هلالاً مُبَارَكًا،",
+          "transliteration": "Allāhumma jʿalhu ʿalaynā hilālan mubārakā,",
+          "translationEn": "O Allah make it a blessed crescent for us",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ وَفِّقْنَا لِصِيَامٍ شَهْرِ رَمَضَانَ،",
+          "transliteration": "wa-waffiqnā li-ṣiyāmi shahri Ramaḍān,",
+          "translationEn": "and grant us the chance to fast in it",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ وَ سَلِّمُنَا فِيهِ، وَ تَسَلَّمْنَا مِنْهُ،",
+          "transliteration": "wa-sallimnā fīhi, wa-tasallamnā minh,",
+          "translationEn": "and keep us safe in it and make us receive (good) from it",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فِي يُسْرٍ وَ عَافِيَةٍ،",
+          "transliteration": "fī yusrin wa-ʿāfiyah,",
+          "translationEn": "in ease and health",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اسْتَعْمِلُنَا فِيهِ بِطَاعَتِكَ،",
+          "transliteration": "wa-staʿmilnā fīhi bi-ṭāʿatik,",
+          "translationEn": "and use us in it for Your obedience",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+          "transliteration": "Innaka ʿalā kulli shayʾin qadīr.",
+          "translationEn": "surely You have power over all things",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

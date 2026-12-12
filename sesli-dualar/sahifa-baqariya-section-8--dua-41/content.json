@@ -1,0 +1,60 @@
+{
+  "id": "sahifa-baqariya-section-8--dua-41",
+  "title": "Dua for Barakah and Contentment in Provision (Sahifa Baqariya : Dua 41)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-8.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-47b6f1e3cf4a",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for Barakah and Contentment in Provision (Sahifa Baqariya : Dua 41)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ بَارِكْ لِي فِي رِزْقِي",
+          "transliteration": "Allāhumma bārik lī fī rizqī",
+          "translationEn": "O Allah, place blessing in my sustenance.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَاقْنِعْنِي بِمَا رَزَقْتَنِي",
+          "transliteration": "Wa aqniʿnī bimā razaqtanī",
+          "translationEn": "And make me content with what You have provided me.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَا تَفْتِنِّنِي بِمَا زَوَيْتَ عَنِّي",
+          "transliteration": "Wa lā taftinnī bimā zawayta ʿannī",
+          "translationEn": "And do not test me through what You have withheld from me.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

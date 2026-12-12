@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--at-the-time-of-circumcision",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "It is stated from Imam Ja'far-e-Sadiq (a.s.) that at the time of circumcision the following Dua: should be recited: (Even if the circumcision is performed near the age of puberty the Dua should be recited)",
+  "imam": "Imam Jafar Sadiq (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-90cb8e384142",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "evlat"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "At the time of Circumcision",
+      "lines": [
+        {
+          "arabic": "ا َللّٰهُمَّ هٰذِهٖ سُنَّتُكَ وَ سُنَّةُ نَبِيِّكَ صَلَوَاتُكَ عَلَيْهِ وَ آلِهٖ وَ اتِّبَاعٌ مِنَّا لَكَ وَ لِنَبِيِّكَ بِمَشِيَّتِكَ وَ بِإِرَادَتِكَ وَ قَضَآئِكَ لِأَمْرٍ أَنْتَ أَرَدْتَهٗ وَ قَضَآءٍ حَتَمْتَهٗ وَ أَمْرٍ أَنْفَذْتَهٗ فَأَذَقْتَهٗ حَرَّ الْحَدِيْدِ فِي خِتَانِهٖ وَ حِجَامَتِهٖ لِأَمْرٍ أَنْتَ أَعْرَفُ بِهٖ مِنِّي اَللّٰهُمَّ فَطَهِّرْهُ مِنَ الذُّنُوبِ وَ زِدْ فِي عُمُرِهٖ وَ ادْفَعِ الْآفَاتِ عَنْ بَدَنِهٖ وَ الْأَوْجَاعَ عَنْ جِسْمِهٖ وَ زِدْهُ مِنَ الْغِنٰى وَ ادْفَعْ عَنْهُ الْفَقْرَ فَإِنَّكَ تَعْلَمُ وَ لَا نَعْلَمُ.",
+          "transliteration": "Allaahumma haazehi sunnatoka wa sunnato nabiyyeka salawaatoka 'alayhe wa aalehi wat-tebaa'un minnaa laka wa lenabiyyeka be-mashiyyateka wa be-eraadateka wa qazaaa-eka le-amrin anta aradtahu wa qazaaa-in hatamtahu wa amrin anfaztahu fa-azaqtahu harral hadeede fee kheyaanehi wa hejaamatehi le-amrin anta a'rafo behi minnee Allaahumma fa-tahhirho menaz zonoobe wa zid fee 'omorehi wad-fa'il aafaate 'an badanehi wa awja'a 'an jismehi wa zidho menal ghenaa wad-fa' 'anhul faqra fa-innaka ta'lamo wa laa na'lamo.",
+          "translationEn": "O Allah! This is Thy Sunnat and that of Thy Prophet on whom and on whose Aal (dear ones) Thou shower Thy blessing We follow Thou and Thy Prophet which is in accordance with Thy will Intention and the affair about which Thou had willed and decided and commanded according to which Thou hast made him taste the temperature of iron and Hajamat (vivisection) the suitability of which Thou art more aware than us, O Allah! Cleanse him of his sins. Lengthen his age. All his bodily pains, and make him healthy and let him not suffer from poverty for Thou hast knowledge whereas we do not have,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

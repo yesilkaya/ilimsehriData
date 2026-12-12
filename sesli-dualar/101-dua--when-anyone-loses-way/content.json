@@ -1,0 +1,51 @@
+{
+  "id": "101-dua--when-anyone-loses-way",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "According to Hazrat Ali (a.s.) a person who loses one's way should give the following call:",
+  "imam": "Imam Ali (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-3cb70bc734e4",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "When anyone loses way",
+      "lines": [
+        {
+          "arabic": "يَا صَالِحُ اَغِثْنِيْ",
+          "transliteration": "Yaa saaleho aghisnee",
+          "translationEn": "O Saleh! Render help unto me! ## for among the Momin jins there are those who are called Saleh who make the Almighty happy by living in the desert and on hearing anyone's call of distress they will reply and show the way. ## Reliable tradition from Imam Muhammad Baqir (a.s.) state ## when one loses the way one should give the following call:",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا صَالِحُ يَا اَبَا صَالِحٍ أَرْشِدُوْنَا إِلَى الطَّرِيْقِ رَحِمَكُمُ اللهُ",
+          "transliteration": "Yaa saaleho yaa abaa saalehin arshedoona elat tareeqe rahemakomul laaho.",
+          "translationEn": "O Saleh and Abaa Saleh may God show His mercy on you show us the right way.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

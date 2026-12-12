@@ -1,0 +1,62 @@
+{
+  "id": "friday-rites-taqeeb--dua-41",
+  "title": "Cuma dua ve ziyaretleri",
+  "category": "dua",
+  "description": "Salat Jafar Tayyar before Salaat-ul Dhuhr Salats of Masumeen on Friday Salaat Aarabi One of these prayers preferred for Friday is al-Salat al-Kamilah (The Perfect Prayer) that has been mentioned by many master scholars through numerous authentic series of reporters from Imam Ja`far al-Sadiq (peace be upon him) on the authority of his honorable fathers on the authority of the Holy Prophet—Allah’s peace and blessings be upon them all. In this connection, the Holy Prophet (peace and blessings be up",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/friday-rites-taqeeb.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-60184b322829",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [
+    "friday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Friday - Salaat",
+      "lines": [
+        {
+          "arabic": "سُبْحَانَ ٱللَّهِ وَٱلْحَمْدُ لِلَّهِ",
+          "transliteration": "subhana allahiwalhamdu lillahi",
+          "translationEn": "All glory be to Allah all praise be to Allah;;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ إِلٰهَ إِلاَّ ٱللَّهُ وَٱللَّهُ اكْبَرُ",
+          "transliteration": "wa la ilaha illa allahu wallahu akbaru",
+          "translationEn": "there is no god save Allah;Allah is the Greatest;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِٱللَّهِ ٱلْعَلِيِّ ٱلْعَظِيمِ",
+          "transliteration": "wa la hawla wa la quwwata illa billahi al`aliyyi al`azimi",
+          "translationEn": "and there is no power and no might save with Allah, the All-high, the All-Great.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

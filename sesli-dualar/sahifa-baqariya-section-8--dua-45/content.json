@@ -1,0 +1,42 @@
+{
+  "id": "sahifa-baqariya-section-8--dua-45",
+  "title": "Dua Against Making the World the Greatest Concern (Sahifa Baqariya : Dua 45)",
+  "category": "dua",
+  "description": "Here is Section 5 — Comprehensive Supplications (Jawāmiʿ al‑Maṭālib),",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-8.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-664222f07812",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua Against Making the World the Greatest Concern (Sahifa Baqariya : Dua 45)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ لَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا …",
+          "transliteration": "Allāhumma lā tajʿal ad‑dunyā akbara hamminā …",
+          "translationEn": "O Allah, do not make the world our greatest concern …",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

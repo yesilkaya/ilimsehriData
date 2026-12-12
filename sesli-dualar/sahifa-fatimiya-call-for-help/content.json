@@ -1,0 +1,280 @@
+{
+  "id": "sahifa-fatimiya-call-for-help",
+  "title": "Dua to call for help of Sayeda Fatima (sa)",
+  "category": "dua",
+  "description": "",
+  "imam": "Lady Fatima Zahra (sa)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-fatimiya-call-for-help.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-2d7f7181273f",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "tevessul"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-fatimiyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua to call for help of Sayeda Fatima (sa)",
+      "lines": [
+        {
+          "arabic": "يَا مُحَمَّدُ يَا رَسُولَ اللَّهِ",
+          "transliteration": "yaa muhammadu yaa rasoolal-laah",
+          "translationEn": "O Muhammad, the Messenger of Allah,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا عَلِيُّ يَا سَيِّدَ الْمُؤْمِنِينَ وَ الْمُؤْمِنَاتِ",
+          "transliteration": "yaa 'aliyyu yaa sayyidal-mu'mineena wal-mu'minaat",
+          "translationEn": "O Ali, the Chief of believing men and women,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "بِكُمَا أَسْتَغِيثُ إِلَى اللَّهِ تَعَالَى",
+          "transliteration": "bikumaa astagheethu ilal-laahi ta'aalaa",
+          "translationEn": "through you (two) I seek help from Allah, the most High.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا مُحَمَّدُ يَا عَلِيُّ أَسْتَغِيثُ بِكُمَا",
+          "transliteration": "yaa muhammadu yaa 'aliyyu astagheethu bikumaa",
+          "translationEn": "O Muhammad, O Ali, I seek help through you (two).",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا غَوْثَاهُ بِاللَّهِ وَ بِمُحَمَّدٍ وَ عَلِيٍّ وَ فَاطِمَةَ",
+          "transliteration": "yaa ghawthaahu bil-laahi wa bi-muhammadin wa 'aliyyin wa faatimah",
+          "translationEn": "I seek help, through Allah, and through Muhammad, and Ali, and Fatima;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "بِكُمْ أَتَوَسَّلُ إِلَى اللَّهِ تَعَالَى",
+          "transliteration": "bikum atawassalu ilal-laahi ta'aalaa",
+          "translationEn": "I seek your intercession with Allah, the most High.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Continue Dua Segments",
+      "lines": [
+        {
+          "arabic": "يَا مَوْلَاتِي فَاطِمَةُ",
+          "transliteration": "yaa mawlaatee faatimatu",
+          "translationEn": "O my Lady Fatima,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَغِيثِينِي",
+          "transliteration": "agheetheenee",
+          "translationEn": "help me",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Continue Dua Segments",
+      "lines": [
+        {
+          "arabic": "يَا آمِنًا مِنْ كُلِّ شَيْءٍ",
+          "transliteration": "yaa aaminan min kulli shay'",
+          "translationEn": "O One who is safe from everything",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ كُلُّ شَيْءٍ مِنْكَ خَائِفٌ حَذِرٌ",
+          "transliteration": "wa kullu shay'in minka khaa'ifun hadir",
+          "translationEn": "and everything is fearful, cautious, of Him",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَسْأَلُكَ بِأَمْنِكَ مِنْ كُلِّ شَيْءٍ",
+          "transliteration": "as-aluka bi-amnika min kulli shay'",
+          "translationEn": "I ask You for the sake of Your safety from everything",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ خَوْفِ كُلِّ شَيْءٍ مِنْكَ",
+          "transliteration": "wa khawfi kulli shay'im-mink",
+          "translationEn": "and the fear of everything from You",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَنْ تُصَلِّيَ عَلَى مُحَمَّدٍ وَ آلِ مُحَمَّدٍ",
+          "transliteration": "an tusalliya 'alaa muhammadin wa aali muhammad",
+          "translationEn": "that You bless Muhammad and his family",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ أَنْ تُعْطِيَنِي أَمَانًا",
+          "transliteration": "wa an tu'tiyanee amaanan",
+          "translationEn": "and You grant me safety",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لِنَفْسِي وَ أَهْلِي",
+          "transliteration": "li-nafsee wa ahlee",
+          "translationEn": "for myself and my family",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ مَالِي وَ وَلَدِي",
+          "transliteration": "wa maalee wa waladee",
+          "translationEn": "my wealth and my children",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "حَتَّى لَا أَخَافَ أَحَدًا",
+          "transliteration": "hattaa laa akhaafa ahadaa",
+          "translationEn": "until I fear no-one,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ لَا أَحْذَرَ مِنْ شَيْءٍ أَبَدًا",
+          "transliteration": "wa laa ahdhara min shay'in abadaa",
+          "translationEn": "and am not worried about anything, ever",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+          "transliteration": "innaka 'alaa kulli shay'in qadeer",
+          "translationEn": "surely You have power over all things",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Continue Dua Segments",
+      "lines": [
+        {
+          "arabic": "اللَّهُمَّ صَلِّ عَلَى فَاطِمَةَ وَ أَبِيهَا",
+          "transliteration": "allaahumma salli 'alaa faatimata wa abeehaa",
+          "translationEn": "O Allah, bless Fatima and her father,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ بَعْلِهَا وَ بَنِيهَا",
+          "transliteration": "wa ba'lihaa wa baneehaa",
+          "translationEn": "her husband, and her children,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "بِعَدَدِ مَا أَحَاطَ بِهِ عِلْمُكَ",
+          "transliteration": "bi-'adadi maa ahaata bihee 'ilmuk",
+          "translationEn": "[as many times] as the numbers comprehended by Your knowledge.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Continue Dua Segments",
+      "lines": [
+        {
+          "arabic": "إِلٰهِي بِحَقِّ فَاطِمَةَ وَ أَبِيهَا",
+          "transliteration": "ilaahee bi-haqqi faatimata wa abeehaa",
+          "translationEn": "My God, by the right of Fatima and her father,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ بَعْلِهَا وَ بَنِيهَا",
+          "transliteration": "wa ba'lihaa wa baneehaa",
+          "translationEn": "her husband, and her children,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ السِّرِّ الْمُسْتَوْدَعِ فِيهَا",
+          "transliteration": "was-sirril-mustawda'i feehaa",
+          "translationEn": "and the secret entrusted to her.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

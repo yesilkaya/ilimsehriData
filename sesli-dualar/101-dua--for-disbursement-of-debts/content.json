@@ -1,0 +1,46 @@
+{
+  "id": "101-dua--for-disbursement-of-debts",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "The following should be recites on Friday and also can be recited on other week days:",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-f93e7ed7f487",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "borc"
+  ],
+  "recommendedDays": [
+    "friday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For Disbursement of Debts",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ اكْـفِنِيْ بِحَلاَلِكَ عَنْ حَـرَامِكَ وَ اَغْنِنِيْ بِفَضْلِكَ عَمَّنْ سِوَاكَ يَا حَيُّ يَا قَيُّوْمُ.",
+          "transliteration": "Allaahummak-fenee be-halaaleka 'an haraameka wa aghnenee be-fazleka 'amman sewaaka yaa hayyo yaa qayyoom.",
+          "translationEn": "O Allah make me contented with Your legitimate (things) in lace of Your forbidden things; and make me contented with Your favours, instead of other than thee. O The Ever Living, the Self Subsistent.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

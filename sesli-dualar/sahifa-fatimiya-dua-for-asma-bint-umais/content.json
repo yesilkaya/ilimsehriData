@@ -1,0 +1,44 @@
+{
+  "id": "sahifa-fatimiya-dua-for-asma-bint-umais",
+  "title": "Dua of Sayeda Fatima (sa) for Asma bint Umais",
+  "category": "dua",
+  "description": "",
+  "imam": "Lady Fatima Zahra (sa)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-for-asma-bint-umais.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-4809728e562b",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "bagislanma"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-fatimiyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua of Sayeda Fatima (sa) for Asma bint Umais",
+      "lines": [
+        {
+          "arabic": "سَتَرَكِ اللهُ مِنَ النَّارِ",
+          "transliteration": "Satarakil-laahu minan-naar",
+          "translationEn": "May Allah protect you from the fire",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

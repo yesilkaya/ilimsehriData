@@ -1,0 +1,51 @@
+{
+  "id": "sahifa-baqariya-section-7--dua-34",
+  "title": "Dua for Halal Sustenance and Independence (Sahifa Baqariya : Dua 34)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-7.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-fd3ade1c869c",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for Halal Sustenance and Independence (Sahifa Baqariya : Dua 34)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ",
+          "transliteration": "Allāhumma ikfinī bi‑ḥalālika ʿan ḥarāmika",
+          "translationEn": "O Allah, suffice me with Your lawful against Your unlawful.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ",
+          "transliteration": "Wa aghninī bi‑faḍlika ʿamman siwāk",
+          "translationEn": "And make me independent through Your bounty from all besides You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--dua-to-be-recited-when-one-sets-in-his-shop",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "When one sits at his shop he should recite this prayer: When he will recite this prayer the angel will say, \"There will be a revelation unto you, and there is no one in the market today, whose share will be great that yours. You have been in hurry to collect good deeds and to ignore bad deeds and now within a little while the rightful and rewarding earning which God has meant for you is arriving.\"",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-be8164ab38dc",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "rizik"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua to be Recited when one sets in his Shop",
+      "lines": [
+        {
+          "arabic": "اَشْهَدُ اَنْ لَّا اِلٰهَ اِلاَّ اللهُ وَحْدَهٗ لاَ شَرِيْكَ لَهٗ وَ اَشْهَدُ اَنَّ مُحَمَّدًا صَلَّي اللهُ عَلَيْهِ وَ اٰلِهٖ عَبْدُهٗ وَ رَسُوْلُهٗ اَللّٰهُمَّ اِنِّيْۤ اَسْئَلُكَ مِنْ فَضْلِكَ رِزْقًا حَلاَلًا طَيِّبًا وَ اَعُوْذُ بِكَ مِنْ اَنْ اَظْلِمَ اَوْ اُظْلِمَ وَ اَعُوْذُ بِكَ مِنْ صَفْقَةٍ خَاسِرَةٍ وَ يَمِيْنٍ كَاذِبَةٍ.",
+          "transliteration": "Ash-hado an laa elaaha illal laaho wahdahu laa shareeka lahu wa ash-hado anna Muhammadin sallal laaho 'alayhe wa aalehi 'abdohu wa rasoolohu Allaahumma innee as-aloka min fazleka rizqan halaalan tayyeban wa a'oozo beka min an azlema aw uzlema wa a'oozo beka min safqatin khaasheratin wa yameenin kaazebatin.",
+          "translationEn": "I stand witness that there is no God except One who has no partner and I also stand witness to Mohammed Mustafa (s.a.w.a.) being His servant and His Prophet O Allah! I beg You to give me permissible and purified daily bread with our blessings; and seek shelter for myself doing any cruelty on any one or anyone doing any cruelty with me and also seek refuge from trade which incurs losses and false oaths.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

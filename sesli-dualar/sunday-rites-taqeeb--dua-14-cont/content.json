@@ -1,0 +1,114 @@
+{
+  "id": "sunday-rites-taqeeb--dua-14-cont",
+  "title": "Pazar dua ve ziyaretleri",
+  "category": "dua",
+  "description": "",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sunday-rites-taqeeb.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/sunday-ziyarat-fatima-sa2.mp3",
+    "reciter": "sunday ziyarat fatima sa2"
+  },
+  "reciter": "sunday ziyarat fatima sa2",
+  "version": "1-1c9dd58f55e2",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 53892,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Continue Dua Segments",
+      "lines": [
+        {
+          "arabic": "اَلسَّلَامُ عَلَيْكِ يَا مُمْتَحَنَةُ،",
+          "transliteration": "As-salāmu ʿalayki yā mumtaḥanah,",
+          "translationEn": "Peace be upon you, O one who was tested,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اِمْتَحَنَكِ الَّذِي خَلَقَكِ قَبْلَ أَنْ يَخْلُقَكِ،",
+          "transliteration": "Imtaḥanaki alladhī khalaqaki qabla an yakhluqaki,",
+          "translationEn": "whom the One who created you tested before He created you,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكُنْتِ لِمَا امْتَحَنَكِ بِهِ صَابِرَةً.",
+          "transliteration": "Wa kunti limā imtaḥanaki bihi ṣābirah.",
+          "translationEn": "and you were patient with whatever He tested you with.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَنَحْنُ لَكِ أَوْلِيَاءُ مُصَدِّقُونَ،",
+          "transliteration": "Wa naḥnu laki awliyāʾu muṣaddiqūn,",
+          "translationEn": "And we are your devoted followers, affirming you,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلِكُلِّ مَا أَتَى بِهِ أَبُوكِ صَلَّى اللَّهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ،",
+          "transliteration": "Wa likulli mā atā bihi abūki ṣallā Allāhu ʿalayhi wa ālihi wa sallam,",
+          "translationEn": "and we affirm everything that your father, may Allah bless him and his family and grant them peace, brought,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَتَى بِهِ وَصِيُّهُ عَلَيْهِ السَّلَامُ مُسَلِّمُونَ.",
+          "transliteration": "Wa atā bihi waṣiyyuhu ʿalayhi as-salām musallimūn.",
+          "translationEn": "and everything brought by his successor, peace be upon him, accepting it in submission.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَنَحْنُ نَسْأَلُكَ اللَّهُمَّ إِذْ كُنَّا مُصَدِّقِينَ لَهُمْ،",
+          "transliteration": "Wa naḥnu nasʾaluka Allāhumma idh kunnā muṣaddiqīna lahum,",
+          "translationEn": "And we ask You, O Allah, since we affirm them,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَنْ تُلْحِقَنَا بِتَصْدِيقِنَا بِالدَّرَجَةِ الْعَالِيَةِ،",
+          "transliteration": "An tulḥiqanā bi-taṣdīqinā bi-d-darajati al-ʿāliyah,",
+          "translationEn": "to grant us, through our affirmation of them, the highest rank,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لِنُبَشِّرَ أَنْفُسَنَا بِأَنَّا قَدْ طَهُرْنَا بِوِلَايَتِهِمْ عَلَيْهِمُ السَّلَامُ.",
+          "transliteration": "Li-nubashshira anfusanā bi-annā qad ṭahurnā bi-wilāyatihim ʿalayhimu as-salām.",
+          "translationEn": "so that we may give ourselves the glad tidings that we have been purified through our devotion to them, peace be upon them.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

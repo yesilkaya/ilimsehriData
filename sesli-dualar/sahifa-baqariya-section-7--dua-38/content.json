@@ -1,0 +1,42 @@
+{
+  "id": "sahifa-baqariya-section-7--dua-38",
+  "title": "Dua for a Good Outcome in Affairs (Sahifa Baqariya : Dua 38)",
+  "category": "dua",
+  "description": "(Partial / Incomplete Dua - Text truncated in source.) Here is Section 5 — Comprehensive Supplications (Jawāmiʿ al‑Maṭālib),",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-7.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-e347c072b1d7",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for a Good Outcome in Affairs (Sahifa Baqariya : Dua 38)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ اجْعَلْ عَاقِبَةَ أَمْرِي خَيْرًا …",
+          "transliteration": "Allāhumma ijʿal ʿāqibata amrī khayran …",
+          "translationEn": "O Allah, make the outcome of my affair good …",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--dua-for-increase-in-sustenance",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "The following Dua is recommended to be recited after morning prayer for increase in sustenance. It is well experienced as narrated by Hazrat Ali (a.s.)",
+  "imam": "Imam Ali (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-715cc2c94807",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "rizik"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for increase in Sustenance",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ صُنْ وَجْهِي بِالْيَسَارِ وَ لَا تَبَذَّلْ جَاهِي بِالْإِقْتَارِ فَأَسْتَرْزِقَ طَالِبِي رِزْقِكَ وَ أَسْتَعْطِفَ شِرَارَ خَلْقِكَ وَ أَبْتَلِيَ بِحَمْدِ مَنْ أَعْطَانِي وَ أَفْتَتِنَ بِذَمِّ مَنْ مَنَعَنِيْ وَ أَنْتَ مِنْ وَرَاءِ ذٰلِكَ كُلِّهٖ وَلِيُّ الْإِعْطَاءِ وَ الْمَنْعِ إِنَّكَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ.",
+          "transliteration": "Allaahumma sun wajhee bil-yasaare wa laa tabazzal jaahee bil-iqtaare fa-astarzeqa taalebee rizqeka wa as-ta'tefa sheraara khalqeka wa abtaleya be-hamde man a'taanee wa aftatana be-zamme man mana'anee wa anta min waraa-e zaaleka kullehi waliyyul i'taa'i wal-man'e innaka 'alaa kulle shay'in qadeer.",
+          "translationEn": "In the name of Allah the Beneficent and the Merciful. O Allah! Save My face by granting me prosperity and destroy not my prestige by reducing me to poverty so that I may have to seek my sustenance from those who seek (the same) from thee, or I may look forward for the kindness to thy evil Creatures; and consequently I may indulge in praise of those who may give and dispraise those who refused, though (indeed) Thou alone art responsible of all for grant or refusal, verily Thou art all-powerful over everything.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

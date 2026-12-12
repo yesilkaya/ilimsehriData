@@ -1,0 +1,53 @@
+{
+  "id": "101-dua--for-recovery-of-misplaced-or-lost-thing",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "Sometimes it so happens that something is lost or misplaced and then because one cannot find it one gets perplexed. In case something is lost or misplaced, and one has to search it before mid-day, one should recite the following Dua thrice, and after each recitation Allah the thing will be found out.",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-6cfaa4bb8e27",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "sikinti"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For recovery of misplaced or lost thing",
+      "lines": [
+        {
+          "arabic": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ اَصْبَحْتُ فِيْ اَمَانِ اللهِ وَ اَمْسَيْتُ فِيْ جَوَارِ اللهِ.",
+          "transliteration": "Bismillaahir rahmaanir raheem asbahto fee amaanil laahe wa amsayto fee jawaaril laahe.",
+          "translationEn": "In the name of Allah, the Beneficent, the Merciful. I have entered upon the morning in the protection of Allah, and I shall enter in to the evening in the refuge of Allah. ## If the search is to be made after mid-day the following Dua is to be recited 3 times, clapping each time.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ اَمْسَيْتُ فِيْ اَمَانِ اللهِ وَ اَصْبَحْتُ فِيْ جَوَارِ اللهِ.",
+          "transliteration": "Bismillaahir rahmaanir raheem amsayto fee amaanil laahe wa asbahto fee jawaaril laahe.",
+          "translationEn": "In the name of Allah, the Beneficent, the Merciful. I have entered into the evening in the protection of Allah and I shall enter upon the morning in the refuge of Allah.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

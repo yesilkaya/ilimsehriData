@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--dua-for-easy-delivery-of-child",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "The following Dua has been narrated by Hazrat Ali (a.s.) for easy delivery of child. It is recommended to write this Dua on a paper with saffron and tied as an amulet on the arm or the neck of the lady. Insha Allah there will be no difficulty at the time of delivery of a child :",
+  "imam": "Imam Ali (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-8d41f8cc3bd7",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "evlat"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for easy delivery of child",
+      "lines": [
+        {
+          "arabic": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ. يَا خَالِقَ النَّفْسِ مِنَ النَّفْسِ وَ مُخْرِجَ النَّفْسِ مِنَ النَّفْسِ خَلِّصْهَا.",
+          "transliteration": "Bismillaahir rahmaanir raheem. Yaa khaaleqan nafse menan nafse wa mukhrejan nafse menan nafse khallis-haa.",
+          "translationEn": "In the name of Allah the Most Beneficent the Merciful. O the Creator of living for the living; O the Extractor a living from the living; O the Rescuer of living from the living; O relieve it (the foetus from the womb).",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

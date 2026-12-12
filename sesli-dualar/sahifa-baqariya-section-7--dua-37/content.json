@@ -1,0 +1,51 @@
+{
+  "id": "sahifa-baqariya-section-7--dua-37",
+  "title": "Dua for Husn al-Khatimah (Good Ending) (Sahifa Baqariya : Dua 37)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-7.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-7ea4c0951ed3",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for Husn al-Khatimah (Good Ending) (Sahifa Baqariya : Dua 37)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ حُسْنَ الْخَاتِمَةِ",
+          "transliteration": "Allāhumma innī asʾaluka ḥusna al‑khātimah",
+          "translationEn": "O Allah, I ask You for a good ending.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَعُوذُ بِكَ مِنْ سُوءِ الْخَاتِمَةِ",
+          "transliteration": "Wa aʿūdhu bika min sūʾi al‑khātimah",
+          "translationEn": "And I seek refuge in You from a bad ending.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "sahifa-fatimiya-dua-3rd-of-every-month",
+  "title": "Dua of Sayeda Fatima (sa) on 3rd day of every month",
+  "category": "dua",
+  "description": "",
+  "imam": "Lady Fatima Zahra (sa)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-3rd-of-every-month.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-dc5588411346",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-fatimiyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua of Sayeda Fatima (sa) on 3rd day of every month",
+      "lines": [
+        {
+          "arabic": "سُبْحَانَ مَنِ اسْتَنَارَ بِالْحَوْلِ وَ الْقُوَّةِ",
+          "transliteration": "subhaana manis tanaara bil-hawle wal quwwate",
+          "translationEn": "Glory be to one, who is illuminated by power and strength.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ مَنِ احْتَجَبَ فِيْ سَبْعِ سَمَاوَاتٍ",
+          "transliteration": "subhaana maneh tajaba fee sab-e’ samaawaatein,",
+          "translationEn": "Glory be to one, who is veiled in the seven skies,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَلَا عَيْنُ تَرَاهُ",
+          "transliteration": "falaa a’yno taraaho",
+          "translationEn": "so no eye sees Him.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ مَنْ اَذَلَّ الْخَلَائِقَ بِالْمَوْتِ",
+          "transliteration": "subhaana man azallal khalaaeqa bil-mawte,",
+          "translationEn": "Glory be to one, who degraded the creatures through death",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اَعَزَّ نَفْسَهٗ بِالْحَيَاةِ",
+          "transliteration": "wa a-a’zza nafsahu bil-hayaate",
+          "translationEn": "and exalted His self by life.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ مَنْ يَبْقٰى وَ يَفْنٰى كُلُّ شَيْ‏ءٍ سِوَاهُ",
+          "transliteration": "subhaana man yabqaa wa yafnaa kullo shay-in sewaaho,",
+          "translationEn": "Glory be to one, who saves and annihilates all the things, except Himself;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ مَنِ اسْتَخْلَصَ الْحَمْدَ لِنَفْسِهٖ وَ ارْتَضَاهُ",
+          "transliteration": "subhaana manis takhlasal hamda le-nafsehi, war tazaaho,",
+          "translationEn": "Glory be to one, who reserved the praise for Himself, and chose.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ الْحَيِّ الْعَلِيْمِ",
+          "transliteration": "subhaanal hayyil a’leeme,",
+          "translationEn": "Glory be to the living and the knowing;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ الْحَلِيْمِ الْكَرِيْمِ",
+          "transliteration": "subhaanal haleemil kareeme,",
+          "translationEn": "Glory be to forbearing and noble;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ الْمَلِكِ الْقُدُّوْسِ",
+          "transliteration": "subhaanal malekil quddoose,",
+          "translationEn": "Glory be to the king and the sanctified;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ [الْعَلِيِّ‏] الْعَظِيْمِ",
+          "transliteration": "subhaanal (a’liyyil) a’zeeme,",
+          "translationEn": "Glory be to the high and the great.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ اللهِ وَ بِحَمْدِهٖ‏",
+          "transliteration": "subhaanal laale wa behamdehi.",
+          "translationEn": "Glory be to Allah and praise be for Him.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

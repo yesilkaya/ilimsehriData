@@ -1,0 +1,179 @@
+{
+  "id": "friday-rites-taqeeb--dua-12",
+  "title": "Cuma dua ve ziyaretleri",
+  "category": "dua",
+  "description": "On the authority of Muhammad ibn Sinan, he said: The scholar (peace be upon him) said to me: O Muhammad ibn Sinan, did you say the obligatory supplication on this day, and it was Friday? So I said: What is it, my lord? He said this supplication.",
+  "imam": "Imam Jafar Sadiq (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/friday-rites-taqeeb.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/friday-imam-sadiq-as-dua.mp3",
+    "reciter": "friday imam sadiq as dua"
+  },
+  "reciter": "friday imam sadiq as dua",
+  "version": "1-fdda6ada3bb0",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 205200,
+  "purposes": [],
+  "recommendedDays": [
+    "friday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Friday dua by Imam Sadiq (as)",
+      "lines": [
+        {
+          "arabic": "اَلسَّلامُ عَلَيْكَ أَيُّهَا الْيَوْمُ الْجَدِيدُ الْمُبَارَكُ الَّذِي جَعَلَ اللَّهُ عِيداً لِأَوْلِيَائِهِ الْمُطَهَّرِينَ مِنَ الدَّنَسِ الْخَارِجِينَ عَنِ الْبَلْوَى",
+          "transliteration": "Assalāmu ‘alayka ayyuhā lyawmu ljadīdu lmubāraku alladhī ja‘ala llāhu ‘īdan liawliyā’ihi lmuṭahharīna mina ddanasi lkhārijīna ‘ani lbalwā.",
+          "translationEn": "Peace be upon you, O new blessed day, which Allah has made a celebration for His purified allies who are free from defilement and tribulation.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "الْمَكْرُورِينَ مَعَ أَوْلِيَائِهِ الْمُصطَفَّيْنَ مِنَ الْعَكَرِ الْبَاذِلِينَ أَنْفُسَهُمْ مَعَ أَوْلِيَاءِ الرَّحْمَنِ تَسْلِيماً",
+          "transliteration": "Almakrūrīna ma‘a awliyā’ihi lmuṣṭafayyna mina l‘akari lbādilīna anfusahum ma‘a awliyā’i Raḥmāni taslīman.",
+          "translationEn": "The ones enduring trials with His chosen allies, those purified of impurities, who sacrificed themselves in submission alongside the allies of the Most Merciful.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "السَّلَامُ عَلَيْكَ سَلَاماً دَائِماً أَبَداً.",
+          "transliteration": "Assalāmu ‘alayka salāman dā’iman abadan.",
+          "translationEn": "Peace be upon you, an everlasting and eternal peace. -- -- <b>then face the sun and say:</b>",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَلسَّلامُ عَلَيْكِ أَيَّتُهَا الشَّمْسُ الطَّالِعَةُ وَالنُّورُ الْفَاضِلُ الْبَهِيُّ",
+          "transliteration": "Assalāmu ‘alayki ayyatuha shshamsu ṭṭāli‘atu wa nnūru lfāḍilu lbahiyy.",
+          "translationEn": "Peace be upon you, O shining sun, the radiant and resplendent light.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أُشْهِدُكِ بِتَوْحِيدِ اللَّهِ لِتَكُونِي شَاهِدِي إِذَا ظَهَرَ الرَّبُّ لِفَصْلِ الْقَضَاءِ فِي الْعَالَمِ الْجَدِيدِ.",
+          "transliteration": "Ushhiduki bitawḥīdi llāhi litakūnī shāhidī idhā ẓahara rRabbu lifaṣli lqaḍā’i fī l‘ālamī ljadīd.",
+          "translationEn": "I bear witness through you to the Oneness of Allah so that you may be my witness when the Lord appears to settle judgment in the new world.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللّهُمَّ إِنِّي أَعُوذُ بِكَ وَبِنُورِ وَجْهِكَ الْكَرِيمِ أَنْ تُشَوِّهَ خَلْقِي",
+          "transliteration": "Allāhumma innī a‘ūdhu bika wa binūri wajhika lkarīmi an tushawwih khalqī.",
+          "translationEn": "O Allah, I seek refuge in You and in the light of Your noble face from any distortion of my form.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَنْ تُرَدِّدَ رُوحِي فِي الْعَذَابِ بِنُورِكَ الْمَحْجُوبِ عَنْ كُلِّ نَاظِرٍ نَوِّرْ قَلْبِي",
+          "transliteration": "Wa an turaddida rūḥī fī l‘adhābi binūrika lmaḥjūbi ‘an kulli nāẓirin nawwir qalbī.",
+          "translationEn": "And from my soul being returned to torment; by Your light concealed from all eyes, illuminate my heart.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَإِنِّي أَنَا عَبْدُكَ وَفِي قَبْضَتِكَ وَلَا رَبَّ لِي سِوَاكَ.",
+          "transliteration": "Fa innī anā ‘abduka wa fī qabḍatika wa lā Rabba lī siwāka.",
+          "translationEn": "For indeed, I am Your servant, within Your grasp, and I have no Lord besides You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللّهُمَّ إِنِّي أَتَقَرَّبُ إِلَيْكَ بِقَلْبٍ خَاضِعٍ وَإِلَى وَلِيِّكَ بِبَدَنٍ خَاشِعٍ وَإِلَى الْأَئِمَّةِ الرَّاشِدِينَ بِفُؤَادٍ مُتَوَاضِعٍ",
+          "transliteration": "Allāhumma innī ataqarrabu ilayka biqalbin khāḍi‘in wa ilā waliyyika bibaḍanin khāshi‘in wa ilā la’imma rrāshidīna bifu’ādin mutawāḍi‘.",
+          "translationEn": "O Allah, I draw near to You with a submissive heart, to Your guardian with a humble body, and to the rightly guided Imams with a modest soul.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَإِلَى النُّقَبَاءِ الْكِرَامِ وَالنُّجَبَاءِ الْأَغِرَّةِ",
+          "transliteration": "Wa ilā nnuqabā’i lkirāmi wa nnujabā’i laghirrah.",
+          "translationEn": "And to the noble leaders and the distinguished chosen ones.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "بِالذُّلِّ وَأَرْغُمُ أَنْفِي لِمَنْ وَحَّدَكَ وَلَا إِلَهَ غَيْرُكَ وَلَا خَالِقَ سِوَاكَ",
+          "transliteration": "Bidhdhulli wa urghimu anfī liman waḥḥadaka wa lā ilāha ghayruka wa lā khāliqa siwāka.",
+          "translationEn": "With humility, I lower my nose in submission to the One who declares Your Oneness, for there is no deity besides You, nor creator other than You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأُصَغِّرُ خَدِّي لِأَوْلِيَائِكَ الْمُقَرَّبِينَ وَأَفْضِي عَنْكَ كُلَّ ضِدٍّ وَنِدٍّ",
+          "transliteration": "Wa uṣaghghiru khaddī liawliyā’ika lmuqarrabīn wa ufḍī ‘anka kulla ḍiddin wa nidd.",
+          "translationEn": "I humble my cheek before Your close allies and renounce every opposition or equal to You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَإِنِّي عَبْدُكَ الذَّلِيلُ الْمُعْتَرِفُ بِذَنْبِي",
+          "transliteration": "Fa innī ‘abduka dhdhalīlu lmu‘tarifu bidhdhanbī.",
+          "translationEn": "For I am Your humble servant, acknowledging my sin.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَسْأَلُكَ يَا سَيِّدِي حَطَّهَا عَنِّي وَتَخْلِيصِي مِنَ الْأَدْنَاسِ وَالْأَرْجَاسِ.",
+          "transliteration": "As’aluka yā Sayyidī ḥaṭṭahā ‘annī wa takhlīṣī mina ladnāsi wa larjās.",
+          "translationEn": "I ask You, O my Master, to remove it from me and purify me from filth and impurities.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "إِلَهِي وَسَيِّدِي قَدِ انْقَطَعْتُ عَنْ ذَوِي الْقُرْبَى وَاسْتَغْنَيْتُ بِكَ عَنْ أَهْلِ الدُّنْيَا مُتَعَرِّضاً لِمَعْرُوفِكَ",
+          "transliteration": "Ilāhī wa Sayyidī qad inqaṭa‘tu ‘an dhawī lqurbā wa istaghnaytu bika ‘an ahli ddunyā muta‘arriḍan lima‘rūfik.",
+          "translationEn": "My God and Master, I have cut off ties with relatives and found sufficiency in You over the people of the world, seeking Your favor.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَعْطِنِي مِنْ مَعْرُوفِكَ مَعْرُوفاً تُغْنِينِي بِهِ عَمَّنْ سِوَاكَ.",
+          "transliteration": "A‘ṭinī min ma‘rūfika ma‘rūfan tughnīnī bihi ‘amman siwāka.",
+          "translationEn": "Grant me from Your bounty a favor that makes me independent of all besides You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

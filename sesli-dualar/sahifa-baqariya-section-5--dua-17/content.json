@@ -1,0 +1,45 @@
+{
+  "id": "sahifa-baqariya-section-5--dua-17",
+  "title": "Seeking Mercy - Ya Wasi'an bi-Husni A'idatih (Sahifa Baqariya : Dua 17)",
+  "category": "dua",
+  "description": "(Partial / Incomplete Dua - Text truncated in source.)",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-5.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-e1b164df821e",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "bagislanma",
+    "hacet"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Seeking Mercy - Ya Wasi'an bi-Husni A'idatih (Sahifa Baqariya : Dua 17)",
+      "lines": [
+        {
+          "arabic": "يَا وَاسِعًا بِحُسْنِ عَائِدَتِهِ، وَيَا مُلْبِسَنَا فَضْلَ رَحْمَتِهِ …",
+          "transliteration": "Yā wāsiʿan bi‑ḥusni ʿāʾidatihi, wa yā mulbisanā faḍla raḥmatihi …",
+          "translationEn": "O One vast in the excellence of His returning favor, O One who clothes us in the bounty of His mercy …",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

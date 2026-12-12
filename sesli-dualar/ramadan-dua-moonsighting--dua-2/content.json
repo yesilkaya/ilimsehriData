@@ -1,0 +1,134 @@
+{
+  "id": "ramadan-dua-moonsighting--dua-2",
+  "title": "Ramadan Moonsighting - Allahumma Qad Hazara",
+  "category": "dua",
+  "description": "Imam Ja`far Sadiq (a.s) is also reported to have said: When you see the new moon of Ramadhan, you may say the following:",
+  "imam": "Imam Jafar Sadiq (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/ramadan-dua-moonsighting.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/Ramdhan%20Special/qadhazara1st.mp3",
+    "reciter": "qadhazara1st"
+  },
+  "reciter": "qadhazara1st",
+  "version": "1-c591e5edf276",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 80640,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [
+    "ramadan"
+  ],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Ramadan Moonsighting - Allahumma Qad Hazara",
+      "lines": [
+        {
+          "arabic": "اللّهُمّ قَدْ حَضَرَ شَهْرُ رَمَضَانَ",
+          "transliteration": "Allāhumma qad ḥaḍara shahru Ramaḍān",
+          "translationEn": "O Allah: the month of Ramadan has commenced,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَقَدِ افْتَرضْتَ عَلَيْنَا صِيَامَهُ،",
+          "transliteration": "wa-qadi ftaraḍta ʿalaynā ṣiyāmah,",
+          "translationEn": "And You have made obligatory upon us to observe fasting during it,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَنْزَلْتَ فِيهِ القُرْآنَ",
+          "transliteration": "wa-anzalta fīhi l-Qurʾān",
+          "translationEn": "And You revealed the Qur'an in it,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "هُدَىً لِلنَّاسِ وَبَيّنَاتٍ مِنَ الهُدَى وَالفُرْقَانِ.",
+          "transliteration": "hudan li-n-nāsi wa-bayyinātin mina l-hudā wa-l-furqān.",
+          "translationEn": "As guidance for people and clear proofs of true guidance and distinction (between the right and the wrong).",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اللّهُمّ أَعِنَّا عَلَى صِيَامِهِ،",
+          "transliteration": "Allāhumma aʿinnā ʿalā ṣiyāmih,",
+          "translationEn": "O Allah: (please) help us observe fasting in it,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَتَقَبّلْهُ مِنَّا،",
+          "transliteration": "wa-taqabbalhu minnā,",
+          "translationEn": "And accept it from us,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَسَلّمْنَا فِيهِ،",
+          "transliteration": "wa-sallimnā fīh,",
+          "translationEn": "And keep us safe during it,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَسَلّمْنَا مِنْهُ،",
+          "transliteration": "wa-sallimnā minh,",
+          "translationEn": "And help us observe it adequately,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَسَلّمْهُ لَنَا فِي يُسْرٍ مِنْكَ وَعَافِيَةٍ،",
+          "transliteration": "wa-sallimhu lanā fī yusrin minka wa-ʿāfiyah,",
+          "translationEn": "And keep it sound for us with easiness and good health from You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "إنّكَ عَلَى كُلّ شَيْءٍ قَدِيرٌ،",
+          "transliteration": "Innaka ʿalā kulli shayʾin qadīr,",
+          "translationEn": "You verily have power over all things.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا رَحْمنُ يَا رَحِيمُ.",
+          "transliteration": "Yā Raḥmānu yā Raḥīm.",
+          "translationEn": "O the All-beneficent, O the All-merciful",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

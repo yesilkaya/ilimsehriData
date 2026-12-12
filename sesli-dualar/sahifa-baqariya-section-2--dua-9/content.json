@@ -1,0 +1,44 @@
+{
+  "id": "sahifa-baqariya-section-2--dua-9",
+  "title": "Tahmid, Isti'anah, and Istighfar (Sahifa Baqariya : Dua 9)",
+  "category": "dua",
+  "description": "(Partial / Incomplete Dua - Text truncated in source.)",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-2.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-0afa9d614269",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "sukur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Tahmid, Isti'anah, and Istighfar (Sahifa Baqariya : Dua 9)",
+      "lines": [
+        {
+          "arabic": "الْحَمْدُ لِلَّهِ نَحْمَدُهُ، وَنَسْتَعِينُهُ، وَنَسْتَغْفِرُهُ، وَنَعُوذُ بِهِ مِنْ شُرُورِ ...",
+          "transliteration": "Al‑ḥamdu lillāh, naḥmaduhu, wa nastaʿīnuhu, wa nastaghfiruhu, wa naʿūdhu bihi min shurūr ...",
+          "translationEn": "All praise belongs to Allah — we praise Him, seek His help, seek His forgiveness, and seek refuge in Him from the evils …",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

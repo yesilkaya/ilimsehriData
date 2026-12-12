@@ -1,0 +1,726 @@
+{
+  "id": "sahifa-alaviya-126-dua-day-3-of-month",
+  "title": "Sahifa Alaviya - Dua for 3rd of every month",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Ali (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-alaviya-126-dua-day-3-of-month.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/sahifa-alawia/mp3-days-alawia/dayofmonth_sa_1.mp3",
+    "reciter": "dayofmonth sa 1"
+  },
+  "reciter": "dayofmonth sa 1",
+  "version": "1-629c92a13028",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 527386,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-aleviyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Sahifa Alaviya - Dua for 3rd of every month",
+      "lines": [
+        {
+          "arabic": "اَلْحَمْدُ لِلهِ الْقائِمِ الدَّائِمِ الْحَكيمِ الْكَريمِ",
+          "transliteration": "al-hamdo lillaahil qaa-emid daa-emil hakeemil kareemil",
+          "translationEn": "Praise belongs to Allah the Existing, the Everlasting, the All-forbearing, the All-generous,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "الْاَوَّلِ الْاخِرِ الظّاهِرِ الْباطِنِ",
+          "transliteration": "awwalil aakheriz zaaheril baatenil",
+          "translationEn": "“…the First, the Last, the Manifest, the Hidden...” (57:3)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "الْواحِدِ الْاَحَدِ الصَّمِدِالَّذي لَمْ يَلِدْ وَ لَمْ يُولَدْ وَ لَمْ يَكُنْ لَهُ كُفُوَاً اَحَدٌ",
+          "transliteration": "waahedil ahadis samadil lazee lam yalid wa lam yoolad wa lam yakul lahu kofowan ahadun",
+          "translationEn": "The One, the Only who “He does not beget, nor is He begotten, and there is no one like Him ” (112:3-4)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَلْحَمْدُ لِلهِ الْهادِي الْعَدْلِ الْحَقِّ الْمُبينِ",
+          "transliteration": "alhamdo lillaahil haadil a’dlil haqqil mobeene",
+          "translationEn": "Praise belongs to Allah, the Guide, the Just, “...the manifest Truth” (24:25)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ذِي الْفَضْلِ الْكَريمِ الْعَظيمِ",
+          "transliteration": "zil fazlil kareemil a’zeemil",
+          "translationEn": "Possessor of generous bounty, the All-Mighty",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "الْمُنْعِمِ الْمُكْرِمِ الْقابِضِ الْباسِطِ ذِي الْقُوَّةِ الْمَتينِ، ذِي الْفَضْلِ وَ الْمَنِّ",
+          "transliteration": "mun-e’mil mokarremil qaabezil baasete zil quwwatil mateene zil fazle wal manne",
+          "translationEn": "the Benefactor, the Munificent, the Straitener, the Outspreader, “...the Possessor of Power, the Strong” (51:58), Possessor of Bounty and Bestowal",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَلْحَمْدُ لِلهِ الْوارِثِ الْوَكيلِ الشَّهيدِ",
+          "transliteration": "al-hamdo lillaahil waaresil wakeelish shaheedir",
+          "translationEn": "Praise belongs to Allah, the Inheritor, the Guardian,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "الرَّقيبِ الْمُجيبِ، الْمُحيطِ الْحَفيظِ الرَّقيبِ",
+          "transliteration": "raqeebil mojeebil moheetil hafeezir raqeebil",
+          "translationEn": "the All-Witnessing, the Answerer, the All-Encompassing, the Preserver, the Watcher",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "الْمانِعِ الْفاتِحِ، الْمُعْطِي الْمُبْتَلِي",
+          "transliteration": "maane-i’l faatehil mo’til mubtalil",
+          "translationEn": "the Prohibitor, the Judge, the Bestower, the One Who tests,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "الْمُحْيي الْمُميتِ، ذِي الْجلالِ وَ الْاِكْرامِ",
+          "transliteration": "mohyil momeete zil jalaale wal ikraame",
+          "translationEn": "the Giver of life, the Causer of death, “...Possessor of Majesty and Grace” (55:78)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَهْلِ التَّقْوى وَ اَهْلِ الْمَغْفِرَةِ",
+          "transliteration": "ahlat taqwaa wa ahlil maghferate",
+          "translationEn": "\"...Worthy of being feared and Worthy to forgive” (74:56)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ذِي الْمَعارِجِ، تَعْرُجُ الْمَلائِكَةُ وَ الرُّوحُ اِلَيْهِ",
+          "transliteration": "zil ma-a’areje ta’rojul malaa-ekato war rooho elayhe",
+          "translationEn": "“...the Lord of the ways of ascent; to Him the angels and the Spirit ascend...” (70:3-4)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَلْحَمْدُ لِلهِ الرَّازِقِ الْبارِي ءِ الرَّحيمِ ذِي الرَّحْمَةِ الْواسِعَةِ",
+          "transliteration": "alhamdo lillaahir raazeqil baare-irraheeme zir rahmatil waase-a’te",
+          "translationEn": "Praise belongs to Allah, the Provider, the Originator, the All-Merciful, Possessor of “...All-Embracing Mercy...” (6:147)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ النِّعَمِ السَّابِغَةِ، وَ الْحُجَّةِ الْبالِغَةِ",
+          "transliteration": "wan nea’mis saabeghate wal hujjatil baaleghate",
+          "translationEn": "Ample blessings, “...the decisive argument...” (6:149)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ الْاَمْثالِ الْعُلْيا، وَ اْلاَسْماءِ الْحُسْنى",
+          "transliteration": "wal amsaalil u’lyaa wal asmaa-il husnaa",
+          "translationEn": "the loftiest likenesses and the Most Beautiful Names",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "شَديدِ الْقُوى، فالِقِ الْاِصْباحِ",
+          "transliteration": "shadeedil qowaa faaleqil isbaahe",
+          "translationEn": "Severe in might; \"He splits the sky into dawn...” (6:96)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فالِقِ الْحَبِّ وَ النَّوى",
+          "transliteration": "faaleqal habbe wan nawaa",
+          "translationEn": "\"He splits the grain and the date-stone...\" (6:95)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يُخْرِجُ الْحَيَّ مِنَ الْمَيِّتِ وَ يُخْرِجُ الْمَيِّتَ مِنَ الْحَيِّ",
+          "transliteration": "yukhrejul hayya menal mayyte wa yukhrejul mayyeta menal hayye",
+          "translationEn": "“...He brings forth the living from the dead; He brings forth the dead from the living...” (6:95)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ يُدَبِّرُ الْاَمْرَ",
+          "transliteration": "wa yodabberul amra",
+          "translationEn": "And “...He regulates the affair...” (10:3)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فالِقِ الْاِصْباحِ، وَ جاعِلِ الَّليْلِ سَكَناً وَ الشَّمْسِ وَ الْقَمَرِ حُسْباناً ذلِكَ تَقديرُ الْعَزيزِ الْعَليمِ",
+          "transliteration": "faaleqil isbaahe wa jaa-e’lil layle sakanan wash shamse wal qamare husbaanan zaaleka taqdeerul a’zeezil a’leem",
+          "translationEn": "“He splits the sky into dawn, and has made the night for rest, and the sun and the moon for reckoning, that is the measuring of the All-mighty, the All-knowing” (6:96)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَلْحَمْدُ لِلهِ رَفيعِ الدَّرَجاتِ ذِي الْعَرْشِ يُلْقِي الرُّوحَ مِنْ اَمْرِهِ عَلى مَنْ يَشاءُ مِنْ عِبادِهِ",
+          "transliteration": "al-hamdo lillaahe rafee-i’d darajaate zil a’rshe yulqir rooha min amrehi a’laa manyyashaa-o min e’baadehi",
+          "translationEn": "Praise belongs to Allah “Exalter of ranks is He, Lord of the Throne, He sends the Spirit by His command upon whomsoever He wills of His servants...” (40:15)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فاعِلِ كُلِّ صالِحٍ، رَبِّ الْعِبادِ",
+          "transliteration": "faa-e’le kulle saalehin rabbil e’baade",
+          "translationEn": "Performer of every good, Lord of mankind,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ رَبِّ الْبِلادِ وَ اِلَيْهِ الْمَعادُ",
+          "transliteration": "wa rabbil belaade wa elayhil ma-a’ado",
+          "translationEn": "and Lord of the lands, to Him is the return",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ هُوَ بِالْمَنْظَرِ الْاَعْلى",
+          "transliteration": "wa howa bil-manzaril aa’laa",
+          "translationEn": "and He is of the Station most high.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَعْلَمُ ما تَكْسِبُ كُلُّ نَفْسٍ",
+          "transliteration": "ya’lamo maa taksebo kullo nafsin",
+          "translationEn": "“...He knows what every soul earns...” (13:42)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "غافِرِ الذَّنْبِ وَ قابِلِ التَّوْبِ شَديدِ الْعِقابِ ذِي الطَّوْلِ لا اِلهَ اِلاَّ هُو اِلَيْهِ الْمَصيرُ",
+          "transliteration": "ghaaferiz zanbe wa qaabelit tawbe shadeedil e’qaabe zit tawle laa elaaha illaa howa elayhil maseero",
+          "translationEn": "“Forgiver of sins, Acceptor of repentance, severe in chastisement, Lord of Bounty, there is no god but He, and to Him is the ultimate end”. (40:3)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "شَديدِ الْمِحالِ",
+          "transliteration": "shadeedil mehaale",
+          "translationEn": "“...mighty in power” (13:13)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سَريعِ الْحِسابِ",
+          "transliteration": "saree-i’l hesaabil",
+          "translationEn": "“...quick at the reckoning” (3:19)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "الْقائِمِ بِالْقِسْطِ",
+          "transliteration": "qaa-eme bilqiste",
+          "translationEn": "Upholder of justice",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اِذا قَضى اَمْراً فَاِنَّما يَقُولُ لَهُ كُنْ فَيَكُونُ",
+          "transliteration": "ezaa qazaa amran fa-innamaa yaqoolo lahu kun fayakoono",
+          "translationEn": "“...when He decrees a thing He only say to it 'Be', and it is.” (3:47)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "باسِطِ الْيَدَيْنِ بِالْخَيْرِ وَهَّابِ الْخَيْرِ كَيْفَ يَشاءُ",
+          "transliteration": "baasetil yadayne bil-khayre wahhaabil khayre kayfa yashaa-o",
+          "translationEn": "Outspreader of the good, Bestower of bounty howsoever He wills",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لا يَخيبُ سائِلُهُ وَ لايَنْدَمُ امِلُهُ",
+          "transliteration": "laa yakheebo saa-elohu wa laa yandamo aamelohu",
+          "translationEn": "The one who asks of Him is not disappointed, nor is the one who has hope in Him regretful",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ لايَضيقُ رَحْمَتُهُ، وَ لاتُحْصى نِعْمَتُهُ",
+          "transliteration": "wa laa yazeeqo rahmatohu wa laa tohsaa ne’matohu",
+          "translationEn": "His Mercy is not straitened, nor can His blessings be enumerated",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعْدُهُ حَقٌّ، وَ هُوَ اَحْكَمُ الْحاكِمينَ",
+          "transliteration": "wa’dohu haqqun wa howa ahkamul haakemeena",
+          "translationEn": "His promise is true and He is “…the most just of judges.” (11:45)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اَسْرَعُ الْحاسِبينَ",
+          "transliteration": "wa asra-u’l haasebeena",
+          "translationEn": "the “...most swift of reckoners.” (6:62)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اَوْسَعُ الْمُفْضِلينَ",
+          "transliteration": "wa awsau’l mufzeleena",
+          "translationEn": "and the Most Generous of the bountiful",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "واسِعِ الْفَضْلِ شَديدِ الْبَطْشِ",
+          "transliteration": "waase-u’l fazle shadeedul batshe",
+          "translationEn": "Ample in bounty, Terrible in assault",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "حُكْمُهُ عَدْلٌ وَ هُوَ لِلْحَمْدِ اَهْلٌ",
+          "transliteration": "hukmohu a’dlun, wa howa lil-hamde ahlun",
+          "translationEn": "His Judgement is just and He is worthy of Praise",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "صادِقُ الْوَعْدِ يُعْطِي الْخَيْرَ",
+          "transliteration": "saadequl wa’de, yo’til khayra",
+          "translationEn": "“...true to His promise...” (19:54), He gives the good",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ يَقْضي بِالْحَقِّ وَ يَهْدِي السَّبيلَ",
+          "transliteration": "wa yaqzee bil-haqqe wa yahdis sabeela",
+          "translationEn": "and “...decides justly...” (40:20), “...He guides on the way” (33:4)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ يَهْدي مَنْ يَشاءُ اِلى صِراطٍ مُسْتَقيمٍ",
+          "transliteration": "wa yahdee man yashaa-o elaa seraatin mustaqeemin",
+          "translationEn": "“...and He guides whomsoever He wills to a right path.” (10:25)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "واسِعِ الْمَغْفِرَةِ وَ لَيْسَ كَمِثْلِهِ شَيْ ءٌ",
+          "transliteration": "waa-seu’l maghferate laysa kamislehi shay-un",
+          "translationEn": "“...vast in forgiveness...” (53:32), “...like Him there is naught...” (42:11)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "خَلَقَ السَّماواتِ وَ الْاَرْضَ",
+          "transliteration": "khalaqas samaawaate wal arza",
+          "translationEn": "He “...created the heavens and the earth...” (6:73)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ الْمَوْتَ وَ الْحَياةَ لِيَبْلُوَكُمْ اَيُّكُمْ اَحْسَنُ عَمَلاً وَ هُوَ الْعَزيزُ الْغَفُورُ",
+          "transliteration": "wal mawta wal hayaata leyablowakum ayyokum ahsano a’malan wa howal a’zeezul ghafooro",
+          "translationEn": "and “...death and life, that He might try you (as to) who of you is best in deeds, and He is the Ever-prevalent, the Oft-forgiving.” (67:2)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "جَميلُ الثَّناءِ حَسَنُ الْبَلاءِ",
+          "transliteration": "jameelus sanaa-e hasanul balaa-e",
+          "translationEn": "Fair in praise and goodly in trial,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سَميعُ الدُّعاءِ عَدْلُ الْقَضاءِ",
+          "transliteration": "samee-u’d doa’a-e a’dlul qazaa-e",
+          "translationEn": "“...Hearer of the prayer” (14:39), Just in judgement",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَفْعَلُ ما يَشاءُ وَ لَهُ الْعِزَّةُ وَ لَهُ الْكِبْرِياءُ",
+          "transliteration": "yaf-a’lo maa yashaao wa lahul i’zzato wa lahul kibreyaa-o",
+          "translationEn": "“...He does what He wills” (3:40) and His is the Glory and the Praise,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ لَهُ الْجَبَرُوتُ وَ لَهُ الْعَظَمَةُ",
+          "transliteration": "wa lahul jabarooto wa lahul a’zamato",
+          "translationEn": "and His is the Power, the Grandeur and the Might",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يُنَزِّلُ الْغَيْثَ، وَ يَعْلَمُ الْغَيْبَ",
+          "transliteration": "yonazzelul ghaysa wa ya’lamul ghayba",
+          "translationEn": "“...He sends down the rain...” (31:34), He knows the unseen,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ يَبْسُطُ الرِّزْقَ لِمَنْ يَشاءُ",
+          "transliteration": "wa yabsotur rizqa leman yashaa-o",
+          "translationEn": "and “...He outspreads sustenance for whomsoever He wills...” (13:26)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ يُرْسِلُ الرِّياحَ",
+          "transliteration": "wa yurselur reyaaha",
+          "translationEn": "and He “...looses the winds...” (7:57)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ يُنْشِي ءُ السَّحابَ الثِّقالَ",
+          "transliteration": "wa yunshe-us sahaabas seqaala",
+          "translationEn": "and “…raises the heavy clouds.” (13:12)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ يُدَبِّرُ الْاَمْرَ",
+          "transliteration": "wa yodabberul amra",
+          "translationEn": "“...regulates the affair...” (13:2)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ يُجيبُ الْمُضْطَرَّ اِذا دَعاهُ",
+          "transliteration": "wa yojeebul muztarra ezaa da-a’aho",
+          "translationEn": "“...answers the constrained when he calls unto Him...” (27:62)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ يُجيبُ الدَّاعِيَ وَ يَكْشِفُ السُّوءَ",
+          "transliteration": "wa yojeebud daae’e wa yakshefus soo-a",
+          "translationEn": "answers the caller, “...removes the distress...” (27:62)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَيُعْطِي السَّائِلَ",
+          "transliteration": "wa yo’tis saaela",
+          "translationEn": "and gives the beggar.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لا مانِعَ لِما اَعْطى وَ لا مُعْطِيَ لِما مَنَعَ",
+          "transliteration": "laa maane-a’l lemaa a-a’taawa laa mo’teya lemaa manaa’",
+          "translationEn": "There is no withholder of that which He gives, nor any giver of that which He withholds,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ لَيْسَ كَمِثْلِهِ شَيْ ءٌ وَ هُوَ السَّميعُ الْبَصيرُ",
+          "transliteration": "wa laysa kamislehi shay-un wa howas sameee-u’l baseero",
+          "translationEn": "“…there is nothing whatsoever like unto Him; He is All-Hearing, All-seeing.” (42:11)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يا مَنْ تَقَدَّسَتْ اَسْماؤُهُ",
+          "transliteration": "yaa many-taqaddasat asmaa-ohu",
+          "translationEn": "O He Whose Names are sanctified,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لَهُ الْخَلْقُ وَ الْأَمْرُ تَبارَكَ اللهُ رَبُّ الْعالِمينَ",
+          "transliteration": "lahul khalqo wal amro tabaarakal laaho rabbul a’alameena",
+          "translationEn": "“...His are the creation and the command, Blessed be Allah, the Lord of the worlds.” (7:54)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ جَلَّ ثَناؤُهُ وَ وَسِعَتْ رَحْمَتُهُ كُلَّ شَيْ ءٍ",
+          "transliteration": "wa jalla sanaa-ohu wa wase-a’t rahmatohu kulla shay-in",
+          "translationEn": "majestic is His Praise, His Mercy encompasses everything,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ هِيَ ظاهِرَةٌ وَ باطِنَةٌ بِجُودِهِ",
+          "transliteration": "wa heya zaaheratun wabaatenatun bejoodehi",
+          "translationEn": "and it is manifest and hidden through His Generosity",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ هُوَ اَرْحَمُ الرَّاحِمينَ",
+          "transliteration": "wa howa arhamur raahemeen",
+          "translationEn": "“...and He is the Most merciful of the merciful.” (12:64)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ صَلِّ عَلى مُحَمَّدٍ وَ الِ مُحَمَّدٍ",
+          "transliteration": "allaahumma salle a’laa mohammadin wa aale mohammdin",
+          "translationEn": "O Allah, bless Muhammad and the family of Muhammad,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اَنْ تَغْفِرَ لَنا ما مَضى مِنْ ذُنُوبِنا",
+          "transliteration": "wa an taghfera lanaa maa mazaa min zonoobenaa",
+          "translationEn": "and forgive us what is past of our sins",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ تَعْصِمَنا فيما بَقِيَ مِنْ عُمْرِنا",
+          "transliteration": "wa ta’semanaa feemaa baqeya min u’mrenaa",
+          "translationEn": "and protect us (from sin) in what remains of our lives",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ اجْعَلْ خَيْرَ اَعْمالِنا خَواتِمَها",
+          "transliteration": "allaahummaj a’l khayra a-a’maalenaa khawaatemahaa",
+          "translationEn": "O Allah, make the best of our actions those that come at the end,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ خَيْرَ اَيَّامِنا يَوْمَ لِقائِكَ",
+          "transliteration": "wa khayra ayyaamenaa yawma leqaa-eka",
+          "translationEn": "and the best of our days the day of meeting You",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ مُنَّ عَلَيْنا في هذِهِ السَّاعَةِ",
+          "transliteration": "allaahumma munna a’laynaa fee haazehis saa-a’te",
+          "translationEn": "O Allah, bestow on us in this hour,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "في جَميعِ ما تَسْتَقْبِلُ",
+          "transliteration": "fee jamee-e’ maa tastaqbelo",
+          "translationEn": "in all that we encounter in this day of ours",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مِنْ نَهارِنا بِالتَّوْبَةِ وَ السَّعادَةِ وَ الْمَغْفِرَةِ",
+          "transliteration": "min nahaarenaa bittawbate was saa’adate wal maghferate",
+          "translationEn": "forgiveness, happiness, pardon,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ التَّوْفيقِ وَ النَّجاةِ مِنَ النَّارِ",
+          "transliteration": "wat tawfeeqe wannajaate menan naare",
+          "translationEn": "success and salvation from the Fire",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ ابْسُطْ لَنا في اَرْزاقِنا",
+          "transliteration": "allaahumma absut lanaa fee arzaaqenaa",
+          "translationEn": "O Allah, expand for us our provision,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ بارِكْ لَنا في اَعْمارِنا",
+          "transliteration": "wa baarik lanaa fee aa’maarenaa",
+          "translationEn": "bless us in our lives",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ احْرُسْنا مِنَ الْاَسْواءِ وَ الضَّرّاءِ",
+          "transliteration": "wah rusnaa menal aswaae waz zarraa-e",
+          "translationEn": "guard us from evil and harm",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اتِنا بِالْفَرَجِ وَ الرَّخاءِ",
+          "transliteration": "wa aatenaa bil-faraje war rakhaa-e",
+          "translationEn": "and grant us release (from distress) and ease",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اِنَّكَ سَميعُ الدُّعاءِ لَطيفٌ لِما تَشاءُ",
+          "transliteration": "innaka samee-u’d do-a’a-e lateefun lemaa tashaa-o",
+          "translationEn": "“...Surely, You are the hearer of the prayer” (3:38) and are All-gracious to what You will.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

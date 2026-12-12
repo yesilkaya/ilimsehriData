@@ -1,0 +1,42 @@
+{
+  "id": "101-dua--at-the-time-of-wearing-jewels",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "According to Imam Ja'far-e-Sadiq (a.s.) the Holy Prophet. (s.a.w.a.) uses to wear the ring on the fret finger and has prohibited wearing of ring on the middle finger. According to Imam Ja'far-e-Sadiq (a.s.) A ring should be worn at the very end of the finger where it joins with palm. According to Fiqhur-Riza one should recite the following prayer while wearing the ring: It is Sunnat to have a silver ring. Men are prohibited from wearing gold ring. Wearing iron, steel or brass ring is makrooh for",
+  "imam": "Prophet Muhammad (saw), Imam Jafar Sadiq (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-a5d9c98b9988",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "At the time of wearing Jewels",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ سِمْنِي بِسِيْمَاءِ الْإِيمَانِ وَ اخْتِمْ لِي بِالْخَيْرِ وَ اجْعَلْ عَاقِبَتِيْ إِلٰى خَيْرٍ وَ إِنَّكَ أَنْتَ الْعَزِيْزُ الْكَرِيْمُ.",
+          "transliteration": "Allaahumma simnee be-seema-il eemaane wakh-tiim lee bil-khayre waj'al 'aaqebatee elaa khayrin innaka antal 'azeezul kareem.",
+          "translationEn": "O Allah let the sign of faith be the cause of my recognition! Let my end be worthwhile and let there be good for me even in the world to come. It is well known that Thou art All Mighty, All-Wise and All Generous!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

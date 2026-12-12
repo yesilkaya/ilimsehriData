@@ -1,0 +1,521 @@
+{
+  "id": "monday-rites-taqeeb--dua-2",
+  "title": "Pazartesi dua ve ziyaretleri",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Zainul Abideen (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/monday-rites-taqeeb.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/Day_of_week/Monday%20Dua%20-%20AbdulHayy%20Al%20Qambar.mp3",
+    "reciter": "Monday Dua AbdulHayy Al Qambar"
+  },
+  "reciter": "Monday Dua AbdulHayy Al Qambar",
+  "version": "1-bdff76d1d00a",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 282672,
+  "purposes": [],
+  "recommendedDays": [
+    "monday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Monday Dua by Imam Zainul Abideen (as)",
+      "lines": [
+        {
+          "arabic": "اَلْحَمْدُ لِلَّهِ ٱلَّذِي لَمْ يُشْهِدْ أَحَداً",
+          "transliteration": "Alhamdu lillahil-ladhee lam yush-hid ahadaa",
+          "translationEn": "Praise be to Allah Who allowed none to witness",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "حِيـنَ فَطَرَ ٱلسَّمَاوَاتِ وَٱلأَرْضَ",
+          "transliteration": "Heena fataras-samaawaati wal-ard",
+          "translationEn": "when He created the heavens and the earth,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ ٱتَّخَذَ مُعِيناً حِيـنَ بَرَأَ ٱلنَّسَمَاتِ",
+          "transliteration": "Wa lat-takhadha mueenan heena bara-an-nasamaat",
+          "translationEn": "and Who took no helper when He authored the spirits!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لَمْ يُشَارَكْ فِي ٱلإِلٰهِيَّةِ",
+          "transliteration": "Lam yushaarak feel-ilaahiyyah",
+          "translationEn": "He has no associate in Divinity",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَمْ يُظاهَرْ فِي ٱلْوَحْدَانِيَّةِ",
+          "transliteration": "Wa lam yudhaahar feel-wahdaaniyyah",
+          "translationEn": "and no support in Unity.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "كَلَّتِ ٱلأَلْسُنُ عَنْ غَايَةِ صِفَتِهِ",
+          "transliteration": "Kallatil-alsunu 'an ghaayati sifatih",
+          "translationEn": "Tongues fall silent before the limit of describing Him,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱنْحَسَرَتِ ٱلْعُقُولُ عَنْ كُنْهِ مَعْرِفَتِهِ",
+          "transliteration": "Wanhisaratil-'uqoolu 'an kunhi ma'rifatih",
+          "translationEn": "intellects fail before the core of knowing Him,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَتَوَاضَعَتِ ٱلْجَبَابِرَةُ لِهَيْبَتِهِ",
+          "transliteration": "Wa tawaada'atil-jabaabiratu lihaybatih",
+          "translationEn": "tyrants fall low in awe of Him,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعَنَتِ ٱلْوُجُوهُ لِخَشْيَتِهِ",
+          "transliteration": "Wa 'anatil-wujoohu likhash-yatih",
+          "translationEn": "faces are humbled in fear of Him,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱنْقَادَ كُلُّ عَظِيمٍ لِعَظَمَتِهِ",
+          "transliteration": "Wanqaada kullu 'adheemin li'adhamatih",
+          "translationEn": "and everything mighty yields to His mightiness!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَلَكَ ٱلْحَمْدُ مُتَوَاتِراً مُتَّسِقاً",
+          "transliteration": "Falakal-hamdu mutawaatiran muttasiqaa",
+          "translationEn": "So, to You belongs praise, again and again, well-measured,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمُتَوَالِياً مُسْتَوْسِقاً",
+          "transliteration": "Wa mutawaaliyan mustawsiqaa",
+          "translationEn": "continually, methodically!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَصَلَوَاتُهُ عَلَىٰ رَسُولِهِ أَبَداً",
+          "transliteration": "Wa salawaatuhu 'alaa rasoolihi abadaa",
+          "translationEn": "And may His blessings be upon His Messenger endlessly,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَسَلامُهُ دَائِماً سَرْمَداً",
+          "transliteration": "Wa salaamuhu daa-iman sarmadaa",
+          "translationEn": "and His salutation (be upon him) everlastingly, eternally!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ ٱجْعَلْ أَوَّلَ يَوْمِي هٰذَا صَلاَحاً",
+          "transliteration": "Allaahummaj-'al awwala yawmee haadhaa salaahaa",
+          "translationEn": "O Allah, (please) make the beginning of this day of mine righteousness,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ أَوْسَطَهُ فَلاَحاً",
+          "transliteration": "Wa awsatuhu falaahaa",
+          "translationEn": "its middle prosperity,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَآخِرَهُ نَجَاحاً",
+          "transliteration": "Wa aakhirahu najaahaa",
+          "translationEn": "and its end success!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ أَعُوذُ بِكَ مِنْ يَوْمٍ اَوَّلُهُ فَزَعٌ",
+          "transliteration": "Wa a'oodhu bika min yawmin awwaluhu faza'",
+          "translationEn": "I seek refuge in You from a day whose beginning is fright,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ أَوْسَطُهُ جَزَعٌ",
+          "transliteration": "Wa awsatuhu jaza'",
+          "translationEn": "whose middle is anxiety,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَآخِرُهُ وَجَعٌ",
+          "transliteration": "Wa aakhiruhu waja'",
+          "translationEn": "and whose end is pain!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْتَغْفِرُكَ لِكُلِّ نَذْرٍ نَذَرْتُهُ",
+          "transliteration": "Allaahumma innee astaghfiruka likulli nadhrin nadhartuh",
+          "translationEn": "O Allah, I pray forgiveness from You for every vow I have vowed,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلِكُلِّ وَعْدٍ وَعَدْتُهُ",
+          "transliteration": "Wa likulli wa'din wa'adtuh",
+          "translationEn": "every promise I have made,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلِكُلِّ عَهْدٍ عَاهَدْتُهُ",
+          "transliteration": "Wa likulli 'ahdin 'aahadtuh",
+          "translationEn": "and every pledge I have pledged",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ثُمَّ لَمْ أَفِ لَكَ بِهِ",
+          "transliteration": "Thumma lam afi laka bih",
+          "translationEn": "and then I failed to keep for You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ أَسْأَلُكَ فِي مَظَالِمِ عِبَادِكَ عِنْدِي",
+          "transliteration": "Wa as-aluka fee madhaalimi 'ibaadika 'indee",
+          "translationEn": "I ask You concerning the complaints of Your servants against me:",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَأَيُّمَا عَبْدٍ مِنْ عَبِيدِكَ",
+          "transliteration": "Fa ayyumaa 'abdin min 'abeedik",
+          "translationEn": "If there is a servant from among Your servants",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَوْ أَمَةٍ مِنْ إِمَائِكَ",
+          "transliteration": "Aw amatin min imaa-ik",
+          "translationEn": "or a bondmaid from among Your bondmaids,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "كَانَتْ لَهُ قِبَلِي مَظْلَمَةٌ ظَلَمْتُهَا إِيَّاهُ",
+          "transliteration": "Kaanat lahu qibalee madhlamatun dhalamtuhaa iyyaah",
+          "translationEn": "who has against me a complaint",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فِي نَفْسِهِ أَوْ فِي عِرْضِهِ",
+          "transliteration": "Fee nafsihi aw fee 'irdhih",
+          "translationEn": "because I have wronged him in respect to himself, his reputation,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَوْ فِي مَالِهِ أَوْ فِي أَهْلِهِ وَوَلَدِهِ",
+          "transliteration": "Aw fee maalihi aw fee ahlihi wa waladih",
+          "translationEn": "his property, his wife or his child,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَوْ غِيبَةٌ ﭐغْتَبْتُهُ بِهَا",
+          "transliteration": "Aw gheebatunigh-tabtuhu bihaa",
+          "translationEn": "or because evil words I have spoken about him in his absence,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَوْ تَحَامُلٌ عَلَيهِ بِمَيْلٍ أَوْ هَوًىٰ",
+          "transliteration": "Aw tahaamulun 'alayhi bimaylin aw hawaa",
+          "translationEn": "an imposition upon him through inclination, caprice,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَوْ أَنَفَةٍ أَوْ حَمِيَّةٍ",
+          "transliteration": "Aw anafatin aw hamiyyah",
+          "translationEn": "scorn, zeal,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَوْ رِيَاءٍ أَوْ عَصَبِيَّةٍ",
+          "transliteration": "Aw riyaa-in aw 'asabiyyah",
+          "translationEn": "false show, bigotry,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "غَائِباً كَانَ أَوْ شَاهِداً",
+          "transliteration": "Ghaa-iban kaana aw shaahidaa",
+          "translationEn": "whether he be absent or present,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَحَيّاً كَانَ أَوْ مَيِّتاً",
+          "transliteration": "Wa hayyan kaana aw mayyitaa",
+          "translationEn": "alive or dead,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَقَصُرَتْ يَدِي",
+          "transliteration": "Faqasurat yadee",
+          "translationEn": "such that my hand has fallen short",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَضَاقَ وُسْعِي عَنْ رَدِّهَا إِلَيْهِ",
+          "transliteration": "Wa dhaaqa wus'ee 'an raddihaa ilayh",
+          "translationEn": "and my capacity has been too narrow to make restitution to him",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلتَّحَلُّلِ مِنْهُ",
+          "transliteration": "Wat-tahalluli minh",
+          "translationEn": "or to annul my obligation to him,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَأَسْأَلُك يَا مَنْ يَمْلِكُ ٱلْحَاجَاتِ",
+          "transliteration": "Fa as-aluka yaa man yamlikul-haajaat",
+          "translationEn": "I ask You, O He who owns all objects of need,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَهِيَ مُسْتَجِيبَةٌ بِمَشِيَّتِهِ",
+          "transliteration": "Wa hiya mustajeebatun bimashiyyatih",
+          "translationEn": "which are granted by His will",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمُسْرِعَةٌ إِلَىٰ إِرَادَتِهِ",
+          "transliteration": "Wa musri'atun ilaa iraadatih",
+          "translationEn": "and hasten to His desire",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَنْ تُصَلِّيَ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+          "transliteration": "An tusalliya 'alaa Muhammadin wa aali Muhammad",
+          "translationEn": "that You bless Muhammad and the Household of Muhammad,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَنْ تُرْضِيَهُ عَنِّي بِمَا شِئْتَ",
+          "transliteration": "Wa an turdiyahu 'annee bimaa shi't",
+          "translationEn": "and make [the one I have wronged] satisfied with me in the manner that You will,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَتَهَبَ لِي مِنْ عِنْدِكَ رَحْمَةً",
+          "transliteration": "Wa tahaba lee min 'indika rahmah",
+          "translationEn": "and gift me mercy from You,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "إِنَّهُ لاَ تَنْقُصُكَ ٱلْمَغْفِرَةُ",
+          "transliteration": "Innahu laa tanqusukal-maghfirah",
+          "translationEn": "because, indeed, forgiveness decreases You not",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ تَضُرُّكَ ٱلْمَوْهِبَةُ",
+          "transliteration": "Wa laa tadurrukal-mawhibah",
+          "translationEn": "and giving injures You not.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا أَرْحَمَ ٱلرَّاحِمِينَ",
+          "transliteration": "Yaa arhamar-raahimeen",
+          "translationEn": "O Most Merciful of all those who show mercy!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ أَوْلِنِي فِي كُلِّ يَومِ ٱثْنَيْنِ",
+          "transliteration": "Allaahumma awlinee fee kulli yawmith-nayn",
+          "translationEn": "O Allah, bestow upon me on every Monday",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "نِعْمَتَيْنِ مِنْكَ ثِنْتَيْنِ",
+          "transliteration": "Ni'matayni minka thintayn",
+          "translationEn": "with two favors from You:",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سَعَادَةً فِي أَوَّلِهِ بِطَاعَتِكَ",
+          "transliteration": "Sa'aadatan fee awwalihi bitaa'atik",
+          "translationEn": "the felicity to obey You at its beginning",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَنِعْمَةً فِي آخِرِهِ بِمَغْفِرَتِكَ",
+          "transliteration": "Wa ni'matan fee aakhirihi bimaghfiratik",
+          "translationEn": "and the favor of Your forgiveness at its end!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا مَنْ هُوَ ٱلإِلٰهُ",
+          "transliteration": "Yaa man huwal-ilaah",
+          "translationEn": "O He who is the God",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ يَغْفِرُ ٱلذُّنُوبَ سِوَاهُ",
+          "transliteration": "Wa laa yaghfirudh-dhunooba siwaah",
+          "translationEn": "and none other than Whom grants forgiveness for sins!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

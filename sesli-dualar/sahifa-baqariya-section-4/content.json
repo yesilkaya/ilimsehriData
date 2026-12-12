@@ -1,0 +1,86 @@
+{
+  "id": "sahifa-baqariya-section-4",
+  "title": "Munajat - Ilahi Kafa bi Izzan (Sahifa Baqariya : Dua 14)",
+  "category": "munacat",
+  "description": "(The original continued text is truncated in the source.)",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-4.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-fd9148e7b925",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "huzur",
+    "hacet"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Munajat - Ilahi Kafa bi Izzan (Sahifa Baqariya : Dua 14)",
+      "lines": [
+        {
+          "arabic": "إِلٰهِي كَفَى بِي عِزًّا أَنْ أَكُونَ لَكَ عَبْدًا",
+          "transliteration": "Ilāhī kafā bī ʿizzan an akūna laka ʿabdan",
+          "translationEn": "My God, it is sufficient honor for me that I am Your servant.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Tazarru wa Ibtihal - Faith without Asking (Sahifa Baqariya : Dua 15)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنَّكَ وَهَبْتَنَا أَجَلَّ شَيْءٍ عِنْدَكَ، وَهُوَ الْإِيمَانُ بِكَ مِنْ غَيْرِ سُؤَالٍ",
+          "transliteration": "Allāhumma innaka wahabtana ajalla shayʾin ʿindak, wa huwa al‑īmān bika min ghayri suʾāl",
+          "translationEn": "O Allah, indeed You have granted us the most noble thing with You — faith in You without asking.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَلَا تَحْرِمْنَا مَا دُونَ ذٰلِكَ مِنَ الْغُفْرَانِ مَعَ الْمَسْأَلَةِ وَالْإِبْتِهَالِ",
+          "transliteration": "Falā taḥrimnā mā dūna dhālika mina al‑ghufrān maʿa al‑masʾalah wa al‑ibtehāl",
+          "translationEn": "So do not deprive us, after that, of forgiveness — along with supplication and earnest pleading.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَأَنْتَ الَّذِي يُغْنِي عِلْمُهُ عَنِ الْمَقَالِ",
+          "transliteration": "Fa‑anta alladhī yughni ʿilmuhu ʿani al‑maqāl",
+          "translationEn": "For You are the One whose knowledge suffices in place of speech.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكَرَمُهُ عَنِ السُّؤَالِ",
+          "transliteration": "Wa karamuhu ʿani as‑suʾāl",
+          "translationEn": "And whose generosity suffices in place of asking.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

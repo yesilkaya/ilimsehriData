@@ -1,0 +1,45 @@
+{
+  "id": "101-dua--for-protection-from-hell",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "Hazrat Imam Ja'far-e-Sadiq (a.s.) says Every day recite the following Dua seven time.",
+  "imam": "Imam Jafar Sadiq (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-1cff766c2b48",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "korunma",
+    "ahiret"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For protection from Hell",
+      "lines": [
+        {
+          "arabic": "أَسْأَلُ اللَّهَ الْجَنَّةَ وَ أَعُوذُ بِاللَّهِ مِنَ النَّارِ.",
+          "transliteration": "As-alul laahal jannata wa a'oozo billaahi menan naar.",
+          "translationEn": "I beseech Allah (to grant me) Paradise and I seek protection of Allah from the (Hell) Fire: at this the Hell Says: O Allah grant him/her Protection.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

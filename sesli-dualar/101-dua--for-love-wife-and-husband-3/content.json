@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--for-love-wife-and-husband-3",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "The following Quranic verse is very effective for affection and love between two persons particularly wife & husband. It is recommended that this Verse should be recited on some sweet and should be eaten by both of them; there will be great affection and love within a week. InshaAllah.",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-5a3000cb76f1",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "evlilik"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For love (Wife & Husband) (3)",
+      "lines": [
+        {
+          "arabic": "اِنَّ الَّذِيْنَ اٰمَنُوْا وَ عَمِلُوا الصَّالِحَاتِ سَيَجْعَلُ لَهُمُ الرَّحْمٰنُ وُدًّا",
+          "transliteration": "Innal lazeena aamanoo wa 'amelus saalehaate sayaj'alo lahomur rahmaano wuddaan.",
+          "translationEn": "Verily those who believe and work good deeds the Beneficent (God) will appoint love for them.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "sahifa-baqariya-section-5--dua-16",
+  "title": "Seeking Forgiveness - Ya man Taghashsha Libas an-Nur (Sahifa Baqariya : Dua 16)",
+  "category": "dua",
+  "description": "(Partial / Incomplete Dua - Text truncated in source.)",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-5.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-f9c52aac8a96",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "bagislanma",
+    "hacet"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Seeking Forgiveness - Ya man Taghashsha Libas an-Nur (Sahifa Baqariya : Dua 16)",
+      "lines": [
+        {
+          "arabic": "يَا مَنْ تَغَشَّى لِبَاسَ النُّورِ السَّاطِعِ الَّذِي اسْتَضَاءَ بِهِ أَهْلُ سَمَاوَاتِهِ …",
+          "transliteration": "Yā man taghashshā libāsa an‑nūri as‑sāṭiʿ, alladhī istaḍāʾa bihi ahlu samāwātih …",
+          "translationEn": "O One who has enveloped Himself in the garment of radiant light, by which the inhabitants of His heavens are illuminated …",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

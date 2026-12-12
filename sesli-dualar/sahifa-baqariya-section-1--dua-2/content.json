@@ -1,0 +1,51 @@
+{
+  "id": "sahifa-baqariya-section-1--dua-2",
+  "title": "Subhana man Huwa Baqin La Yafna (Sahifa Baqariya : Dua 2)",
+  "category": "dua",
+  "description": "(Partial / Incomplete Dua - Text truncated in source.)",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-1.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-4e25dc7799f7",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Subhana man Huwa Baqin La Yafna (Sahifa Baqariya : Dua 2)",
+      "lines": [
+        {
+          "arabic": "سُبْحَانَ مَنْ هُوَ بَاقٍ لَا يَفْنَى",
+          "transliteration": "Subḥānamanhuwabāqinlāyafnā",
+          "translationEn": "Glory be to the One who remains and never perishes.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ مَنْ هُوَ عَالِمٌ...",
+          "transliteration": "Subḥānamanhuwaʿālim...",
+          "translationEn": "Glory be to the One who is All‑Knowing…",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

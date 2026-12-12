@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--dua-for-cure-from-all-diseases",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "If the following Dua is recited on an apple, or on pear and give it to a sick person before breakfast Insha Allah he will be cured and will regain his health.",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-53d9eee64f7f",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "sifa"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for Cure from All Diseases",
+      "lines": [
+        {
+          "arabic": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ. يَا نُوْرَ كُلِّ شَيْءٍ وَ هُدَاهُ أَنْتَ الَّذِيْ فَلَقَ الظُّلُمَاتِ نُوْرُهٗ.",
+          "transliteration": "Bismillaahir rahmaanir raheem. Yaa noora kulle shay'in wa hodaaho antal lazee falaqaz zolomaate noorohu.",
+          "translationEn": "In the name of Allah the Beneficent and the Merciful. O the Light! Which is the Light of everything and guides of it, Thou art the One, Who splitted the darkness by His Light.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

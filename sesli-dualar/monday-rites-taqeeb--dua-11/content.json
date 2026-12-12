@@ -1,0 +1,181 @@
+{
+  "id": "monday-rites-taqeeb--dua-11",
+  "title": "Pazartesi dua ve ziyaretleri",
+  "category": "dua",
+  "description": "",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/monday-rites-taqeeb.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/monday-isteaz.mp3",
+    "reciter": "monday isteaz"
+  },
+  "reciter": "monday isteaz",
+  "version": "1-c57d223d25af",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 117168,
+  "purposes": [
+    "korunma"
+  ],
+  "recommendedDays": [
+    "monday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Monday Dua to Seek Protection",
+      "lines": [
+        {
+          "arabic": "‏ أُعِيذُ نَفْسِي بِرَبِّي الْأَكْبَرِ مِمَّا يَخْفَى وَ مَا يَظْهَرُ",
+          "transliteration": "U'eedhu nafsee birabbil-akbar mimmaa yakhfaa wa maa yadh-har",
+          "translationEn": "I seek protection for me, in my Lord, the Most Great from; the evil of what is hidden and apparent,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ مِنْ شَرِّ كُلِّ أُنْثَى وَ ذَكَرٍ",
+          "transliteration": "Wa min sharri kulli unthaa wa dhakar",
+          "translationEn": "the evil of every female and male,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ مِنْ شَرِّ مَا رَأَتِ الشَّمْسَ وَ الْقَمَرَ",
+          "transliteration": "Wa min sharri maa ra-atish-shamsu wal-qamar",
+          "translationEn": "the evil of what the sun and moon behold.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "قُدُّوسٌ قُدُّوسٌ رَبُّ الْمَلَائِكَةِ وَ الرُّوحِ",
+          "transliteration": "Quddoosun quddoosun rabbul-malaa-ikati war-rooh",
+          "translationEn": "Most Holy, Most Holy, Lord of the angels and the Spirit.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَدْعُوكُمْ أَيُّهَا الْجِنُّ إِنْ كُنْتُمْ سَامِعِينَ مُطِيعِينَ",
+          "transliteration": "Ad'ookum ayyuhal-jinnu in kuntum saami'eena mutee'een",
+          "translationEn": "I call on you, O jinn, if you are hearing, obedient,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ أَدْعُوكُمْ أَيُّهَا الْإِنْسُ إِلَى اللَّطِيفِ‏ الْخَبِيرِ",
+          "transliteration": "Wa ad'ookum ayyuhal-insu ilal-lateefil-khabeer",
+          "translationEn": "and I call you, O humankind, to the Gracious, the All-knowing.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ أَدْعُوكُمْ أَيُّهَا الْجِنُّ وَ الْإِنْسُ",
+          "transliteration": "Wa ad'ookum ayyuhal-jinnu wal-ins",
+          "translationEn": "I call you, O humankind and jinn,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "إِلَى الَّذِي خَتَمْتُهُ بِخَاتَمِ رَبِّ الْعَالَمِينَ",
+          "transliteration": "Ilal-ladhee khatamtuhu bikhaatami rabbil-'aalameen",
+          "translationEn": "to Him Who is obeyed by all creation stamped with the seal of the Lord of the Worlds,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ خَاتَمِ جِبْرِيلَ وَ مِيْكَالَ وَ إِسْرَافِيلَ",
+          "transliteration": "Wa khaatami Jibreela wa Meekaala wa Israafeel",
+          "translationEn": "and the seal of Jibrail, Mikail, and Israfil,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ خَاتَمِ سُلَيْمَانَ بْنِ دَاوُدَ عَلَيْهِمُ السَّلَامُ",
+          "transliteration": "Wa khaatami Sulaymaanabni Daawooda 'alayhimus-salaam",
+          "translationEn": "and the seal of Sulayman b. Dawud, peace be upon them",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ خَاتَمِ مُحَمَّدٍ سَيِّدِ الْمُرْسَلِينَ وَ النَّبِيِّينَ",
+          "transliteration": "Wa khaatami Muhammadin sayyidil-mursaleena wan-nabiyyeen",
+          "translationEn": "and the seal of Muhammad, the chief of the Prophets,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "صَلَّى اللهُ عَلَيْهِ وَ آلِهِ وَ عَلَيْهِمْ أَجْمَعِينَ",
+          "transliteration": "Sallallaahu 'alayhi wa aalihee wa 'alayhim ajma'een",
+          "translationEn": "blessings of Allah on Muhammad and his Ahl Al-Bayt, the good and pure.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ أَزْجُرُ [وَ آخُذُ] عَنْ فُلَانِ بْنِ فُلَانٍ كُلَّمَا يَغْدُو وَ يَرُوحُ مِنْ ذِي حَيٍّ أَوْ عَقْرَبٍ أَوْ سَاحِرٍ أَوْ شَيْطَانٍ رَجِيمٍ أَوْ سُلْطَانٍ عَنِيدٍ",
+          "transliteration": "Wa azjuru [wa aakhudhu] 'an fulaanibni fulaan kulla maa yaghdoo wa yaroohoo min dhee hayyin aw 'aqrabin aw saahirin aw shaytaanin rajeemin aw sultaani 'aneed",
+          "translationEn": "Remove from so-and-so, son of so-and-so, every female jinn with a rebellious spirit, a jinn or demon or rebellious enchanter, or obstinate ruler or an accursed devil.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَخَذْتُ عَنْهُ مَا يُرَى وَ مَا لَا يُرَى",
+          "transliteration": "Akhadhtu 'anhu maa yuraa wa maa laa yuraa",
+          "translationEn": "Remove from so-and-so, which is seen and unseen;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ مَا رَأَتْ عَيْنُ نَائِمٍ أَوْ يَقْظَانٍ بِإِذْنِ اللهِ اللَّطِيفِ الْخَبِيرِ",
+          "transliteration": "Wa maa ra-at 'aynu naa-imin aw yaqdhaana bi-idhnillaahil-lateefil-khabeer",
+          "translationEn": "seen by an eye, sleeping or awake, by the will of Allah, the Gracious, the All-knowing.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لَا سُلْطَانَ لَكُمْ عَلَى اللهِ لَا شَرِيكَ لَهُ وَ صَلَّى اللهُ عَلَى رَسُولِهِ سَيِّدِنَا مُحَمَّدٍ النَّبِيِّ وَ آلِهِ الطَّاهِرِينَ وَ سَلَّمَ تَسْلِيماً",
+          "transliteration": "Laa sultaana lakum 'alallaahi laa shareeka lahu wa sallallaahu 'alaa rasoolihi sayyidinaa Muhammadinin-nabiyyi wa aalihit-taahireena wa sallama tasleemaa",
+          "translationEn": "There is no way for you over him, nor over what is feared for him. Allah, no partner has He, and Allah bless Muhammad and his Ahl Al-Bayt.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--while-salvation-of-worldly-and-spiritual-tasks-at-the-time-of-leaving-house",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "It is stated from Imam Muhammed Baqir (a.s.) that a person who will recite the following prayer when leaving the house, God will accomplish all his worldly and spiritual task of salvation:",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-694c2ea21d27",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "huzur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "While salvation of worldly and spiritual tasks at the time of leaving house",
+      "lines": [
+        {
+          "arabic": "بِسْمِ اللَّهِ حَسْبِيَ اللَّهُ تَوَكَّلْتُ عَلَى اللَّهِ اَللّٰهُمَّ إِنِّي أَسْأَلُكَ خَيْرَ أُمُوْرِيْ كُلِّهَا وَ أَعُوْذُ بِكَ مِنْ خِزْيِ الدُّنْيَا وَ عَذَابِ الْآخِرَةِ .",
+          "transliteration": "Bismillaahi hasbeyal laaho tawakkalto 'alal laahe Allaahumma innee as-aloka khayra omoori kullehaa wa a'oozo beka min khizyid dunyaa wa 'azaabil aakherah.",
+          "translationEn": "I begin with the name of Allah. Allah is enough for me and him only I rely. O Allah I pray Thee for the welfare of all ray affairs and seek Thy shelter from the evils in this world and the torments of the Day of Judgement.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

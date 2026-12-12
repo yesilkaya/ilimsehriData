@@ -1,0 +1,45 @@
+{
+  "id": "sahifa-baqariya-section-5--dua-18",
+  "title": "Supplication for Forgiveness (with Naming) (Sahifa Baqariya : Dua 18)",
+  "category": "dua",
+  "description": "(Partial / Incomplete Dua - Text truncated in source.)",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-5.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-1ea051a3003d",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "bagislanma",
+    "hacet"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Supplication for Forgiveness (with Naming) (Sahifa Baqariya : Dua 18)",
+      "lines": [
+        {
+          "arabic": "يَا رَبِّ، يَا رَبِّ، (فُلَانُ بْنُ فُلَانٍ) عَبْدُكَ شَدِيدٌ حَيَاؤُهُ …",
+          "transliteration": "Yā Rabb, yā Rabb, (fulān ibn fulān) ʿabduka shadīdun ḥayāʾuh …",
+          "translationEn": "O Lord, O Lord — so‑and‑so, son of so‑and‑so, is Your servant, intense in his modesty …",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

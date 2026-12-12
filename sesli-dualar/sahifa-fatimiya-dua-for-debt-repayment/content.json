@@ -1,0 +1,242 @@
+{
+  "id": "sahifa-fatimiya-dua-for-debt-repayment",
+  "title": "Duas of Sayeda Fatima (sa) for Debt Repayment",
+  "category": "dua",
+  "description": "",
+  "imam": "Lady Fatima Zahra (sa)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-for-debt-repayment.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/Fatima/fatima17.mp3",
+    "reciter": "fatima17"
+  },
+  "reciter": "fatima17",
+  "version": "1-8b9e7256d823",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 112398,
+  "purposes": [
+    "borc"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-fatimiyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Duas of Sayeda Fatima (sa) for Debt Repayment",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ رَبَّ السَّمَاوَاتِ السَّبْعِ",
+          "transliteration": "allaahumma rabbas samaawaatis sab-e’",
+          "translationEn": "O Allah, Lord of the seven heavens",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ رَبَّ الْعَرْشِ الْعَظِيْمِ",
+          "transliteration": "wa rabbal a’rshil a’zeeme",
+          "translationEn": "and the Lord of the great Throne.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "رَبَّنَا وَ رَبَّ كُلِّ شَيْءٍ",
+          "transliteration": "rabbanaa wa rabba kulle shayin",
+          "translationEn": "O our Lord and the Lord of everything,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مُنْزِلَ التَّوْرَاةِ وَ الْاِنْجِيْلِ وَ الْفُرْقَانِ",
+          "transliteration": "munzelat tawraate wal injeele wal furqaane",
+          "translationEn": "revealer of the Taurat, Injeel and Furqan,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَالِقَ الْحَبِّ وَ النَّوَى",
+          "transliteration": "faaleqal habbe wan nawaa",
+          "translationEn": "splitter of the seed and grain.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَعُوْذُ بِكَ مِنْ كُلِّ شَيْءٍ اَنْتَ آخِذٌ بِنَاصِيَتِهِ",
+          "transliteration": "a-o’ozo beka min kulle shay-in anta aakhezun be-naaseyatehi",
+          "translationEn": "I seek your refuge from everything, whose control is in your hands.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَنْتَ الْاَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ",
+          "transliteration": "antal awwalo falaysa qablaka shay-un",
+          "translationEn": "You are the first, there is nothing before You;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اَنْتَ الْآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ",
+          "transliteration": "wa antal aakhero fa-laysa ba’daka shay-un",
+          "translationEn": "and You are the last and there is nothing after You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ",
+          "transliteration": "wa antaz zaahero fa-laysa fawqaka shay-un",
+          "translationEn": "You are the apparent and there is nothing above You;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اَنْتَ الْبَاطِنُ فَلَيْسَ دُوْنَكَ شَيْءٌ",
+          "transliteration": "wa antal baateno fa-laysa doonaka shay-un",
+          "translationEn": "and You are the concealed and there is nothing nearer than You,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اِقْضِ عَنِّي الدَّيْنَ",
+          "transliteration": "iqze a’nneyad dayna",
+          "translationEn": "facilitate the repayment of my debt",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اَغْنِنِي مِنَ الْفَقْرِ",
+          "transliteration": "wa aghnenee menal faqre",
+          "translationEn": "and make me needless from poverty.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ رَبَّ السَّمَاوَاتِ وَ رَبَّ الْاَرَضِيْنَ",
+          "transliteration": "allaahumma rabbas samaawaate wa rabbal arazeena",
+          "translationEn": "O Allah, O the Lord of the heavens and the earths.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ رَبَّ كُلِّ شَيْءٍ",
+          "transliteration": "wa rabba kulle shay-in",
+          "translationEn": "And the Lord of everything.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَالِقَ الْحَبِّ وَ النَّوَى",
+          "transliteration": "faaleqal habbe wan nawaa",
+          "translationEn": "Splitter of the seed and the grain.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ مُنْزِلَ التَّوْرَاةِ وَ الْاِنْجِيْلِ وَ الْقُرْآنِ",
+          "transliteration": "wa munzelat tawraate wal injeele wal qur-aane",
+          "translationEn": "And revealer of the Taurat, Injeel and Quran.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَعُوْذُ بِكَ مِنْ كُلِّ ذِيْ شَرٍّ اَنْتَ آخِذٌ بِنَاصِيَتِهِ",
+          "transliteration": "a-o’ozo beka min kulle zee sharrin anta aakhezun be-naaseyatehi",
+          "translationEn": "I seek your refuge from everything, whose control is in your hands.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَنْتَ الْاَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ",
+          "transliteration": "antal awwalo falaysa qablaka shay-un",
+          "translationEn": "You are the first, there is nothing before You;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اَنْتَ الْآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ",
+          "transliteration": "wa antal aakhero fa-laysa ba’daka shay-un",
+          "translationEn": "and You are the last and there is nothing after You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ",
+          "transliteration": "waz zaahero fa-laysa fawqaka shay-un",
+          "translationEn": "And You are the apparent and there is nothing above You;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ الْبَاطِنُ فَلَيْسَ دُوْنَكَ شَيْءٌ",
+          "transliteration": "wal baateno fa-laysa doonaka shay-un",
+          "translationEn": "and You are the concealed and there is nothing nearer than You,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اِقْضِ عَنِّي الدَّيْنَ",
+          "transliteration": "iqze a’nneyad dayna",
+          "translationEn": "facilitate the repayment of my debt",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اَغْنِنِي مِنَ الْفَقْرِ",
+          "transliteration": "wa aghnenee menal faqre",
+          "translationEn": "and make me needless from poverty.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "sahifa-baqariya-section-5--dua-20",
+  "title": "Confession of Sins & Seeking Forgiveness (Sahifa Baqariya : Dua 20)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-5.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-a7041a084716",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "bagislanma",
+    "hacet"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Confession of Sins & Seeking Forgiveness (Sahifa Baqariya : Dua 20)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ لَا إِلٰهَ إِلَّا أَنْتَ، سُبْحَانَكَ وَبِحَمْدِكَ",
+          "transliteration": "Allāhumma lā ilāha illā anta, subḥānaka wa bi‑ḥamdik",
+          "translationEn": "O Allah, there is no deity except You — Glory be to You, and praise is Yours.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "عَمِلْتُ سُوءًا وَظَلَمْتُ نَفْسِي فَاغْفِرْ لِي",
+          "transliteration": "ʿAmiltu sūʾan wa ẓalamtu nafsī fa‑ghfir lī",
+          "translationEn": "I have committed evil and wronged myself, so forgive me.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+          "transliteration": "Fa‑innahu lā yaghfiru adh‑dhunūba illā anta",
+          "translationEn": "For indeed none forgives sins except You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

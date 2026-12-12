@@ -1,0 +1,42 @@
+{
+  "id": "sahifa-baqariya-section-1--dua-3",
+  "title": "Tasbih al-Tawhid - Subhana man lam Yazal (Sahifa Baqariya : Dua 3)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-1.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-3ba772ce78d3",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Tasbih al-Tawhid - Subhana man lam Yazal (Sahifa Baqariya : Dua 3)",
+      "lines": [
+        {
+          "arabic": "سُبْحَانَ مَنْ لَمْ يَزَلْ وَلَا يَزَالُ فَرْدًا صَمَدًا لَمْ يَتَّخِذْ صَاحِبَةً وَلَا وَلَدًا",
+          "transliteration": "Subḥānamanlamyazalwalāyazālufardanṣamadan,lamyattakhidhṣāḥibatanwalāwaladan",
+          "translationEn": "Glory be to the One who has always been and will always be—the One, the Eternal Refuge—who has not taken a companion nor a child.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

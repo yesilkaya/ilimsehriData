@@ -1,0 +1,278 @@
+{
+  "id": "friday-rites-taqeeb--dua-13",
+  "title": "Cuma dua ve ziyaretleri",
+  "category": "dua",
+  "description": "",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/friday-rites-taqeeb.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/friday-tasbih.mp3",
+    "reciter": "friday tasbih"
+  },
+  "reciter": "friday tasbih",
+  "version": "1-2943fb7d45d8",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 210051,
+  "purposes": [],
+  "recommendedDays": [
+    "friday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Friday - Tasbih",
+      "lines": [
+        {
+          "arabic": "سُبْحَانَ مَنْ لَبِسَ الْعِزَّ وَ فَازَ بِهِ",
+          "transliteration": "subhaana man labisal-'izza wa faaza bih",
+          "translationEn": "Glory be to Him Who has dressed with grandeur and owned it!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ مَنْ تَعَطَّفَ بِالْمَجْدِ وَ تَكَرَّمَ بِهِ",
+          "transliteration": "subhaana man ta'attafa bil-majdi wa takarrama bih",
+          "translationEn": "Glory be to Him Who has deigned and condescended with grandeur!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ مَنْ لَا يَنْبَغِي التَّسْبِيحُ إِلَّا لَهُ",
+          "transliteration": "subhaana mal-laa yambaghit-tasbeehu illaa lah",
+          "translationEn": "Glory be to Him save Whom none is worthy of being glorified!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ مَنْ أَحْصَى كُلَّ شَيْ‏ءٍ بِعِلْمِهِ",
+          "transliteration": "subhaana man ahsaa kulla shay'im-bi-'ilmih",
+          "translationEn": "Glory be to Him Whose knowledge has counted all things!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ ذِي الطَّوْلِ وَ الْفَضْلِ‏",
+          "transliteration": "subhaana dhit-tawli wal-fadl",
+          "translationEn": "Glory be to The endurance and The Most gracious!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ ذِي الْمَنِّ وَ النِّعَمِ",
+          "transliteration": "subhaana dhil-manni wan-ni'am",
+          "translationEn": "Glory be to You Who holds all abundance and bounties!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ ذِي الْقُدْرَةِ وَ الْكَرَمِ",
+          "transliteration": "subhaana dhil-qudrati wal-karam",
+          "translationEn": "Glory be to the Powerful and Generous!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِمَعَاقِدِ الْعِزِّ مِنْ عَرْشِكَ",
+          "transliteration": "allaahumma innee as-aluka bi-ma'aaqidil-'izzi min 'arshik",
+          "translationEn": "O Allah, I beseech You in the name of the objects of dignity in Your Throne,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ مُنْتَهَى الرَّحْمَةِ مِنْ كِتَابِكَ",
+          "transliteration": "wa muntahar-rahmati min kitaabik",
+          "translationEn": "in the name of the utmost mercy in Your Book,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ بِاسْمِكَ الْأَعْظَمِ وَ ذِكْرِكَ الْأَعْلَى",
+          "transliteration": "wa bismikal-a'zami wa dhikrikal-a'laa",
+          "translationEn": "and in the name of Your Greatest Name, Your highest remembrance,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ بِكَلِمَاتِكَ التَّامَّةِ",
+          "transliteration": "wa bi-kalimaatikat-taammah",
+          "translationEn": "and Your Accomplished Words.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ تَمَّتْ كَلِمَاتُكَ‏ صِدْقاً وَ عَدْلًا",
+          "transliteration": "wa tammat kalimaatuka sidqaw-wa 'adlaa",
+          "translationEn": "And Your words became perfected in truth and justice.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لَا مُبَدِّلَ لِكَلِمَاتِكَ‏",
+          "transliteration": "laa mubaddila li-kalimaatik",
+          "translationEn": "None can change Thy words;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "[ إِنَّكَ أَنْتَ الْعَزِيزُ الْحَكِيمُ‏ [الْكَرِيمُ‏",
+          "transliteration": "innaka antal-'azeezul-hakeemul-kareem",
+          "translationEn": "indeed You are The noble and wise!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا ذَا الْجَلَالِ وَ الْإِكْرَامِ",
+          "transliteration": "yaa dhal-jalaali wal-ikraam",
+          "translationEn": "O, The Possessor of Majesty and Grace;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَسْأَلُكَ بِمَا لَا يَعْدِلُهُ شَيْ‏ءٌ مِنْ مَسَائِلِكَ",
+          "transliteration": "as-aluka bimaa laa ya'diluhu shay'um-min masaa'ilik",
+          "translationEn": "I beseech you in the name of The requests that are made to you which nothing can match it,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَنْ تُصَلِّيَ عَلَى مُحَمَّدٍ وَ آلِ مُحَمَّدٍ",
+          "transliteration": "an tusalliya 'alaa muhammadiw-wa aali muhammad",
+          "translationEn": "To bless Muhammad and the Household of Muhammad,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ تَجْعَلَ لِي مِنْ أَمْرِي فَرَجاً وَ مَخْرَجاً",
+          "transliteration": "wa taj'ala lee min amree farajaw-wa makhrajaa",
+          "translationEn": "and make for my relief and exit regarding my affair,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ أَنْ تُوَسِّعَ عَلَيَّ رِزْقِي فِي يُسْرٍ مِنْكَ وَ عَافِيَةٍ",
+          "transliteration": "wa an tuwassi'a 'alayya rizqee fee yusrim-minka wa 'aafiyah",
+          "translationEn": "and is possible for me enough means of livelihood with easiness and good health from you!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ الْحَيِّ [الْقَيُّومِ‏] الْحَلِيمِ",
+          "transliteration": "subhaanal-hayyil-qayyoomil-haleem",
+          "translationEn": "Glory be to the Living, the Self-Subsistent, and the most Forbearing!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ الْحَكِيمِ [الْحَلِيمِ‏] الْكَرِيمِ",
+          "transliteration": "subhaanal-hakeemil-kareem",
+          "translationEn": "Glory be to The wise and Noble!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ الْبَاعِثِ الْوَارِثِ",
+          "transliteration": "subhaanal-baa'ithil-waarith",
+          "translationEn": "Glory be to the awakener and Successor!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ [اللهِ‏] الْعَلِيِّ الْعَظِيمِ",
+          "transliteration": "subhaanal-laahil-'aliyyil-'azeem",
+          "translationEn": "Glory be to Allah the Most High and the Incomparably Great!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَهُ وَ بِحَمْدِهِ",
+          "transliteration": "subhaanahu wa bi-hamdih",
+          "translationEn": "Glory be to Him, and (all) the praise be to Him!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَ آلِ مُحَمَّدٍ",
+          "transliteration": "allaahumma salli 'alaa muhammadiw-wa aali muhammad",
+          "translationEn": "O Allah, Send Blessings upon Muhammed and the household Of Muhammed;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "كَمَا صَلَّيْتَ وَ بَارَكْتَ عَلَى إِبْرَاهِيمَ",
+          "transliteration": "kamaa sallayta wa baarakta 'alaa ibraaheem",
+          "translationEn": "as You bestowed blessings, increase, and mercy upon Ibrahim",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ",
+          "transliteration": "wa aali ibraaheema innaka hameedum-majeed",
+          "translationEn": "and the progeny of Ibrahim, indeed You are the praised and the glorious!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

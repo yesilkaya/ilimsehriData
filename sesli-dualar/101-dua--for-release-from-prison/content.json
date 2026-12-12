@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--for-release-from-prison",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "He who is in prison should repeatedly recite the following Dua Insha Allah he will gain his freedom.",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-f3c55421db16",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "sikinti"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For release from Prison",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَ الْعَافِيَةَ وَ الْمُعَافَاةَ فِي الدُّنْيَا وَ الْآخِرَةِ",
+          "transliteration": "Allaahumma innee as-alokal 'afwa wal-'aafeyata wal-mo'aafaata fid-dunyaa wal aakherate.",
+          "translationEn": "O Allah! I beseech Thee for forgiveness, health, and safety from every calamity of this world & hereafter.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

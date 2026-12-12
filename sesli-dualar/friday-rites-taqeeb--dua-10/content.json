@@ -1,0 +1,98 @@
+{
+  "id": "friday-rites-taqeeb--dua-10",
+  "title": "Cuma dua ve ziyaretleri",
+  "category": "dua",
+  "description": "is reported to have said that one who repeats the following prayer seven times on Friday will be also allowed Paradise if he departs life on that day:",
+  "imam": "Prophet Muhammad (saw)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/friday-rites-taqeeb.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-a07a159da7b8",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [
+    "friday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Friday dua Holy Prophet (sawa)",
+      "lines": [
+        {
+          "arabic": "اَللَّهُمَّ انْتَ رَبِّي",
+          "transliteration": "allahumma anta rabbi",
+          "translationEn": "O Allah, You are my Lord;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لاَ إِلٰهَ إِلاَّ انْتَ",
+          "transliteration": "la ilaha illa anta",
+          "translationEn": "there is no god save You;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "خَلَقْتَني وَانَا عَبْدُكَ وَٱبْنُ امَتِكَ",
+          "transliteration": "khalaqtani wa ana `abduka wabnu amatika",
+          "translationEn": "You have created me, and I am Your slave and the son of Your bondmaid;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَفي قَبْضَتِكَ وَنَاصِيَتي بِيَدِكَ",
+          "transliteration": "wa fi qabdatika wa nasiyati biyadika",
+          "translationEn": "and I am in Your grip; and my forehead is in Your Hand;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "امْسَيْتُ عَلَىٰ عَهْدِكَ وَوَعْدِكَ مَا ٱسْتَطَعْتُ",
+          "transliteration": "amsaytu `ala `ahdika wa wa`dika maistata`tu",
+          "translationEn": "I come to observe my covenant and promise to You as much as I can.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اعُوذُ بِرِضَاكَ مِنْ شَرِّ مَا صَنَعْتُ",
+          "transliteration": "a`udhu biridaka min sharri ma sana`tu",
+          "translationEn": "I take refuge in Your pleasure against the evil of my deeds.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ابُوءُ بِنِعْمَتِكَ وَابُوءُ بِذَنْبِي",
+          "transliteration": "abu'u bini`matika wa abu'u bidhanbi",
+          "translationEn": "I acknowledge Your favors and confess of my sins.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

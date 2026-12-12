@@ -1,0 +1,45 @@
+{
+  "id": "101-dua--dua-and-prayers-for-getting-a-child",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "It is stated in tradition that a man who want his wife to conceive should offer to rak'at Namaz (Prayer) after Juma prayer and lengthen Ruku and Sajdah (prostration) and recite the following prayer",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-e574e330b1f6",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "evlilik",
+    "evlat"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua and prayers for getting a child",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ بِمَا سَأَلَكَ بِهٖ زَكَرِيَّا يَا رَبِّ لَا تَذَرْنِي فَرْداً وَ أَنْتَ خَيْرُ الْوَارِثِيْنَ اَللّٰهُمَّ هَبْ لِي مِنْ لَدُنْكَ ذُرِّيَّةً طَيِّبَةً إِنَّكَ سَمِيْعُ الدُّعَآءِ اَللّٰهُمَّ بِاسْمِكَ اسْتَحْلَلْتُهَا وَ فِي أَمَانَتِكَ أَخَذْتُهَا فَإِنْ قَضَيْتَ فِي رَحِمِهَا وَلَداً فَاجْعَلْهُ غُلَاماً مُبَارَكاً زَكِيّاً وَ لَا تَجْعَلْ لِلشَّيْطَانِ فِيْهِ شِرْكاً وَ لَا نَصِيْبًا.",
+          "transliteration": "Allaahumma innee as-aloka bemaa sa-alaka behi zakariyyaa yaa rabbe laa tazarnee fardan wa anta khayrul waareseen Allaahumma hab lee min ladunka zurriyyatan tayyebatan innaka samee'ud du'aa'. Allaahumma bismekas tahlaltohaa wa fee amaanateka akhaztohaa fa-in qazayta fee rahemehaa waladan faj'alho gholaaman mobaarakan zakiyyan wa laa taj'al lish-shaytaane feehe shirkan wa laa naseeban.",
+          "translationEn": "O Allah! I beseech Thee through those who were referred to by Zakaria. He had said \"O my Allah! Leave me not alone and there is no better guardian than Thee.\" O Allah! Bless me through Thee with a pious child; undoubtedly Thou art the Hearer of all prayers. O Allah! Through Thy name I have made this woman permissible unto me and have taken her from Thy guardianship. If Thou intend this woman's womb to be filled with the child then make this child virtuous and pure and let partake anything of the Satan.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

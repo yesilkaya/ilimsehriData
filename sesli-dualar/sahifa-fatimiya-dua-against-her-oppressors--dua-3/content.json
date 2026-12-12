@@ -1,0 +1,78 @@
+{
+  "id": "sahifa-fatimiya-dua-against-her-oppressors--dua-3",
+  "title": "Dua of Sayeda Fatima (sa) against her oppressors",
+  "category": "dua",
+  "description": "",
+  "imam": "Lady Fatima Zahra (sa)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-against-her-oppressors.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-5cfa5985ac67",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-fatimiyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua of Sayeda Fatima (sa) against her oppressors",
+      "lines": [
+        {
+          "arabic": "اَللَّهُمَّ إِلَيْكَ نَشْكُو فَقْدَ نَبِيِّكَ وَرَسُولِكَ وَصَفِيِّكَ",
+          "transliteration": "allaahumma ilayka nashkoo faqda nabiyyika wa rasoolika wa safiyyik",
+          "translationEn": "O Allah, to You do I complain for the loss of your Prophet, Messenger and your chosen one;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَارْتِدَادَ أُمَّتِهِ",
+          "transliteration": "wartidaada ummatih",
+          "translationEn": "that the Ummah has turned upon its heels",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَنْعَهُمْ إِيَّانَا حَقَّنَا",
+          "transliteration": "wa man'ahum iyyaanaa haqqanaa",
+          "translationEn": "and deprived us from our right,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "الَّذِي جَعَلْتَهُ لَنَا فِي كِتَابِكَ الْمُنْزَلِ",
+          "transliteration": "alladhee ja'altahoo lanaa fee kitaabikal-munzal",
+          "translationEn": "which You appointed for us in your Book revealed",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "عَلَى نَبِيِّكَ بِلِسَانِهِ",
+          "transliteration": "'alaa nabiyyika bi-lisaanih",
+          "translationEn": "on your Prophet in his language.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

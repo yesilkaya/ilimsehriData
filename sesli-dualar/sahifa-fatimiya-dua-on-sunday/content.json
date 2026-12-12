@@ -1,0 +1,98 @@
+{
+  "id": "sahifa-fatimiya-dua-on-sunday",
+  "title": "Dua of Sayeda Fatima (sa) for Sunday",
+  "category": "dua",
+  "description": "",
+  "imam": "Lady Fatima Zahra (sa)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-on-sunday.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/Fatima/fatima28.mp3",
+    "reciter": "fatima28"
+  },
+  "reciter": "fatima28",
+  "version": "1-2cf3604f336c",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 64896,
+  "purposes": [],
+  "recommendedDays": [
+    "sunday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-fatimiyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua of Sayeda Fatima (sa) for Sunday",
+      "lines": [
+        {
+          "arabic": "ا َللّٰهُمَّ اجْعَلْ اَوَّلَ يَوْمِيْ هٰذَا فَلَاحًا،",
+          "transliteration": "allaahummaj a’l awwala yawmee haazaa falaahan,",
+          "translationEn": "O God, make the beginning of this day as welfare",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اٰخِرَهٗ نَجَاحًا،",
+          "transliteration": "wa aakherahu najaahan,",
+          "translationEn": "its end success",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اَوْسَطَهٗ صَلَاحًا،",
+          "transliteration": "wa awsatahu salaahan,",
+          "translationEn": "and its middle reformation.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَ اٰلِ مُحَمَّدٍ،",
+          "transliteration": "allaahumma salle a’laa mohammadin wa aale mohammadin",
+          "translationEn": "O Allah bless Muhammad and the progeny of Muhammad",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اجْعَلْنَا مِمَّنْ اَنَابَ اِلَيْكَ فَقَبِلْتَهٗ،",
+          "transliteration": "waj a’lnaa mimman anaaba elayka faqabiltahu,`",
+          "translationEn": "and make us among those, when they turn to You, You accept them;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ تَوَكَّلَ عَلَيْكَ فَكَفَيْتَهٗ،",
+          "transliteration": "wa tawakkala a’layka fakafaytahu,",
+          "translationEn": "and if they rely on You, You are sufficient for them",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ تَضَرَّعَ اِلَيْكَ فَرَحِمْتَهٗ.‏",
+          "transliteration": "wa tazarra-a’ elayka farahimtahu.",
+          "translationEn": "and if they beseech to You, You have mercy on them.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

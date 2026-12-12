@@ -1,0 +1,69 @@
+{
+  "id": "sahifa-baqariya-section-7--dua-31",
+  "title": "Supplication for Complete Afiyah (Well-being) (Sahifa Baqariya : Dua 31)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-7.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-2f202ed9544b",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Supplication for Complete Afiyah (Well-being) (Sahifa Baqariya : Dua 31)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ",
+          "transliteration": "Allāhumma innī asʾaluka al‑ʿāfiyah fī ad‑dunyā wa al‑ākhirah",
+          "translationEn": "O Allah, I ask You for well‑being in this world and the Hereafter.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَسْأَلُكَ تَمَامَ الْعَافِيَةِ",
+          "transliteration": "Wa asʾaluka tamāma al‑ʿāfiyah",
+          "translationEn": "And I ask You for complete well‑being.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَسْأَلُكَ شُكْرَ الْعَافِيَةِ",
+          "transliteration": "Wa asʾaluka shukra al‑ʿāfiyah",
+          "translationEn": "And I ask You for gratitude for well‑being.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَسْأَلُكَ الْغِنَى عَنِ النَّاسِ",
+          "transliteration": "Wa asʾaluka al‑ghinā ʿani an‑nās",
+          "translationEn": "And I ask You for independence from people.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

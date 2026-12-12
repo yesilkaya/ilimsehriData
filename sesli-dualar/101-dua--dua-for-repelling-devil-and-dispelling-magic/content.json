@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--dua-for-repelling-devil-and-dispelling-magic",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "The recitation of the following verses of Qur'an for repelling devils and dispelling magic has been reported by the Holy Prophet (s.a.w.a.)",
+  "imam": "Prophet Muhammad (saw)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-cb508bdd7b86",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "korunma"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for Repelling Devil and Dispelling Magic",
+      "lines": [
+        {
+          "arabic": "اِنَّ ربَّكُمُ اللهُ الَّذِىْ خَلَقَ السَّمَاوَاتِ وَالْاَرْضَ فِىْ سِتَّةِ اَيَّامٍ ثُمَّ اسْتَوٰى عَلَى الْعَرْشِ يُغْشِى اللَّيْلَ النَّهَارَ يَطْلُبُهٗ حَثِيْثًا وَّالشَّمْسَ وَالْقَمَرَ وَالنُّجُوْمَ مُسَخَّرَاتٍ بِاَمْرِهٖ اَلاَ لَهُ الْخَلْقُ والْاَمْرُ تَبَارَكَ اللهُ رَبُّ الْعَالَمِيْنَ. اُدْعُوْا رَبَّكُمْ تَضَرُّعًا وَّخُفْيَةً اِنَّهٗ لاَيُحِبُّ الْمُعْتَدِيْنَ. وَلاَ تُفْسِدُوْا فِى اْلاِرْضِ بَعْدَ اِصْلاَحِهَا وَادْعُوْهُ خَوْفًا وَّطَمَعًا اِنَّ رَحْمَتَ اللهِ قَرِيْبٌ مِّنَ الْمُحْسِنِيْنَ.",
+          "transliteration": "Inna rabbakomul laahul laze khalaqas samaawaate wal-arza fee sittate ayyaamin summas tawaa 'alal 'arshe yughshil laylan nahaara yatlobohu haseesawn wash-shamsa wal-qamara wan-nojooma mosakh-kharaatin be-amrehi alaa lahul khalqo wal amro tabaarakal laaho rabbul 'aalameen. Ud'oo rabbakum tazarru'an wa khufyatan innahu laa yohibbul mu'tadeen. Wa laa tufsedoo fil arze ba'da islaahehaa wad'ooho khawfawn wa tama'an inna rahmatal laahe qareebum menal mohseneen.",
+          "translationEn": "In the name of Allah the Beneficent and the Merciful. Verily your Lord is Allah who created the heavens and the earth in six days, then established Himself upon the arsh (throne). He throweth the veil of night over the day, which pursueth it incessantly, and the sun and the moon and the star, made (absolutely) subservient to his command; Be it known! (That) His is the creation and the command; Blessed is Allah the Lord of the Worlds. Call ye on you Lord humbly and secretly verily loveth not Allah the transgressors. And make ye not mischief in the earth after its reformation call ye on him fearing His wrath and Hoping (for his mercy) verily the Mercy of Allah is well-night unto those who do good.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

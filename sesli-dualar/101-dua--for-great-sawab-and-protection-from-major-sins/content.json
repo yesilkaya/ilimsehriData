@@ -1,0 +1,46 @@
+{
+  "id": "101-dua--for-great-sawab-and-protection-from-major-sins",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "Ibne Babviya (a.r.) has through reliable sources reported that Ameer al Momeneen Hazrat Ali (a.s.) said that he who recites this Dua thrice by evening or any time upto the end of evening he will not miss any good action that night and all evils and mischiefs will remain away from him. And he who recites this Dua, in the morning will also the same reward.",
+  "imam": "Imam Ali (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-17e708ee891a",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "bagislanma",
+    "korunma",
+    "ahiret"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For great sawab and protection from major sins",
+      "lines": [
+        {
+          "arabic": "فَسُبْحَانَ اللهِ حِيْنَ تُمْسُوْنَ وَ حِيْنَ تُصْبِحُوْنَ. وَ لَهُ الْحَمْدُ فِى السَّمَاوَاتِ وَ الْاَرْضِ وَ عَشِيًّا وَّ حِيْنَ تُظْهِرُوْنَ.",
+          "transliteration": "Fa-subhaanal laahe heena tumsoona wa heena tusbehoona. Wa alhul hamdo fis-samaawaate wal arze wa 'ashiyyawn wa heena tuzheroon.",
+          "translationEn": "So Glory be to Allah when you enter evening and when you enter the morning, and for Him (alone) is all the praise in the heavens and the earth. At the sun's decline and when you enter the noon.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

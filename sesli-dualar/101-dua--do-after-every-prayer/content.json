@@ -1,0 +1,42 @@
+{
+  "id": "101-dua--do-after-every-prayer",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "The following has been narrated by Hazarat Ali (a.s.) in Saheefah Alviya recommended to be recited after every obligatory prayer for all legitimate desires.",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-eef56f4fccf2",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Do after every prayer",
+      "lines": [
+        {
+          "arabic": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ. إِلٰهِي هٰذِهٖ صَلَاتِيْ صَلَّيْتُهَا لَا لِحَاجَةٍ مِنْكَ إِلَيْهَا وَ لَا رَغْبَةٍ مِنْكَ فِيهَا إِلَّا تَعْظِيمْاً وَ طَاعَةً وَ إِجَابَةً لَكَ إِلٰى مَا أَمَرْتَنِيْ. إِلٰهِي إِنْ كَانَ فِيْهَا خَلَلٌ أَوْ نَقْصٌ مِنْ رُكُوعِهَا أَوْ سُجُوْدِهَا فَلَا تُؤَاخِذْنِي وَ تَفَضَّلْ عَلَيَّ بِالْقَبُوْلِ وَ الْغُفْرَانِ.",
+          "transliteration": "Bismillaahir rahmaanir raheem. Elaahee haazehi salaatee sallaytohaa laa le-haajatin minka elayhaa wa laa raghbatin minka feehaa illaa ta'zeeman wa taa'atan wa ejaabatan laka elaa maa amartanee. Elaahee in kaana feehaa khalalun aw naqsun min rokoo'ehaa aw sojoodehaa falaa to-aakhiznee wa tafazzal 'alayya bil-qaboole wal ghufraane.",
+          "translationEn": "In the name of Allah the Most Beneficent the Merciful. My Allah this my prayer which 1 have offered not for any need of Thine for it nor for any linking of Thine towards it but out of esteem and obedience and by way of carrying out what Thou hast commanded me. My Allah if there be any interstice therein or any deficiency in its kneeling postures or its prostrations do not haul me up favour me with acceptance and forgiveness.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

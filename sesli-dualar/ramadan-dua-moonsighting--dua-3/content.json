@@ -1,0 +1,125 @@
+{
+  "id": "ramadan-dua-moonsighting--dua-3",
+  "title": "Ramadan Moonsighting - Allahumma Ahillahu Alayna",
+  "category": "dua",
+  "description": "It has been narrated that when the Holy Prophet (a.s) would see the new moon of Ramadhan, he would turn his face to the kiblah direction and say the following:",
+  "imam": "Prophet Muhammad (saw)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/ramadan-dua-moonsighting.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/Ramdhan%20Special/amni%20moon.mp3",
+    "reciter": "amni moon"
+  },
+  "reciter": "amni moon",
+  "version": "1-ad5f4ed04a1b",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 91944,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [
+    "ramadan"
+  ],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Ramadan Moonsighting - Allahumma Ahillahu Alayna",
+      "lines": [
+        {
+          "arabic": "اللّهُمّ أَهِلّهُ عَلَيْنَا بِالأَمْنِ وَالإيمَانِ",
+          "transliteration": "Allāhumma ahillahu ʿalaynā bi-l-amni wa-l-īmān",
+          "translationEn": "O Allah: (please do) cause this crescent to carry with it for us security and faith",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَالسّلامَةِ وَالإسْلامِ",
+          "transliteration": "wa-s-salāmati wa-l-islām",
+          "translationEn": "And safety and Islam",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَالعَافِيَةِ المُجَلّلَةِ وَدِفَاعِ الأَسْقَامِ",
+          "transliteration": "wa-l-ʿāfiyati l-mujallalah wa-difāʿi l-asqām",
+          "translationEn": "And encompassing good health and repulsion of ailments,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَالعَوْنِ عَلَى الصّلاةِ وَالصّيَامِ وَالقِيَامِ",
+          "transliteration": "wa-l-ʿawni ʿalā ṣ-ṣalāti wa-ṣ-ṣiyāmi wa-l-qiyām",
+          "translationEn": "And assistance on praying, observing fasting, and doing acts of worship,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَتِلاوَةِ القُرْآنِ.",
+          "transliteration": "wa-tilāwati l-Qurʾān.",
+          "translationEn": "And on reciting the Qur'an.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اللّهُمّ سَلّمْنَا لِشَهْرِ رَمَضَانَ،",
+          "transliteration": "Allāhumma sallimnā li-shahri Ramaḍān,",
+          "translationEn": "O Allah: (please do) keep us sound for the month of Ramadan,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَتَسَلّمْهُ مِنَّا،",
+          "transliteration": "wa-tasallamhu minnā,",
+          "translationEn": "And accept our deeds during it,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَسَلّمْنَا فِيهِ",
+          "transliteration": "wa-sallimnā fīh",
+          "translationEn": "And save us during it,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "حَتَّى يَنْقَضِيَ عَنَّا شَهْرُ رَمَضَانَ",
+          "transliteration": "ḥattā yanqaḍiya ʿannā shahru Ramaḍān",
+          "translationEn": "Until the month of Ramadan will not elapse",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَقَدْ عَفَوْتَ عَنَّا وَغَفَرْتَ لَنَا وَرَحِمْتَنَا.",
+          "transliteration": "wa-qad ʿafawta ʿannā wa-ghafarta lanā wa-raḥimtanā.",
+          "translationEn": "Except that You have pardoned us, forgiven us, and had mercy upon us",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

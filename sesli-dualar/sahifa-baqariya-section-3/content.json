@@ -1,0 +1,167 @@
+{
+  "id": "sahifa-baqariya-section-3",
+  "title": "Instruction Block",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-3.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-14c3372b2220",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "huzur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Sana - Innaka Tara wa La Tura (Sahifa Baqariya : Dua 10)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنَّكَ تَرى وَلَا تُرى",
+          "transliteration": "Allāhumma innaka tarā wa lā turā",
+          "translationEn": "O Allah, indeed You see and are not seen.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَنْتَ بِالْمَنْظَرِ الْأَعْلَى ...",
+          "transliteration": "Wa anta bi‑l‑manẓari al‑aʿlā ...",
+          "translationEn": "And You are in the highest station of perception …",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Ya Dhal-ladhi Kana Qabla Kulli Shay (Sahifa Baqariya : Dua 11)",
+      "lines": [
+        {
+          "arabic": "يَا ذَا الَّذِي كَانَ قَبْلَ كُلِّ شَيْءٍ",
+          "transliteration": "Yā dhā alladhī kāna qabla kulli shayʾ",
+          "translationEn": "O Possessor of the One who existed before everything.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ثُمَّ خَلَقَ كُلَّ شَيْءٍ",
+          "transliteration": "Thumma khalaqa kulla shayʾ",
+          "translationEn": "Then He created everything.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ثُمَّ يَبْقَى وَيَفْنَى كُلُّ شَيْءٍ",
+          "transliteration": "Thumma yabqā wa yafnā kullu shayʾ",
+          "translationEn": "Then He remains while everything perishes.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَيَا ذَا الَّذِي لَيْسَ فِي السَّمَاوَاتِ الْعُلَى",
+          "transliteration": "Wa yā dhā alladhī laysa fī as‑samāwāti al‑ʿulā",
+          "translationEn": "O Possessor of the One — there is none in the highest heavens.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَا فِي الْأَرَضِينَ السُّفْلَى",
+          "transliteration": "Wa lā fī al‑arāḍīna as‑suflā",
+          "translationEn": "Nor in the lowest earths.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَا فَوْقَهُنَّ، وَلَا بَيْنَهُنَّ، وَلَا تَحْتَهُنَّ",
+          "transliteration": "Wa lā fawqahunna, wa lā baynahunna, wa lā taḥtahunnā",
+          "translationEn": "Nor above them, nor between them, nor beneath them.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "إِلَٰهٌ يُعْبَدُ غَيْرُهُ",
+          "transliteration": "Ilāhun yuʿbadu ghayruh",
+          "translationEn": "There is no deity worshipped other than Him.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Dua al-Tawhid - Ya Ahad Ya Samad (Sahifa Baqariya : Dua 12)",
+      "lines": [
+        {
+          "arabic": "يَا أَحَدُ يَا صَمَدُ",
+          "transliteration": "Yā Aḥad, yā Ṣamad",
+          "translationEn": "O One, O Eternal Refuge.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا مَنْ لَمْ يَلِدْ وَلَمْ يُولَدْ",
+          "transliteration": "Yā man lam yalid wa lam yūlad",
+          "translationEn": "O One who neither begets nor is begotten.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَمْ يَكُنْ لَهُ …",
+          "transliteration": "Wa lam yakun lahu …",
+          "translationEn": "And there is none comparable to Him …",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Tahlil - La Ilaha Illallah Wahdah (Sahifa Baqariya : Dua 13)",
+      "lines": [
+        {
+          "arabic": "لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ، وَحْدَهُ، وَحْدَهُ",
+          "transliteration": "Lā ilāha illā Allāh waḥdah, waḥdah, waḥdah",
+          "translationEn": "There is no deity except Allah — alone, alone, alone.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

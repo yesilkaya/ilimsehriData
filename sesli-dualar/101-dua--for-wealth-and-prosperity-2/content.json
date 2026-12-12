@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--for-wealth-and-prosperity-2",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "The recitation of the following Dua daily in the morning and in the evening 30 times is very effective for becoming wealthy and removing destitution",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-a396f9031688",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "rizik"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For wealth & prosperity (2)",
+      "lines": [
+        {
+          "arabic": "سُبْحَانَ اللهِ الْعَظِيْمِ وَ بِحَمْدِهٖ، سُبْحَانَ اللهِ الْعَظِيْمِ.",
+          "transliteration": "Subhaanal laahil 'azeeme wa be-hamdeh, subhaanal laahil 'azeeme.",
+          "translationEn": "Glory be the Allah, the Great with all His praise, Glory be the Allah the Great.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

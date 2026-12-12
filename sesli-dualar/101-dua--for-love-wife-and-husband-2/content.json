@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--for-love-wife-and-husband-2",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "The following Verse of Quran is recommended to be recited on sweet and the same is eaten by the displeased person or husband, he will be pleased and there will be no friction between them,",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-f402f2fff5bb",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "evlilik"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For love (Wife & Husband) (2)",
+      "lines": [
+        {
+          "arabic": "يُّحِبُّهُمْ وَ يُحِبُّوْنَهٗٓ، اَذِلَّةٍ عَلَى الْمُؤْمِنِيْنَ اَعِزَّةٍ عَلَى الْكَافِرِيْنَ",
+          "transliteration": "Yohibbohum wa yohibboonahu, azillatin 'alal moameneena 'aizzatin 'alal kaafereena.",
+          "translationEn": "Them He loveth and they love Him. Lowly before the believers, mighty against the infidels.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

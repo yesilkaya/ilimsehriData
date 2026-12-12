@@ -1,0 +1,45 @@
+{
+  "id": "101-dua--dua-for-all-diseases-and-for-all-purposes",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "The following Dua is taken from Saheefah Alaviya which has been recommended by Ameerul Mo'mineen Hazrat Ali (a.s.) to recite at the time of all diseases. Repeatedly recitation of Dua is effective for all disease and for all purposes,",
+  "imam": "Imam Ali (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-8f3cab1b8fdc",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "sifa",
+    "hacet"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for all Diseases and for all Purposes",
+      "lines": [
+        {
+          "arabic": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ. اَللّٰهُمَّ إِنِّي أَسْأَلُكَ تَعْجِيْلَ عَافِيَتِكَ وَ صَبْراً عَلٰى بَلِيَّتِكَ وَ خُرُوْجًا مِنَ الدُّنْيَا إِلٰى رَحْمَتِكَ.",
+          "transliteration": "Bismillaahir rahmaanir raheem. Allaahumma innee as-aloka ta'jeela 'aafeyateka wa sabran 'alaa baliyyateka wa khoroojan menad dunyaa elaa rahmateka.",
+          "translationEn": "In the name of Allah the Beneficent and the Merciful. My Allah I ask Thee quick recovery or else endurance on Thy trail from this world towards Thy Mercy.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

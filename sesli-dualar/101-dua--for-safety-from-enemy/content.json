@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--for-safety-from-enemy",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "Hazrat Imam Moosa Kazim (a.s.) says: Any oppressed who recites the following Dua for vengeance, Insha Allah revenge will be taken from the oppressor.",
+  "imam": "Imam Musa Kazim (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-47d688fa1047",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "korunma"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For safety from enemy",
+      "lines": [
+        {
+          "arabic": "يَا عُدَّتِي عِنْدَ شِدَّتِي وَ يَا غَوْثِي عِنْدَ كُرْبَتِي اُحْرُسْنِي بِعَيْنِكَ الَّتِيْ لَا تَنَامُ وَ اكْنُفْنِي بِرُكْنِكَ الَّذِي لَا يُرَامُ يَا ذَا الْقُوَّةِ الْقَوِيَّةِ وَ يَا ذَا الْمِحَالِ الشَّدِيْدِ وَ يَا ذَا الْعِزَّةِ الَّتِيْ كُلُّ خَلْقِكَ لَهَا ذَلِيلٌ صَلِّ عَلٰي مُحَمَّدٍ وَ آلِ مُحَمَّدٍ وَ اكْفِنِيْ ظَالِمِيْ وَ انْتَقِمْ لِي مِنْهُ",
+          "transliteration": "Yaa 'oddatee 'inda shiddatee wa yaa ghausee 'inda kurbatee ohrusnee be-'aynekal latee laa tanaamo wakfenee be-ruknekal laze laa yoraamo yaa zal quwwatil qawiyyate wa yaa zal mehaalish shadeede wa yaa zal 'izzatil latee kullo khalqeka lahaa zaleelun sale 'alaa Muhammadin wa aale Muhammadin wakfenee zaalemee wantaqim lee minho.",
+          "translationEn": "O my Rescuer in my difficulties: O my Helper in my afflictions: Guard me with the eye that sleepeth not, and suffice me with the pillar of Might which cannot be reached: O the Master of great artifice. And O the Purchaser of the honour before whom all Thy creation is low and humble: Send the blessings on Mohammad and (holy) progeny of Mohammad. Help me against the oppressor and take my revenge from him.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

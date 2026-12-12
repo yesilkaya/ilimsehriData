@@ -1,0 +1,60 @@
+{
+  "id": "sahifa-baqariya-section-9--dua-48",
+  "title": "Dua for Relief from Distress and Grief (Kashif al-Ghamm) (Sahifa Baqariya : Dua 48)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-9.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-4934a5542fbb",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for Relief from Distress and Grief (Kashif al-Ghamm) (Sahifa Baqariya : Dua 48)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ يَا فَارِجَ الْهَمِّ وَيَا كَاشِفَ الْغَمِّ",
+          "transliteration": "Allāhumma yā fārija al‑hamm wa yā kāshifa al‑ghamm",
+          "translationEn": "O Allah, O Reliever of distress, O Remover of grief.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَيَا مُجِيبَ دَعْوَةِ الْمُضْطَرِّينَ",
+          "transliteration": "Wa yā mujība daʿwati al‑muḍṭarrīn",
+          "translationEn": "O Responder to the supplication of the distressed.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ارْحَمْنِي وَاقْضِ حَاجَتِي",
+          "transliteration": "Irḥamnī wa iqḍi ḥājatī",
+          "translationEn": "Have mercy on me and fulfill my need.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--dua-for-learning-quran-by-heart",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "The following Dua is taken from Saheef-a-Alaviya, narrated by Ameerul Mo'mineen Hazrat Ali (a.s.) and recommended to recite it regularly for learning Quran by hear and will not forget which has been learnt.",
+  "imam": "Imam Ali (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-ee042807f8ed",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "huzur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for Learning Quran by Heart",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ ارْحَمْنِيْ بِتَرْكِ مَعَاصِيْكَ أَبَداً مَا أَبْقَيْتَنِيْ وَ ارْحَمْنِيْ مِنْ تَكَـلُّفِ مَا لَا يَعْنِيْنِيْ وَ ارْزُقْنِيْ حُسْنَ الْمَنْظَرِ فِيْمَا يُرْضِيْكَ عَنِّيْ وَ أَلْزِمْ قَلْبِيْ حِفْظَ كِتَابِكَ كَمَا عَلَّمْتَنِيْ وَ ارْزُقْنِيْ أَنْ أَتْلُوَهٗ عَلَى النَّحْوِ الَّذِي يُرْضِيْكَ عَنِّي اَللّٰهُمَّ نَوِّرْ بِكِتَابِكَ بَصَرِيْ وَ اشْرَحْ بِهٖ صَدْرِيْ وَ فَرِّحْ بِهٖ قَلْبِيْ وَ أَطْلِقْ بِهٖ لِسَانِيْ وَ اسْتَعْمِلْ بِهٖ بَدَنِيْ وَ قَوِّنِيْ عَلٰى ذٰلِكَ وَ أَعِنِّيْ عَلَيْهِ إِنَّهٗ لَا مُعِيْنَ عَلَيْهِ إِلَّا أَنْتَ لَا إِلٰهَ إِلَّا أَنْتَ.",
+          "transliteration": "Allaahummar hamnee be-tarke ma'aaseeka abadan maa abqaytanee war hamnee min takallofe maa laa ya'neenee war-zuqnee husnal manzare feemaa yurzeeka 'annee wa alzim qalbee hifza ketaabeka kamaa 'allamtanee war-zuqnee an atlowahu 'alan nahwil laze yurzeeka 'annee Allaahumma nawwir be-ketaabeka basaree wash-rah behi sadree wa farreh behi qalbee wa at-liq behi lesaanee was-ta'mil behi badanee wa qawwenee 'alaa zaaleka wa a'innee 'alayhe innahu laa mo'eena 'alayhe illaa anta laa elaaha illaa anta.",
+          "translationEn": "## Translation: O Allah! Be merciful on me by making me obedient to thee and not to be disobedient till my life time. Be merciful on me by not commanding me what is beyond my capacity. Grant me such virtuous conduct which makes Thee Pleased with me. Make my heart to preserve thy book (Quran) as thou has taught me. Grant me so that I may recite it in the manner which makes Thee pleased with me. O Allah! Brighten my eyes: and expend for my breast with it; and open my mind with it and free with my tongue: and devote my body to it; and strengthen me over it and help me over it because certainly there is no helper in this matter save thee. There is no god except Thee.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

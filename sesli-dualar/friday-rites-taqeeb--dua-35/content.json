@@ -1,0 +1,71 @@
+{
+  "id": "friday-rites-taqeeb--dua-35",
+  "title": "Cuma dua ve ziyaretleri",
+  "category": "dua",
+  "description": "Shaykh al-Tusi has mentioned that the last hour of Friday, which lasts to sunset, is the hour in which prayers are responded. Therefore, it is required to pray to Almighty Allah insistently at that hour. It has been also narrated that this hour begins when half of the sun disk sets and the other half only remains visible. Lady Fatimah al-Zahra' (peace be upon her), used to pray to Almighty Allah at this hour so that her prayers be answered. It is recommended to recite befo re sunset the famous p",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/friday-rites-taqeeb.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-53b93dfa6031",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [
+    "friday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Friday last hours - before maghrib",
+      "lines": [
+        {
+          "arabic": "سُبْحَانَكَ لاَ إِلٰهَ إِلاَّ أَنْتَ",
+          "transliteration": "subhanaka la ilaha illa anta",
+          "translationEn": "Glory be to You! There is no god save You!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا حَنَّانُ يَا مَنَّانُ",
+          "transliteration": "ya hannanu ya mannanu",
+          "translationEn": "O All-tender! O All-bestower!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا بَدِيعَ ٱلسَّمَاوَاتِ وَٱلأَرْضِ",
+          "transliteration": "ya badi`a alssamawati wal-ardi",
+          "translationEn": "O Fashioner of the heavens and the earth!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا ذَا ٱلْجَلاَلِ وَٱلإكْرَامِ",
+          "transliteration": "ya dhaljalali wal-ikrami",
+          "translationEn": "of Majesty and Honor.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

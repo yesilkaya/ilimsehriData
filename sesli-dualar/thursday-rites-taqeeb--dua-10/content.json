@@ -1,0 +1,647 @@
+{
+  "id": "thursday-rites-taqeeb--dua-10",
+  "title": "Perşembe dua ve ziyaretleri",
+  "category": "dua",
+  "description": "",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/thursday-rites-taqeeb.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/thursday-tasbih.mp3",
+    "reciter": "thursday tasbih"
+  },
+  "reciter": "thursday tasbih",
+  "version": "1-3317e9661e76",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 375301,
+  "purposes": [],
+  "recommendedDays": [
+    "thursday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Thursday Tasbih",
+      "lines": [
+        {
+          "arabic": "سُبْحَانَكَ لَا إِلَهَ إِلَّا أَنْتَ الْوَاسِعُ الَّذِي لَا يَضِيقُ",
+          "transliteration": "subhaanaka laa ilaaha illaa antal-waasi'ul-ladhee laa yadeeq",
+          "translationEn": "Glory be to you, There is no God save you; The Immense, Who will not be narrowed!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "الْبَصِيرُ الَّذِي لَا يَضِلُّ النُّورُ الَّذِي لَا يُخْمَدُ",
+          "transliteration": "al-baseerul-ladhee laa yadillun-noorul-ladhee laa yukh-mad",
+          "translationEn": "The All-Seeing, Who will never astray! The Divine Light, Who will never be extinguished!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَكَ لَا إِلَهَ إِلَّا أَنْتَ الْحَيُّ الَّذِي لَا يَمُوتُ",
+          "transliteration": "subhaanaka laa ilaaha illaa antal-hayyul-ladhee laa yamoot",
+          "translationEn": "Glory be to you, There is no God save you; The Ever-living, Who will never die!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "الْقَيُّومُ الَّذِي لَا يَهِنُ الصَّمَدُ الَّذِي لَا يُطْعَمُ",
+          "transliteration": "al-qayyoomul-ladhee laa yahinus-samadul-ladhee laa yut'am",
+          "translationEn": "The Self-Subsistent, who The Eternally Besought and Will never be fed!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَكَ لَا إِلَهَ إِلَّا أَنْتَ مَا أَعْظَمَ شَأْنَكَ",
+          "transliteration": "subhaanaka laa ilaaha illaa anta maa a'zama sha'nak",
+          "translationEn": "Glory be to you, There is no God save you;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "[وَ أَعَزَّ سُلْطَانَكَ وَ أَعْلَى مَكَانَكَ [وَ أَشْمَخَ مُلْكَكَ‏",
+          "transliteration": "wa a'azza sultaanaka wa a'laa makaanaka wa ash-makha mulkak",
+          "translationEn": "How mighty is your authority! How mighty is Your station!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَكَ لَا إِلَهَ إِلَّا أَنْتَ مَا أَبَرَّكَ وَ أَرْحَمَكَ",
+          "transliteration": "subhaanaka laa ilaaha illaa anta maa abarraka wa arhamak",
+          "translationEn": "Glory be to you, There is no God save you; O, The most; Merciful, Benevolence,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ أَحْلَمَكَ وَ أَعْظَمَكَ وَ أَسْمَحَكَ وَ أَجَلَّكَ",
+          "transliteration": "wa ahlamaka wa a'zamaka wa asmahaka wa ajallak",
+          "translationEn": "Forbearance, Greatness, forgiver, sublime,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ أَكْرَمَكَ وَ أَعْلَمَكَ وَ أَعَزَّكَ وَ أَعْلَاكَ",
+          "transliteration": "wa akramaka wa a'lamaka wa a'azzaka wa a'laak",
+          "translationEn": "generous, All-Knowing, Mighty, High,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ أَقْوَاكَ وَ أَسْمَعَكَ وَ أَبْصَرَكَ",
+          "transliteration": "wa aqwaaka wa asma'aka wa absarak",
+          "translationEn": "All-Powerful, All-Hearing, and All-Watching!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَكَ لَا إِلَهَ إِلَّا أَنْتَ",
+          "transliteration": "subhaanaka laa ilaaha illaa ant",
+          "translationEn": "Glory be to you, There is no God save you;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَا أَكْرَمَ عَفْوَكَ وَ أَعْظَمَ تَجَاوُزَكَ",
+          "transliteration": "maa akrama 'afwaka wa a'zama tajaawuzak",
+          "translationEn": "O, How; generous is your pardon, and great is your overlooking!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَكَ لَا إِلَهَ إِلَّا أَنْتَ",
+          "transliteration": "subhaanaka laa ilaaha illaa ant",
+          "translationEn": "Glory be to you, There is no God save you;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَا أَوْسَعَ رَحْمَتَكَ وَ أَكْثَرَ فَضْلَكَ",
+          "transliteration": "maa awsa'a rahmataka wa akthara fadlak",
+          "translationEn": "O, How; expanded is your mercy and abundant is your bounties!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَكَ لَا إِلَهَ إِلَّا أَنْتَ",
+          "transliteration": "subhaanaka laa ilaaha illaa ant",
+          "translationEn": "Glory be to you, There is no God save you;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَا أَنْعَمَ آلَاءَكَ وَ أَسْبَغَ نَعْمَاءَكَ",
+          "transliteration": "maa an'ama aalaa'aka wa asbagha na'maa'ak",
+          "translationEn": "O, How, Bestowed is his blessings and graces!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَكَ لَا إِلَهَ إِلَّا أَنْتَ",
+          "transliteration": "subhaanaka laa ilaaha illaa ant",
+          "translationEn": "Glory be to you, There is no God save you;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَا أَفْضَلَ ثَوَابَكَ وَ أَجْزَلَ عَطَاءَكَ",
+          "transliteration": "maa afdala thawaabaka wa ajzala 'ataa'ak",
+          "translationEn": "O, How; great is your Reward, and abundant is your gifts!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَكَ لَا إِلَهَ إِلَّا أَنْتَ",
+          "transliteration": "subhaanaka laa ilaaha illaa ant",
+          "translationEn": "Glory be to you, There is no God save you;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَا أَوْسَعَ حُجَّتَكَ وَ أَوْضَحَ بُرْهَانَكَ",
+          "transliteration": "maa awsa'a hujyataka wa awdaha burhaanak",
+          "translationEn": "O, How; immense is your Claim, and obvious is your Proof!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَكَ لَا إِلَهَ إِلَّا أَنْتَ",
+          "transliteration": "subhaanaka laa ilaaha illaa ant",
+          "translationEn": "Glory be to you, There is no God save you;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَا أَشَدَّ أَخْذَكَ وَ أَوْجَعَ عِقَابَكَ",
+          "transliteration": "maa ashadda akhdhaka wa awja'a 'iqaabak",
+          "translationEn": "O, How; tough is your taking, and Hurtful is your punishment!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَكَ لَا إِلَهَ إِلَّا أَنْتَ",
+          "transliteration": "subhaanaka laa ilaaha illaa ant",
+          "translationEn": "Glory be to you, There is no God save you;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَا أَشَدَّ مَكْرَكَ وَ أَمْتَنَ كَيْدَكَ",
+          "transliteration": "maa ashadda makraka wa amtana kaydak",
+          "translationEn": "O, How; strong is your resourcefulness and firm cunning!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَكَ لَا إِلَهَ إِلَّا أَنْتَ",
+          "transliteration": "subhaanaka laa ilaaha illaa ant",
+          "translationEn": "Glory be to you, There is no God save you;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "تُسَبِّحُ لَكَ السَّمَاوَاتُ السَّبْعُ وَ الْأَرَضُونَ السَّبْعُ",
+          "transliteration": "tusabbihu lakas-samaawaatus-sab'u wal-aradoonas-sab'",
+          "translationEn": "Glorify you The seven Heavens and seven Earths!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَكَ لَا إِلَهَ إِلَّا أَنْتَ",
+          "transliteration": "subhaanaka laa ilaaha illaa ant",
+          "translationEn": "Glory be to you, There is no God save you;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "الْقَرِيبُ فِي عُلُوِّكَ الْمُتَعَالِي فِي دُنُوِّكَ الْمُتَدَانِي دُونَ كُلِّ شَيْ‏ءٍ مِنْ خَلْقِكَ",
+          "transliteration": "al-qareebu fee 'uluwwikal-muta'aalee fee dunuwwikal-mutadaanee doona kulli shay'im-min khalqik",
+          "translationEn": "O, the high in your nearness and yet exalted in your nearness before your creatures!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَكَ لَا إِلَهَ إِلَّا أَنْتَ",
+          "transliteration": "subhaanaka laa ilaaha illaa ant",
+          "translationEn": "Glory be to you, There is no God save you;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "الْقَرِيبُ قَبْلَ كُلِّ شَيْءٍ",
+          "transliteration": "al-qareebu qabla kulli shay'",
+          "translationEn": "O, The close; Who is a priori to all existence!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ الدَّائِمُ مَعَ كُلِّ شَيْ‏ءٍ",
+          "transliteration": "wad-daa'imu ma'a kulli shay'",
+          "translationEn": "O, The Everlasting when everything disappears!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ الْبَاقِي بَعْدَ فَنَاءِ كُلِّ شَيْءٍ",
+          "transliteration": "wal-baaqee ba'da fanaa'i kulli shay'",
+          "translationEn": "O, The Remaining, after everything (created) shall perish!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَكَ لَا إِلَهَ إِلَّا أَنْتَ",
+          "transliteration": "subhaanaka laa ilaaha illaa ant",
+          "translationEn": "Glory be to you, There is no God save you;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "تَصَاغَرَ كُلُّ شَيْ‏ءٍ لِجَبَرُوتِكَ",
+          "transliteration": "tasaaghara kullu shay'il-lijabarootik",
+          "translationEn": "Everything is minor before your omnipotence",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ انْقَادَ كُلُّ شَيْ‏ءٍ لِسُلْطَانِكَ",
+          "transliteration": "wanqaada kullu shay'il-lisultaanik",
+          "translationEn": "and follows your authority.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ ذَلَّ كُلُّ شَيْ‏ءٍ لِعِزَّتِكَ",
+          "transliteration": "wa dhalla kullu shay'il-li-'izzatik",
+          "translationEn": "Before your respect, all things are Lowly.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ خَضَعَ كُلُّ شَيْءٍ لِمُلْكِكَ",
+          "transliteration": "wa khada'a kullu shay'il-limulkik",
+          "translationEn": "Everything obeyed your authority",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اسْتَسْلَمَ كُلُّ شَيْ‏ءٍ لِقُدْرَتِكَ",
+          "transliteration": "wastaslama kullu shay'il-liqudratik",
+          "translationEn": "and submitted to your All-Poweness!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَكَ لَا إِلَهَ إِلَّا أَنْتَ",
+          "transliteration": "subhaanaka laa ilaaha illaa ant",
+          "translationEn": "Glory be to you, There is no God save you;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَلَكْتَ الْمُلُوكَ بِعَظَمَتِكَ",
+          "transliteration": "malaktal-mulooka bi-'azamatik",
+          "translationEn": "You are the One who rules over the kings by Your Power",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ قَهَرْتَ الْجَبَابِرَةَ بِقُدْرَتِكَ",
+          "transliteration": "wa qahartal-jabaabirata bi-qudratik",
+          "translationEn": "Defeated the tyrants with your power!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ ذَلَّلْتَ الْعُظَمَاءَ بِعِزَّتِكَ",
+          "transliteration": "wa dhallaltal-'uzamaa'a bi-'izzatik",
+          "translationEn": "You degraded The greats with your mightiness!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَكَ لَا إِلَهَ إِلَّا أَنْتَ",
+          "transliteration": "subhaanaka laa ilaaha illaa ant",
+          "translationEn": "Glory be to you, There is no God save you;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "تَسْبِيحاً يَفْضُلُ عَلَى تَسْبِيحِ الْمُسَبِّحِينَ",
+          "transliteration": "tasbeehan yafdulu 'alaa tasbeehil-musabbiheen",
+          "translationEn": "with glorification that exceeds all the glorification of those who glorify Him,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "كُلِّهِمْ مِنْ أَوَّلِ الدَّهْرِ إِلَى آخِرِهِ",
+          "transliteration": "kullihim min awwalid-dahri ilaa aakhirih",
+          "translationEn": "from The beginning of time till eternity fulfilling The;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ مِلْ‏ءَ السَّمَاوَاتِ وَ الْأَرَضِينَ وَ مِلْ‏ءَ مَا خَلَقْتَ وَ مِلْ‏ءَ مَا قَدَّرْتَ",
+          "transliteration": "wa mil'as-samaawaati wal-aradeena wa mil'a maa khalaqta wa mil'a maa qaddart",
+          "translationEn": "heavens, earth, what you created, and what you fated!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَكَ لَا إِلَهَ إِلَّا أَنْتَ",
+          "transliteration": "subhaanaka laa ilaaha illaa ant",
+          "translationEn": "Glory be to you, There is no God save you;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "تُسَبِّحُ لَكَ السَّمَاوَاتُ بِأَقْطَارِهَا",
+          "transliteration": "tusabbihu lakas-samaawaatu bi-aqtaarihaa",
+          "translationEn": "The heavens glorify you on all its sides!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ الشَّمْسُ فِي مَجَارِيهَا",
+          "transliteration": "wash-shamsu fee majaareehaa",
+          "translationEn": "The sun is in its streaming;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ الْقَمَرُ فِي مَنَازِلِهِ وَ النُّجُومُ فِي سَيَرَانِهَا",
+          "transliteration": "wal-qamaru fee manaazilihee wan-nujoomu fee sayaraanihaa",
+          "translationEn": "The moon is in its places, the stars in its pacing,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ الْفَلَكُ فِي مَعَارِجِهِ",
+          "transliteration": "wal-falaku fee ma'aarijih",
+          "translationEn": "and The orbit in its ascension.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَكَ لَا إِلَهَ إِلَّا أَنْتَ",
+          "transliteration": "subhaanaka laa ilaaha illaa ant",
+          "translationEn": "Glory be to you, There is no God save you;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يُسَبِّحُ لَكَ النَّهَارُ بِضَوْئِهِ وَ اللَّيْلُ بِدُجَائِهِ",
+          "transliteration": "yusabbihu lakan-nahaaru bi-daw'ihee wal-laylu bi-dujaa'ih",
+          "translationEn": "The day glorifies you by its Light, night by its darkness,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ النُّورُ بِشُعَاعِهِ وَ الظُّلْمَةُ بِغُمُوضِهَا",
+          "transliteration": "wan-nooru bi-shu'aa'ihee waz-zulmatu bi-ghumoodihaa",
+          "translationEn": "Light by its brightness, and The darkness with its Obscurely!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَكَ لَا إِلَهَ إِلَّا أَنْتَ",
+          "transliteration": "subhaanaka laa ilaaha illaa ant",
+          "translationEn": "Glory be to you, There is no God save you;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "تُسَبِّحُ لَكَ الرِّيَاحُ فِي مَهَبِّهَا",
+          "transliteration": "tusabbihu lakar-riyaahu fee mahabbihaa",
+          "translationEn": "The winds glorify you by blowing,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ السَّحَابُ بِأَمْطَارِهَا",
+          "transliteration": "was-sahaabu bi-amtaarihaa",
+          "translationEn": "clouds by rain,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ الْبَرْقُ بِأَخْطَافِهِ وَ الرَّعْدُ بِأَرْزَامِهِ",
+          "transliteration": "wal-barqu bi-akhtaafihee war-ra'du bi-arzaamih",
+          "translationEn": "lightning by snatching, and thunder by bundling!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَكَ لَا إِلَهَ إِلَّا أَنْتَ",
+          "transliteration": "subhaanaka laa ilaaha illaa ant",
+          "translationEn": "Glory be to you, There is no God save you;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "تُسَبِّحُ لَكَ الْأَرْضُ بِأَقْوَاتِهَا",
+          "transliteration": "tusabbihu lakal-ardu bi-aqwaatihaa",
+          "translationEn": "The earth glorifies you by its sustenance,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ الْجِبَالُ بِأَطْوَادِهَا وَ الْأَشْجَارُ بِأَوْرَاقِهَا",
+          "transliteration": "wal-jibaalu bi-atwaadihaa wash-shajaru bi-awraaqihaa",
+          "translationEn": "mountains by its floating, trees by their leaves,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ الْمَرَاعِي فِي مَنَابِتِهَا",
+          "transliteration": "wal-maraa'ee fee manaabitihaa",
+          "translationEn": "and pastureland by its arboretums!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَكَ وَ بِحَمْدِكَ لَا إِلَهَ إِلَّا أَنْتَ وَحْدَكَ لَا شَرِيكَ لَكَ",
+          "transliteration": "subhaanaka wa bi-hamdika laa ilaaha illaa anta wahdaka laa shareeka lak",
+          "translationEn": "Glory be to you, there is no God save You alone without having any partner;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "عَدَدَ مَا سَبَّحَكَ مِنْ شَيْ‏ءٍ",
+          "transliteration": "'adada maa sabbahaka min shay'",
+          "translationEn": "at the amount of everything that glorifies you,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ كَمَا تُحِبُّ يَا رَبِّ أَنْ تُحْمَدَ",
+          "transliteration": "wa kamaa tuhibbu yaa rabbi an tuhmad",
+          "translationEn": "as you like to be Praised,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "[ وَ كَمَا يَنْبَغِي لِعَظَمَتِكَ وَ كِبْرِيَائِكَ [وَ عِزِّكَ‏",
+          "transliteration": "wa kamaa yambaghee li-'azamatika wa kibriyaa'ika wa 'izzik",
+          "translationEn": "and as should Your; Grandeur, Magnificence,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ عِزَّتِكَ وَ قُوَّتِكَ وَ قُدْرَتِكَ",
+          "transliteration": "wa 'izzatika wa quwwatika wa qudratik",
+          "translationEn": "honor, power, and ability glorified!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ صَلَّى اللهُ عَلَى رَسُولِهِ مُحَمَّدٍ خَاتَمِ النَّبِيِّينَ وَ آلِهِ أَجْمَعِينَ‏",
+          "transliteration": "wa sallal-laahu 'alaa rasoolihee muhammadin khaatamin-nabiyyeena wa aalihee ajma'een",
+          "translationEn": "O, Allah; send The blessings upon Muhammed, The seal of prophets and His household.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

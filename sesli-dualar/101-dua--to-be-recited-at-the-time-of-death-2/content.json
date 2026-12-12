@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--to-be-recited-at-the-time-of-death-2",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "A reliable tradition from Imam Muhammad Baqir (a.s.) stated that if you see anyone nearing death then one should make recite this kalemate Farj.",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-b7fe4d95d560",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "vefat"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "To be Recited at the Time of Death (2)",
+      "lines": [
+        {
+          "arabic": "لَا إِلٰهَ إِلَّا اللَّهُ الْحَلِيْمُ الْكَرِيْمُ لَا إِلٰهَ إِلَّا اللَّهُ الْعَلِيُّ الْعَظِيْمُ سُبْحَانَ اللَّهِ رَبِّ السَّمَاوَاتِ السَّبْعِ وَ رَبِّ الْأَرَضِيْنَ السَّبْعِ وَ مَا فِيْهِنَّ وَ مَا بَيْنَهُنَّ وَ رَبِّ الْعَرْشِ الْعَظِيْمِ وَ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِيْنَ.",
+          "transliteration": "Laa elaaha illal laahul haleemul kareemo laa elaaha illal laahul 'aliyyul 'azeemo subhaanal laahe rabbis samaawaatis sab'i wa rabbil arazeenas sab'i wa maa feehinna wa maa baynahunna wa rabbil 'arshil 'azeem wal-hamdo lillaahi rabbil 'aalameen.",
+          "translationEn": "In the name of Allah the Beneficent the Merciful. Except Allah, the Generous and Patient, there is no Lord except the Almighty and All wise Allah, there is no lord, Pure is that Allah Who is the Creator of the seven heavens and seven earths and all that is in them and between them. He is due to that God who is the Lord of all the creation.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

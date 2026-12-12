@@ -1,0 +1,161 @@
+{
+  "id": "thursday-rites-taqeeb--dua-15",
+  "title": "Perşembe dua ve ziyaretleri",
+  "category": "ziyaret",
+  "description": "",
+  "imam": "Imam Hasan Askari (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/thursday-rites-taqeeb.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/thursday-ziyarat.mp3",
+    "reciter": "thursday ziyarat"
+  },
+  "reciter": "thursday ziyarat",
+  "version": "1-1192b7015730",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 113928,
+  "purposes": [],
+  "recommendedDays": [
+    "thursday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Thursday: Ziyarat of Imam Hassan Askari",
+      "lines": [
+        {
+          "arabic": "اَلسَّلاَمُ عَلَيْكَ يَا وَلِيَّ ٱللَّهِ",
+          "transliteration": "alssalamu `alayka ya waliyya allahi",
+          "translationEn": "Peace be upon you, O saint of Allah!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَلسَّلاَمُ عَلَيْكَ يَا حُجَّةَ ٱللَّهِ وَخَالِصَتَهُ",
+          "transliteration": "alssalamu `alayka ya hujjata allahi wa khalisatahu",
+          "translationEn": "Peace be upon you, O argument of Allah and His choicest!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَلسَّلاَمُ عَلَيْكَ يَا إِمَامَ ٱلْمُؤْمِنينَ",
+          "transliteration": "alssalamu `alayka ya imama almu'minina",
+          "translationEn": "Peace be upon you, O leader of the faithful believers,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَوَارِثَ ٱلْمُرْسَلِينَ",
+          "transliteration": "wa waritha almursalina",
+          "translationEn": "inheritor of the messengers,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَحُجَّةَ رَبِّ ٱلْعَالَمِينَ",
+          "transliteration": "wa hujjata rabbi al`alamina",
+          "translationEn": "and argument of the Lord of the Worlds!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "صَلَّىٰ ٱللَّهُ عَلَيْكَ وَعَلَىٰ آلِ بَيْتِكَ",
+          "transliteration": "salla allahu `alayka wa `ala ali baytika",
+          "translationEn": "May Allah send peace upon you and upon your Household,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلطَّيِّبِينَ ٱلطَّاهِرِينَ",
+          "transliteration": "alttayyibina alttahirina",
+          "translationEn": "the pure and immaculate!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا مَوْلاَيَ يَا أَبَا مُحَمَّدٍ",
+          "transliteration": "ya mawlaya ya aba muhammadin",
+          "translationEn": "O my master, O Abu-Muhammad,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلْحَسَنَ بْنَ عَلِيٍّ",
+          "transliteration": "alhasana ibna `aliyyin",
+          "translationEn": "al-Hasan, the son of `Ali!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَنَا مَوْلىً لَكَ وَلِآلِ بَيْتِكَ",
+          "transliteration": "ana mawlan laka wa li-ali baytika",
+          "translationEn": "I am a servant of you and of your Household",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَهٰذَا يَوْمُكَ وَهُوَ يَوْمُ ٱلْخَمِيسِ",
+          "transliteration": "wa hadha yawmuka wa huwa yawmu alkhamisi",
+          "translationEn": "and today is your day, which is Thursday,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَنَا ضَيْفُكَ فِيهِ وَمُسْتَجِيرٌ بِكَ فِيهِ",
+          "transliteration": "wa ana dayfuka fihi wa mustajirun bika fihi",
+          "translationEn": "and on this day, I am your guest and in your vicinity;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَأَحْسِنْ ضِيَافَتِي وَإِجَارَتِي",
+          "transliteration": "fa-ahsin diyafati wa ijarati",
+          "translationEn": "so, receive me hospitably as your guest and neighbor,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "بِحَقِّ آلِ بَيْتِكَ ٱلطَّيِّبِينَ ٱلطَّاهِرِينَ",
+          "transliteration": "bihaqqi ali baytika alttayyibina alttahirina",
+          "translationEn": "[I ask you] in the name of your Household, the pure and immaculate.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

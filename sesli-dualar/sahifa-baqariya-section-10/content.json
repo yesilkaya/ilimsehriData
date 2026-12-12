@@ -1,0 +1,132 @@
+{
+  "id": "sahifa-baqariya-section-10",
+  "title": "Dua al-Istikharah (Seeking Divine Guidance) (Sahifa Baqariya : Dua 52)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-10.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-fa6779caee8a",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua al-Istikharah (Seeking Divine Guidance) (Sahifa Baqariya : Dua 52)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ",
+          "transliteration": "Allāhumma innī astakhīruka bi‑ʿilmik",
+          "translationEn": "O Allah, I seek Your guidance through Your knowledge.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ",
+          "transliteration": "Wa astaqdiruka bi‑qudratika",
+          "translationEn": "And I seek ability through Your power.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ",
+          "transliteration": "Wa asʾaluka min faḍlika al‑ʿaẓīm",
+          "translationEn": "And I ask You from Your great bounty.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَإِنَّكَ تَقْدِرُ وَلَا أَقْدِرُ",
+          "transliteration": "Fa‑innaka taqdiru wa lā aqdir",
+          "translationEn": "For You have power, and I do not have power.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَتَعْلَمُ وَلَا أَعْلَمُ",
+          "transliteration": "Wa taʿlamu wa lā aʿlam",
+          "translationEn": "And You know, and I do not know.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَنْتَ عَلَّامُ الْغُيُوبِ",
+          "transliteration": "Wa anta ʿallāmu al‑ghuyūb",
+          "translationEn": "And You are the Knower of the unseen.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ إِنْ كَانَ هٰذَا الْأَمْرُ خَيْرًا لِي فِي دِينِي وَدُنْيَايَ وَعَاقِبَةِ أَمْرِي",
+          "transliteration": "Allāhumma in kāna hādhā al‑amru khayran lī fī dīnī wa dunyāya wa ʿāqibati amrī",
+          "translationEn": "O Allah, if this matter is good for me in my religion, my worldly life, and the outcome of my affair —",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَاقْدُرْهُ لِي وَيَسِّرْهُ لِي ثُمَّ بَارِكْ لِي فِيهِ",
+          "transliteration": "Faqdurhu lī wa yassirhu lī thumma bārik lī fīh",
+          "translationEn": "Then decree it for me, make it easy for me, and place blessing for me in it.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَإِنْ كَانَ شَرًّا لِي فِي دِينِي وَدُنْيَايَ وَعَاقِبَةِ أَمْرِي",
+          "transliteration": "Wa in kāna sharran lī fī dīnī wa dunyāya wa ʿāqibati amrī",
+          "translationEn": "And if it is bad for me in my religion, my worldly life, and the outcome of my affair —",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَاصْرِفْهُ عَنِّي وَاصْرِفْنِي عَنْهُ",
+          "transliteration": "Faṣrifhu ʿannī wa ṣrifnī ʿanhu",
+          "translationEn": "Then turn it away from me and turn me away from it.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَاقْدُرْ لِيَ الْخَيْرَ حَيْثُ كَانَ ثُمَّ ارْضِنِي بِهِ",
+          "transliteration": "Waqdur lī al‑khayra ḥaythu kān thumma arḍinī bih",
+          "translationEn": "And decree for me the good wherever it may be, then make me pleased with it.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

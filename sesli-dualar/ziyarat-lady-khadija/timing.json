@@ -1,0 +1,29 @@
+{
+  "version": "1-c509c4af11b7",
+  "unit": "ms",
+  "startsMs": [
+    20632,
+    29839,
+    35256,
+    41078,
+    47916,
+    56248,
+    72212,
+    88679,
+    97587,
+    101791,
+    108295,
+    114557,
+    121278,
+    125069,
+    134290,
+    137557,
+    171557,
+    181557,
+    191557
+  ],
+  "aligned": false,
+  "reason": "satır sayısı ile zaman damgası sayısı uyuşmuyor",
+  "lineCount": 16,
+  "source": "https://www.duas.org/data_v2/ziyarat-lady-khadija-timing.json"
+}

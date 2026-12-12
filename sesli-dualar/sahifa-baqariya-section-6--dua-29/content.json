@@ -1,0 +1,63 @@
+{
+  "id": "sahifa-baqariya-section-6--dua-29",
+  "title": "Dua Against Disappointment and Self-Reliance (Sahifa Baqariya : Dua 29)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-6.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-3fbec77cff38",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "hacet",
+    "huzur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua Against Disappointment and Self-Reliance (Sahifa Baqariya : Dua 29)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ لَا تَرُدَّنِي خَائِبًا",
+          "transliteration": "Allāhumma lā taruddannī khāʾiban",
+          "translationEn": "O Allah, do not return me disappointed.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَا تُخَيِّبْ رَجَائِي",
+          "transliteration": "Wa lā tukhayyib rajāʾī",
+          "translationEn": "And do not frustrate my hope.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ أَبَدًا",
+          "transliteration": "Wa lā takilnī ilā nafsī ṭarfata ʿaynin abadan",
+          "translationEn": "And do not entrust me to myself even for the blink of an eye — ever.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "sahifa-alaviya-supplication-in-witr-109",
+  "title": "Sahifa Alavia - Supplication in Witr (109)",
+  "category": "dua",
+  "description": "Supplication in Witr - final rakaat of Tahajjud Prayer - Salat al-Layl - Namaz e Shab",
+  "imam": "Imam Ali (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-alaviya-supplication-in-witr-109.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-28bccff39cfc",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "huzur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-aleviyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Sahifa Alavia - Supplication in Witr (109)",
+      "lines": [
+        {
+          "arabic": "رَبِّ اَسَاْتُ وَ ظَلَمْتُ نَفْسِى وَ بِئْسَ مَا صَنَعْتُ",
+          "transliteration": "Rabbi asa'tu wa zalamtu nafsee wa bi'sa ma sana'tu",
+          "translationEn": "O Allah! I am a sinner, I have done oppression on my self, and whatever I have done is wrong,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَهَذِهِ يَدَایَ یَا رَبِِّ جَزَآءَ بِمَا کَسَبْتُ وَ هَاذِهِ",
+          "transliteration": "Fahadhihi yadaya ya Rabbi jaza'an bima kasabtu wa hadhihi",
+          "translationEn": "now both these hands are presented for punishment,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "رَقَبَتِى خَاضِعَةً لِِّمَا اَتَيْتُ وَهَا اَنَا ذَا بَيْنَ يَدَيْكَ",
+          "transliteration": "Raqabatee khadi'atan lima ataytu wa ha ana dha bayna yadayk",
+          "translationEn": "and the neck is bowed down due to my sins and now I have presented myself in Your presence.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَخُذْ لِنَنفْسِی مِنْ نَفْسِى الرِِّضَا حَتَّى تَرْضَى لَكَ",
+          "transliteration": "Fakhudh li-nafsee min nafseer-rida hatta tarda lakal-",
+          "translationEn": "So take for me my satisfaction from myself until it is satisfied with you.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "الْعُتْبَى لاَ اَعُوْدُ",
+          "transliteration": "'Utba la a'ood",
+          "translationEn": "so that You love my actions and then I never repeat such deeds again.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

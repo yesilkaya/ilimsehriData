@@ -1,0 +1,114 @@
+{
+  "id": "dua-wahda-for-unity",
+  "title": "Vahdet Duası",
+  "category": "dua",
+  "description": "Birlik ve vahdet için okunan dua.",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/dua-wahda-for-unity.json",
+    "timing": "https://www.duas.org/data_v2/dua-wahda-for-unity-timing.json",
+    "audio": "https://mp3.duas.org/dua_wahda.mp3",
+    "reciter": "dua wahda"
+  },
+  "reciter": "dua wahda",
+  "version": "1-2f765eb44700",
+  "hasTiming": true,
+  "hasAudio": true,
+  "durationMs": 85536,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua Wahda (for unity)",
+      "lines": [
+        {
+          "arabic": "لَا إِلَهَ إِلَّا اللهُ إِلَهًا وَاحِدًا وَ نَحْنُ لَهُ مُسْلِمُونَ -",
+          "transliteration": "La ilaha illallahu ilahan wahidan wa nahnu lahu muslimun",
+          "translationEn": "There is no god but Allah, the One God, and to Him we submit",
+          "startMs": 7828,
+          "endMs": 19408,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لَا إِلَهَ إِلَّا اللهُ وَلَا نَعْبُدُ إِلَّا إِيَّاهُ، مُخْلِصِينَ لَهُ الدِّينَ",
+          "transliteration": "La ilaha illallahu wa la na’budu illa iyyahu, mukhlisina lahud-din",
+          "translationEn": "There is no god but Allah, and we worship none but Him, making our religion sincere to Him",
+          "startMs": 19408,
+          "endMs": 31441,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَوْ كَرِهَ الْمُشْرِكُونَ -",
+          "transliteration": "wa law karihal-mushrikun",
+          "translationEn": "even if the polytheists detest it",
+          "startMs": 31441,
+          "endMs": 35252,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لَا إِلَهَ إِلَّا اللهُ رَبُّنَا وَ رَبُّ آبَائِنَا الْأَوَّلِينَ -",
+          "transliteration": "La ilaha illallahu rabbuna wa rabbu aba’inal-awwalin",
+          "translationEn": "There is no god but Allah, our Lord and the Lord of our forefathers",
+          "startMs": 35252,
+          "endMs": 44189,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ وَحْدَهُ وَحْدَهُ، أَنْجَزَ وَعْدَهُ، وَ",
+          "transliteration": "La ilaha illallahu wahdahu wahdahu wahdahu, anjaza wa’dahu, wa",
+          "translationEn": "There is no god but Allah, alone, alone, alone; He fulfilled His promise, and",
+          "startMs": 44189,
+          "endMs": 55389,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "نَصَرَ عَبْدَهُ، وَ أَعَزَّ جُنْدَهُ -",
+          "transliteration": "nasara ‘abdahu, wa a’azza jundahu",
+          "translationEn": "He helped His servant, and He strengthened His soldiers",
+          "startMs": 55389,
+          "endMs": 61396,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ هَزَمَ الْأَحْزَابَ وَحْدَهُ، فَلَهُ الْمُلْكُ، وَلَهُ الْحَمْدُ -",
+          "transliteration": "wa hazamal-ahzaba wahdahu, falahul-mulku, wa lahul-hamdu",
+          "translationEn": "and He defeated the confederates alone; to Him belongs the Kingdom, and to Him belongs the Praise",
+          "startMs": 61396,
+          "endMs": 69420,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يُحْيِي وَ يُمِيتُ وَ يُمِيتُ وَ يُحْيِي -",
+          "transliteration": "yuhyi wa yumitu wa yumitu wa yuhyi",
+          "translationEn": "He gives life and He causes death, and He causes death and He gives life",
+          "startMs": 69420,
+          "endMs": 75532,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَهُوَ حَيٌّ لَا يَمُوتُ، بِيَدِهِ الْخَيْرُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+          "transliteration": "wa huwa hayyun la yamutu, biyadihil-khayru wa huwa ‘ala kulli shay’in qadir",
+          "translationEn": "and He is Ever-Living and does not die; in His hand is all goodness, and He has power over all things",
+          "startMs": 75532,
+          "endMs": 85536,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

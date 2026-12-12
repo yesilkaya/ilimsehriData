@@ -1,0 +1,108 @@
+{
+  "id": "sahifa-baqariya-section-6--dua-26",
+  "title": "Makarim al-Akhlaq - Adornment of the Righteous (Sahifa Baqariya : Dua 26)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-6.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-ea4edb42b8f3",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "hacet",
+    "huzur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Makarim al-Akhlaq - Adornment of the Righteous (Sahifa Baqariya : Dua 26)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ زَيِّنِّي بِزِينَةِ الصَّالِحِينَ",
+          "transliteration": "Allāhumma zayyinnī bi‑zīnat aṣ‑ṣāliḥīn",
+          "translationEn": "O Allah, adorn me with the adornment of the righteous.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَلْبِسْنِي زِينَةَ الْمُتَّقِينَ",
+          "transliteration": "Wa albisnī zīnata al‑muttaqīn",
+          "translationEn": "And clothe me with the adornment of the God‑conscious.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فِي بَسْطِ الْعَدْلِ وَكَظْمِ الْغَيْظِ وَإِطْفَاءِ النَّائِرَةِ",
+          "transliteration": "Fī basṭ al‑ʿadli wa kaẓmi al‑ghayẓ wa iṭfāʾ an‑nāʾirah",
+          "translationEn": "In spreading justice, restraining anger, and extinguishing hostility.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَضَمِّ أَهْلِ الْفُرْقَةِ وَإِصْلَاحِ ذَاتِ الْبَيْنِ",
+          "transliteration": "Wa ḍammi ahl al‑furqah wa iṣlāḥi dhāti al‑bayn",
+          "translationEn": "And uniting the people of division and reconciling between those at odds.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَإِفْشَاءِ الْعَارِفَةِ وَسَتْرِ الْعَائِبَةِ",
+          "transliteration": "Wa ifshāʾ al‑ʿārifah wa satri al‑ʿāʾibah",
+          "translationEn": "And spreading goodness and concealing faults.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلِينِ الْعَرِيكَةِ وَخَفْضِ الْجَنَاحِ",
+          "transliteration": "Wa līni al‑ʿarīkah wa khafḍ al‑janāḥ",
+          "translationEn": "And gentleness of disposition and humility.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَحُسْنِ السِّيرَةِ وَسُكُونِ الرِّيحِ",
+          "transliteration": "Wa ḥusni as‑sīrah wa sukūni ar‑rīḥ",
+          "translationEn": "And excellence in conduct and calmness of temperament.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَطِيبِ الْمُخَالَقَةِ وَالسَّبْقِ إِلَى الْفَضِيلَةِ",
+          "transliteration": "Wa ṭībi al‑mukhālaqah wa as‑sabqi ilā al‑faḍīlah",
+          "translationEn": "And goodness in interaction and hastening toward virtue.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

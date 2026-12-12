@@ -1,0 +1,87 @@
+{
+  "id": "sahifa-baqariya-section-1--dua-4",
+  "title": "Qunut with Turbat al-Husayn (for Healing) (Sahifa Baqariya : Dua 4)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-1.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-d7d6b63d5361",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Qunut with Turbat al-Husayn (for Healing) (Sahifa Baqariya : Dua 4)",
+      "lines": [
+        {
+          "arabic": "سُبْحَانَ اللَّهِ مَلِكِ السَّمَاوَاتِ السَّبْعِ وَالْأَرَضِينَ السَّبْعِ وَمَا فِيهِنَّ وَمَا بَيْنَهُنَّ",
+          "transliteration": "SubḥānaAllāhimalikias‑samāwātias‑sabʿwaal‑arāḍīnaas‑sabʿ,wamāfīhinnawamābaynahunna",
+          "translationEn": "Glory be to Allah, the King of the seven heavens and the seven earths, and all that is within them and between them.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ رَبِّ الْعَرْشِ الْعَظِيمِ",
+          "transliteration": "Subḥānarabbial‑ʿarshial‑ʿaẓīm",
+          "translationEn": "Glory be to the Lord of the Mighty Throne.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَصَلَّى اللَّهُ عَلَى مُحَمَّدٍ وَآلِهِ",
+          "transliteration": "WaṣallāAllāhuʿalāMuḥammadinwaālihi",
+          "translationEn": "May Allah send blessings upon Muhammad and his family.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَسَلَّمَ تَسْلِيمًا",
+          "transliteration": "Wasallamataslīman",
+          "translationEn": "And grant them perfect peace.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَسَلَامٌ عَلَى الْمُرْسَلِينَ",
+          "transliteration": "Wasalāmunʿalāal‑mursalīn",
+          "translationEn": "Peace be upon the messengers.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+          "transliteration": "Wal‑ḥamdulillāhirabbial‑ʿālamīn",
+          "translationEn": "And all praise belongs to Allah, Lord of all worlds.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

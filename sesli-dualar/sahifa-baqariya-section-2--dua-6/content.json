@@ -1,0 +1,62 @@
+{
+  "id": "sahifa-baqariya-section-2--dua-6",
+  "title": "Tahmid - Hamdan Kathiran Tayyiban Mubarakan Fih (Sahifa Baqariya : Dua 6)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-2.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-d150c2d45c2b",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "sukur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Tahmid - Hamdan Kathiran Tayyiban Mubarakan Fih (Sahifa Baqariya : Dua 6)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ لَكَ الْحَمْدُ كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ",
+          "transliteration": "Allāhumma laka al‑ḥamdu kathīran ṭayyiban mubārakan fīh",
+          "translationEn": "O Allah, to You belongs abundant praise, pure and blessed within it.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "كَمَا يَنْبَغِي لَكَ أَنْ تُحْمَدَ",
+          "transliteration": "Kamā yanbaghī laka an tuḥmad",
+          "translationEn": "As is fitting that You be praised.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكَمَا يَنْبَغِي لِكَرَمِ وَجْهِكَ وَعِزِّ جَلَالِكَ",
+          "transliteration": "Wa kamā yanbaghī li‑karami wajhika wa ʿizzi jalālik",
+          "translationEn": "And as is befitting the nobility of Your Face and the might of Your Majesty.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

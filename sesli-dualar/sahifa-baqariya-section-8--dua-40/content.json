@@ -1,0 +1,51 @@
+{
+  "id": "sahifa-baqariya-section-8--dua-40",
+  "title": "Dua for Sufficiency and Sustenance Unawares (Sahifa Baqariya : Dua 40)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-8.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-a5a4148ee905",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for Sufficiency and Sustenance Unawares (Sahifa Baqariya : Dua 40)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ اكْفِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ",
+          "transliteration": "Allāhumma ikfinī bi‑faḍlika ʿamman siwāk",
+          "translationEn": "O Allah, suffice me through Your bounty from all besides You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَارْزُقْنِي مِنْ حَيْثُ لَا أَحْتَسِبُ",
+          "transliteration": "Wa urzuqnī min ḥaythu lā aḥtasib",
+          "translationEn": "And provide for me from where I do not expect.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

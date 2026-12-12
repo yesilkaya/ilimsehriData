@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--while-eating-khaak-e-shifa",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "According to another tradition if one has to eat Khaak-e-Shifa one should first kiss it then hold it to one's eyes and should not take more than a grain of gram a very small quantity much less than a pinch. For eating excess of Khaak-e-Shifa is like eating the meat and blood of the holy descendant (Ahlul Bait) of the Holy Prophet (s.a.w.a.). And when one picks it up from the resting place of Imam Husain's (a.s.) one should recite the following Dua; After that Khaak-e-Shifa should, be tied in a c",
+  "imam": "Prophet Muhammad (saw), Imam Hussain (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-bdb7b7b3e77b",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "sifa"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "While Eating Khaak-e-Shifa",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ بِحَقِّ الْمَلَكِ الَّذِي قَبَضَهَا وَ أَسْأَلُكَ بِحَقِّ النَّبِيِّ الَّذِيْ خَزَنَهَا وَ أَسْأَلُكَ بِحَقِّ الْوَصِيِّ الَّذِيْ حَلَّ فِيْهَا أَنْ تُصَلِّيَ عَلٰى مُحَمَّدٍ وَ آلِ مُحَمَّدٍ وَ أَنْ تَجْعَلَهَا لِيْ شِفَاءً مِنْ كُلِّ دَاءٍ وَ أَمَاناً مِنْ كُلِّ خَوْفٍ وَ حِفْظاً مِنْ كُلِّ سُوْ ءٍ",
+          "transliteration": "Allaahumma innee as-aloka be-haqqil malakil lazee qabazahaa wa as-aloka be-haqqin nabiyyil lazee khazanahaa wa as-aloka be-haqqil wasiyyil lazee halla feehaa an tosalleya 'alaa Muhammadin wa aale Muhammadin wa an taj'alahaa lee shifaa'an min kulle daa'in wa amaanan min kulle khawfin wa hifzan min kulle soo'in.",
+          "translationEn": "O Allah I bind Thee by that angel who had lifted a handful clay; by the prophet who had preserved it in the bottle, by the vice-regent who lies buried under it and pray Thee to shower thy blessing on Mohammed and Aale Mohammad and make this pure clay a cure for all diseases, a shield against all fears, and a safeguard against all curses.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

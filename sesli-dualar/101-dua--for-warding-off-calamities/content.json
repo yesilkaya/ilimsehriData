@@ -1,0 +1,42 @@
+{
+  "id": "101-dua--for-warding-off-calamities",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "If anyone recites the following Dua 100 times daily, Allah will ward off 70,000 calamities including worries and grieves; from him/her. According to another narration, her/she will never be distressed.",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-1b45aa7a2ef1",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For Warding off Calamities",
+      "lines": [
+        {
+          "arabic": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ. وَ لَا حَوْلَ وَ لاَ قُوَّةَ اِلاَّ بِاللهِ.",
+          "transliteration": "Bismillaahir rahmaanir raheem. Laa hawla wa laa quwwata illaa billaah .",
+          "translationEn": "In the name of Allah The Beneficent, the Merciful There is no might and no power except with Allah.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

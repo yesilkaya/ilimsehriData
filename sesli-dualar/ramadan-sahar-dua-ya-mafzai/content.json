@@ -1,0 +1,271 @@
+{
+  "id": "ramadan-sahar-dua-ya-mafzai",
+  "title": "Ya Mafzai Duası",
+  "category": "dua",
+  "description": "Sahur vaktinde okunan Ya Mafzai duası.",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/ramadan-sahar-dua-ya-mafzai.json",
+    "timing": "https://www.duas.org/data_v2/ramadan-sahar-dua-ya-mafzai-timing.json",
+    "audio": "https://mp3.duas.org/Ramdhan%20Special/Ya%20Mafzai.mp3",
+    "reciter": "Ya Mafzai"
+  },
+  "reciter": "Ya Mafzai",
+  "version": "1-65a7f350efef",
+  "hasTiming": true,
+  "hasAudio": true,
+  "durationMs": 92124,
+  "purposes": [
+    "huzur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [
+    "ramadan"
+  ],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Ya Mafzai - Dua e Sahar",
+      "lines": [
+        {
+          "arabic": "يَا مَفْزَعِي عِنْدَ كُرْبَتِي",
+          "transliteration": "ya mafza`i `inda kurbati",
+          "translationEn": "O my Safe haven at grievances!",
+          "startMs": 1432,
+          "endMs": 5144,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَيَا غَوْثِي عِنْدَ شِدّتِي",
+          "transliteration": "wa ya ghawthi `inda shiddati",
+          "translationEn": "O my Aide at hardships!",
+          "startMs": 5144,
+          "endMs": 9224,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "إِلَيْكَ فَزِعْتُ",
+          "transliteration": "ilayka fazi`tu",
+          "translationEn": "To You do I turn,",
+          "startMs": 9224,
+          "endMs": 11824,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَبِكَ اسْتَغَثْتُ",
+          "transliteration": "wa bika istaghathtu",
+          "translationEn": "Your help do I seek,",
+          "startMs": 11824,
+          "endMs": 13453,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَبِكَ لُذْتُ",
+          "transliteration": "wa bika ludhtu",
+          "translationEn": "and with You do I take refuge.",
+          "startMs": 13453,
+          "endMs": 15244,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لاَ أَلُوذُ بِسِوَاكَ",
+          "transliteration": "la aludhu bisiwaka",
+          "translationEn": "I seek refuge with none save You",
+          "startMs": 15244,
+          "endMs": 17296,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ أَطْلُبُ ٱلْفَرَجَ إِلاَّ مِنْكَ",
+          "transliteration": "wa la atlubu alfaraja illa minka",
+          "translationEn": "and I beseech none for relief save You.",
+          "startMs": 17296,
+          "endMs": 20176,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَأَغِثْنِي وَفَرِّجْ عَنِّي",
+          "transliteration": "fa'aghithni wa farrij `anni",
+          "translationEn": "So, (please) come to my help and free me from cares.",
+          "startMs": 20176,
+          "endMs": 23936,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا مَنْ يَقْبَلُ ٱلْيَسِيرَ",
+          "transliteration": "ya man yaqbalu alyasira",
+          "translationEn": "O He Who accepts even the least efforts",
+          "startMs": 23936,
+          "endMs": 27504,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَيَعْفُو عَنِ ٱلْكَثِيرِ",
+          "transliteration": "wa ya`fu `an alkathiri",
+          "translationEn": "excuses the much wrongdoing!",
+          "startMs": 27504,
+          "endMs": 30484,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "إِقْبَلْ مِنِّي ٱلْيَسِيرَ",
+          "transliteration": "iqbal minni alyasira",
+          "translationEn": "(Please do) accept my little effort",
+          "startMs": 30484,
+          "endMs": 33444,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱعْفُ عَنِّي ٱلْكَثِيرَ",
+          "transliteration": "wa`fu `anni alkathira",
+          "translationEn": "excuse my much wrongdoing.",
+          "startMs": 33444,
+          "endMs": 35912,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "إِنِّكَ أَنْتَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+          "transliteration": "innaka anta alghafuru alrrahimu",
+          "translationEn": "Verily, You are the Oft-forgiving, Merciful (Lord).",
+          "startMs": 35912,
+          "endMs": 40244,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اللِّهُمِّ إِنِّي أَسْأَلُكَ إِيـمَاناً تُبَاشِرُ بِهِ قَلْبِي",
+          "transliteration": "allahumma inni as'aluka imanan tubashiru bihi qalbi",
+          "translationEn": "O Allah, I ask for faith with which You may fill my heart",
+          "startMs": 40244,
+          "endMs": 46892,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَيَقِيناً حَتَّىٰ أَعْلَمَ أَنِّهُ لَنْ يُصِيبَنِي إِلاَّ مَا كَتَبْتَ لِي",
+          "transliteration": "wa yaqinan hatta a`lama annahu lan yusibani illa ma katabta li",
+          "translationEn": "and for certitude so that I shall always know that nothing will afflict me save what You have ordained for me.",
+          "startMs": 46892,
+          "endMs": 54612,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَرَضِّنِي مِنَ ٱلْعَيْشِ بِمَا قَسَمْتَ لِي",
+          "transliteration": "wa raddini min al`ayshi bima qasamta li",
+          "translationEn": "(Please) make me feel satisfied with the living that You decide for me.",
+          "startMs": 54612,
+          "endMs": 58645,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا أَرْحَمَ ٱلرَّاحِمِينَ",
+          "transliteration": "ya arhama alrrahimina",
+          "translationEn": "O most Merciful of all those who show mercy!",
+          "startMs": 58645,
+          "endMs": 62497,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا عُدِّتِي فِي كُرْبَتِي",
+          "transliteration": "ya `uddati fi kurbati",
+          "translationEn": "O my means at times of agonies!",
+          "startMs": 62497,
+          "endMs": 65901,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَيَا صَاحِبِي فِي شِدِّتِي",
+          "transliteration": "wa ya sahibi fi shiddati",
+          "translationEn": "O my companion at times of hardships!",
+          "startMs": 65901,
+          "endMs": 69753,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَيَا وَلِيِّي فِي نِعْمَتِي",
+          "transliteration": "wa ya waliyyi fi ni`mati",
+          "translationEn": "O Source of my all bounties!",
+          "startMs": 69753,
+          "endMs": 73273,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَيَا غَايَتِي فِي رَغْبَتِي",
+          "transliteration": "wa ya ghayati fi raghbati",
+          "translationEn": "O my ultimate goal whenever I desire for something!",
+          "startMs": 73273,
+          "endMs": 76854,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَنْتَ ٱلسَّاتِرُ عَوْرَتِي",
+          "transliteration": "anta alssatiru `awrati",
+          "translationEn": "It is You Who is the concealer of my defects,",
+          "startMs": 76854,
+          "endMs": 79752,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلآمِنُ رَوْعَتِي",
+          "transliteration": "wal-aminu raw`ati",
+          "translationEn": "Who secures me at times of horror,",
+          "startMs": 79752,
+          "endMs": 82284,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلْمُقِيلُ عَثْرَتِي",
+          "transliteration": "wal-muqilu `athrati",
+          "translationEn": "and Who overlooks my slips.",
+          "startMs": 82284,
+          "endMs": 84933,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَٱغْفِرْ لِي خَطِيئَتِي",
+          "transliteration": "faghfir li khati'ati",
+          "translationEn": "So, (please do) forgive my sin.",
+          "startMs": 84933,
+          "endMs": 87692,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا أَرْحَمَ ٱلرَّاحِمِينَ",
+          "transliteration": "ya arhama alrrahimina",
+          "translationEn": "O most Merciful of all those who show mercy!",
+          "startMs": 87692,
+          "endMs": 92124,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--at-the-time-of-visiting-a-dangerous-place",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "According to Imam Ja'far-e-Sadiq (a.s.) if a person had to visit a place where he is afraid of something then he should recite the following ayat (verse): and when that thing or person comes in front of him, he should recite the Ayatul Kursi .",
+  "imam": "Imam Jafar Sadiq (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-0976f2b82702",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "korunma"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "At the time of visiting a dangerous place",
+      "lines": [
+        {
+          "arabic": "رَبِّ اَدْخِلْنِىْ مُدْخَلَ صِدْقٍ وَّ اَخْرِجْنِىْ مُخْرَجَ صِدْقٍ وَّ اجْعَلْ لِّىْ مِنْ لَّدُنْكَ سُلْطَانًا نَصِيْرًا.",
+          "transliteration": "Rabbe adkhilnee mudkhala sidqiwn wa akhrijnee mukhraja sidqiwn waj'al lee mil ladunka sultaanan naseeraa.",
+          "translationEn": "\"O My Lord! Cause me to enter a goodly entrance and cause me to go out (of) a goodly exit, and grant me from unto Thee an authority to assist (me)'",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

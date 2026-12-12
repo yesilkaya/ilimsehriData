@@ -1,0 +1,53 @@
+{
+  "id": "101-dua--dua-and-prayer-at-the-time-of-storm-in-the-sea",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "The reporter of this tradition states that whenever there was a storm at sea he used to recite the following prayers shown by Imam Ja'far-e-Sadiq (a.s.): it seemed that there was no storm at all, as the raging sea would suddenly and certainly go calm.",
+  "imam": "Imam Jafar Sadiq (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-000c634ad5c7",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "korunma"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua and prayer at the time of storm in the sea",
+      "lines": [
+        {
+          "arabic": "اَللهُ الَّذِىْ نَزَّلَ الْكِتَابَ، وَ هُوَ يَتَوَلَّى الصَّالِحِيْنَ.",
+          "transliteration": "Allaahul laze nazzalal ketaaba, wa howa yatawallas saaleheen.",
+          "translationEn": "He is Allah who sent down the book (Quran) and He guardeth the virtuous one.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ مَا قَدَرُوْا اللهَ حَقَّ قَدْرِهٖ، وَ الْاَرْضُ جَمِيْعًا قَبْضَتُهٗ يَوْمَ الْقِيَامَةِ وَ السَّمٰوَاتُ مَطْوِيَّاتٌۢ بِيَمِيْنِهٖ، سُبْحَانَهٗ وَ تَعَالٰى عَمَّا يُشْرِكُوْنَ.",
+          "transliteration": "Wa maa qadarul laaha haqqa qadrehi, wal-arzo jamee'an qabzatohu yawmal qeyaamate was-samaawaato matwiyyaatum be-yameenehi, subhaanahu wa ta'aalaa 'ammaa yushrekoon.",
+          "translationEn": "They have esteemed not Allah, as is His due: While the whole earth shall be in His grip on the day of Judgement and heavens rolled up (shall be) in the right hand: Hallowed is He and Exalted is He, high above what they associate (with Him).",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

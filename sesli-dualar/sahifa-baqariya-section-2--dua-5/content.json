@@ -1,0 +1,98 @@
+{
+  "id": "sahifa-baqariya-section-2--dua-5",
+  "title": "Tahmid - Allahumma laka al-Hamd bi-Mahamidik (Sahifa Baqariya : Dua 5)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-2.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-a5006d5af27c",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "sukur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Tahmid - Allahumma laka al-Hamd bi-Mahamidik (Sahifa Baqariya : Dua 5)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ لَكَ الْحَمْدُ بِمَحَامِدِكَ كُلِّهَا",
+          "transliteration": "Allāhumma laka al‑ḥamdu bi‑maḥāmidika kullihā",
+          "translationEn": "O Allah, to You belongs all praise — with all Your forms of praise.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "عَلَى جَمِيعِ نِعَمِكَ كُلِّهَا",
+          "transliteration": "ʿAlā jamīʿi niʿamika kullihā",
+          "translationEn": "For all Your blessings — entirely.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "حَتَّى يَنْتَهِيَ الْحَمْدُ إِلَى مَا تُحِبُّ رَبَّنَا وَتَرْضَىٰ",
+          "transliteration": "Ḥattā yantahī al‑ḥamdu ilā mā tuḥibbu rabbanā wa tarḍā",
+          "translationEn": "Until praise reaches that which You love, our Lord, and are pleased with.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ خَيْرَ مَا أَرْجُو",
+          "transliteration": "Allāhumma innī asʾaluka khayra mā arjū",
+          "translationEn": "O Allah, I ask You for the good of what I hope for.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَخَيْرَ مَا لَا أَرْجُو",
+          "transliteration": "Wa khayra mā lā arjū",
+          "translationEn": "And the good of what I do not hope for.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَعُوذُ بِكَ مِنْ شَرِّ مَا أَحْذَرُ",
+          "transliteration": "Wa aʿūdhu bika min sharri mā aḥdhar",
+          "translationEn": "And I seek refuge in You from the evil of what I fear.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمِنْ شَرِّ مَا لَا أَحْذَرُ",
+          "transliteration": "Wa min sharri mā lā aḥdhar",
+          "translationEn": "And from the evil of what I do not fear.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

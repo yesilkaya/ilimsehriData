@@ -1,0 +1,42 @@
+{
+  "id": "101-dua--dua-after-zohar-prayers",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "The following Dua is recommended to be recited after Zohar prayers:-",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-887e1b4336ab",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua after Zohar Prayers",
+      "lines": [
+        {
+          "arabic": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ. لاَ اِلٰـهَ اِلاَّ اللهُ الْعَظِيْمُ الْحَلِيْمُ لاَ اِلٰـهَ اِلاَّ اللهُ رَبُّ الْعَرْشِ الْكَرِيْمُ الْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِيْنَ اَللّٰهُمَّ اِنِّيْ أَسْأَلُكَ مُوْجِبَاتِ رَحْمَتِكَ وَ عَزَآئِمَ مَغْفِرَتِكَ وَ الْغَنِيْمَةَ مِنْ كُلِّ بِرٍّ وَ السَّلاَمَةَ مِنْ كُلِّ اِثْمٍ اَللّٰهُمَّ لاَ تَدَعْ لِيْ ذَنْباً اِلاَّ غَفَرْتَهٗ وَ لاَ هَمّاً اِلاَّ فَرَّجْتَهٗ وَ لاَ سُقْمًا اِلاَّ شَفَيْتَهٗ وَ لاَ عَيْباً اِلاَّ سَتَرْتَهٗ وَ لاَ رِزْقاً اِلاَّ بَسَطْتَهٗ وَ لاَ خَوْفاً اِلاَّ اٰمَنْتَهٗ وَ لاَ سُوْءاً اِلاَّ صَرَفْتَهٗ وَ لاَ حَاجَةً هِيَ لَكَ رِضاً وَ لِيَ فِيْهَا صَلاَحٌ اِلاَّ قَضَيْتَهَا يَا اَرْحَمَ الرَّاحِمِيْنَ اٰمِيْنَ رَبَّ الْعَالَمِيْنَ.",
+          "transliteration": "Bismillaahir rahmaanir raheem. Laa elaaha illal laahul 'azeemul haleemo laa elaaha illal laaho rabbul 'arshil kareemo al-hamdo lillaahi rabbil 'aalameena Allaahumma innee as-aloka moojebaate rahmateka wa 'azaa-eme maghferateka wal ghaneemata min kulle birrin was-salaamata min kulle ismin Allaahumma laa tada' lee zamban illaa ghafartahu wa laa hamman illaa farrajtahu wa laa suqman illaa shafaytahu wa laa 'ayban illaa satartahu wa laa rizqan illaa basat-tahu wa laa khawfan illaa aamantahu wa laa sooo-an illaa saraftahu wa laa haajatan heya laka rezan wa leya feehaa salaahun illaa qazaytahaa yaa arhamar raahemeena aameena rabbal 'aalameena.",
+          "translationEn": "In the name of Allah the Beneficent the Merciful There is no god but Allah, the Great the clement; there is no god but Allah the Lord of (the throne) of Grace: and all praise is for Allah, the Lord of the worlds; O Allah I beseech thee for all that time which is the cause of Thy Mercy, and that which ascertain Thy Forgiveness: and the benefit of every virtue and safety from every sin: O \"Allah leave not any sin on me but that You forgive it, and any affliction but that You remove it. and any illness but that You heal it and any defect but You increase it and any fear but that You protect (me) from it; and any evil but that You repel it, and any of my need in which is Thy pleasure and which is beneficial for me, but that You grant it; O the Most Merciful, grant me my supplication O the Lord of the Worlds",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

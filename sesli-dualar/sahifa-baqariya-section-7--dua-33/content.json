@@ -1,0 +1,42 @@
+{
+  "id": "sahifa-baqariya-section-7--dua-33",
+  "title": "Supplication for Guidance, Piety, Chastity, and Sufficiency (Sahifa Baqariya : Dua 33)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-7.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-23bb826b52a2",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Supplication for Guidance, Piety, Chastity, and Sufficiency (Sahifa Baqariya : Dua 33)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى",
+          "transliteration": "Allāhumma innī asʾaluka al‑hudā wa at‑tuqā wa al‑ʿafāf wa al‑ghinā",
+          "translationEn": "O Allah, I ask You for guidance, God‑consciousness, chastity, and sufficiency.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

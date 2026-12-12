@@ -1,0 +1,60 @@
+{
+  "id": "sahifa-baqariya-section-8--dua-44",
+  "title": "Supplication for Pure Sustenance and Beneficial Knowledge (Sahifa Baqariya : Dua 44)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-8.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-8cae2305259f",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Supplication for Pure Sustenance and Beneficial Knowledge (Sahifa Baqariya : Dua 44)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ رِزْقًا طَيِّبًا",
+          "transliteration": "Allāhumma innī asʾaluka rizqan ṭayyiban",
+          "translationEn": "O Allah, I ask You for pure sustenance.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعِلْمًا نَافِعًا",
+          "transliteration": "Wa ʿilman nāfiʿan",
+          "translationEn": "And beneficial knowledge.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعَمَلًا مُتَقَبَّلًا",
+          "transliteration": "Wa ʿamalan mutaqabbalan",
+          "translationEn": "And accepted action.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

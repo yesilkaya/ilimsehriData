@@ -1,0 +1,112 @@
+{
+  "id": "thursday-rites-taqeeb--dua-13",
+  "title": "Perşembe dua ve ziyaretleri",
+  "category": "dua",
+  "description": "It has been narrated that Imam Ja`far al-Sadiq (peace be upon him) said, “On Thursday afternoons, angels from the heavens descend to the lowest space carrying golden pens and silver papers on which they record nothing except the invocations of blessings upon Muhammad and his Household / Salawat.” allahumma salli `ala muhammadin wa ali muhammadin Shaykh al-Tusi says it is recommended the following form of salawat, on Thursdays, to repeat the invocations of blessings upon Muhammad and his Househol",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/thursday-rites-taqeeb.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/thursday-afternoon-adkhaar-jafar-nafili.mp3",
+    "reciter": "thursday afternoon adkhaar jafar nafili"
+  },
+  "reciter": "thursday afternoon adkhaar jafar nafili",
+  "version": "1-b74851fa4da7",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 22883,
+  "purposes": [],
+  "recommendedDays": [
+    "thursday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Thursday afternoon Dua",
+      "lines": [
+        {
+          "arabic": "اَللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+          "transliteration": "allahumma salli `ala muhammadin wa ali muhammadin",
+          "translationEn": "O Allah, send blessings to Muhammad and the Household of Muhammad,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعَجِّلْ فَرَجَهُمْ",
+          "transliteration": "wa `ajjil farajahum",
+          "translationEn": "hasten their Relief,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَهْلِكْ عَدُوَّهُمْ",
+          "transliteration": "wa ahlik `aduwwahum",
+          "translationEn": "and destroy their enemies",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مِنَ ٱلْجِنِّ وَٱلْإِنْسِ",
+          "transliteration": "mina aljinni wal-insi",
+          "translationEn": "from both jinn and human beings,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مِنَ ٱلْأَوَّلِينَ وَٱلْآخِرِينَ",
+          "transliteration": "mina al-awwalina wal-akhirina",
+          "translationEn": "both the foremost and the later ones.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Continue Dua Segments",
+      "lines": [
+        {
+          "arabic": "سُبْحَانَ ٱللَّهِ",
+          "transliteration": "subhanallahi",
+          "translationEn": "All Glory be to Allah.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اللَّهُ اكْبَرُ",
+          "transliteration": "allahu-akbar",
+          "translationEn": "Allah is the Most Great.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لاَ إِلٰهَ إِلاَّ ٱللَّهُ",
+          "transliteration": "la ilaha illa allahu",
+          "translationEn": "There is no god save Allah.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

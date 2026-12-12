@@ -1,0 +1,150 @@
+{
+  "id": "friday-rites-taqeeb--dua-8",
+  "title": "Cuma dua ve ziyaretleri",
+  "category": "dua",
+  "description": "it has been narrated that one who, after the the Dawn Prayer on Fridays, does devotional acts and says supplications and invocations until sunrise, will be raised seventy ranks to the Supreme Paradise. 2 Rakaat salaat: In the first unit of the dawn / fajr prayer, it is recommended to recite Surah al-Jumu`ah (No. 62) after surah Al-hamd and, in the second unit, Surah al-Tawhid (No. 112) after surah Al-hamd. it is recommended to say the following prayer after the Dawn (Fajr) Prayer (before speakin",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/friday-rites-taqeeb.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/maqultufri.mp3",
+    "reciter": "maqultufri"
+  },
+  "reciter": "maqultufri",
+  "version": "1-cc8c52e3cde3",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 77088,
+  "purposes": [
+    "bagislanma"
+  ],
+  "recommendedDays": [
+    "friday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Friday Dua After Salaat-ul Fajr",
+      "lines": [
+        {
+          "arabic": "اَللَّهُمَّ مَا قُلْتُ فِي جُمُعَتِي هٰذِهِ مِنْ قَوْلٍ",
+          "transliteration": "allahumma ma qultu fi jumu`ati hadhihi min qawlin",
+          "translationEn": "O Allah, whatever saying I have uttered this week,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَوْ حَلَفْتُ فِيهَا مِنْ حَلْفٍ",
+          "transliteration": "aw halaftu fiha min halfin",
+          "translationEn": "whatever oath I have taken during it,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَوْ نَذَرْتُ فِيهَا مِنْ نَذْرٍ",
+          "transliteration": "aw nadhartu fiha min nadhrin",
+          "translationEn": "and whatever vow I have made during it,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَمَشِيَّتُكَ بَيْنَ يَدَيْ ذٰلِكَ كُلِّهِ",
+          "transliteration": "famashiyyatuka bayna yaday dhalika kullihi",
+          "translationEn": "verily, it is Your will that is before all that.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَمَا شِئْتَ مِنْهُ أَنْ يَكُونَ كَانَ",
+          "transliteration": "fama shi'ta minhu an yakuna kana",
+          "translationEn": "Hence, only that which You will to have effect will come to pass",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَا لَمْ تَشَأْ مِنْهُ لَمْ يَكُنْ",
+          "transliteration": "wa ma lam tasha' minhu lam yakun",
+          "translationEn": "and whatever You do not will to have effect will never come to pass.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ ٱغْفِرْ لِي وَتَجَاوَزْ عَنِّي",
+          "transliteration": "allahumma ighfir li wa tajawaz `anni",
+          "translationEn": "O Allah, (please) forgive me and overlook my offenses.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ مَنْ صَلَّيْتَ عَلَيْهِ فَصَلاَتِي عَلَيْهِ",
+          "transliteration": "allahumma man sallayta `alayhi fasalati `alayhi",
+          "translationEn": "O Allah, whosoever You bless, then I invoke Your blessings upon him",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمَنْ لَعَنْتَ فَلَعْنَتِي عَلَيْهِ",
+          "transliteration": "wa man la`anta fala`nati `alayhi",
+          "translationEn": "and whosoever You curse, then I invoke Your curse upon him. <b>This act should be done once a month at least.</b>",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Continue Dua Segments",
+      "lines": [
+        {
+          "arabic": "اَللَّهُمَّ ٱجْعَلْ صَلاَتَكَ",
+          "transliteration": "allahumma ij`al salawatika",
+          "translationEn": "O Allah, (please do) let Your blessings",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَصَلاَةَ مَلاَئكَتِكَ وَرُسُلِكَ",
+          "transliteration": "wa salata mala'ikatika wa rusulika",
+          "translationEn": "and the blessings of Your angels and Messengers",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+          "transliteration": "`ala muhammadin wa ali muhammadin",
+          "translationEn": "be on Muhammad and the Household of Muhammad.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

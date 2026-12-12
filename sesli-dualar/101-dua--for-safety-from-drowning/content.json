@@ -1,0 +1,53 @@
+{
+  "id": "101-dua--for-safety-from-drowning",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "Another tradition from Imam Ja'far-e-Sadiq (a.s.) asked one to recite the following prayer if one is afraid of drowning:",
+  "imam": "Imam Jafar Sadiq (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-39ce2022f4d5",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "korunma"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For safety from drowning",
+      "lines": [
+        {
+          "arabic": "اِنَّ وَلِىِّىَ اللهُ الَّذِىْ نَزَّلَ الْكِتَابَ، وَ هُوَ يَتَوَلَّى الصَّالِحِيْنَ.",
+          "transliteration": "Inna waliyyeyal laahul lazee nazzalal ketaaba, wa howa yatawallas saaleheen.",
+          "translationEn": "Verily my protector is God who sent down the Book (Qur'an) and He gradeth the virtuous once.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ مَا قَدَرُوْا اللهَ حَقَّ قَدْرِهٖ، وَ الْاَرْضُ جَمِيْعًا قَبْضَتُهٗ يَوْمَ الْقِيَامَةِ وَ السَّمٰوَاتُ مَطْوِيَّاتٌۢ بِيَمِيْنِهٖ، سُبْحَانَهٗ وَ تَعَالٰى عَمَّا يُشْرِكُوْنَ.",
+          "transliteration": "Wa maa qadarul laaha haqqa qadrehi, wal-arzo jamee'an qabzatohu yawmal qeyaamate was-samaawaato matwiyyaatum be-yameenehi, subhaanahu wa ta'aalaa 'ammaa yushrekoon.",
+          "translationEn": "They have esteemed not God, as is His due: while the whole earth shall Be in His grip on the Day of judgement and heavens rolled up (shall be) in His right hand, Hallowed is He, and Exalted is He, high above what they associate (with Him)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

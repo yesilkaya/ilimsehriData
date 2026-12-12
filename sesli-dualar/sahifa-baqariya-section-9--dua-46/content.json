@@ -1,0 +1,69 @@
+{
+  "id": "sahifa-baqariya-section-9--dua-46",
+  "title": "Supplication by the Greatest Name (Ism al-A'zam) (Sahifa Baqariya : Dua 46)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-9.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-9141b18d1b10",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Supplication by the Greatest Name (Ism al-A'zam) (Sahifa Baqariya : Dua 46)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ بِاسْمِكَ الْعَظِيمِ الْأَعْظَمِ",
+          "transliteration": "Allāhumma innī asʾaluka bi‑ismika al‑ʿaẓīmi al‑aʿẓam",
+          "translationEn": "O Allah, I ask You by Your Great, Greatest Name.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "الَّذِي إِذَا دُعِيتَ بِهِ أَجَبْتَ",
+          "transliteration": "Alladhī idhā duʿīta bihi ajabta",
+          "translationEn": "The One by which, when You are called, You respond.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَإِذَا سُئِلْتَ بِهِ أَعْطَيْتَ",
+          "transliteration": "Wa idhā suʾilta bihi aʿṭayta",
+          "translationEn": "And when You are asked, You give.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَنْ تَقْضِيَ لِي حَاجَتِي",
+          "transliteration": "An taqḍiya lī ḥājatī",
+          "translationEn": "That You fulfill for me my need.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

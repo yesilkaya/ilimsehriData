@@ -1,0 +1,51 @@
+{
+  "id": "sahifa-baqariya-section-8--dua-42",
+  "title": "Seeking Refuge from Poverty, Need, and Injustice (Sahifa Baqariya : Dua 42)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-8.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-a81a85728c18",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Seeking Refuge from Poverty, Need, and Injustice (Sahifa Baqariya : Dua 42)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْفَقْرِ وَالْفَاقَةِ وَالذُّلِّ",
+          "transliteration": "Allāhumma innī aʿūdhu bika mina al‑faqr wa al‑fāqah wa adh‑dhull",
+          "translationEn": "O Allah, I seek refuge in You from poverty, need, and humiliation.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَعُوذُ بِكَ أَنْ أَظْلِمَ أَوْ أُظْلَمَ",
+          "transliteration": "Wa aʿūdhu bika an aẓlima aw uẓlam",
+          "translationEn": "And I seek refuge in You from wronging others or being wronged.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

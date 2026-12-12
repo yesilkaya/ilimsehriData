@@ -1,0 +1,54 @@
+{
+  "id": "101-dua--dua-for-increase-in-business",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "Whoever wishes to see progress in the profit of his business he should recite the following verses of Quran daily",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-a5321a916742",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "rizik",
+    "hacet"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for Increase in Business (1)",
+      "lines": [
+        {
+          "arabic": "يَّرْجُوْنَ تِجَارًةً لَّنْ تَبُوْرَ.",
+          "transliteration": "Yarjoona tejaaratal lan taboor.",
+          "translationEn": "Hope for a merchandise which will never perish.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "زُيِّنَ لِلنَّاسِ حُبُّ الشَّهَوَاتِ.",
+          "transliteration": "Zuyyena linnaase hubbush shahawaate.",
+          "translationEn": "It has been made to seen attractively fair unto men",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

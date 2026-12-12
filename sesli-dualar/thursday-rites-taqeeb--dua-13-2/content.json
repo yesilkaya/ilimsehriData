@@ -1,0 +1,179 @@
+{
+  "id": "thursday-rites-taqeeb--dua-13-2",
+  "title": "Perşembe dua ve ziyaretleri",
+  "category": "dua",
+  "description": "Shaykh al-Tusi has recorded that it is recommended to say the following prayer of forgiveness at the last hour of Thursdays:",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/thursday-rites-taqeeb.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/thurlasthour.mp3",
+    "reciter": "thurlasthour"
+  },
+  "reciter": "thurlasthour",
+  "version": "1-02130199d66b",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 101400,
+  "purposes": [],
+  "recommendedDays": [
+    "thursday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "last hours of Thursday - Dua",
+      "lines": [
+        {
+          "arabic": "أَسْتَغْفِرُ ٱللَّهَ الَّذِي لاَ إِلٰهَ إِلاَّ هُوَ",
+          "transliteration": "astaghfiru allaha alladhi la ilaha illa huwa",
+          "translationEn": "I pray the forgiveness of Allah; there is no god but He,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلْحَيُّ ٱلْقَيُّومُ",
+          "transliteration": "alhayyu alqayyumu",
+          "translationEn": "the Ever-living, the Self-Subsisting,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَتُوبُ إِلَيْهِ",
+          "transliteration": "wa atubu ilayhi",
+          "translationEn": "and I repent to Him",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "تَوْبَةَ عَبْدٍ خَاضِعٍ",
+          "transliteration": "tawbata `abdin khadi`in",
+          "translationEn": "as a slave who is submissive,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مِسْكِينٍ مُسْتَكِينٍ",
+          "transliteration": "miskinin mustakinin",
+          "translationEn": "acquiescent, and poor,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لاَ يَسْتَطيعُ لِنَفْسِهِ صَرْفاً وَلاَ عَدْلاً",
+          "transliteration": "la yastati`u linafsihi sarfan wa la `adlan",
+          "translationEn": "not controlling for himself any harm or profit,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ نَفْعاً وَلاَ ضَرّاً",
+          "transliteration": "wa la naf`an wa la darran",
+          "translationEn": "or benefit or damage",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ حَيَاةً وَلاَ مَوْتاً وَلاَ نُشُوراً",
+          "transliteration": "wa la hayatan wa la mawtan wa la nushuran",
+          "translationEn": "and not controlling death nor life, nor raising (the dead) to life.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَصَلَّىٰ ٱللَّهُ عَلَىٰ مُحَمَّدٍ",
+          "transliteration": "wa salla allahu `ala muhammadin",
+          "translationEn": "May Allah send peace upon Muhammad",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعِتْرَتِهِ ٱلطَّيِّبينَ ٱلطَّاهِرينَ",
+          "transliteration": "wa `itratihi alttayyibina alttahirina",
+          "translationEn": "and his Household; the pure, the immaculate,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلْأَخْيَارِ ٱلْأَبْرَارِ",
+          "transliteration": "al-akhyari al-abrari",
+          "translationEn": "the choicest, and the pious;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَسَلَّمَ تَسْليماً",
+          "transliteration": "wa sallama tasliman",
+          "translationEn": "and may He spread thorough blessings over them.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي أَسْأَلُكَ بِوَجْهِكَ ٱلْكَريمِ",
+          "transliteration": "allahumma inni as'aluka biwajhika alkarimi",
+          "translationEn": "O Allah, I beseech You in the name of Your Noble Face",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱسْمِكَ ٱلْعَظيمِ",
+          "transliteration": "wasmika al`azimi",
+          "translationEn": "and in the name of Your Sublime Name",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَنْ تُصَلِّيَ عَلَىٰ مُحَمَّد وَآلِهِ",
+          "transliteration": "an tusalliya `ala muhammadin wa ali muhammadin",
+          "translationEn": "to send blessings to Muhammad and his Household",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَنْ تَغْفِرَ لِي ذَنْبِيَ ٱلْعَظيمَ",
+          "transliteration": "wa an taghfira li dhanbiya al`azima",
+          "translationEn": "and to forgive me my grave sin.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

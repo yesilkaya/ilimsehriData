@@ -1,0 +1,328 @@
+{
+  "id": "sahifa-baqariya-section-5",
+  "title": "Section Part",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-5.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-be45935deaf5",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "bagislanma",
+    "hacet"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Seeking Forgiveness - Ya man Taghashsha Libas an-Nur (Sahifa Baqariya : Dua 16)",
+      "lines": [
+        {
+          "arabic": "يَا مَنْ تَغَشَّى لِبَاسَ النُّورِ السَّاطِعِ الَّذِي اسْتَضَاءَ بِهِ أَهْلُ سَمَاوَاتِهِ …",
+          "transliteration": "Yā man taghashshā libāsa an‑nūri as‑sāṭiʿ, alladhī istaḍāʾa bihi ahlu samāwātih …",
+          "translationEn": "O One who has enveloped Himself in the garment of radiant light, by which the inhabitants of His heavens are illuminated …",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Seeking Mercy - Ya Wasi'an bi-Husni A'idatih (Sahifa Baqariya : Dua 17)",
+      "lines": [
+        {
+          "arabic": "يَا وَاسِعًا بِحُسْنِ عَائِدَتِهِ، وَيَا مُلْبِسَنَا فَضْلَ رَحْمَتِهِ …",
+          "transliteration": "Yā wāsiʿan bi‑ḥusni ʿāʾidatihi, wa yā mulbisanā faḍla raḥmatihi …",
+          "translationEn": "O One vast in the excellence of His returning favor, O One who clothes us in the bounty of His mercy …",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Supplication for Forgiveness (with Naming) (Sahifa Baqariya : Dua 18)",
+      "lines": [
+        {
+          "arabic": "يَا رَبِّ، يَا رَبِّ، (فُلَانُ بْنُ فُلَانٍ) عَبْدُكَ شَدِيدٌ حَيَاؤُهُ …",
+          "transliteration": "Yā Rabb, yā Rabb, (fulān ibn fulān) ʿabduka shadīdun ḥayāʾuh …",
+          "translationEn": "O Lord, O Lord — so‑and‑so, son of so‑and‑so, is Your servant, intense in his modesty …",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Seeking Creation's Contentment & Allah's Due Right (Sahifa Baqariya : Dua 19)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ هَبْ لِي حَقَّكَ، وَارْضَ عَنِّي خَلْقَكَ",
+          "transliteration": "Allāhumma hab lī ḥaqqak, wa arḍa ʿannī khalqak",
+          "translationEn": "O Allah, grant me Your due right, and make Your creation pleased with me.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَاغْفِرْ لِي مَا لَا يَضُرُّكَ",
+          "transliteration": "Waghfir lī mā lā yaḍurruk",
+          "translationEn": "Forgive me that which does not harm You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعَافِنِي مِمَّا لَا يَنْفَعُكَ",
+          "transliteration": "Wa ʿāfinī mimmā lā yanfaʿuk",
+          "translationEn": "And grant me well‑being from that which does not benefit You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَإِنَّ شِفَائِي لَا يَضُرُّكَ، وَعَذَابِي لَا يَنْفَعُكَ",
+          "transliteration": "Fa‑inna shifāʾī lā yaḍurruk, wa ʿadhābī lā yanfaʿuk",
+          "translationEn": "For my healing does not harm You, and my punishment does not benefit You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَإِنَّكَ تُعْطِي مَنْ يَسْأَلُكَ",
+          "transliteration": "Fa‑innaka tuʿṭī man yasʾaluk",
+          "translationEn": "Indeed, You give to the one who asks You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَتَغْضَبُ عَلَى مَنْ لَا يَسْأَلُكَ",
+          "transliteration": "Wa taghḍabu ʿalā man lā yasʾaluk",
+          "translationEn": "And You become displeased with the one who does not ask You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَنْ يَفْعَلَ ذٰلِكَ أَحَدٌ غَيْرُكَ",
+          "transliteration": "Wa lan yafʿala dhālika aḥadun ghayruk",
+          "translationEn": "And no one does that besides You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَكَ وَبِحَمْدِكَ",
+          "transliteration": "Subḥānaka wa bi‑ḥamdik",
+          "translationEn": "Glory be to You, and praise is Yours.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Confession of Sins & Seeking Forgiveness (Sahifa Baqariya : Dua 20)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ لَا إِلٰهَ إِلَّا أَنْتَ، سُبْحَانَكَ وَبِحَمْدِكَ",
+          "transliteration": "Allāhumma lā ilāha illā anta, subḥānaka wa bi‑ḥamdik",
+          "translationEn": "O Allah, there is no deity except You — Glory be to You, and praise is Yours.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "عَمِلْتُ سُوءًا وَظَلَمْتُ نَفْسِي فَاغْفِرْ لِي",
+          "transliteration": "ʿAmiltu sūʾan wa ẓalamtu nafsī fa‑ghfir lī",
+          "translationEn": "I have committed evil and wronged myself, so forgive me.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+          "transliteration": "Fa‑innahu lā yaghfiru adh‑dhunūba illā anta",
+          "translationEn": "For indeed none forgives sins except You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Dua of Self-Humility and Divine Worthiness (Sahifa Baqariya : Dua 21)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنْ تُعَذِّبْنِي فَأَهْلُ ذٰلِكَ أَنَا",
+          "transliteration": "Allāhumma in tuʿadhdhibnī fa‑ahl dhālika anā",
+          "translationEn": "O Allah, if You punish me — then I am deserving of that.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَإِنْ تَغْفِرْ لِي فَأَهْلُ ذٰلِكَ أَنْتَ",
+          "transliteration": "Wa in taghfir lī fa‑ahl dhālika anta",
+          "translationEn": "And if You forgive me — then You are deserving of that.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Supplication of Prophet Adam for Forgiveness (Sahifa Baqariya : Dua 22)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنَّ لِكُلِّ عَامِلٍ أَجْرًا، وَإِنِّي قَدْ عَمِلْتُ",
+          "transliteration": "Allāhumma inna li‑kulli ʿāmilin ajrā, wa‑innī qad ʿamiltu",
+          "translationEn": "O Allah, indeed for every doer there is a reward, and I have acted.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ اغْفِرْ لِي ذَنْبِي",
+          "transliteration": "Allāhumma ighfir lī dhanbī",
+          "translationEn": "O Allah, forgive my sin.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلِذُرِّيَّتِي مِنْ بَعْدِي",
+          "transliteration": "Wa li‑dhurriyyatī min baʿdī",
+          "translationEn": "And for my progeny after me.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Dua for Protection, Guidance, and Elevation (Sahifa Baqariya : Dua 23)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ ارْفَعْ ظَنِّي صَاعِدًا",
+          "transliteration": "Allāhumma irfaʿ ẓannī ṣāʿidan",
+          "translationEn": "O Allah, raise my expectation upward.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَا تُطْمِعْ فِيَّ عَدُوًّا وَلَا حَاسِدًا",
+          "transliteration": "Wa lā tuṭmiʿ fiyya ʿaduwwan wa lā ḥāsidan",
+          "translationEn": "And do not give hope against me to an enemy nor an envier.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَاحْفَظْنِي قَائِمًا وَقَاعِدًا وَيَقْظَانًا وَرَاقِدًا",
+          "transliteration": "Wa‑ḥfaẓnī qāʾiman wa qāʿidan, wa yaqẓānan wa rāqidan",
+          "translationEn": "Preserve me standing and sitting, awake and asleep.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ اغْفِرْ لِي وَارْحَمْنِي",
+          "transliteration": "Allāhumma ighfir lī wa arḥamnī",
+          "translationEn": "O Allah, forgive me and have mercy on me.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَاهْدِنِي سَبِيلَكَ الْأَقْوَمَ",
+          "transliteration": "Wahdinī sabīlaka al‑aqwam",
+          "translationEn": "Guide me to Your most upright path.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَقِنِي حَرَّ جَهَنَّمَ",
+          "transliteration": "Waqinī ḥarra Jahannam",
+          "translationEn": "Protect me from the heat of Hell.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَاحْطُطْ عَنِّي الْمَغْرَمَ وَالْمَأْثَمَ",
+          "transliteration": "Wa‑ḥṭuṭ ʿannī al‑maghrama wa al‑maʾthama",
+          "translationEn": "Remove from me liability and sin.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَاجْعَلْنِي مِنْ خَيْرِ خِيَارِ الْعَالَمِ",
+          "transliteration": "Wajʿalnī min khayri khiyāri al‑ʿālam",
+          "translationEn": "And make me among the best of the chosen of creation.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Praise in Entirety and Detail (Sahifa Baqariya : Dua 24)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ رَبَّنَا لَكَ الْحَمْدُ كُلُّهُ جُمْلَتُهُ وَتَفْصِيلُهُ …",
+          "transliteration": "Allāhumma rabbanā laka al‑ḥamdu kulluhu jumlatuhu wa tafṣīluh …",
+          "translationEn": "O Allah, our Lord, to You belongs all praise — in its entirety and in its detail …",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

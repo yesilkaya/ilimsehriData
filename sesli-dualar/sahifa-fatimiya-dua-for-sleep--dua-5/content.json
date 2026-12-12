@@ -1,0 +1,44 @@
+{
+  "id": "sahifa-fatimiya-dua-for-sleep--dua-5",
+  "title": "Dua of Sayeda Fatima (sa) at bedtime",
+  "category": "dua",
+  "description": "",
+  "imam": "Lady Fatima Zahra (sa)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-for-sleep.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-9d3a3f85d7d5",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "sifa"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-fatimiyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua of Sayeda Fatima (sa) at bedtime",
+      "lines": [
+        {
+          "arabic": "اَلْحَمْدُ لِلّٰهِ، اللَّهُمَّ اِنِّى اُشْهِدُكَ فَاشْهِدُكَ فَاشْهَدُوا يَا مَنْ حَضَرَنى اَنَّهُمَا قَدْ آذَيَانى فِى حَيَاتِى وَ عِنْدَ مَوْتِى-",
+          "transliteration": "Al-hamdu lillaah, allaahumma innee ushhiduka fash-had, wa ash-hidoo yaa man hadaranee annahumaa qad aadhayaanee fee hayaatee wa 'inda mawtee.",
+          "translationEn": "Praise be to Allah. O Allah, I call You to witness, so bear witness; and bear witness, O you who are present with me, that the two of them have indeed hurt me during my life and at my death.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

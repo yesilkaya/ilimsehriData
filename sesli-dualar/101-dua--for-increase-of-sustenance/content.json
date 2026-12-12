@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--for-increase-of-sustenance",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "Holy Prophet (s.a.w.a.) taught the following Dua for increasing sustenance to Ahle Saffah.",
+  "imam": "Prophet Muhammad (saw)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-0811f1b3e211",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "rizik"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For increase of Sustenance",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ رَبَّ السَّمَاوَاتِ السَّبْعِ وَ رَبَّ الْعَرْشِ الْعَظِيْمِ عَنَّا الدَّيْنَ وَ أَغْنِنَا مِنَ الْفَقْرِ.",
+          "transliteration": "Allaahumma rabbas samaawaatis sab'i wa rabbal 'arshil 'azeeme 'annad dayna wa aghnenaa menal faqre.",
+          "translationEn": "O Allah! The Lord of seven heavens. The Lord of great throne (authority), defray our debts and free us from poverty.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

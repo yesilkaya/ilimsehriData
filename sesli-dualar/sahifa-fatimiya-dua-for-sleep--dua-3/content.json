@@ -1,0 +1,44 @@
+{
+  "id": "sahifa-fatimiya-dua-for-sleep--dua-3",
+  "title": "Dua of Sayeda Fatima (sa) for cure of insomnia",
+  "category": "dua",
+  "description": "It is narrated from Ali (a.s.) that he said: Fatima (s.a.) complained to the Messenger of Allah (s.a.w.a.) about insomnia. He told her: Recite the following my child:",
+  "imam": "Lady Fatima Zahra (sa)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-for-sleep.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-4a3da54c7c74",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "sifa"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-fatimiyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua of Sayeda Fatima (sa) for cure of insomnia",
+      "lines": [
+        {
+          "arabic": "يَا مُشْبِعَ الْبُطُوْنِ الْجَائِعَةِ، وَ يَا كَاسِيَ الْجُسُوْمِ الْعَارِيَةِ وَ يَا سَاكِنَ الْعُرُوْقِ الضَّارِبَةِ، وَ يَا مُنَوِّمَ الْعُيُوْنِ السَّاهِرَةِ، سَكِّنْ عُرُوْقِيَ الضَّارِبَةِ، وَ اْذَنْ لِعَيْنِيْ نَوْمًا عَاجِلًا.",
+          "transliteration": "yaa mushbe-a’l botoonil jaa-e-a’te, wa yaa kaaseyal josoomil a’areyate wa yaa saakenal o’rooqiz zaarebate, wa yaa monawwemal o’yoonis saaherate, sakkin o’rooqeyaz zaarebate, waa zan le-a’ynee nawman a’ajelan.",
+          "translationEn": "O One, Who fills the empty stomachs and One, Who covers the naked bodies, O One, Who steadies the throbbing veins. O One, Who puts to sleep, the wakeful eyes. Make my throbbing veins steady and allow sleep for my eyes soon.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

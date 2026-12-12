@@ -1,0 +1,45 @@
+{
+  "id": "101-dua--dua-for-avoiding-temptation-and-greed",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "A another tradition related to the same Imam (a.s.) states a person complained to him of being besieged with temptations and greed. The Imam (a.s.) ordered him to keep his hand on his heart and recite the following Dua:",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-8bbaff645acf",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "huzur",
+    "ahlak"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for avoiding temptation & greed",
+      "lines": [
+        {
+          "arabic": "بِسْمِ اللَّهِ وَ بِاللَّهِ وَ مُحَمَّدٌ رَسُوْلُ اللَّهِ صَلَّي اللهُ عَلَيْهِ وَ آلِهٖ وَ سَلَّمَ وَ لَا حَوْلَ وَ لَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيْمِ اَللّٰهُمَّ امْسَحْ عَنِّيْ مَا أَجِدُ",
+          "transliteration": "Bismillaahi wa bil laahe wa mohammadun rasoolul laahe (s.a.w.a.) wa laa hawla wa laa quwwata illaa billaahil 'aliyyil 'azeeme allaahummam sah 'annee maa ajedo.",
+          "translationEn": "I begin be relying on the name and relity of Allah and Mohammad (s.a.w.a.) The Prophet of God. Except Allah no one possesses power might. O Allah! Alleviate the pain I am suffering from.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "sahifa-fatimiya-dua-for-imam-ali-her-husband",
+  "title": "Dua of Sayeda Fatima (sa) for Imam Ali (as) her husband",
+  "category": "dua",
+  "description": "",
+  "imam": "Lady Fatima Zahra (sa)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-for-imam-ali-her-husband.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-0b3e243097e5",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "evlilik"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-fatimiyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua of Sayeda Fatima (sa) for Imam Ali (as) her husband",
+      "lines": [
+        {
+          "arabic": "جَمَعَ اللهُ بَيْنِي وَ بَيْنَكَ",
+          "transliteration": "Jama'al-laahu baynee wa baynak",
+          "translationEn": "May Allah keep us together in His House",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فِي دَارِهِ وَ قُرْبِ جِوَارِهِ",
+          "transliteration": "fee daarihee wa qurbi jiwaarih",
+          "translationEn": "and in the closeness of His neighbourhood",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

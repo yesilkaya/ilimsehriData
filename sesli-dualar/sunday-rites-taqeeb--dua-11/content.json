@@ -1,0 +1,190 @@
+{
+  "id": "sunday-rites-taqeeb--dua-11",
+  "title": "Pazar dua ve ziyaretleri",
+  "category": "dua",
+  "description": "",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sunday-rites-taqeeb.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/sunday-isteaz.mp3",
+    "reciter": "sunday isteaz"
+  },
+  "reciter": "sunday isteaz",
+  "version": "1-edb1f82c0f7a",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 129593,
+  "purposes": [
+    "korunma"
+  ],
+  "recommendedDays": [
+    "sunday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Sunday Dua to Seek Protection",
+      "lines": [
+        {
+          "arabic": "اللهُ أَ كْبَرُ اللهُ أَ كْبَرُ اسْتَوَى الرَّبُّ عَلَى الْعَرْشِ",
+          "transliteration": "allaahu akbar allaahu akbar istawar-rabbu 'alal-'arsh",
+          "translationEn": "Allah is the Most Great, Allah is the Most great, The Lord sat on the Throne,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ قَامَتِ السَّمَاوَاتُ وَ الْأَرْضُ بِحِكْمَتِهِ",
+          "transliteration": "wa qaamatis-samaawaatu wal-ardu bi-hikmatih",
+          "translationEn": "and His Command established the heavens and the earth.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ زَهَرَتِ النُّجُومُ بِأَمْرِهِ وَ رَسَتِ الْجِبَالُ بِإِذْنِهِ",
+          "transliteration": "wa zaharatin-nujoomu bi-amrihee wa rasatil-jibaalu bi-idhnih",
+          "translationEn": "The stars were stilled, and the mountains were fixed firmly by His permission.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لَا يُجَاوِزُ اسْمُهُ مَنْ فِي السَّمَاوَاتِ وَ الْأَرْضِ",
+          "transliteration": "laa yujaawizu ismahoo man fis-samaawaati wal-ard",
+          "translationEn": "His name does not pass by those in the heavens and the earth.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "الَّذِي دَانَتْ لَهُ الْجِبَالُ وَ هِيَ طَائِعَةٌ",
+          "transliteration": "alladhee daanat lahul-jibaalu wa hiya taa'i'ah",
+          "translationEn": "The mountains draw near Him, obedient,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ انْبَعَثَتْ لَهُ الْأَجْسَادُ وَ هِيَ بَالِيَةٌ",
+          "transliteration": "wanba'athat lahul-ajsaadu wa hiya baaliyah",
+          "translationEn": "and the bodies are resurrected for Him when they are rotten.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ بِهِ أَحْتَجِبُ [احْتَجَبْتُ‏] بِاللهِ الَّذِي عَنْ كُلِّ غَاوٍ وَ بَاغٍ وَ طَاغٍ وَ جَبَّارٍ وَ حَاسِدٍ",
+          "transliteration": "wa bihee ahtajibu bil-laahil-ladhee 'an kulli ghaawiw-wa baaghiw-wa taaghiw-wa jabbaariw-wa haasid",
+          "translationEn": "Veil every harmful thing and envious One by the Might of Allah from so-and-so, son of so-and-so,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ بِاسْمِ اللهِ الَّذِي جَعَلَ بِهِ‏ بَيْنَ الْبَحْرَيْنِ",
+          "transliteration": "wa bismil-laahil-ladhee ja'ala bihee baynal-bahrayn",
+          "translationEn": "by the One who placed a partition between the two seas;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "[حاجِزاً وَ أَحْتَجِبُ [احْتَجَبْتُ‏ بِاللهِ‏ الَّذِي جَعَلَ فِي السَّماءِ بُرُوجاً",
+          "transliteration": "haajizaa, wa ahtajibu bil-laahil-ladhee ja'ala fees-samaa'i buroojaa",
+          "translationEn": "and set in heaven constellations,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ جَعَلَ فِيها سِراجاً وَ قَمَراً مُنِيراً",
+          "transliteration": "wa ja'ala feehaa siraajaw-wa qamaram-muneeraa",
+          "translationEn": "and set a lamp and an illuminating moon among them.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ زَيَّنَهَا لِلنَّاظِرِينَ وَ حَفِظَهَا مِنْ كُلِّ شَيْطانٍ رَجِيمٍ‏",
+          "transliteration": "wa zayyanahaa lin-naazireena wa hafizahaa min kulli shaytaanir-rajeem",
+          "translationEn": "I seek protection for him in the One who decked them out fair to the beholders and guarded them against every accursed demon.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ جَعَلَ فِي الْأَرْضِ رَوَاسِيَ جِبِالًا أَوْتَاداً",
+          "transliteration": "wa ja'ala feel-ardi rawaasiya jibaalan awtaadaa",
+          "translationEn": "I seek protection for him in the One who set firm mountains and pegs in the earth,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَنْ يُوصَلَ إِلَيَّ سُوءٌ أَوْ فَاحِشَةٌ أَوْ بَلِيَّةٌ",
+          "transliteration": "ay-yoosala ilayya soo'un aw faahishatun aw baliyyah",
+          "translationEn": "lest evil, indecency, or affliction should get to him.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "حم‏ تَنْزِيلٌ مِنَ الرَّحْمنِ الرَّحِيمِ",
+          "transliteration": "haa-meem, tanzeelum-minar-rahmaanir-raheem",
+          "translationEn": "'Ha Mim' a revelation from the Merciful, the Compassionate",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "عسق كَذلِكَ يُوحِي إِلَيْكَ وَ إِلَى الَّذِينَ مِنْ قَبْلِكَ",
+          "transliteration": "'ayn-seen-qaaf, kadhaalika yoohee ilayka wa ilal-ladheena min qablik",
+          "translationEn": "So reveals to You, and those before You,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اللهُ الْعَزِيزُ الْحَكِيمُ",
+          "transliteration": "allaahul-'azeezul-hakeem",
+          "translationEn": "God, the All-mighty, the All-wise.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "‏ وَ صَلَّى اللهُ عَلَى مُحَمَّدٍ وَ آلِ مُحَمَّدٍ وَ سَلَّمَ تَسْلِيماً",
+          "transliteration": "wa sallal-laahu 'alaa muhammadiw-wa aali muhammadinw-wa sallama tasleemaa",
+          "translationEn": "Blessings of Allah upon Muhammad, the Prophet, and his family.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

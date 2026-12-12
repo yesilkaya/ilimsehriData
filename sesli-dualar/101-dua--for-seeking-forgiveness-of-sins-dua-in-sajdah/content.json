@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--for-seeking-forgiveness-of-sins-dua-in-sajdah",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "The most beloved one of Allah is he who often makes prostration and therein recites the following Doas.",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-b42fc05f2a36",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "bagislanma"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For seeking forgiveness of sins (Dua in Sajdah)",
+      "lines": [
+        {
+          "arabic": "رَبِّ إِنِّي ظَلَمْتُ نَفْسِيْ فَاغْفِرْ لِيْ اِنَّهٗ لَا يَغْفِرُ الذُّنُوْبَ اِلاَّ اَنْتَ.",
+          "transliteration": "Rabbe innee zalamto nafsee faghfir lee innahu laa yaghferuz zonooba illaa anta.",
+          "translationEn": "O My Lord! Verily I have been unjust to myself So forgive me (for it) Indeed none pardons the sins except Thee.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

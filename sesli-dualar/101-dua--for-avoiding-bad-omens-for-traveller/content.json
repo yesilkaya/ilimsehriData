@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--for-avoiding-bad-omens-for-traveller",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "According to Imam Moosa Kazim (a.s.) Seven things are unlucky for a traveller, (i) the cawing of the crow on his right hand, (ii) the dog with his tail straight up. (iii) the fox sitting with is face towards the tail, howling at the sight of the traveller, (iv) the deer which cuts the travellers way from the tight side and goes off towards his left (v) the screeching of an owl, (vi) the arrival of an old woman with white hair with shorn of ears; when one of these things comes before the travelle",
+  "imam": "Imam Musa Kazim (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-f87f396690f7",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "korunma"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For avoiding bad omens for traveller",
+      "lines": [
+        {
+          "arabic": "اِعْتَصَمْتُ بِكَ يَا رَبِّ مِنْ شَرِّ مَا أَجِدُ فِي نَفْسِيْ فَاعْصِمْنِيْ مِنْ ذٰلِكَ",
+          "transliteration": "I'tasamto beka yaa rabbe min sharre maa ajedo fee nafsee fa'simnee min zaaleka.",
+          "translationEn": "O my Creator! I seek Thy shelter from the mischief of the danger that is linking in my heart, protect me from it.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

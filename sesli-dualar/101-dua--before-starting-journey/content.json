@@ -1,0 +1,45 @@
+{
+  "id": "101-dua--before-starting-journey",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "According to a tradition related to Imam Moosa Ibne Ja'far (a.s.) that a person who wishes to go on a journey should stand in the door of his house facing towards the destination of journey and recite Alhamd and recite the following: The person who precedes on a journey in the above manner the Almighty God will be looking after his welfare and of those and things who are with him, and he will reach safely his destination.",
+  "imam": "Imam Jafar Sadiq (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-3fc6a114e5df",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "korunma",
+    "hacet"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Before starting journey",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ احْفَظْنِي وَ احْفَظْ مَا مَعِيَ وَ سَلِّمْنِي وَ سَلِّمْ مَا مَعِيَ وَ بَلِّغْنِيْ وَ بَلِّغْ مَا مَعِيَ بِبَلَاغِكَ الْحَسَنِ الْجَمِيْلِ",
+          "transliteration": "Allaahummah fazneee wah-faz maa ma'eya wa sallimnee maa sallim maa ma'eya wa ballighnee wa balligh ma ma'eya be-balaaghekal hasanil jameele.",
+          "translationEn": "O Allah! Keep me and all the things with me safe and sound and let them reach the destination safely.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

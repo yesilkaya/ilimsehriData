@@ -1,0 +1,44 @@
+{
+  "id": "sahifa-baqariya-section-3--dua-13",
+  "title": "Tahlil - La Ilaha Illallah Wahdah (Sahifa Baqariya : Dua 13)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-3.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-a6201a631c05",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "huzur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Tahlil - La Ilaha Illallah Wahdah (Sahifa Baqariya : Dua 13)",
+      "lines": [
+        {
+          "arabic": "لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ، وَحْدَهُ، وَحْدَهُ",
+          "transliteration": "Lā ilāha illā Allāh waḥdah, waḥdah, waḥdah",
+          "translationEn": "There is no deity except Allah — alone, alone, alone.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

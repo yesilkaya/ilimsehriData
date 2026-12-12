@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--dua-at-the-time-of-purchase",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "According to Imam Ja'far-e-Sadiq (a.s.) whenever one buys something one should say Allaho-Akbar thrice and then recite the following prayers:",
+  "imam": "Imam Jafar Sadiq (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-bcd9f974d83b",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "rizik"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua at the Time of Purchase (1)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي اشْتَرَيْتُهٗ أَلْتَمِسُ فِيْهِ مِنْ فَضْلِكَ فَصَلِّ عَلٰى مُحَمَّدٍ وَ آلِ مُحَمَّدٍ اَللّٰهُمَّ فَاجْعَلْ لِي فِيْهِ فَضْلًا اَللّٰهُمَّ إِنِّي اشْتَرَيْتُهٗ أَلْتَمِسُ فِيهِ مِنْ رِزْقِك فَاجْعَلْ فِيهِ رِزْقاً.",
+          "transliteration": "Allaahumma innish taraytohu altameso feehe min fazleka fa-salle 'alaa Muhammadin wa aale Muhammadin Allaahumma faj'al lee feehe fazlan Allaahumma innish taraytohu altameso feehe min rizqeka faj'al feehe rizqan.",
+          "translationEn": "O Allah! I have bought that thing that I may gain some benefit from it through You. Thou thus ordain for me some reward in it. O Allah 1 have bought it with purpose that it may be the cause of your further blessing, thus ordain for relevant blessing in this thing. O Allah I have bought it that through it you may give me my daily bread this determine course to increase my daily bread.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

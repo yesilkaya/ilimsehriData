@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--for-safety-from-robbers",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "According to Imam Moosa Kazim (a.s.) a person who afraid of robbers and wild animals in a journey should write the following Dua on the back of the horse and by the order of the Almighty God he will be safe from their mischief. The reporter of this tradition states that once he was going with a group to Haj. A last a band of wild Arab surrounded the group and attacked them fiercely but he had written this ayat on the back of his horse and taking an oath on Almighty God. Who had made Muhammad (s.",
+  "imam": "Prophet Muhammad (saw), Imam Ali (as), Imam Musa Kazim (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-39961745e785",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "korunma"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For safety from robbers",
+      "lines": [
+        {
+          "arabic": "لَا تَخَافُ دَرَكاً وَ لَا تَخْشٰى",
+          "transliteration": "Laa takhaafo darakan wa laa takhshaa.",
+          "translationEn": "Not fearing to be overtaken, nor being afraid",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

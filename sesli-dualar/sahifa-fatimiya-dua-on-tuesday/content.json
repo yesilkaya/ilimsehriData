@@ -1,0 +1,98 @@
+{
+  "id": "sahifa-fatimiya-dua-on-tuesday",
+  "title": "Dua of Sayeda Fatima (sa) for Tuesday",
+  "category": "dua",
+  "description": "",
+  "imam": "Lady Fatima Zahra (sa)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-on-tuesday.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/Fatima/fatima30.mp3",
+    "reciter": "fatima30"
+  },
+  "reciter": "fatima30",
+  "version": "1-848ce59d02eb",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 77220,
+  "purposes": [],
+  "recommendedDays": [
+    "tuesday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-fatimiyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua of Sayeda Fatima (sa) for Tuesday",
+      "lines": [
+        {
+          "arabic": "اَلّٰهُمَّ اجْعَلْ غَفْلَةَ النَّاسِ لَنَا ذِكْرً",
+          "transliteration": "allaahummaj a’l ghaflatan naase lanaa zikran",
+          "translationEn": "O God, make the negligence of people as means of remembrance for us",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اجْعَلْ ذِكْرَهُمْ لَنَا شُكْرًا،",
+          "transliteration": "waj a’l zikrahum lanaa shukran",
+          "translationEn": "and make their remembrance the rank of thankfulness for us.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ اجْعَلْ صَالِحَ مَا نَقُوْلُ بِاَلْسِنَتِنَا نِيَّةً فِيْ قُلُوْبِنَا،",
+          "transliteration": "waj a’l saaleha maa naqoolo be-alsenatenaa niyyatan fee qoloobenaa,",
+          "translationEn": "Whatever good things we utter, make them rooted in the heart",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ اِنَّ مَغْفِرَتَكَ اَوْسَعُ مِنْ ذُنُوْبِنَا،",
+          "transliteration": "allaahumma inna maghferataka awsa-o’ min zonoobenaa",
+          "translationEn": "O God, your forgiveness is wider than our sins",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ رَحْمَتَكَ اَرْجٰى عِنْدَنَا مِنْ اَعْمَالِنَا،",
+          "transliteration": "wa rahmataka arjaa i’ndanaa min a-a’maalenaa,",
+          "translationEn": "and your mercy is more reliable than our deeds.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَ اٰلِ مُحَمَّدٍ،",
+          "transliteration": "allaahumma salle a’laa mohammadin wa aale mohammadin",
+          "translationEn": "O Allah, bless Muhammad and the progeny of Muhammad",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ وَفِّقْنَا لِصَالِحِ الْاَعْمَالِ وَ الصَّوَابِ مِنَ الْفِعَالِ.",
+          "transliteration": "wa waffiqnaa le-saalehil a-a’maale was sawaabe menal fe-a’ale.",
+          "translationEn": "and grant us the good sense of righteous deeds and correct acts.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

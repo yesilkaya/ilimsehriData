@@ -1,0 +1,60 @@
+{
+  "id": "sahifa-baqariya-section-9--dua-47",
+  "title": "Supplication in Neediness and Divine Mercy (Sahifa Baqariya : Dua 47)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-9.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-d55f1dc4ff3d",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Supplication in Neediness and Divine Mercy (Sahifa Baqariya : Dua 47)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَفْتَقِرُ إِلَيْكَ وَأَنْتَ غَنِيٌّ عَنِّي",
+          "transliteration": "Allāhumma innī aftaqiru ilayk wa anta ghaniyyun ʿannī",
+          "translationEn": "O Allah, I am in need of You, while You are independent of me.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَإِنْ لَمْ تَقْضِ حَاجَتِي فَمَنْ يَقْضِيهَا؟",
+          "transliteration": "Fa‑in lam taqḍi ḥājatī fa‑man yaqḍīhā?",
+          "translationEn": "If You do not fulfill my need, then who will fulfill it?",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَإِنْ لَمْ تَرْحَمْنِي فَمَنْ يَرْحَمُنِي؟",
+          "transliteration": "Wa in lam tarḥamnī fa‑man yarḥamnī?",
+          "translationEn": "And if You do not have mercy on me, then who will have mercy on me?",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "id": "sahifa-baqariya-section-7",
+  "title": "Section Part",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-7.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-f272e14e9b31",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Supplication for Complete Afiyah (Well-being) (Sahifa Baqariya : Dua 31)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ",
+          "transliteration": "Allāhumma innī asʾaluka al‑ʿāfiyah fī ad‑dunyā wa al‑ākhirah",
+          "translationEn": "O Allah, I ask You for well‑being in this world and the Hereafter.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَسْأَلُكَ تَمَامَ الْعَافِيَةِ",
+          "transliteration": "Wa asʾaluka tamāma al‑ʿāfiyah",
+          "translationEn": "And I ask You for complete well‑being.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَسْأَلُكَ شُكْرَ الْعَافِيَةِ",
+          "transliteration": "Wa asʾaluka shukra al‑ʿāfiyah",
+          "translationEn": "And I ask You for gratitude for well‑being.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَسْأَلُكَ الْغِنَى عَنِ النَّاسِ",
+          "transliteration": "Wa asʾaluka al‑ghinā ʿani an‑nās",
+          "translationEn": "And I ask You for independence from people.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Supplication for All Good (Immediate and Delayed) (Sahifa Baqariya : Dua 32)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ مِنَ الْخَيْرِ كُلِّهِ عَاجِلِهِ وَآجِلِهِ",
+          "transliteration": "Allāhumma innī asʾaluka mina al‑khayri kullih, ʿājilihi wa ājilihi",
+          "translationEn": "O Allah, I ask You for all good — its immediate and its delayed.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمْ",
+          "transliteration": "Mā ʿalimtu minhu wa mā lam aʿlam",
+          "translationEn": "What I know of it and what I do not know.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَعُوذُ بِكَ مِنَ الشَّرِّ كُلِّهِ عَاجِلِهِ وَآجِلِهِ",
+          "transliteration": "Wa aʿūdhu bika mina ash‑sharri kullih, ʿājilihi wa ājilihi",
+          "translationEn": "And I seek refuge in You from all evil — its immediate and its delayed.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمْ",
+          "transliteration": "Mā ʿalimtu minhu wa mā lam aʿlam",
+          "translationEn": "What I know of it and what I do not know.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Supplication for Guidance, Piety, Chastity, and Sufficiency (Sahifa Baqariya : Dua 33)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى",
+          "transliteration": "Allāhumma innī asʾaluka al‑hudā wa at‑tuqā wa al‑ʿafāf wa al‑ghinā",
+          "translationEn": "O Allah, I ask You for guidance, God‑consciousness, chastity, and sufficiency.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Dua for Halal Sustenance and Independence (Sahifa Baqariya : Dua 34)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ",
+          "transliteration": "Allāhumma ikfinī bi‑ḥalālika ʿan ḥarāmika",
+          "translationEn": "O Allah, suffice me with Your lawful against Your unlawful.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ",
+          "transliteration": "Wa aghninī bi‑faḍlika ʿamman siwāk",
+          "translationEn": "And make me independent through Your bounty from all besides You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Dua for Protection from All Directions (Sahifa Baqariya : Dua 35)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ وَمِنْ خَلْفِي",
+          "transliteration": "Allāhumma iḥfaẓnī min bayni yadayya wa min khalfī",
+          "translationEn": "O Allah, protect me from before me and from behind me.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعَنْ يَمِينِي وَعَنْ شِمَالِي وَمِنْ فَوْقِي",
+          "transliteration": "Wa ʿan yamīnī wa ʿan shimālī wa min fawqī",
+          "translationEn": "From my right and from my left, and from above me.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي",
+          "transliteration": "Wa aʿūdhu bi‑ʿaẓamatika an ughtāla min taḥtī",
+          "translationEn": "And I seek refuge in Your Majesty from being taken unaware from beneath me.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Dua for Preservation of Senses and Health (Sahifa Baqariya : Dua 36)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ مَتِّعْنِي بِسَمْعِي وَبَصَرِي وَقُوَّتِي مَا أَحْيَيْتَنِي",
+          "transliteration": "Allāhumma mattiʿnī bi‑samʿī wa baṣarī wa quwwatī mā aḥyaytanī",
+          "translationEn": "O Allah, grant me enjoyment through my hearing, my sight, and my strength so long as You keep me alive.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَاجْعَلْهُ الْوَارِثَ مِنِّي",
+          "transliteration": "Wa ijʿalhu al‑wāritha minnī",
+          "translationEn": "And make it the inheritor from me.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Dua for Husn al-Khatimah (Good Ending) (Sahifa Baqariya : Dua 37)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ حُسْنَ الْخَاتِمَةِ",
+          "transliteration": "Allāhumma innī asʾaluka ḥusna al‑khātimah",
+          "translationEn": "O Allah, I ask You for a good ending.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَعُوذُ بِكَ مِنْ سُوءِ الْخَاتِمَةِ",
+          "transliteration": "Wa aʿūdhu bika min sūʾi al‑khātimah",
+          "translationEn": "And I seek refuge in You from a bad ending.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Dua for a Good Outcome in Affairs (Sahifa Baqariya : Dua 38)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ اجْعَلْ عَاقِبَةَ أَمْرِي خَيْرًا …",
+          "transliteration": "Allāhumma ijʿal ʿāqibata amrī khayran …",
+          "translationEn": "O Allah, make the outcome of my affair good …",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

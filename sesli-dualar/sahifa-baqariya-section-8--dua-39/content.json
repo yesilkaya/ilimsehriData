@@ -1,0 +1,69 @@
+{
+  "id": "sahifa-baqariya-section-8--dua-39",
+  "title": "Dua for Expansive Halal Sustenance (Rizq) (Sahifa Baqariya : Dua 39)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-8.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-e56db2b59a89",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for Expansive Halal Sustenance (Rizq) (Sahifa Baqariya : Dua 39)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ ارْزُقْنِي رِزْقًا وَاسِعًا حَلَالًا طَيِّبًا",
+          "transliteration": "Allāhumma urzuqnī rizqan wāsiʿan ḥalālan ṭayyiban",
+          "translationEn": "O Allah, provide me with an expansive, lawful, and pure sustenance.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مِنْ غَيْرِ كَدٍّ وَلَا تَعَبٍ وَلَا نَصَبٍ",
+          "transliteration": "Min ghayri kaddin wa lā taʿab wa lā naṣab",
+          "translationEn": "Without hardship, without fatigue, and without strain.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَا سُؤَالٍ مِنَ الْخَلْقِ",
+          "transliteration": "Wa lā suʾālin mina al‑khalq",
+          "translationEn": "And without asking from creation.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+          "transliteration": "Innaka ʿalā kulli shayʾin qadīr",
+          "translationEn": "Indeed, You have power over all things.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

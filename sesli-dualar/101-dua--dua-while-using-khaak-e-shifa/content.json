@@ -1,0 +1,45 @@
+{
+  "id": "101-dua--dua-while-using-khaak-e-shifa",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "According to another tradition a person complained to the Imam that he was always assailed by pains and diseases and whatever medicine he used to take did not benefit him. The Imam advised him to take Khaak-e-Shifa and recite the following Dua before he holds it. All the fears will disappear and he will be completely cured from all pains.",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-ae8688737035",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "sifa",
+    "korunma"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua while using Khaak-e-Shifa",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ بِحَقِّ هٰذِهِ الطِّينَةِ وَ بِحَقِّ الْمَلَكِ الَّذِيْ أَخَذَهَا وَ بِحَقِّ النَّبِيِّ الَّذِيْ قَبَضَهَا وَ بِحَقِّ الْوَصِيِّ الَّذِيْ حَلَّ فِيْهَا صَلِّ عَلٰى مُحَمَّدٍ وَ أَهْلِ بَيْتِهٖ وَ اجْعَلْ فِيْهَا شِفَآءً مِنْ كُلِّ دَآءٍ وَ أَمَاناً مِنْ كُلِّ خَوْفٍ",
+          "transliteration": "Allaahumma innee as-aloka be-haqqe haazehit teenate wa be-haqqil malakil lazee akhazahaa wa be-haqqin nabiyyil lazee qabazahaa wa be-haqqil wasiyyil lazee halla feehaa salle 'alaa Muhammadin wa ahle baytehi waj'al feehaa shifaa'an min kulle daa'in wa amaanan min kulle khawfin.",
+          "translationEn": "O Allah I bind Thee by thee by this clay and of that angel who had picked up this clay and of the Prophet through whom this clay was sent and of that vicegerent who lies buried under this clay and ask Thee to shower Thy blessing on Mohammad (s.a.w.a.) and Ahle Bait (a.s.) and make this clay a cure for all my diseases and a guardian against all fears.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

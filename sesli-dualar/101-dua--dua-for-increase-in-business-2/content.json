@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--dua-for-increase-in-business-2",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "When a person opening a shop enters he should recite the following Dua. There will be prosperous in his business:",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-eb8a96e9e832",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "rizik"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for Increase in Business (2)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ اِنِّيْۤ اَسْئَلُكَ مِنْ خِيْرِهَا وَ خَيْرِ اَهْلِهَا وَ اَعُوْذُ بِكَ مِنْ شَرِّهَاوَ شَرِّ اَهْلِهَا.",
+          "transliteration": "Allaahumma innee as-aloka min khayrehaa wa khayre ahlehaa wa a'oozo beka min sharrehaa wa sharre ahlehaa.",
+          "translationEn": "O Allah! I beseech Thee to grant me goodness from the Bazar and goodness from those who are in it. I seek refuge for the mischief of the Bazar and the mischief of those who are there.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "101-dua--dua-for-safety-of-pregnancy-and-avoiding-abortion",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "There will be safety for pregnant women in all respect and there will be no abortion if the following Dua written with saffron, and wrapped in wax-cloth is tied on the stomach of the women.",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-32e54b66b557",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "sifa",
+    "korunma",
+    "evlat"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for Safety of Pregnancy and Avoiding Abortion",
+      "lines": [
+        {
+          "arabic": "يَآاَيُّهَا النَّاسُ اتَّقُوْا رَبَّكُمْ، اِنَّ زَلْزَلَةَ السَّاعَةِ شَىْءٌ عَظِيْمٌ.",
+          "transliteration": "Yaaa ayyohan naasut taqoo rabbakum, inna zalzalatas saa'ate shay-un 'azeem.",
+          "translationEn": "O ye people! Fear ye your Lord! Verily the quake of the hour (of doom) is a thing tremendous!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

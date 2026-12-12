@@ -1,0 +1,45 @@
+{
+  "id": "101-dua--dua-for-safety-of-pregnancy",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "The following Dua is very effective and well experienced for the safety of pregnancy, it should be kept in person by the pregnant lady from the first day of pregnancy up to forty days and after forty days it should be untied. During the ninth month of the pregnancy it should be tied again and after the birth of child the same should be tied to the new born child.",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-a665eb0883de",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "korunma",
+    "evlat"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for Safety of Pregnancy",
+      "lines": [
+        {
+          "arabic": "وَالَّتِىْٓ اَحْصَنَتْ فَرْجَهَا فَنَفَخْنَا فِيْهَا مِنْ رُّوْحِنَا وَ جَعَلْنَاهَا وَابْنَهَآ اٰيَةً لِّلْعَالَمِيْنَ. اِنَّ هٰذِهٖٓ اُمَّتُكُمْ اُمَّةً وَّاحِدَةً، وَّاَنَا رَبُّكُمْ فَاعْبُدُوْنِ. وَ تَقَطَّعُوْآ اَمْرَهُمْ بَيْنَهُ مْ، كُلٌّ اِلَيْنَا رَاجِعُوْنَ.",
+          "transliteration": "Wallatee ahsanat farjahaa fa-nafakhnaa feehaa mir roohenaa wa ja'alnaahaa wabnahaaa aayatal lil-'aalameen. Inna haazehi ummatokum ummatawn waahedatan, wa ana rabbokum fa'bodoon. Wa taqatta'oo amrahum baynahum, kullun elaynaa raaje'oon.",
+          "translationEn": "And (O Our Prophet Mohammed!) remember her (Mary) who guarded her chastity We breathed into her Our Sprit, and We made her and her son a sign unto all peoples. Verily the (Islam) is your group, one group and I am your Lord! Therefore worship ye Me (alone)! But they have rent as under (this) their concern among themselves (into sects), (and yet) unto Us shall all of them return.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

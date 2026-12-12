@@ -1,0 +1,87 @@
+{
+  "id": "sahifa-baqariya-section-1--dua-1",
+  "title": "Tasbih of Allah - Subhanal Khaliq (Sahifa Baqariya : Dua 1)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-1.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-b47b91ca2f01",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Tasbih of Allah - Subhanal Khaliq (Sahifa Baqariya : Dua 1)",
+      "lines": [
+        {
+          "arabic": "سُبْحَانَ الْخَالِقِ الْبَارِئِ",
+          "transliteration": "Subḥānaal khāliqialbāriʾ",
+          "translationEn": "Glory be to the Creator, the Originator.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ الْقَادِرِ الْمُقْتَدِرِ",
+          "transliteration": "Subḥānaal qādirial muqtadir",
+          "translationEn": "Glory be to the All Powerful, the Absolutely Sovereign.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ الْبَاعِثِ الْوَارِثِ",
+          "transliteration": "Subḥānaalbāʿithialwārith",
+          "translationEn": "Glory be to the One who resurrects and inherits all.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ مَنْ خَضَعَتْ لَهُ الْأَشْيَاءُ",
+          "transliteration": "Subḥānamankhaḍaʿatlahual‑ashyāʾ",
+          "translationEn": "Glory be to the One to whom all things submit.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ مَنْ يُسَبِّحُ الرَّعْدُ بِحَمْدِهِ، وَالْمَلَائِكَةُ مِنْ خِيفَتِهِ",
+          "transliteration": "Subḥānamanyusabbiḥuar‑raʿdubi‑ḥamdih,wal‑malāʾikatuminkhīfatih",
+          "translationEn": "Glory be to the One whom thunder glorifies with His praise, and the angels out of awe of Him.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ اللَّهِ الْعَظِيمِ وَبِحَمْدِهِ",
+          "transliteration": "SubḥānaAllāhial‑ʿaẓīmwabi‑ḥamdih",
+          "translationEn": "Glory be to Allah, the Magnificent, and all praise is His.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

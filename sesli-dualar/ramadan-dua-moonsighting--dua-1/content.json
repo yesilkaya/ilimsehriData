@@ -1,0 +1,98 @@
+{
+  "id": "ramadan-dua-moonsighting--dua-1",
+  "title": "Moonsighting of the Month of Ramadhan - Rabbi wa Rabbukallah",
+  "category": "dua",
+  "description": "When your eyes fall on the new moon, you must not point to it; rather you should turn yourself towards the kiblah, raise both your hands towards the sky, and address the new moon with the following words:",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/ramadan-dua-moonsighting.json",
+    "timing": null,
+    "audio": "https://www.duas.org/rammp3/Rabbi%20wa%20Rabbukallah.mp3",
+    "reciter": "Rabbi wa Rabbukallah"
+  },
+  "reciter": "Rabbi wa Rabbukallah",
+  "version": "1-6e0df9466a22",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 47263,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [
+    "ramadan"
+  ],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Moonsighting of the Month of Ramadhan - Rabbi wa Rabbukallah",
+      "lines": [
+        {
+          "arabic": "رَبّي وَرَبّكَ اللّهُ رَبّ العَالَمِينَ.",
+          "transliteration": "Rabbī wa-Rabbuka Allāhu Rabbu l-ʿālamīn.",
+          "translationEn": "Your and my Lord is Allah; the Lord of the worlds.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اللّهُمّ أَهِلّهُ عَلَيْنَا بِالأَمْنِ وَالإيمَانِ",
+          "transliteration": "Allāhumma ahillahu ʿalaynā bi-l-amni wa-l-īmān",
+          "translationEn": "O Allah: (please do) cause this crescent to carry with it for us security and faith",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَالسّلامَةِ وَالإسْلامِ",
+          "transliteration": "wa-s-salāmati wa-l-islām",
+          "translationEn": "And safety and Islam",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَالمُسَارَعَةِ إلَى مَا تُحِبّ وَتَرْضَى.",
+          "transliteration": "wa-l-musāraʿati ilā mā tuḥibbu wa-tarḍā.",
+          "translationEn": "And expedition to whatever You love and please.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اللّهُمّ بَارِكْ لَنَا فِي شَهْرِنَا هذَا،",
+          "transliteration": "Allāhumma bārik lanā fī shahrinā hādhā,",
+          "translationEn": "O Allah: (please do) bless us in this month,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَارْزُقْنَا خَيْرَهُ وَعَوْنَهُ،",
+          "transliteration": "wa-rzuqnā khayrahu wa-ʿawnahu,",
+          "translationEn": "And confer upon us with its goodness and aid,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَاصْرِفْ عَنَّا ضُرّهُ وَشَرّهُ وَبَلاءَهُ وَفِتْنَتَهُ.",
+          "transliteration": "wa-ṣrif ʿannā ḍurrahu wa-sharrahu wa-balāʾahu wa-fitnatahu.",
+          "translationEn": "And save us from its harm, evil, ordeals, and sedition.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

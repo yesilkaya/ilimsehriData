@@ -1,0 +1,45 @@
+{
+  "id": "101-dua--while-entering-the-graveyard",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "Imam Husain (a.s.) says whoever enter a graveyard says as follows, Allah will write in his record \"goodness' equivalent to the number of creation from the period of Hazrat Adam (a.s.) to the occurrence of Resurrection.",
+  "imam": "Imam Hussain (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-ca67e3eb04e8",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "ahiret",
+    "vefat"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "While Entering the Graveyard",
+      "lines": [
+        {
+          "arabic": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ. اَللّٰهُمَّ رَبَّ هٰذِهِ الْأَرْوَاحِ الْفَانِيَةِ وَ الْأَجْسَادِ الْبَالِيَةِ وَ الْعِظَامِ النَّخِرَةِ الَّتِيْ خَرَجَتْ مِنَ الدُّنْيَا وَ هِيَ بِكَ مُؤْمِنَةٌ أَدْخِلْ عَلَيْهِمْ رَوْحاً مِنْكَ وَ سَلَاماً مِنِّيْ.",
+          "transliteration": "Bismillaahir rahmaanir raheem. Allaahumma rabba haazehil arwaahil faaneyate wal-ajsaadil baaleyate wal-'ezaamin nakheratil latee kharajat menad dunyaa wa heya beka moamenatun adkhil 'alayhim rawhan minka wa salaaman minnee.",
+          "translationEn": "In the name of Allah the Beneficent the Merciful. O Allah the Lord of these souls that have left (this world) and these stale bodies and these rotten bones that have made and exit from this world in the state of having faith in thee, Grant them ease from Thyself and greeting from me.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

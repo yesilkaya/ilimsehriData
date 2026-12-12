@@ -1,0 +1,81 @@
+{
+  "id": "sahifa-baqariya-section-6--dua-27",
+  "title": "Dua for Righteous Inner and Outward State (Sahifa Baqariya : Dua 27)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-6.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-b2c8de037122",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "hacet",
+    "huzur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for Righteous Inner and Outward State (Sahifa Baqariya : Dua 27)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ اجْعَلْ سَرِيرَتِي خَيْرًا مِنْ عَلَانِيَتِي",
+          "transliteration": "Allāhumma ijʿal sarīratī khayran min ʿalāniyatī",
+          "translationEn": "O Allah, make my inner state better than my outward state.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَاجْعَلْ عَلَانِيَتِي صَالِحَةً",
+          "transliteration": "Wa ijʿal ʿalāniyatī ṣāliḥah",
+          "translationEn": "And make my outward state righteous.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَاجْعَلْنِي مِنَ الَّذِينَ إِذَا أُعْطُوا شَكَرُوا",
+          "transliteration": "Wa ijʿalnī mina alladhīna idhā uʿṭū shakarū",
+          "translationEn": "And make me among those who, when given, are grateful.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَإِذَا ابْتُلُوا صَبَرُوا",
+          "transliteration": "Wa idhā ubtulū ṣabarū",
+          "translationEn": "And when tested, are patient.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَإِذَا أَذْنَبُوا اسْتَغْفَرُوا",
+          "transliteration": "Wa idhā adhnabū istaghfarū",
+          "translationEn": "And when they sin, seek forgiveness.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

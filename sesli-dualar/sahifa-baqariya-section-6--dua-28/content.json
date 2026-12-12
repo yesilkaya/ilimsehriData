@@ -1,0 +1,72 @@
+{
+  "id": "sahifa-baqariya-section-6--dua-28",
+  "title": "Seeking Refuge from Insatiable Soul and Non-Beneficial Knowledge (Sahifa Baqariya : Dua 28)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-6.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-d8c53a09abfb",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "hacet",
+    "huzur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Seeking Refuge from Insatiable Soul and Non-Beneficial Knowledge (Sahifa Baqariya : Dua 28)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ نَفْسٍ لَا تَشْبَعُ",
+          "transliteration": "Allāhumma innī aʿūdhu bika min nafsin lā tashbaʿ",
+          "translationEn": "O Allah, I seek refuge in You from a soul that is not satisfied.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمِنْ قَلْبٍ لَا يَخْشَعُ",
+          "transliteration": "Wa min qalbin lā yakhshaʿ",
+          "translationEn": "And from a heart that does not humble itself.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمِنْ عِلْمٍ لَا يَنْفَعُ",
+          "transliteration": "Wa min ʿilmin lā yanfaʿ",
+          "translationEn": "And from knowledge that does not benefit.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمِنْ دُعَاءٍ لَا يُسْمَعُ",
+          "transliteration": "Wa min duʿāʾin lā yusmaʿ",
+          "translationEn": "And from a supplication that is not heard.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

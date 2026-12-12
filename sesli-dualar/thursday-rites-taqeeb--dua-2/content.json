@@ -1,0 +1,350 @@
+{
+  "id": "thursday-rites-taqeeb--dua-2",
+  "title": "Perşembe dua ve ziyaretleri",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Zainul Abideen (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/thursday-rites-taqeeb.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/Day_of_week/Thursday%20Dua%20-%20AbdulHayy%20Al%20Qambar.mp3",
+    "reciter": "Thursday Dua AbdulHayy Al Qambar"
+  },
+  "reciter": "Thursday Dua AbdulHayy Al Qambar",
+  "version": "1-e16d1fe6f77d",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 189623,
+  "purposes": [],
+  "recommendedDays": [
+    "thursday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Thursday Dua by Imam Zainul Abideen (as)",
+      "lines": [
+        {
+          "arabic": "اَلْحَمْدُ لِلَّهِ ٱلَّذِي أَذْهَبَ ٱللَّيْلَ مُظْلِماً بِقُدْرَتِهِ",
+          "transliteration": "alhamdu lillahi alladhi adh-haba allayla muzliman biqudratihi",
+          "translationEn": "All praise be to Allah Who has taken away the shadowy night by His power",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَجَاءَ بِٱلنَّهَارِ مُبْصِراً بِرَحْمَتِهِ",
+          "transliteration": "wa ja'a bilnnahari mubsiran birahmatihi",
+          "translationEn": "and brought the sight-giving day through His mercy.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكَسَانِي ضِيَاءَهُ وَآتَانِي نِعْمَتَهُ",
+          "transliteration": "wa kasani diya'ahu wa atani ni`matahu",
+          "translationEn": "He has clothed me in its brightness and given me its favor.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اللَّهُمَّ فَكَمَا أَبْقَيْتَنِي لَهُ فَ أَبْقِنِي لأَمْثَالِهِ",
+          "transliteration": "allahumma fakama abqaytani lahu fa-abqini li-amthalihi",
+          "translationEn": "O Allah, just as You have spared me for this day, so also spare me for its likes,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَصَلِّ عَلَىٰ ٱلنَّبِيِّ مُحَمَّدٍ وَآلِهِ",
+          "transliteration": "wa salli `ala alnnabiyyi muhammadin wa alihi",
+          "translationEn": "bless the Prophet Muhammad and his Household,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ تَفْجَعْنِي فِيهِ وَفِي غَيْرِهِ",
+          "transliteration": "wa la tafja`ni fihi wa fi ghayrihi",
+          "translationEn": "torment me not in it and in other",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مِنَ ٱللَّيَالِي وَٱلأَيَّامِ",
+          "transliteration": "min allayali wal-ayyami",
+          "translationEn": "nights and days",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "بِٱرْتِكَابِ ٱلْمَحَارِمِ",
+          "transliteration": "birtikabi almaharimi",
+          "translationEn": "by my commitment of unlawful acts",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱكْتِسَابِ ٱلْمَآثِمِ",
+          "transliteration": "waktisabi alma'athimi",
+          "translationEn": "and clothing myself in sins;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱرْزُقْنِي خَيْرَهُ",
+          "transliteration": "warzuqni khayrahu",
+          "translationEn": "provide me with its good,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَخَيْرَ مَا فِيهِ",
+          "transliteration": "wa khayra ma fihi",
+          "translationEn": "the good of all within it,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَخَيْرَ مَا بَعْدَهُ",
+          "transliteration": "wa khayra ma ba`dahu",
+          "translationEn": "and the good of everything after it;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱصْرِفْ عَنِّي شَرَّهُ",
+          "transliteration": "wasrif `anni sharrahu",
+          "translationEn": "and turn away from me its evil,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَشَرَّ مَا فِيهِ",
+          "transliteration": "wa sharra ma fihi",
+          "translationEn": "the evil of all within it,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَشَرَّ مَا بَعْدَهُ",
+          "transliteration": "wa sharra ma ba`dahu",
+          "translationEn": "and the evil of everything after it!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي بِذِمَّةِ ٱلإِسْلامِ أَتَوَسَّلُ إِلَيْكَ",
+          "transliteration": "allahumma inni bidhimmati al-islami atawassalu ilayka",
+          "translationEn": "O Allah, by the protective compact of Islam, I seek mediation with You!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَبِحُرْمَةِ ٱلْقُرآنِ أَعْتَمِدُ عَلَيْكَ",
+          "transliteration": "wabihurmati alqur'ani a`tamidu `alayka",
+          "translationEn": "By the inviolability of the Qur'an, I rely upon You!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَبِمُحَمَّدٍ ٱلْمُصْطَفَىٰ",
+          "transliteration": "wa bimuhammadin almustafa",
+          "translationEn": "By Muhammad the chosen,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "صَلَّىٰ ٱللَّهُ عَلَيْه وَآلِهِ",
+          "transliteration": "salla allahu `alayhi wa alihi",
+          "translationEn": "Allah bless him and his Household,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "أَسْتَشْفِعُ لَدَيْكَ",
+          "transliteration": "astashfi`u ladayka",
+          "translationEn": "I seek intercession with You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَٱعْرِفِ ٱللَّهُمَّ ذِمَّتِي",
+          "transliteration": "fa`rif allahumma dhimmati",
+          "translationEn": "So, recognize my protective compact",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلَّتِي رَجَوْتُ بِهَا قَضَاءَ حَاجَتِي",
+          "transliteration": "allati rajawtu biha qada'a hajati",
+          "translationEn": "by which I hope my need will be granted,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا أَرْحَمَ ٱلرَّاحِمِينَ",
+          "transliteration": "ya arhama arrahimina",
+          "translationEn": "O Most Merciful of all those who show mercy!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ ٱقْضِ لِي فِي ٱلْخَمِيسِ خَمْساً",
+          "transliteration": "allahumma iqdi li fi alkhamisi khamsan",
+          "translationEn": "O Allah, decree for me on Thursday five things,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لاَ يَتَّسِعُ لَهَا إِلاَّ كَرَمُكَ",
+          "transliteration": "la yattasi`u laha illa karamuka",
+          "translationEn": "which none embraces but Your generosity",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ يُطِيقُهَا إِلاَّ نِعَمُكَ",
+          "transliteration": "wa la yutiquha illa ni`amuka",
+          "translationEn": "and none supports but Your favors:",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سَلامَةً أَقْوَىٰ بِهَا عَلَىٰ طَاعَتِكَ",
+          "transliteration": "salamatan aqwa biha `ala ta`atika",
+          "translationEn": "health through which I may have the strength to obey You,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعِبَادَةً أَسْتَحِقُّ بِهَا جَزِيلَ مَثُوبَتِكَ",
+          "transliteration": "wa `ibadatan astahiqqu biha jazila mathubatika",
+          "translationEn": "worship by which I may deserve Your plentiful reward,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَسَعَةً فِي ٱلْحَالِ مِنَ ٱلرِّزْقِ ٱلْحَلالِ",
+          "transliteration": "wa sa`atan fi alhali min alrrizqi alhalali",
+          "translationEn": "plenty in my state through lawful provision,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ أَنْ تُؤْمِنَنِي فِي مَوَاقِفِ ٱلْخَوْفِ بِأَمْنِكَ",
+          "transliteration": "wa an tu'minani fi mawaqifi alkhawfi bi-amnika",
+          "translationEn": "and that You make me secure in the places of fear through Your security,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَتَجْعَلَنِي مِنْ طَوَارِقِ ٱلْهُمُومِ وَٱلْغُمُومِ فِي حِصْنِكَ",
+          "transliteration": "wa taj`alani min tawariqi alhumumi walghumumi fi hisnika",
+          "translationEn": "and place me in Your fortress against the striking of worries and sorrows!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِهِ",
+          "transliteration": "salli ‘ala muhammadin wa alihi",
+          "translationEn": "Bless Muhammad and his Household,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱجْعَلْ تَوَسُّلِي بِهِ شَافِعاً",
+          "transliteration": "waj`al tawassuli bihi shafi`an",
+          "translationEn": "and make my seeking his mediation as an intercessor give profit",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَوْمَ ٱلْقِيَامَةِ نَافِعاً",
+          "transliteration": "yawma alqiyamati nafi`an",
+          "translationEn": "on the Day of Resurrection!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "إِنَّكَ أَنْتَ أَرْحَمُ ٱلرَّاحِمِينَ",
+          "transliteration": "innaka anta arhamu arrahimina",
+          "translationEn": "Surely, You are the Most Merciful of all those who show mercy!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

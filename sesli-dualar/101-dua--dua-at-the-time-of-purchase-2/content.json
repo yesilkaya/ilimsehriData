@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--dua-at-the-time-of-purchase-2",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "A reliable tradition from Imam Ja'far-e-Sadiq (a.s.) states that whenever one wants to buy something one should recite the following Dua thrice:",
+  "imam": "Imam Jafar Sadiq (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-58499a9d2856",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "rizik"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua at the time of purchase (2)",
+      "lines": [
+        {
+          "arabic": "يَا حَيُّ يَا قَيُّوْمُ يَا دَآئِمُ يَا رَءُوْفُ يَا رَحِيْمُ أَسْأَلُكَ بِعِزَّتِكَ وَ قُدْرَتِكَ وَ مَا أَحَاطَ بِهٖ عِلْمُكَ أَنْ تَقْسِمَ لِي مِنَ التِّجَارَةِ الْيَوْمَ أَعْظَمَهَا رِزْقاً وَ أَوْسَعَهَا فَضْلًا وَ خَيْرَهَا عَاقِبَةً فَإِنَّهٗ لَا خَيْرَ فِيْمَا لَا عَاقِبَةَ لَهٗ.",
+          "transliteration": "Yaa hayyo yaa qayyoomo yaa daaa-emo yaa ra-oofo yaa raheemo as-aloka be-izzateka wa qudrateka wa maa ahaata behi 'ilmoka an taqsema lee menat tejaaratil yawma a'zamahaa rizqan wa aw-sa'ahaa fazlan wa khayrahaa 'aaqebatan fa-innahu laa khayra feemaa laa 'aaqebata lahu.",
+          "translationEn": "O the Ever-living the Self subsisting; the Eternal the Generous the Merciful, I bind Thee and by thy dignity, Thy might and all those thing which are in thy knowledge and beg Thee to increase my prosperity and respect and make my end good through today's trade, as those things whose end is not good are never good.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "id": "sahifa-baqariya-section-2",
+  "title": "Tahmid - Allahumma laka al-Hamd bi-Mahamidik (Sahifa Baqariya : Dua 5)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-2.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-a7dd0086ccf6",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "sukur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Tahmid - Allahumma laka al-Hamd bi-Mahamidik (Sahifa Baqariya : Dua 5)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ لَكَ الْحَمْدُ بِمَحَامِدِكَ كُلِّهَا",
+          "transliteration": "Allāhumma laka al‑ḥamdu bi‑maḥāmidika kullihā",
+          "translationEn": "O Allah, to You belongs all praise — with all Your forms of praise.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "عَلَى جَمِيعِ نِعَمِكَ كُلِّهَا",
+          "transliteration": "ʿAlā jamīʿi niʿamika kullihā",
+          "translationEn": "For all Your blessings — entirely.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "حَتَّى يَنْتَهِيَ الْحَمْدُ إِلَى مَا تُحِبُّ رَبَّنَا وَتَرْضَىٰ",
+          "transliteration": "Ḥattā yantahī al‑ḥamdu ilā mā tuḥibbu rabbanā wa tarḍā",
+          "translationEn": "Until praise reaches that which You love, our Lord, and are pleased with.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ خَيْرَ مَا أَرْجُو",
+          "transliteration": "Allāhumma innī asʾaluka khayra mā arjū",
+          "translationEn": "O Allah, I ask You for the good of what I hope for.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَخَيْرَ مَا لَا أَرْجُو",
+          "transliteration": "Wa khayra mā lā arjū",
+          "translationEn": "And the good of what I do not hope for.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَعُوذُ بِكَ مِنْ شَرِّ مَا أَحْذَرُ",
+          "transliteration": "Wa aʿūdhu bika min sharri mā aḥdhar",
+          "translationEn": "And I seek refuge in You from the evil of what I fear.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمِنْ شَرِّ مَا لَا أَحْذَرُ",
+          "transliteration": "Wa min sharri mā lā aḥdhar",
+          "translationEn": "And from the evil of what I do not fear.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Tahmid - Hamdan Kathiran Tayyiban Mubarakan Fih (Sahifa Baqariya : Dua 6)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ لَكَ الْحَمْدُ كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ",
+          "transliteration": "Allāhumma laka al‑ḥamdu kathīran ṭayyiban mubārakan fīh",
+          "translationEn": "O Allah, to You belongs abundant praise, pure and blessed within it.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "كَمَا يَنْبَغِي لَكَ أَنْ تُحْمَدَ",
+          "transliteration": "Kamā yanbaghī laka an tuḥmad",
+          "translationEn": "As is fitting that You be praised.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكَمَا يَنْبَغِي لِكَرَمِ وَجْهِكَ وَعِزِّ جَلَالِكَ",
+          "transliteration": "Wa kamā yanbaghī li‑karami wajhika wa ʿizzi jalālik",
+          "translationEn": "And as is befitting the nobility of Your Face and the might of Your Majesty.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Praise upon Saving a Soul from the Fire (Sahifa Baqariya : Dua 7)",
+      "lines": [
+        {
+          "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَنْجَى بِي الْيَوْمَ نَسَمَةً مِنَ النَّارِ",
+          "transliteration": "Al‑ḥamdu lillāhi alladhī anjā bī al‑yawma nasamatan mina an‑nār",
+          "translationEn": "All praise belongs to Allah — who has saved through me today a soul from the Fire.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Praise of Divine Omnipotence (Ayat al-Kursi framing) (Sahifa Baqariya : Dua 8)",
+      "lines": [
+        {
+          "arabic": "الْحَمْدُ لِلَّهِ مُحَيِّثِ الْحَيْثِ، وَمُكَيِّفِ الْكَيْفِ، وَمُؤَيِّنِ الْأَيْنِ",
+          "transliteration": "Al‑ḥamdu lillāhi muḥayyithi al‑ḥayth, wa mukayyifi al‑kayf, wa muʾayyini al‑ayn",
+          "translationEn": "All praise belongs to Allah — the One who determines the “where,” defines the “how,” and assigns the “place.”",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "الْحَمْدُ لِلَّهِ الَّذِي لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ",
+          "transliteration": "Al‑ḥamdu lillāhi alladhī lā taʾkhudhuhu sinatun wa lā nawm",
+          "translationEn": "All praise belongs to Allah — the One whom neither drowsiness overtakes nor sleep.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ",
+          "transliteration": "Lahu mā fī as‑samāwāti wa mā fī al‑arḍ",
+          "translationEn": "To Him belongs whatever is in the heavens and whatever is on the earth.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ",
+          "transliteration": "Man dhā alladhī yashfaʿu ʿindahu illā bi‑idhnih",
+          "translationEn": "Who is it that can intercede with Him except by His permission?",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ",
+          "transliteration": "Yaʿlamu mā bayna aydīhim wa mā khalfahum",
+          "translationEn": "He knows what is before them and what is behind them.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ",
+          "transliteration": "Wa lā yuḥīṭūna bi‑shayʾin min ʿilmihi illā bi‑mā shāʾ",
+          "translationEn": "They do not encompass anything of His knowledge except what He wills.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ",
+          "transliteration": "Wasiʿa kursiyyuhu as‑samāwāti wa al‑arḍ",
+          "translationEn": "His Kursī extends over the heavens and the earth.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَا يَؤُودُهُ حِفْظُهُمَا",
+          "transliteration": "Wa lā yaʾūduhu ḥifẓuhumā",
+          "translationEn": "Preserving them does not burden Him.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+          "transliteration": "Wa huwa al‑ʿaliyyu al‑ʿaẓīm",
+          "translationEn": "And He is the Most High, the Magnificent.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Tahmid, Isti'anah, and Istighfar (Sahifa Baqariya : Dua 9)",
+      "lines": [
+        {
+          "arabic": "الْحَمْدُ لِلَّهِ نَحْمَدُهُ، وَنَسْتَعِينُهُ، وَنَسْتَغْفِرُهُ، وَنَعُوذُ بِهِ مِنْ شُرُورِ ...",
+          "transliteration": "Al‑ḥamdu lillāh, naḥmaduhu, wa nastaʿīnuhu, wa nastaghfiruhu, wa naʿūdhu bihi min shurūr ...",
+          "translationEn": "All praise belongs to Allah — we praise Him, seek His help, seek His forgiveness, and seek refuge in Him from the evils …",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

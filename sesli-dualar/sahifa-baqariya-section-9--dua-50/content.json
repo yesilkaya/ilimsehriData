@@ -1,0 +1,60 @@
+{
+  "id": "sahifa-baqariya-section-9--dua-50",
+  "title": "Supplication in Constriction and Helplessness (Sahifa Baqariya : Dua 50)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-9.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-7047dacd3044",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Supplication in Constriction and Helplessness (Sahifa Baqariya : Dua 50)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ حَاجَةً قَدْ ضَاقَتْ بِهَا صُدُورِي",
+          "transliteration": "Allāhumma innī asʾaluka ḥājah qad ḍāqat bihā ṣudūrī",
+          "translationEn": "O Allah, I ask You for a need — my chest has become constricted because of it.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَقَلَّتْ فِيهَا حِيلَتِي وَضَعُفَتْ عَنْهَا قُوَّتِي",
+          "transliteration": "Wa qallat fīhā ḥīlatī wa ḍaʿufat ʿanhā quwwatī",
+          "translationEn": "My means regarding it have diminished, and my strength concerning it has weakened.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَاقْضِهَا لِي يَا رَبَّ الْعَالَمِينَ",
+          "transliteration": "Faqḍihā lī yā Rabba al‑ʿālamīn",
+          "translationEn": "So fulfill it for me, O Lord of all worlds.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

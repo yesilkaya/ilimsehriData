@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--dua-for-getting-a-child-2",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "The following Quranic verses are very effective for Barren woman. It is recommended to write them with saffron and rose water on the skin of deer and tied in the neck of the barren women; she will be pregnant Insha Allah:",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-71a663507b83",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "evlat"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for getting a child (2)",
+      "lines": [
+        {
+          "arabic": "وَلَوْ اَنَّ قُرْاٰنًا سُيِّرَتْ بِهِ الْجِبَالُ اَوْ قُطِّعَتْ بِهِ الْاَرْضُ اَوْ كُلِّمَ بِهِ الْمُوْتٰى، بَلْ لِلّٰهِ الْاَمْرُ جَمِيْعًا.",
+          "transliteration": "Wa law anna qur-aanan suyyerat behil jebaalo aw qutte'at behil arzo aw kullema behil mawtaa, bal lillaahil amro jamee'an.",
+          "translationEn": "In the name of Allah the Most Beneficent the merciful. And (even) if there were a Qur'an by which the mountains were made to move, or the earth cloven as under with it or the dead made to speak thereby, the Command is wholly God's.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

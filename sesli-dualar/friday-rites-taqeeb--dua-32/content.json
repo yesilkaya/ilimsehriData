@@ -1,0 +1,278 @@
+{
+  "id": "friday-rites-taqeeb--dua-32",
+  "title": "Cuma dua ve ziyaretleri",
+  "category": "dua",
+  "description": "Reported from Imam al-Sadiq (peace be upon him) who said: If you wish to please Muhammad and the Household of Muhammad (peace be upon them all) you may say the following invocation:",
+  "imam": "Imam Jafar Sadiq (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/friday-rites-taqeeb.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/arafasalwat.mp3",
+    "reciter": "arafasalwat"
+  },
+  "reciter": "arafasalwat",
+  "version": "1-5eb5304569f9",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 178521,
+  "purposes": [],
+  "recommendedDays": [
+    "friday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Friday Dua by Imam Sadiq (as) - after Asr salaat",
+      "lines": [
+        {
+          "arabic": "اَللَّهُمَّ يَا أَجْوَدَ مَنْ أَعْطَىٰ",
+          "transliteration": "allahumma ya ajwada man a`ta",
+          "translationEn": "O Allah, O He Who is the most magnanimous of all those who may grant!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَيَا خَيْرَ مَنْ سُئِلَ",
+          "transliteration": "wa ya khayra man su'ila",
+          "translationEn": "O He Who is the best of all those who are asked!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَيَا أَرْحَمَ مَنِ ٱسْتُرْحِمَ",
+          "transliteration": "wa ya arhama man isturhima",
+          "translationEn": "O He Who is the most Merciful of all those whose mercy may be sought!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِهِ فِي ٱلأَوَّلِينَ",
+          "transliteration": "allahumma salli `ala muhammadin wa alihi fi al-awwalina",
+          "translationEn": "O Allah, send blessings to Muhammad and his Household among the foremost generations,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَصَلِّ عَلَىٰ مُحَمَّدٍ وَآلِهِ فِي ٱلآخِرِينَ",
+          "transliteration": "wa salli `ala muhammadin wa alihi fi al-akhirina",
+          "translationEn": "send blessings to Muhammad and his Household among the last generations,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَصَلِّ عَلَىٰ مُحَمَّدٍ وَآلِهِ فِي ٱلْمَلأِ ٱلأَعْلَىٰ",
+          "transliteration": "wa salli `ala muhammadin wa alihi fi almala'i al-a`la",
+          "translationEn": "send blessings to Muhammad and his Household among the Highest Chiefs,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَصَلِّ عَلَىٰ مُحَمَّدٍ وَآلِهِ فِي ٱلْمُرْسَلِينَ",
+          "transliteration": "wa salli `ala muhammadin wa alihi fi almursalina",
+          "translationEn": "and send blessings to Muhammad and his Household among the Messengers.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ أَعْطِ مُحَمَّداً وَآلَهُ",
+          "transliteration": "allahumma a`ti muhammadan wa alahu",
+          "translationEn": "O Allah, (please) grant Muhammad and his Household",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلْوَسِيلَةَ وَٱلْفَضِيلَةَ",
+          "transliteration": "alwasilata walfadilata",
+          "translationEn": "the right of mediation, preference,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلشَّرَفَ وَٱلرِّفْعَةَ",
+          "transliteration": "walshsharafa walrrif`ata",
+          "translationEn": "honor, loftiness,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱلدَّرَجَةَ ٱلْكَبيرَةَ",
+          "transliteration": "walddarajata alkabirata",
+          "translationEn": "and the grand rank.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي آمَنْتُ بِمُحَمَّدٍ",
+          "transliteration": "allahumma inni amantu bimuhammadin",
+          "translationEn": "O Allah, I believed in Muhammad,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "صَلَّىٰ ٱللَّهُ عَلَيْهِ وَآلِهِ وَلَمْ أَرَهُ",
+          "transliteration": "salla allahu `alayhi wa alihi wa lam arahu",
+          "translationEn": "may Allah’s blessings be upon him and his Household, while I have not seen him;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَلاَ تَحْرِمْنِي فِي ٱلْقِيَامَةِ رُؤْيَتَهُ",
+          "transliteration": "fala tahrimni fi alqiyamati ru'yatahu",
+          "translationEn": "so, do not deprive me of seeing him on the Resurrection Day,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱرْزُقْنِي صُحْبَتَهُ",
+          "transliteration": "warzuqni suhbatahu",
+          "translationEn": "confer upon me with the favor of accompanying him,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَتَوَفَّنِي عَلَىٰ مِلَّتِهِ",
+          "transliteration": "wa tawaffani `ala millatihi",
+          "translationEn": "cause me to die while I follow his creed,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱسْقِنِي مِنْ حَوْضِهِ",
+          "transliteration": "wasqini min hawdihi",
+          "translationEn": "and allow me to drink from his Pool",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَشْرَباً رَوِيّاً",
+          "transliteration": "mashraban rawiyyan",
+          "translationEn": "a drink that is quenching,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سَائِغاً هَنِيئاً",
+          "transliteration": "sa'ighan hani'an",
+          "translationEn": "palatable, and pleasant,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لاَ أَظْمَأُ بَعْدَهُ أَبَداً",
+          "transliteration": "la azma'u ba`dahu abadan",
+          "translationEn": "after which I will never be thirsty.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَديرٌ",
+          "transliteration": "innaka `ala kulli shay'in qadirun",
+          "translationEn": "Verily, You have power over all things.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي آمَنْتُ بِمُحَمَّدٍ",
+          "transliteration": "allahumma inni amantu bimuhammadin",
+          "translationEn": "O Allah, I believe in Muhammad,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "صَلَّىٰ ٱللَّهُ عَلَيْهِ وَآلِهِ وَلَمْ أَرَهُ",
+          "transliteration": "salla allahu `alayhi wa alihi wa lam arahu",
+          "translationEn": "may Allah’s blessings be upon him and his Household, while I have not seen him;",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَعَرَِّفْنِي فِي ٱلْجِنَانِ وَجْهَهُ",
+          "transliteration": "fa`arrifni fi aljinani wajhahu",
+          "translationEn": "so, (please) show me his face in the gardens of Paradise.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللَّهُمَّ بَلِّغْ مُحَمَّداً",
+          "transliteration": "allahumma balligh muhammadan",
+          "translationEn": "O Allah, convey to Muhammad,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "صَلَّىٰ ٱللَّهُ عَلَيْهِ وَآلِهِ",
+          "transliteration": "salla allahu `alayhi wa alihi",
+          "translationEn": "may Allah’s blessings be upon him and his Household,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مِنِّي تَحِيَّةً كَثيرَةً وَسَلاَماً",
+          "transliteration": "minni tahiyyatan kathiratan wa salaman",
+          "translationEn": "many greetings and compliments from me.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

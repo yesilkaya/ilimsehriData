@@ -1,0 +1,108 @@
+{
+  "id": "sahifa-baqariya-section-5--dua-19",
+  "title": "Seeking Creation's Contentment & Allah's Due Right (Sahifa Baqariya : Dua 19)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-5.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-1f75c2c9aa2f",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "bagislanma",
+    "hacet"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Seeking Creation's Contentment & Allah's Due Right (Sahifa Baqariya : Dua 19)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ هَبْ لِي حَقَّكَ، وَارْضَ عَنِّي خَلْقَكَ",
+          "transliteration": "Allāhumma hab lī ḥaqqak, wa arḍa ʿannī khalqak",
+          "translationEn": "O Allah, grant me Your due right, and make Your creation pleased with me.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَاغْفِرْ لِي مَا لَا يَضُرُّكَ",
+          "transliteration": "Waghfir lī mā lā yaḍurruk",
+          "translationEn": "Forgive me that which does not harm You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعَافِنِي مِمَّا لَا يَنْفَعُكَ",
+          "transliteration": "Wa ʿāfinī mimmā lā yanfaʿuk",
+          "translationEn": "And grant me well‑being from that which does not benefit You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَإِنَّ شِفَائِي لَا يَضُرُّكَ، وَعَذَابِي لَا يَنْفَعُكَ",
+          "transliteration": "Fa‑inna shifāʾī lā yaḍurruk, wa ʿadhābī lā yanfaʿuk",
+          "translationEn": "For my healing does not harm You, and my punishment does not benefit You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَإِنَّكَ تُعْطِي مَنْ يَسْأَلُكَ",
+          "transliteration": "Fa‑innaka tuʿṭī man yasʾaluk",
+          "translationEn": "Indeed, You give to the one who asks You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَتَغْضَبُ عَلَى مَنْ لَا يَسْأَلُكَ",
+          "transliteration": "Wa taghḍabu ʿalā man lā yasʾaluk",
+          "translationEn": "And You become displeased with the one who does not ask You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَنْ يَفْعَلَ ذٰلِكَ أَحَدٌ غَيْرُكَ",
+          "transliteration": "Wa lan yafʿala dhālika aḥadun ghayruk",
+          "translationEn": "And no one does that besides You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَكَ وَبِحَمْدِكَ",
+          "transliteration": "Subḥānaka wa bi‑ḥamdik",
+          "translationEn": "Glory be to You, and praise is Yours.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

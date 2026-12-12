@@ -1,0 +1,161 @@
+{
+  "id": "friday-rites-taqeeb--dua-9",
+  "title": "Cuma dua ve ziyaretleri",
+  "category": "dua",
+  "description": "",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/friday-rites-taqeeb.json",
+    "timing": null,
+    "audio": "https://mp3.duas.org/tamadtufri.mp3",
+    "reciter": "tamadtufri"
+  },
+  "reciter": "tamadtufri",
+  "version": "1-1b23788d645b",
+  "hasTiming": false,
+  "hasAudio": true,
+  "durationMs": 113659,
+  "purposes": [],
+  "recommendedDays": [
+    "friday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Friday Dua After Salaat-ul Fajr (Shaykh al-Tusi)",
+      "lines": [
+        {
+          "arabic": "اَللَّهُمَّ إِنِّي تَعَمَّدْتُ إِلَيْكَ بِحَاجَتِي",
+          "transliteration": "allahumma inni ta`ammadtu ilayka bihajati",
+          "translationEn": "O Allah, I am resorting to You with my needs,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَ أَنْزَلْتُ إِلَيْكَ ٱلْيَوْمَ فَقْرِي",
+          "transliteration": "wa anzaltu ilayka alyawma faqri",
+          "translationEn": "and I am putting in Your presence my poverty,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَفَاقَتِي وَمَسْكَنَتِي",
+          "transliteration": "wa faqati wa maskanati",
+          "translationEn": "my indigence, and my deprivation.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَأَنَا لِمَغْفِرَتِكَ أَرْجىٰ مِنِّي لِعَمَلِي",
+          "transliteration": "fa-ana limaghfiratika arja minni li`amali",
+          "translationEn": "Verily, I hope for Your forgiveness more than I rely on my deeds.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَمَغْفِرَتُكَ وَرَحْمَتُكَ أَوْسَعُ مِنْ ذُنُوبِي",
+          "transliteration": "wa lamaghfiratuka wa rahmatuka awsa`u min dhunubi",
+          "translationEn": "Indeed, Your forgiveness and Your mercy are more inclusive than my sins are.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَتَوَلَّ قَضَاءَ كُلِّ حَاجَةٍ لِي بِقُدْرَتِكَ عَلَيْهَا",
+          "transliteration": "fatawalla qada'a kulli hajatin li biqudratika `alayha",
+          "translationEn": "So, (please) embark on settling all my needs out of Your power over them,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَتَيسِيرِ ذٰلِكَ عَلَيْكَ",
+          "transliteration": "wa taysiri dhalika `alayka",
+          "translationEn": "out of the easiness for You to do that,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلِفَقْرِي إِلَيْكَ",
+          "transliteration": "wa lifaqri ilayka",
+          "translationEn": "and out of my urgent need for that.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فَإنِّي لَمْ أُصِبْ خَيْراً قَطُّ إِلاَّ مِنَكَ",
+          "transliteration": "fa'inni lam usib khayran qattu illa minka",
+          "translationEn": "Verily, I have not gained any good thing save from You",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَمْ يَصْرِفْ عَنِّي سُوءاً قَطُّ أَحَدٌ سِوَاكَ",
+          "transliteration": "wa lam yasrif `anni su'an qattu ahadun siwaka",
+          "translationEn": "and none could ever repel evil from me save You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَسْتُ أَرْجُو لآِخِرَتِي وَدُنْيَايَ",
+          "transliteration": "wa lastu arju li-akhirati wa dunyaya wa",
+          "translationEn": "I hope for none to stand for me in my affairs of this world and the Next World",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلاَ لِيَوْمِ فَقْرِي",
+          "transliteration": "la liyawmi faqri",
+          "translationEn": "and on the day of my poverty,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَوْمَ يُفْرِدُنِي ٱلنَاسُ فِي حُفْرَتِي",
+          "transliteration": "yawma yufriduni alnnasu fi hufrati",
+          "translationEn": "when people will leave me alone in my hole (i.e. grave)",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأُفْضي إِلَيْكَ بِذَنْبِي سِوَاكَ",
+          "transliteration": "wa ufdi ilayka bidhanbi siwaka",
+          "translationEn": "and I will then confess of my sins before You, except You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

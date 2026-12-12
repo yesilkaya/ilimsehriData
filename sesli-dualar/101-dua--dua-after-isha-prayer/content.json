@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--dua-after-isha-prayer",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "Imam Mohammed Baqir (a.s.) Says: Whoever recited this Dua after Isha prayer will be safe from the evil of thief throughout that night and the (next) day.",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-13db6c7bc42f",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "korunma"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua after Isha Prayer",
+      "lines": [
+        {
+          "arabic": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ. أَعُوْذُ بِعِزَّةِ اللَّهِ وَ أَعُوْذُ بِقُدْرَةِ اللَّهِ وَ أَعُوْذُ بِمَغْفِرَةِ اللَّهِ وَ أَعُوْذُ بِرَحْمَةِ اللَّهِ وَ أَعُوْذُ بِسُلْطَانِ اللَّهِ الَّذِيْ هُوَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ وَ أَعُوْذُ بِكَرَمِ اللَّهِ وَ أَعُوْذُ بِجَمْعِ اللَّهِ مِنْ شَرِّ كُلِّ جَبَّارٍ عَنِيْدٍ وَ شَيْطَانٍ مَرِيْدٍ وَ كُلِّ مُغْتَالٍ وَ سَارِقٍ وَ عَارِضٍ وَ مِنْ شَرِّ السَّامَّةِ وَ الْهَامَّةِ وَ الْعَامَّةِ وَ مِنْ شَرِّ كُلِّ دَابَّةٍ صَغِيرَةٍ أَوْ كَبِيرَةٍ بِلَيْلٍ أَوْ نَهَارٍ وَ مِنْ شَرِّ فُسَّاقِ الْعَرَبِ وَ الْعَجَمِ وَ فُجَّارِهِمْ وَ مِنْ شَرِّ فَسَقَةِ الْجِنِّ وَ الْإِنْسِ وَ مِنْ شَرِّ كُـلِّ دَابَّةٍ اَنْتَ آخِذٌ بِناصِيَتِها إِنَّ رَبِّي عَلى صِراطٍ مُسْتَقِيمٍ",
+          "transliteration": "Bismillaahir rahmaanir raheem. A-o'ozo be-i'zzatil laahe wa a-o'ozo be-qudratil laahe wa a-o'zo be-maghferatil laahe wa a-o'zo be-rahmatil laahe wa a-o'ozo be-sultaanil laahil lazee howa a'laa kulle shay'in qadeer wa a-o'ozo be-karamil laahe wa a-o'ozo be-jam-i'l laahe min sharre kulle jabbaarin a'needin wa shaytaanin mareedin wa kulle mughtaalin wa saareqin wa a'arezin wa min sharris saam-mate wal-haam-mate wal-a'ammate wa min sharre kulle daab-batin sagheeratin aw kabeeratin be-laylin aw nahaarin wa min sharre fussaaqil a'arabe wal a'jame wa fujjaarehim wa min sharre fasaqatil jinnne wal-inse wa min sharre kulle daabbatin anta aakhezun be-naaseyatehaa inna rabbee a'laa seraatim mustaqeem.",
+          "translationEn": "In the name of Allah the Beneficent, the Merciful I seek protection with the Honour of Allah; I seek protection with the Might of Allah; I seek Protection with the forgiveness of Allah I seek protection with the mercy of Allah I Seek Protection with the Authority of Allah who is All Powerful over everything. I seek protection with the Grace of Allah and I Seek protection with All-Prevalent Allah from the evil of every insolent tyrant and the despised Devil. Every Killer, thief and every one approaching (to harm); and from the evil of poisonous (animals). Vermin's and those causing injury; and from the evil of every animal, small or big, by night and by day; and from the evil of the transgressor of Arabs and non-Arabs; and of loose-conduct from among them; and from the evil of the transgressors from among the genii and men: and from the evil of every animal Thou takes by its fore-lock; indeed my Lord is on the right path.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

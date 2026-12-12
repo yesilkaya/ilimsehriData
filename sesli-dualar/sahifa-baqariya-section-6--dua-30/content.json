@@ -1,0 +1,63 @@
+{
+  "id": "sahifa-baqariya-section-6--dua-30",
+  "title": "Dua for Closeness, Rank, and Sincerity (Sahifa Baqariya : Dua 30)",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-6.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-340eb19db70d",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "hacet",
+    "huzur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for Closeness, Rank, and Sincerity (Sahifa Baqariya : Dua 30)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ اجْعَلْنِي مِنْ أَحَبِّ عِبَادِكَ إِلَيْكَ",
+          "transliteration": "Allāhumma ijʿalnī min aḥabbi ʿibādika ilayk",
+          "translationEn": "O Allah, make me among the most beloved of Your servants to You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَقْرَبِهِمْ مَنْزِلَةً لَدَيْكَ",
+          "transliteration": "Wa aqrabihim manzilah ladayk",
+          "translationEn": "And the nearest of them in rank to You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَخْلَصِهِمْ فِي طَاعَتِكَ",
+          "transliteration": "Wa akhlaṣihim fī ṭāʿatik",
+          "translationEn": "And the most sincere of them in obedience to You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

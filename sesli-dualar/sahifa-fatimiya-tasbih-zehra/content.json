@@ -1,0 +1,69 @@
+{
+  "id": "sahifa-fatimiya-tasbih-zehra",
+  "title": "Tasbih of Sayeda Fatima (sa) after every Salaat",
+  "category": "dua",
+  "description": "It is recommended to remain seated facing the Qiblah in the state of Wudhu (ablution), immediately following the completion of an obligatory (wajib) prayer, before changing your posture or speaking. It is highly recommended to use prayer beads made from the earth of Karbala (Turbah / clay of Imam Husayn), or alternatively, your fingers. Recite with presence of mind, focus, and without unnecessary interruption between the counts.",
+  "imam": "Lady Fatima Zahra (sa)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-fatimiya-tasbih-zehra.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-c192c5cba40b",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-fatimiyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Tasbih of Sayeda Fatima (sa) after every Salaat",
+      "lines": [
+        {
+          "arabic": "اللهُ أَكْبَرُ 34x",
+          "transliteration": "Allahu Akbar x34",
+          "translationEn": "Allah is the Greatest",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "الْحَمْدُ لِلَّهِ 33x",
+          "transliteration": "Al-hamdu lillah x33",
+          "translationEn": "All praise belongs to Allah",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَ اللهِ 33x",
+          "transliteration": "Subhan Allah x33",
+          "translationEn": "Glory be to Allah",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "لَا إِلٰهَ إِلَّا اللهُ 1x",
+          "transliteration": "La ilaha illal-lah x1",
+          "translationEn": "There is no deity except Allah",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

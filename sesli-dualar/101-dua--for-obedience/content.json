@@ -1,0 +1,45 @@
+{
+  "id": "101-dua--for-obedience",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "The following Dua should be recited 7 times after each Wajib prayer and at the time of reciting this Dua one should keep in mind the disobedient child. It is well experienced and effective.",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-5ab8e63db6d0",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "evlat",
+    "ahlak"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For Obedience",
+      "lines": [
+        {
+          "arabic": "رَبِّ ...اَصْلِحْ لِىْ فِىْ ذُرِّيَّتِىْ، اِنِّىْ تُبْتُ اِلَيْكَ وَ اِنِّىْ مِنَ الْمُسْلِمِيْنَ",
+          "transliteration": "Rabbe ' ashleh lee fee zurriyyatee, innee tubto elayka wa innee menal muslemeen.",
+          "translationEn": "O Lord\" do good unto me in respect of my offspring: Verily 1 turn unto Thee (repentant), and verily I am one of the Muslims.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

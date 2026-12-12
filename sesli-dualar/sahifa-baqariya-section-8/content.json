@@ -1,0 +1,207 @@
+{
+  "id": "sahifa-baqariya-section-8",
+  "title": "Section Part",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-8.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-40fd08c4af90",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Dua for Expansive Halal Sustenance (Rizq) (Sahifa Baqariya : Dua 39)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ ارْزُقْنِي رِزْقًا وَاسِعًا حَلَالًا طَيِّبًا",
+          "transliteration": "Allāhumma urzuqnī rizqan wāsiʿan ḥalālan ṭayyiban",
+          "translationEn": "O Allah, provide me with an expansive, lawful, and pure sustenance.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مِنْ غَيْرِ كَدٍّ وَلَا تَعَبٍ وَلَا نَصَبٍ",
+          "transliteration": "Min ghayri kaddin wa lā taʿab wa lā naṣab",
+          "translationEn": "Without hardship, without fatigue, and without strain.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَا سُؤَالٍ مِنَ الْخَلْقِ",
+          "transliteration": "Wa lā suʾālin mina al‑khalq",
+          "translationEn": "And without asking from creation.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+          "transliteration": "Innaka ʿalā kulli shayʾin qadīr",
+          "translationEn": "Indeed, You have power over all things.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Dua for Sufficiency and Sustenance Unawares (Sahifa Baqariya : Dua 40)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ اكْفِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ",
+          "transliteration": "Allāhumma ikfinī bi‑faḍlika ʿamman siwāk",
+          "translationEn": "O Allah, suffice me through Your bounty from all besides You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَارْزُقْنِي مِنْ حَيْثُ لَا أَحْتَسِبُ",
+          "transliteration": "Wa urzuqnī min ḥaythu lā aḥtasib",
+          "translationEn": "And provide for me from where I do not expect.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Dua for Barakah and Contentment in Provision (Sahifa Baqariya : Dua 41)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ بَارِكْ لِي فِي رِزْقِي",
+          "transliteration": "Allāhumma bārik lī fī rizqī",
+          "translationEn": "O Allah, place blessing in my sustenance.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَاقْنِعْنِي بِمَا رَزَقْتَنِي",
+          "transliteration": "Wa aqniʿnī bimā razaqtanī",
+          "translationEn": "And make me content with what You have provided me.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَا تَفْتِنِّنِي بِمَا زَوَيْتَ عَنِّي",
+          "transliteration": "Wa lā taftinnī bimā zawayta ʿannī",
+          "translationEn": "And do not test me through what You have withheld from me.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Seeking Refuge from Poverty, Need, and Injustice (Sahifa Baqariya : Dua 42)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْفَقْرِ وَالْفَاقَةِ وَالذُّلِّ",
+          "transliteration": "Allāhumma innī aʿūdhu bika mina al‑faqr wa al‑fāqah wa adh‑dhull",
+          "translationEn": "O Allah, I seek refuge in You from poverty, need, and humiliation.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَعُوذُ بِكَ أَنْ أَظْلِمَ أَوْ أُظْلَمَ",
+          "transliteration": "Wa aʿūdhu bika an aẓlima aw uẓlam",
+          "translationEn": "And I seek refuge in You from wronging others or being wronged.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Dua for the Provision of the Family of Muhammad (Sahifa Baqariya : Dua 43)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ اجْعَلْ رِزْقَ آلِ مُحَمَّدٍ قُوتًا",
+          "transliteration": "Allāhumma ijʿal rizqa āli Muḥammad qūtan",
+          "translationEn": "O Allah, make the sustenance of the family of Muḥammad sufficient provision.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Supplication for Pure Sustenance and Beneficial Knowledge (Sahifa Baqariya : Dua 44)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ رِزْقًا طَيِّبًا",
+          "transliteration": "Allāhumma innī asʾaluka rizqan ṭayyiban",
+          "translationEn": "O Allah, I ask You for pure sustenance.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعِلْمًا نَافِعًا",
+          "transliteration": "Wa ʿilman nāfiʿan",
+          "translationEn": "And beneficial knowledge.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعَمَلًا مُتَقَبَّلًا",
+          "transliteration": "Wa ʿamalan mutaqabbalan",
+          "translationEn": "And accepted action.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Dua Against Making the World the Greatest Concern (Sahifa Baqariya : Dua 45)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ لَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا …",
+          "transliteration": "Allāhumma lā tajʿal ad‑dunyā akbara hamminā …",
+          "translationEn": "O Allah, do not make the world our greatest concern …",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "sahifa-baqariya-section-5--dua-22",
+  "title": "Supplication of Prophet Adam for Forgiveness (Sahifa Baqariya : Dua 22)",
+  "category": "dua",
+  "description": "— It was said to him: “You are forgiven, O Ādam.” Then he said: “and for my offspring after me.” It was said: Whoever among them confesses as you did will be forgiven.",
+  "imam": "Prophet Adam (as), Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-5.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-7ceb4dfa0383",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "bagislanma",
+    "hacet"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Supplication of Prophet Adam for Forgiveness (Sahifa Baqariya : Dua 22)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنَّ لِكُلِّ عَامِلٍ أَجْرًا، وَإِنِّي قَدْ عَمِلْتُ",
+          "transliteration": "Allāhumma inna li‑kulli ʿāmilin ajrā, wa‑innī qad ʿamiltu",
+          "translationEn": "O Allah, indeed for every doer there is a reward, and I have acted.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَللّٰهُمَّ اغْفِرْ لِي ذَنْبِي",
+          "transliteration": "Allāhumma ighfir lī dhanbī",
+          "translationEn": "O Allah, forgive my sin.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلِذُرِّيَّتِي مِنْ بَعْدِي",
+          "transliteration": "Wa li‑dhurriyyatī min baʿdī",
+          "translationEn": "And for my progeny after me.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

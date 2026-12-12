@@ -1,0 +1,45 @@
+{
+  "id": "101-dua--to-be-recited-at-the-time-of-death",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "It is stated from the Holy Prophet (s.a.w.a.) that he visited one of his Ansars at the time when he was in the throws of death and asked him what was he undergoing. The Ansar stated that he was pleading God for kindness and was afraid of his sins. Then the Holy Prophet (s.a.w.a.) stated that if a person is undergoing these feeling at the time of death, then it is definite that God will reward his hopes and save him from those things which he afraid of. In another tradition is it is stated that t",
+  "imam": "Prophet Muhammad (saw)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-6e07dd9a6cc1",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "bagislanma",
+    "vefat"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "To be recited at the Time of Death (1)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ اغْفِرْ لِيَ الْكَثِيْرَ مِنْ مَعَاصِيْكَ وَ اقْبَلْ مِنِّي الْيَسِيْرَ مِنْ طَاعَتِكَ.",
+          "transliteration": "Allaahummagh fir leyal kaseera min ma'seeka waqbal minnil yaseera min taa'ateka.",
+          "translationEn": "In the name of Allah the Beneficent the Merciful O Allah! Pardon my sins which are many, accept my prayers which are very little.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

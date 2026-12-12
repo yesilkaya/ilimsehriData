@@ -1,0 +1,44 @@
+{
+  "id": "101-dua--for-love-wife-and-husband",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "The Dua is recommended to be recited on some sweet and the same should be eaten by both the persons particularly wife and husband for one week. There will be great affection and love between them InshaAllah.",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-5935a17462a3",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "evlilik"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For love (Wife & Husband) (1)",
+      "lines": [
+        {
+          "arabic": "اِنِّىْٓ اَحْبَبْتُ حُبَّ الْخَيْرِ عَنْ ذِكْرِ رَبِّىْ، حَتّٰى تَوَارَتْ بِالْحِجَابِ",
+          "transliteration": "Innee ahbabto hubbal khayre 'an zikre rabbee, hattaa tawaarat bil-hejaabe.",
+          "translationEn": "Verily I have loved the good things besides the remembrance of my Lord. Until got hidden in the veil (of the darkness of the Night).",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "101-dua--for-sawab-forgiveness-protection-from-great-sins-and-sawab-for-reciting-12-qurans",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "Mohammad Kulaini (a.r.) and Ibne Babviya (a.r.) have through reliable sources reported Imam Ja'far-e-Sadiq (a.s.) as saying that he who recites this Dua ten times a every day will be granted the reward equal to that of forty-five thousand good actions, forty-five thousand of his sins will be expunged from his rank in paradise will be raised by forty-five thousand degrees and this Dua will serve as an invincible fortress for him against mischievous and wicked rulers. The recitation of this Dua wi",
+  "imam": "Imam Jafar Sadiq (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-3f8cca4d89ae",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "bagislanma",
+    "korunma",
+    "ahiret"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "For Sawab, Forgiveness, Protection from Great Sins and Sawab for reciting 12 Qurans",
+      "lines": [
+        {
+          "arabic": "اَشْهَدُ اَنْ لاَ اِلٰهَ اِلاَّ اللهُ وَحْدَهُ لاَ شَرِيْكَ لَهٗ اِلٰهًا وَاحِدًا اَحَدًا صَمَدًا لَمْ يَتَّخِذْ صَاحِبَةً وَ لاَ وَلَدًا.",
+          "transliteration": "Ash-hado an laa elaaha illal laaho wahdahu laa shareeka lahu elaahan waahedan ahadan samadan lam yattakhiz saahebatan wa laa waladan.",
+          "translationEn": "I bear witness that there is no deity but Allah He is alone and without any partner. He is (the only) Deity Single, Peerless and Independent. He neither took a wife nor begot any child.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

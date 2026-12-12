@@ -1,0 +1,277 @@
+{
+  "id": "sahifa-baqariya-section-6",
+  "title": "Section Part",
+  "category": "dua",
+  "description": "",
+  "imam": "Imam Muhammad Baqir (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-6.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-b0c4a159e9c1",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "hacet",
+    "huzur"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": "sahifa-bakiriyye",
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Makarim al-Akhlaq - Ya Hashiya al-Izzi Qulub (Sahifa Baqariya : Dua 25)",
+      "lines": [
+        {
+          "arabic": "يَا حَاشِيَ الْعِزِّ قُلُوبَ أَهْلِ التَّقْوَى، وَيَا مُتَوَلِّيَهُمْ بِحُسْنِ سَرَائِرِهِمْ …",
+          "transliteration": "Yā ḥāshiya al‑ʿizzi qulūba ahl at‑taqwā, wa yā mutawallīyahum bi‑ḥusni sarāʾirihim …",
+          "translationEn": "O One who encompasses with might the hearts of the people of taqwā, O One who takes charge of them through the goodness of their inner states …",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Makarim al-Akhlaq - Adornment of the Righteous (Sahifa Baqariya : Dua 26)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ زَيِّنِّي بِزِينَةِ الصَّالِحِينَ",
+          "transliteration": "Allāhumma zayyinnī bi‑zīnat aṣ‑ṣāliḥīn",
+          "translationEn": "O Allah, adorn me with the adornment of the righteous.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَلْبِسْنِي زِينَةَ الْمُتَّقِينَ",
+          "transliteration": "Wa albisnī zīnata al‑muttaqīn",
+          "translationEn": "And clothe me with the adornment of the God‑conscious.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "فِي بَسْطِ الْعَدْلِ وَكَظْمِ الْغَيْظِ وَإِطْفَاءِ النَّائِرَةِ",
+          "transliteration": "Fī basṭ al‑ʿadli wa kaẓmi al‑ghayẓ wa iṭfāʾ an‑nāʾirah",
+          "translationEn": "In spreading justice, restraining anger, and extinguishing hostility.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَضَمِّ أَهْلِ الْفُرْقَةِ وَإِصْلَاحِ ذَاتِ الْبَيْنِ",
+          "transliteration": "Wa ḍammi ahl al‑furqah wa iṣlāḥi dhāti al‑bayn",
+          "translationEn": "And uniting the people of division and reconciling between those at odds.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَإِفْشَاءِ الْعَارِفَةِ وَسَتْرِ الْعَائِبَةِ",
+          "transliteration": "Wa ifshāʾ al‑ʿārifah wa satri al‑ʿāʾibah",
+          "translationEn": "And spreading goodness and concealing faults.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلِينِ الْعَرِيكَةِ وَخَفْضِ الْجَنَاحِ",
+          "transliteration": "Wa līni al‑ʿarīkah wa khafḍ al‑janāḥ",
+          "translationEn": "And gentleness of disposition and humility.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَحُسْنِ السِّيرَةِ وَسُكُونِ الرِّيحِ",
+          "transliteration": "Wa ḥusni as‑sīrah wa sukūni ar‑rīḥ",
+          "translationEn": "And excellence in conduct and calmness of temperament.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَطِيبِ الْمُخَالَقَةِ وَالسَّبْقِ إِلَى الْفَضِيلَةِ",
+          "transliteration": "Wa ṭībi al‑mukhālaqah wa as‑sabqi ilā al‑faḍīlah",
+          "translationEn": "And goodness in interaction and hastening toward virtue.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Dua for Righteous Inner and Outward State (Sahifa Baqariya : Dua 27)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ اجْعَلْ سَرِيرَتِي خَيْرًا مِنْ عَلَانِيَتِي",
+          "transliteration": "Allāhumma ijʿal sarīratī khayran min ʿalāniyatī",
+          "translationEn": "O Allah, make my inner state better than my outward state.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَاجْعَلْ عَلَانِيَتِي صَالِحَةً",
+          "transliteration": "Wa ijʿal ʿalāniyatī ṣāliḥah",
+          "translationEn": "And make my outward state righteous.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَاجْعَلْنِي مِنَ الَّذِينَ إِذَا أُعْطُوا شَكَرُوا",
+          "transliteration": "Wa ijʿalnī mina alladhīna idhā uʿṭū shakarū",
+          "translationEn": "And make me among those who, when given, are grateful.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَإِذَا ابْتُلُوا صَبَرُوا",
+          "transliteration": "Wa idhā ubtulū ṣabarū",
+          "translationEn": "And when tested, are patient.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَإِذَا أَذْنَبُوا اسْتَغْفَرُوا",
+          "transliteration": "Wa idhā adhnabū istaghfarū",
+          "translationEn": "And when they sin, seek forgiveness.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Seeking Refuge from Insatiable Soul and Non-Beneficial Knowledge (Sahifa Baqariya : Dua 28)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ نَفْسٍ لَا تَشْبَعُ",
+          "transliteration": "Allāhumma innī aʿūdhu bika min nafsin lā tashbaʿ",
+          "translationEn": "O Allah, I seek refuge in You from a soul that is not satisfied.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمِنْ قَلْبٍ لَا يَخْشَعُ",
+          "transliteration": "Wa min qalbin lā yakhshaʿ",
+          "translationEn": "And from a heart that does not humble itself.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمِنْ عِلْمٍ لَا يَنْفَعُ",
+          "transliteration": "Wa min ʿilmin lā yanfaʿ",
+          "translationEn": "And from knowledge that does not benefit.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَمِنْ دُعَاءٍ لَا يُسْمَعُ",
+          "transliteration": "Wa min duʿāʾin lā yusmaʿ",
+          "translationEn": "And from a supplication that is not heard.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Dua Against Disappointment and Self-Reliance (Sahifa Baqariya : Dua 29)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ لَا تَرُدَّنِي خَائِبًا",
+          "transliteration": "Allāhumma lā taruddannī khāʾiban",
+          "translationEn": "O Allah, do not return me disappointed.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَا تُخَيِّبْ رَجَائِي",
+          "transliteration": "Wa lā tukhayyib rajāʾī",
+          "translationEn": "And do not frustrate my hope.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ أَبَدًا",
+          "transliteration": "Wa lā takilnī ilā nafsī ṭarfata ʿaynin abadan",
+          "translationEn": "And do not entrust me to myself even for the blink of an eye — ever.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Dua for Closeness, Rank, and Sincerity (Sahifa Baqariya : Dua 30)",
+      "lines": [
+        {
+          "arabic": "اَللّٰهُمَّ اجْعَلْنِي مِنْ أَحَبِّ عِبَادِكَ إِلَيْكَ",
+          "transliteration": "Allāhumma ijʿalnī min aḥabbi ʿibādika ilayk",
+          "translationEn": "O Allah, make me among the most beloved of Your servants to You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَقْرَبِهِمْ مَنْزِلَةً لَدَيْكَ",
+          "transliteration": "Wa aqrabihim manzilah ladayk",
+          "translationEn": "And the nearest of them in rank to You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَخْلَصِهِمْ فِي طَاعَتِكَ",
+          "transliteration": "Wa akhlaṣihim fī ṭāʿatik",
+          "translationEn": "And the most sincere of them in obedience to You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "id": "friday-rites-taqeeb--dua-15",
+  "title": "Cuma dua ve ziyaretleri",
+  "category": "dua",
+  "description": "Among the recommended acts on Fridays is that one may say the following prayer at midday as is narrated by Muhammad ibn Muslim on the authority of Imam Ja`far al-Sadiq (peace be upon him). Yet, the following form of the supplication has been quoted from Shaykh al-Tusi’s famous book entitled Misbah al-Mutahajjid: Shaykh al-Saduq has narrated that Imam Ja`far al-Sadiq (peace be upon him) said to recite Surah al-Jumu`ah (No. 62) and Surah al-Munafiqun (No. 63) in the Dhuhr (noon) Prayer on Fridays ",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/friday-rites-taqeeb.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-72728087eea6",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [],
+  "recommendedDays": [
+    "friday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Friday - close to Jumah / Dhuhr",
+      "lines": [
+        {
+          "arabic": "لاَ إِلٰهَ إِلاَّ ٱللَّهُ",
+          "transliteration": "la ilaha illa allahu",
+          "translationEn": "There is no god save Allah.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱللَّهُ اكْبَرُ",
+          "transliteration": "wallahu akbaru",
+          "translationEn": "Allah is the Most Great.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَسُبْحَانَ ٱللَّهِ",
+          "transliteration": "wa subhana allahi",
+          "translationEn": "Glory be to Allah.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "اَلْحَمْدُ للهِ الَّذي لَمْ يَتَّخِذْ وَلَداً",
+          "transliteration": "alhamdu lillahi alladhi lam yattakhidh waladan",
+          "translationEn": "All praise be to Allah Who has not taken to Himself a son",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَمْ يَكُنْ لَهُ شَرِيكٌ فِي ٱلْمُلْكِ",
+          "transliteration": "wa lam yakun lahu sharikun fi almulki",
+          "translationEn": "nor has He had any partner in sovereignty",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَلَمْ يَكُنْ لَهُ وَلِيٌّ مِنَ ٱلذُّلِّ",
+          "transliteration": "wa lam yakun lahu waliyyun mina aldhdhulli",
+          "translationEn": "nor does He need any to protect Him from humiliation,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَكَبِّرْهُ تَكْبِيـراً",
+          "transliteration": "wa kabbirhu takbiran",
+          "translationEn": "and magnify Him for His greatness and glory.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا سَابِغَ ٱلنِّعَمِ",
+          "transliteration": "ya sabigha alnni`ami",
+          "translationEn": "O Conferrer of boon amply!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا دَافِعَ ٱلنِّقَمِ",
+          "transliteration": "ya dafi`a alnniqami",
+          "translationEn": "O Repeller of troubles!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا بَارِئَ ٱلنَّسَمِ",
+          "transliteration": "ya bari'a alnnasami",
+          "translationEn": "O Maker of souls!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا عَلِيَّ ٱلْهِمَمِ",
+          "transliteration": "ya `aliyya alhimami",
+          "translationEn": "O Sublime in determinations!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا مُغْشِيَ ٱلظُّلَمِ",
+          "transliteration": "ya mughshiya alzzulami",
+          "translationEn": "O Coverer [of daylight] with darkness!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا ذَا ٱلْجُودِ وَٱلْكَرَمِ",
+          "transliteration": "ya dhaljudi walkarami",
+          "translationEn": "O Lord of magnanimity and nobility!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا كَاشِفَ ٱلضُّرِّ وَٱلأَلَمِ",
+          "transliteration": "ya kashifa alddurri wal-alami",
+          "translationEn": "O Remover of harm and pains!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا مُؤْنِسَ ٱلْمُسْتَوْحِشِينَ فِي ٱلظُّلَمِ",
+          "transliteration": "ya mu'nisa almustawhishina fi alzzulami",
+          "translationEn": "O Entertainer of those lonely in darkness!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا عَالِماً لاَ يُعَلَّمُ",
+          "transliteration": "ya `aliman la yu`allamu",
+          "translationEn": "O All-knowing Who never needs teaching!",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+          "transliteration": "salli `ala muhammadin wa ali muhammadin",
+          "translationEn": "(Please) send blessings to Muhammad and the Household of Muhammad",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَٱفْعَلْ بِي مَا أَنْتَ أَهْلُهُ",
+          "transliteration": "waf`al bi ma anta ahluhu",
+          "translationEn": "and do to me all that which befits You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا مَنِ ٱسْمُهُ دَوَاءٌ",
+          "transliteration": "ya man ismuhu dawa'un",
+          "translationEn": "O He Whose Name is remedy,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَذِكْرُهُ شِفَاءٌ",
+          "transliteration": "wa dhikruhu shifa'un",
+          "translationEn": "the remembrance of Whom is cure,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَطَاعَتُهُ غَنَاءٌ",
+          "transliteration": "wa ta`atuhu ghana'un",
+          "translationEn": "and the obedience to Whom is sufficiency,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "إِرْحَمْ مَنْ رَاْسُ مَالِهِ ٱلرَّجَاءُ",
+          "transliteration": "irham man ra'su malihi alrraja'u",
+          "translationEn": "(please) have mercy upon him whose wealth is only hope [for You]",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَسِلاَحُهُ ٱلْبُكَاءُ",
+          "transliteration": "wa silahuhu albuka'u",
+          "translationEn": "and whose weapon is only weeping.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "سُبْحَانَكَ لاَ إِلٰهَ إِلاَّ أَنْتَ",
+          "transliteration": "subhanaka la ilaha illa anta",
+          "translationEn": "Glory be to You. There is no god save You.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا حَنَّانُ يَا مَنَّانُ",
+          "transliteration": "ya hannanu ya mannanu",
+          "translationEn": "O All-tender, O All-Bestower,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا بَدِيعَ ٱلسَّمَاوَاتِ وَٱلأَرْضِ",
+          "transliteration": "ya badi`a alssamawati wal-ardi",
+          "translationEn": "O Fashioner of the heavens and the earth,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "يَا ذَا ٱلْجَلاَلِ وَٱلإِكْرَامِ",
+          "transliteration": "ya dhaljalali wal-ikrami",
+          "translationEn": "O Lord of majesty and honor.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Continue Dua Segments",
+      "lines": [
+        {
+          "arabic": "اَللَّهُمَّ ٱجْعَلْ صَلاَتَكَ",
+          "transliteration": "allahumma ij`al salawatika",
+          "translationEn": "O Allah, (please do) let Your blessings",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَصَلاَةَ مَلاَئكَتِكَ وَرُسُلِكَ",
+          "transliteration": "wa salata mala'ikatika wa rusulika",
+          "translationEn": "and the blessings of Your angels and Messengers",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+          "transliteration": "`ala muhammadin wa ali muhammadin",
+          "translationEn": "be on Muhammad and the Household of Muhammad.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Continue Dua Segments",
+      "lines": [
+        {
+          "arabic": "اَللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ وَعَجِّلْ فَرَجَهُمْ",
+          "transliteration": "allahumma salli `ala muhammadin wa ali muhammadin wa `ajjil farajahum",
+          "translationEn": "O Allah, send blessings to Muhammad and the Household of Muhammad and hasten their Relief.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Continue Dua Segments",
+      "lines": [
+        {
+          "arabic": "اَللَّهُمَّ ٱجْعَلْنِي مِنْ أَهْلِ ٱلْجَنَّةِ",
+          "transliteration": "allahumma ij`alni min ahli aljannati",
+          "translationEn": "O Allah, include me with the inhabitants of Paradise",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "ٱلَّتِي حَشُوهَا ٱلْبَرَكَةُ",
+          "transliteration": "allati hashwuha albarakatu",
+          "translationEn": "whose stuffing is blessing",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَعُمَّارُهَا ٱلْمَلاَئِكَةُ",
+          "transliteration": "wa `ummaruha almala'ikatu",
+          "translationEn": "and whose constructors are the angels",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "مَعَ نَبِيِّنَا مُحَمَّدٍ",
+          "transliteration": "ma`a nabiyyina muhammadin",
+          "translationEn": "with our Prophet Muhammad,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "صَلَّىٰ اللَّهُ عَلَيْهِ وَآلِهِ",
+          "transliteration": "salla allahu `alayhi wa alihi",
+          "translationEn": "peace of Allah be upon him and his Household,",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        },
+        {
+          "arabic": "وَأَبِينَا* إِبْرَاهِيمَ عَلَيْهِ ٱلسَّلاَمُ",
+          "transliteration": "wa abina* ibrahima `alayhi alssalamu",
+          "translationEn": "and our* father Abraham, peace be upon him. <b>* Commenting on this supplication, Shaykh al-Tusi instructs that one who is not from the Holy Prophet’s offspring / Syed should say, “his father (abihi)” instead of “our father (abina).”</b>",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "101-dua--to-be-recited-by-40-momins-at-death-body-of-momin",
+  "title": "101 Kısa Ehlibeyt Duası",
+  "category": "dua",
+  "description": "A reliable tradition from Imam Ja'far-e-Sadiq (a.s.) states that if on the death of Momin's body other Momin's should assembled and recite Then God will answer, \"I have accepted your evidence and have forgiven all those sins of his which you were not aware of and of which I had knowledge.\"",
+  "imam": "Imam Jafar Sadiq (as)",
+  "source": {
+    "page": "https://www.duas.org/data_v2/101-dua.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-620f8469ba58",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "bagislanma",
+    "vefat"
+  ],
+  "recommendedDays": [],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "To be Recited by 40 Momins at Death Body of Momin",
+      "lines": [
+        {
+          "arabic": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ. اَللّٰهُمَّ إِنَّا لَا نَعْلَمُ مِنْهُ إِلَّا خَيْراً وَ أَنْتَ أَعْلَمُ بِهٖ مِنَّا.",
+          "transliteration": "Bismillaahir rahmaanir raheem. Allaahumma innaa laa na'lamo minho illaa khayraa wa anta a'lamo behi minnaa.",
+          "translationEn": "In the name of Allah the Beneficent the Merciful. O Allah! We are only aware of the good deeds of this dead body but you know much more about its acts and deeds.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "wednesday-rites-taqeeb--dua-121",
+  "title": "Çarşamba dua ve ziyaretleri",
+  "category": "dua",
+  "description": "Perform this ritual every Wednesday. From the proven supplications of Shaykh Mufid for seeking rizq / sustenance Recite the Quran Verse 42:19 of sustenance 7 seven times",
+  "imam": "",
+  "source": {
+    "page": "https://www.duas.org/data_v2/wednesday-rites-taqeeb.json",
+    "timing": null,
+    "audio": null,
+    "reciter": ""
+  },
+  "reciter": "",
+  "version": "1-422492854737",
+  "hasTiming": false,
+  "hasAudio": false,
+  "durationMs": 0,
+  "purposes": [
+    "rizik"
+  ],
+  "recommendedDays": [
+    "wednesday"
+  ],
+  "recommendedEvents": [],
+  "collectionId": null,
+  "meal": {
+    "matchedSections": 0,
+    "status": "missing"
+  },
+  "sections": [
+    {
+      "title": "Wednesday - Amaal for Rizq / sustenance",
+      "lines": [
+        {
+          "arabic": "اَللهُ لَطِيْفٌ بِعِبَادِهِ يَرْزُقُ مَنْ يَشَآءُ وَ هُوَ الْقَوِيُّ الْعَزِيْزُ.",
+          "transliteration": "Allaahu lat’eefum bi-i’baadihi yarzuqu mayn ya shaa-u wa huwal qaweeyul a’zeez.",
+          "translationEn": "Allah is Benignant to His servants; He gives sustenance to whom He pleases, and He is the Strong, the Mighty.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    },
+    {
+      "title": "Continue Dua Segments",
+      "lines": [
+        {
+          "arabic": "اَللَّهُمَّ اَدِمْ نِعْمَتَكَ وَ الْطُفْ بِنَا فِيْمَا قَدَّرْتَهُ.",
+          "transliteration": "Allaahumma adim ni’mataka walt’uf binaa feemaa qaddartah.",
+          "translationEn": "O Allah make permanent Your bounty and Your Grace for us in what You have ordained.",
+          "startMs": null,
+          "endMs": null,
+          "meal": null,
+          "mealStatus": "missing"
+        }
+      ]
+    }
+  ]
+}

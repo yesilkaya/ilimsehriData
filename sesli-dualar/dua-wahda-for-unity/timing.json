@@ -1,0 +1,19 @@
+{
+  "version": "1-2f765eb44700",
+  "unit": "ms",
+  "startsMs": [
+    7828,
+    19408,
+    31441,
+    35252,
+    44189,
+    55389,
+    61396,
+    69420,
+    75532
+  ],
+  "aligned": true,
+  "reason": "eşleşti",
+  "lineCount": 9,
+  "source": "https://www.duas.org/data_v2/dua-wahda-for-unity-timing.json"
+}
