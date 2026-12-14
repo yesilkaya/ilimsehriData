@@ -11,7 +11,7 @@
     "reciter": "sunday ziyarat fatima sa2"
   },
   "reciter": "sunday ziyarat fatima sa2",
-  "version": "1-1c9dd58f55e2",
+  "version": "1-1c9dd58f55e2-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 53892,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "اَلسَّلَامُ عَلَيْكِ يَا مُمْتَحَنَةُ،",

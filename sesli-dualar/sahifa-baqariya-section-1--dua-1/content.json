@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-1--dua-1",
-  "title": "Tasbih of Allah - Subhanal Khaliq (Sahifa Baqariya : Dua 1)",
+  "title": "Sahife-i Bakıriyye 1: Sübhânel Hâlık tesbihi",
   "category": "dua",
   "description": "",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-1.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-b47b91ca2f01",
+  "version": "1-b47b91ca2f01-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Tasbih of Allah - Subhanal Khaliq (Sahifa Baqariya : Dua 1)",
+      "title": "Sahife-i Bakıriyye 1: Sübhânel Hâlık tesbihi",
       "lines": [
         {
           "arabic": "سُبْحَانَ الْخَالِقِ الْبَارِئِ",

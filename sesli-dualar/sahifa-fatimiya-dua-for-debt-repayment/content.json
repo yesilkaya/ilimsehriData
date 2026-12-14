@@ -1,9 +1,9 @@
 {
   "id": "sahifa-fatimiya-dua-for-debt-repayment",
-  "title": "Duas of Sayeda Fatima (sa) for Debt Repayment",
+  "title": "Hz. Fatıma'nın borç duası",
   "category": "dua",
   "description": "",
-  "imam": "Lady Fatima Zahra (sa)",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-for-debt-repayment.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "fatima17"
   },
   "reciter": "fatima17",
-  "version": "1-8b9e7256d823",
+  "version": "1-8b9e7256d823-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 112398,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Duas of Sayeda Fatima (sa) for Debt Repayment",
+      "title": "Hz. Fatıma'nın borç duası",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ رَبَّ السَّمَاوَاتِ السَّبْعِ",

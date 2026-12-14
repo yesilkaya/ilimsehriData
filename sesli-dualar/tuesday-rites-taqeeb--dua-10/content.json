@@ -1,20 +1,20 @@
 {
   "id": "tuesday-rites-taqeeb--dua-10",
-  "title": "Salı dua ve ziyaretleri",
+  "title": "Salı tesbihi",
   "category": "dua",
   "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/tuesday-rites-taqeeb.json",
     "timing": null,
-    "audio": "https://mp3.duas.org/monday-tasbih.mp3",
+    "audio": null,
     "reciter": "monday tasbih"
   },
   "reciter": "monday tasbih",
-  "version": "1-00718c34580a",
+  "version": "1-00718c34580a-tr2",
   "hasTiming": false,
-  "hasAudio": true,
-  "durationMs": 206080,
+  "hasAudio": false,
+  "durationMs": 0,
   "purposes": [],
   "recommendedDays": [
     "tuesday"
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Tuesday Tasbih",
+      "title": "Salı tesbihi",
       "lines": [
         {
           "arabic": "سُبْحَانَ مَنْ هُوَ فِي عُلُوِّهِ دَانٍ",

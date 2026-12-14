@@ -1,6 +1,6 @@
 {
   "id": "friday-rites-taqeeb--dua-14",
-  "title": "Cuma dua ve ziyaretleri",
+  "title": "Cuma sığınma duası",
   "category": "dua",
   "description": "",
   "imam": "",
@@ -11,7 +11,7 @@
     "reciter": "friday isteaz"
   },
   "reciter": "friday isteaz",
-  "version": "1-abda56f26678",
+  "version": "1-abda56f26678-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 321776,
@@ -29,7 +29,7 @@
   },
   "sections": [
     {
-      "title": "Friday Dua - Seeking Protection",
+      "title": "Cuma sığınma duası",
       "lines": [
         {
           "arabic": "لَا حَوْلَ وَ لَا قُوَّةَ إِلَّا بِاللهِ الْعَلِيِّ الْعَظِيمِ",

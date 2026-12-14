@@ -1,9 +1,9 @@
 {
   "id": "101-dua--for-increase-of-sustenance",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Rızkın çoğalması için dua",
   "category": "dua",
-  "description": "Holy Prophet (s.a.w.a.) taught the following Dua for increasing sustenance to Ahle Saffah.",
-  "imam": "Prophet Muhammad (saw)",
+  "description": "",
+  "imam": "Hz. Muhammed (s.a.v)",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-0811f1b3e211",
+  "version": "1-0811f1b3e211-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "For increase of Sustenance",
+      "title": "Rızkın çoğalması için dua",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ رَبَّ السَّمَاوَاتِ السَّبْعِ وَ رَبَّ الْعَرْشِ الْعَظِيْمِ عَنَّا الدَّيْنَ وَ أَغْنِنَا مِنَ الْفَقْرِ.",

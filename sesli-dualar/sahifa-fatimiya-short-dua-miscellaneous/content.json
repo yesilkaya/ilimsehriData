@@ -1,9 +1,9 @@
 {
   "id": "sahifa-fatimiya-short-dua-miscellaneous",
-  "title": "Short Duas of Sayeda Fatima (sa) at different times and purposes",
+  "title": "Hz. Fatıma'nın kısa duaları",
   "category": "dua",
-  "description": "Her Du’a on the Day of Judgment to protect those who love her from the punishment Her Du’a in Mahshar (the gathering place) for the intercession of those who love her",
-  "imam": "Lady Fatima Zahra (sa)",
+  "description": "",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-fatimiya-short-dua-miscellaneous.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-9aff520762a0",
+  "version": "1-9aff520762a0-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Short Duas of Sayeda Fatima (sa) at different times and purposes",
+      "title": "Hz. Fatıma'nın kısa duaları",
       "lines": [
         {
           "arabic": "الهى وَ سَيِّدَى سَمَّيْتَنِي فَاطِمَةَ، وَ فَطَمْتَ بِي مَنْ تَوَلاني وَ تَوَلَّى ذُرِّيَّتِي مِنَ النَّارِ وَوَعْدُكَ الْحَقُّ، وَ أَنْتَ لَا تُخْلِفُ الميعاد",
@@ -41,7 +41,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "قَدْ أَتَمَّ نِعْمَتَهُ",
@@ -154,7 +154,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "يَا رَبَّ أَرِنِي الْحَسَنَ وَالْحُسَيْنَ يَا رَبِّ شیعتی يَا رَبِّ شِيعَةَ وُلْدى يَا رَبِّ شيعة شيعتي",
@@ -168,7 +168,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "يَا رَبِّ حَاجَتِي أَنْ تَغْفِرَ لِي وَ لِمَنْ نَصَرَ وُلْدى",
@@ -182,7 +182,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "إِلٰهِي وَ سَيِّدِي",
@@ -250,7 +250,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "أَنْتَ الْجَبَّارُ الْعَدْلُ",
@@ -282,7 +282,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "يَا رَبِّ هٰذَا قَمِيصُ وَلَدِي",
@@ -314,17 +314,8 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
-        {
-          "arabic": "Arabic",
-          "transliteration": "yaa 'adl",
-          "translationEn": "O the Just,",
-          "startMs": null,
-          "endMs": null,
-          "meal": null,
-          "mealStatus": "missing"
-        },
         {
           "arabic": "يَا عَدْلُ",
           "transliteration": "ihkum baynee wa bayna qaatili waladee",
@@ -391,7 +382,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "دُعَاؤُهَا فِي الْقِيَامَةِ لِعِرْفَانِ حَقِّهَا",
@@ -432,7 +423,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "إِلٰهِي",
@@ -464,7 +455,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَذْهَبَ عَنَّا الْحَزَنَ",
@@ -541,7 +532,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "إِلٰهِي وَ سَيِّدِي",
@@ -672,7 +663,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "أَعُوذُ بِاللَّهِ",
@@ -704,7 +695,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "قُلِ اللَّهُمَّ مَالِكَ الْمُلْكِ",
@@ -745,7 +736,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "يَا حَيُّ يَا قَيُّومُ",
@@ -804,7 +795,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "إِلَيْكَ رَبِّي، لَا إِلَى النَّارِ",
@@ -818,7 +809,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "إِلٰهِي وَ سَيِّدِي",
@@ -868,7 +859,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "يَا رَبِّ",
@@ -909,7 +900,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "يَا إِلٰهِي",
@@ -941,7 +932,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ",
@@ -1045,7 +1036,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "السَّلَامُ عَلَى جَبْرَائِيلَ",

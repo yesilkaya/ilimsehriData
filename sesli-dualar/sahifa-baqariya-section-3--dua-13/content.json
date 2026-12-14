@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-3--dua-13",
-  "title": "Tahlil - La Ilaha Illallah Wahdah (Sahifa Baqariya : Dua 13)",
+  "title": "Sahife-i Bakıriyye 13: tehlil",
   "category": "dua",
   "description": "",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-3.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-a6201a631c05",
+  "version": "1-a6201a631c05-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Tahlil - La Ilaha Illallah Wahdah (Sahifa Baqariya : Dua 13)",
+      "title": "Sahife-i Bakıriyye 13: tehlil",
       "lines": [
         {
           "arabic": "لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ، وَحْدَهُ، وَحْدَهُ",

@@ -1,8 +1,8 @@
 {
   "id": "101-dua--dua-for-getting-a-child-2",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Evlat duası (2)",
   "category": "dua",
-  "description": "The following Quranic verses are very effective for Barren woman. It is recommended to write them with saffron and rose water on the skin of deer and tied in the neck of the barren women; she will be pregnant Insha Allah:",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-71a663507b83",
+  "version": "1-71a663507b83-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua for getting a child (2)",
+      "title": "Evlat duası (2)",
       "lines": [
         {
           "arabic": "وَلَوْ اَنَّ قُرْاٰنًا سُيِّرَتْ بِهِ الْجِبَالُ اَوْ قُطِّعَتْ بِهِ الْاَرْضُ اَوْ كُلِّمَ بِهِ الْمُوْتٰى، بَلْ لِلّٰهِ الْاَمْرُ جَمِيْعًا.",

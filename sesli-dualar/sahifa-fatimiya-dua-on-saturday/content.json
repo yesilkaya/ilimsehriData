@@ -1,9 +1,9 @@
 {
   "id": "sahifa-fatimiya-dua-on-saturday",
-  "title": "Dua of Sayeda Fatima (sa) for Saturday",
+  "title": "Hz. Fatıma'nın cumartesi duası",
   "category": "dua",
   "description": "",
-  "imam": "Lady Fatima Zahra (sa)",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-on-saturday.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "fatima27"
   },
   "reciter": "fatima27",
-  "version": "1-eee0b9a27fb3",
+  "version": "1-eee0b9a27fb3-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 114842,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua of Sayeda Fatima (sa) for Saturday",
+      "title": "Hz. Fatıma'nın cumartesi duası",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ افْتَحْ لَنَا خَزَائِنَ رَحْمَتِكَ،",

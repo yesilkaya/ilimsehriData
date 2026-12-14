@@ -1,9 +1,9 @@
 {
   "id": "wednesday-rites-taqeeb--dua-5",
-  "title": "Çarşamba dua ve ziyaretleri",
+  "title": "İmam Kazım, İmam Rıza, İmam Cevad ve İmam Hadi ziyareti",
   "category": "ziyaret",
   "description": "",
-  "imam": "Imam Musa Kazim (as), Imam Ali Reza (as), Imam Muhammad Taqi (as), Imam Ali Naqi (as)",
+  "imam": "İmam Kazım (a.s), İmam Rıza (a.s), İmam Cevad (a.s), İmam Hadi (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/wednesday-rites-taqeeb.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "wednesday ziyarat"
   },
   "reciter": "wednesday ziyarat",
-  "version": "1-0f190029220e",
+  "version": "1-0f190029220e-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 126696,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Wednesday Ziyarat of Imam Musa Al Kazim (as) , Imam Ali Ridha (as) , Imam Mohammed Taqi (as) and Imam Ali Naqi(as)",
+      "title": "İmam Kazım, İmam Rıza, İmam Cevad ve İmam Hadi ziyareti",
       "lines": [
         {
           "arabic": "اَلسَّلاَمُ عَلَيْكُمْ يَا أَوْلِيَاءَ ٱللَّهِ",

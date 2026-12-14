@@ -1,9 +1,9 @@
 {
   "id": "sahifa-fatimiya-dua-after-zuhr",
-  "title": "Dua of Sayeda Fatima (sa) after Zuhr Salaat",
+  "title": "Hz. Fatıma'nın öğle namazından sonraki duası",
   "category": "dua",
   "description": "",
-  "imam": "Lady Fatima Zahra (sa)",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-after-zuhr.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "taqibat zuhr sahifa fatima sa"
   },
   "reciter": "taqibat zuhr sahifa fatima sa",
-  "version": "1-80285c0a0f33",
+  "version": "1-80285c0a0f33-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 721008,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Dua of Sayeda Fatima (sa) after Zuhr Salaat",
+      "title": "Hz. Fatıma'nın öğle namazından sonraki duası",
       "lines": [
         {
           "arabic": "سُبْحَانَ ذِيْ الْعِزِّ الشَّامِخِ الْمُنِيْفِ",

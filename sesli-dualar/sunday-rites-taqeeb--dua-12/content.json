@@ -1,9 +1,9 @@
 {
   "id": "sunday-rites-taqeeb--dua-12",
-  "title": "Pazar dua ve ziyaretleri",
+  "title": "Hz. Fatıma ziyareti",
   "category": "ziyaret",
   "description": "",
-  "imam": "Lady Fatima Zahra (sa)",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/sunday-rites-taqeeb.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "sunday ziyarat ladyfatima sa"
   },
   "reciter": "sunday ziyarat ladyfatima sa",
-  "version": "1-a206bbb82c52",
+  "version": "1-a206bbb82c52-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 63024,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Sunday: Ziyarat of Syeda Fatima (sa)",
+      "title": "Hz. Fatıma ziyareti",
       "lines": [
         {
           "arabic": "اَلسَّلاَمُ عَلَيْكِ يَا مُمْتَحَنَةُ",

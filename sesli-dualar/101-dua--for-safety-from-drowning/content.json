@@ -1,9 +1,9 @@
 {
   "id": "101-dua--for-safety-from-drowning",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Boğulmaktan korunma duası",
   "category": "dua",
-  "description": "Another tradition from Imam Ja'far-e-Sadiq (a.s.) asked one to recite the following prayer if one is afraid of drowning:",
-  "imam": "Imam Jafar Sadiq (as)",
+  "description": "",
+  "imam": "İmam Sadık (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-39ce2022f4d5",
+  "version": "1-39ce2022f4d5-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "For safety from drowning",
+      "title": "Boğulmaktan korunma duası",
       "lines": [
         {
           "arabic": "اِنَّ وَلِىِّىَ اللهُ الَّذِىْ نَزَّلَ الْكِتَابَ، وَ هُوَ يَتَوَلَّى الصَّالِحِيْنَ.",

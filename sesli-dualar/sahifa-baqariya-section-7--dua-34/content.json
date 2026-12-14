@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-7--dua-34",
-  "title": "Dua for Halal Sustenance and Independence (Sahifa Baqariya : Dua 34)",
+  "title": "Sahife-i Bakıriyye 34: helal rızık ve istiğna duası",
   "category": "dua",
   "description": "",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-7.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-fd3ade1c869c",
+  "version": "1-fd3ade1c869c-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Dua for Halal Sustenance and Independence (Sahifa Baqariya : Dua 34)",
+      "title": "Sahife-i Bakıriyye 34: helal rızık ve istiğna duası",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ",

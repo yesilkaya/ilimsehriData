@@ -3,7 +3,7 @@
   "title": "Eminullah Ziyareti",
   "category": "ziyaret",
   "description": "Eminullah ziyareti.",
-  "imam": "Imam Ali (as)",
+  "imam": "İmam Ali (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/ziyarat-ameenallah.json",
     "timing": "https://www.duas.org/data_v2/ziyarat-ameenallah-timing.json",
@@ -11,7 +11,7 @@
     "reciter": "Ziarat Aminullah bouahmed"
   },
   "reciter": "Ziarat Aminullah bouahmed",
-  "version": "1-edae7b435743",
+  "version": "1-edae7b435743-tr2",
   "hasTiming": true,
   "hasAudio": true,
   "durationMs": 284568,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Ziyarat Ameenallah",
+      "title": "Eminullah Ziyareti",
       "lines": [
         {
           "arabic": "اَلسَّلَامُ عَلَیْكَ یَا اَمِیْنَ اللّٰهِ فِیْ اَرْضِهٖ",
@@ -516,7 +516,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "اَنْتَ اِلٰهِیْ وَ سَیَّدِیْ وَ مَوْلَایَ",
@@ -602,7 +602,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "اَلسَّلَامُ عَلَيْكَ اَيُّهَا الْاِمَامُ وَ رَحْمَةُ اللهِ وَ بَرَكَاتُهٗ اَسْتَوْدِعُكَ اللهَ وَ عَلَيْكَ السَّلَامُ وَ رَحْمَةُ اللهِ وَ بَرَكَاتُہٗ.",

@@ -1,8 +1,8 @@
 {
   "id": "101-dua--dua-after-maghrib-prayer",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Akşam namazından sonra dua",
   "category": "dua",
-  "description": "The following Dua is recommended to be recited after Magrib Prayer:",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-1ede834fdc66",
+  "version": "1-1ede834fdc66-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Dua after Maghrib Prayer",
+      "title": "Akşam namazından sonra dua",
       "lines": [
         {
           "arabic": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ. اَللّٰهُمَّ اِنِّیْ اَسْاَلُكَ مُوجِبَاتِ رَحْمَتِكَ وَ عَزَائِمَ مَغْفِرَتِكَ وَ النَّجَاةَ مِنَ النَّارِ وَ مِنْ کُلِّ بَلِيَّةٍ وَ الْفَوْزَ بِالْجَنَّةِ وَ الرِّضْوَانَ فِیْ دَارِ السَّلاَمِ وَ جِوَارِ نَبِّيِّكَ مُحَمَّدٍ عَلَيْهِ وَآلِهِ السَّلاَمُ اَللّٰهُمَّ مَا بِنَا مِنْ نِعْمَةٍ فَمِنْكَ لآَ اِلٰهَ اِلاَّ اَنْتَ اَسْتَغْفِرُكَ وَ اَتُوْبُ اِلَيْكَ.",

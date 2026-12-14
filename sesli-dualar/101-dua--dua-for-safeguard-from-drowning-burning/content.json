@@ -1,9 +1,9 @@
 {
   "id": "101-dua--dua-for-safeguard-from-drowning-burning",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Boğulma ve yangından korunma duası",
   "category": "dua",
-  "description": "For safeguard from drowning/burning the following Dua been narrated by Hazrat Ali (a.s.) This should be recited off and on and particularly at the time of such danger.",
-  "imam": "Imam Ali (as)",
+  "description": "",
+  "imam": "İmam Ali (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-c4f96d4a9be6",
+  "version": "1-c4f96d4a9be6-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua for safeguard from Drowning / Burning",
+      "title": "Boğulma ve yangından korunma duası",
       "lines": [
         {
           "arabic": "اِنَّ وَلِىِّىَ اللهُ الَّذِىْ نَزَّلَ الْكِتَابَ، وَ هُوَ يَتَوَلَّى الصَّالِحِيْنَ. وَ مَا قَدَرُوْا اللهَ حَقَّ قَدْرِهٖ، وَ الْاَرْضُ جَمِيْعًا قَبْضَتُهٗ يَوْمَ الْقِيَامَةِ وَ السَّمٰوَاتُ مَطْوِيَّاتٌۢ بِيَمِيْنِهٖ، سُبْحَانَهٗ وَ تَعَالٰى عَمَّا يُشْرِكُوْنَ.",

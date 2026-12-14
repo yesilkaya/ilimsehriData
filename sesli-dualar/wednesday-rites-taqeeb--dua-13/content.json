@@ -1,6 +1,6 @@
 {
   "id": "wednesday-rites-taqeeb--dua-13",
-  "title": "Çarşamba dua ve ziyaretleri",
+  "title": "Çarşamba gecesi duası",
   "category": "dua",
   "description": "",
   "imam": "",
@@ -11,7 +11,7 @@
     "reciter": "wednesday night"
   },
   "reciter": "wednesday night",
-  "version": "1-0f81801ae158",
+  "version": "1-0f81801ae158-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 596040,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Wednesday Night Dua",
+      "title": "Çarşamba gecesi duası",
       "lines": [
         {
           "arabic": "‏ سُبْحَانَكَ رَبَّنَا وَ لَكَ الْحَمْدُ",

@@ -1,6 +1,6 @@
 {
   "id": "thursday-rites-taqeeb--dua-10",
-  "title": "Perşembe dua ve ziyaretleri",
+  "title": "Perşembe tesbihi",
   "category": "dua",
   "description": "",
   "imam": "",
@@ -11,7 +11,7 @@
     "reciter": "thursday tasbih"
   },
   "reciter": "thursday tasbih",
-  "version": "1-3317e9661e76",
+  "version": "1-3317e9661e76-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 375301,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Thursday Tasbih",
+      "title": "Perşembe tesbihi",
       "lines": [
         {
           "arabic": "سُبْحَانَكَ لَا إِلَهَ إِلَّا أَنْتَ الْوَاسِعُ الَّذِي لَا يَضِيقُ",

@@ -11,7 +11,7 @@
     "reciter": "dua wahda"
   },
   "reciter": "dua wahda",
-  "version": "1-2f765eb44700",
+  "version": "1-2f765eb44700-tr2",
   "hasTiming": true,
   "hasAudio": true,
   "durationMs": 85536,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Dua Wahda (for unity)",
+      "title": "Vahdet Duası",
       "lines": [
         {
           "arabic": "لَا إِلَهَ إِلَّا اللهُ إِلَهًا وَاحِدًا وَ نَحْنُ لَهُ مُسْلِمُونَ -",

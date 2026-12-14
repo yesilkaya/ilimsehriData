@@ -1,8 +1,8 @@
 {
   "id": "101-dua--for-release-from-prison",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Esaretten kurtulmak için dua",
   "category": "dua",
-  "description": "He who is in prison should repeatedly recite the following Dua Insha Allah he will gain his freedom.",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-f3c55421db16",
+  "version": "1-f3c55421db16-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "For release from Prison",
+      "title": "Esaretten kurtulmak için dua",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَ الْعَافِيَةَ وَ الْمُعَافَاةَ فِي الدُّنْيَا وَ الْآخِرَةِ",

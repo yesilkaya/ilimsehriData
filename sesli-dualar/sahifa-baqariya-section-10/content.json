@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-10",
-  "title": "Dua al-Istikharah (Seeking Divine Guidance) (Sahifa Baqariya : Dua 52)",
+  "title": "Sahife-i Bakıriyye 52: istihare duası",
   "category": "dua",
   "description": "",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-10.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-fa6779caee8a",
+  "version": "1-fa6779caee8a-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Dua al-Istikharah (Seeking Divine Guidance) (Sahifa Baqariya : Dua 52)",
+      "title": "Sahife-i Bakıriyye 52: istihare duası",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ",

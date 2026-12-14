@@ -1,8 +1,8 @@
 {
   "id": "101-dua--dua-for-banishing-the-effect-of-black-magic",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Büyünün etkisini gidermek için dua",
   "category": "dua",
-  "description": "The recitation of the following Dua is useful for complete removal of the effect, of black magic. It may also be recited for curing headache in which case the reciter should blow his breath on the forehead of the patient.",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-7ef617e9afa0",
+  "version": "1-7ef617e9afa0-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -28,7 +28,7 @@
   },
   "sections": [
     {
-      "title": "Dua for Banishing the Effect of Black Magic",
+      "title": "Büyünün etkisini gidermek için dua",
       "lines": [
         {
           "arabic": "اَعُوْذُ بِعِزَّةِ الله وَ قُدْرَةِ اللهِ وَ قُوَّةِ اللهِ وَ عَظَمَةِ اللهِ وَ بُرْهَانِ اللهِ وَ سُلْطَانِ اللهِ وَ كَنَفِ اللهِ وَ جَوَارِ اللهِ وَ اَمَانِ اللهِ وَ حِرْزِ اللهِ وَ صُنْعِ اللهِ وَ كِبْرِيَآءِ اللهِ وَ نَظَرِ اللهِ وَ بَهَآءِ اللهِ وَ جَلاَلِ اللهِ وَ كَمَالِ اللهِ وَ جَمَالِ اللهِ لَآ اِلٰهَ اِلاَّ اللهُ مُحَمَّدٌ رَّسُوْلُ اللهِ مِنْ شَرِّ مَا اَجِدُ.",

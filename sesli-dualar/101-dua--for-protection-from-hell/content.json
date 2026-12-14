@@ -1,9 +1,9 @@
 {
   "id": "101-dua--for-protection-from-hell",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Cehennemden korunma duası",
   "category": "dua",
-  "description": "Hazrat Imam Ja'far-e-Sadiq (a.s.) says Every day recite the following Dua seven time.",
-  "imam": "Imam Jafar Sadiq (as)",
+  "description": "",
+  "imam": "İmam Sadık (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-1cff766c2b48",
+  "version": "1-1cff766c2b48-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -28,7 +28,7 @@
   },
   "sections": [
     {
-      "title": "For protection from Hell",
+      "title": "Cehennemden korunma duası",
       "lines": [
         {
           "arabic": "أَسْأَلُ اللَّهَ الْجَنَّةَ وَ أَعُوذُ بِاللَّهِ مِنَ النَّارِ.",

@@ -1,6 +1,6 @@
 {
   "id": "friday-rites-taqeeb--dua-13",
-  "title": "Cuma dua ve ziyaretleri",
+  "title": "Cuma tesbihi",
   "category": "dua",
   "description": "",
   "imam": "",
@@ -11,7 +11,7 @@
     "reciter": "friday tasbih"
   },
   "reciter": "friday tasbih",
-  "version": "1-2943fb7d45d8",
+  "version": "1-2943fb7d45d8-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 210051,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Friday - Tasbih",
+      "title": "Cuma tesbihi",
       "lines": [
         {
           "arabic": "سُبْحَانَ مَنْ لَبِسَ الْعِزَّ وَ فَازَ بِهِ",

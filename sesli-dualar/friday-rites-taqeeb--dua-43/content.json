@@ -1,9 +1,9 @@
 {
   "id": "friday-rites-taqeeb--dua-43",
-  "title": "Cuma dua ve ziyaretleri",
+  "title": "İmam Mehdi ziyareti",
   "category": "ziyaret",
   "description": "",
-  "imam": "Imam Mahdi (atfs)",
+  "imam": "İmam Mehdi (a.f)",
   "source": {
     "page": "https://www.duas.org/data_v2/friday-rites-taqeeb.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "friday ziyarat imammahdi as"
   },
   "reciter": "friday ziyarat imammahdi as",
-  "version": "1-292e08fc811e",
+  "version": "1-292e08fc811e-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 185376,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Friday Ziyarat of 12th Imam (atfs)",
+      "title": "İmam Mehdi ziyareti",
       "lines": [
         {
           "arabic": "اَلسَّلاَمُ عَلَيْكَ يَا حُجَّةَ ٱللَّهِ فِي أَرْضِهِ",

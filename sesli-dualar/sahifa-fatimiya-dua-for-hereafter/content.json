@@ -1,9 +1,9 @@
 {
   "id": "sahifa-fatimiya-dua-for-hereafter",
-  "title": "Dua of Sayeda Fatima (sa) for the hereafter",
+  "title": "Hz. Fatıma'nın ahiret duası",
   "category": "dua",
-  "description": "Duaa for all Life & Akherah requirement",
-  "imam": "Lady Fatima Zahra (sa)",
+  "description": "",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-for-hereafter.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "fatima4"
   },
   "reciter": "fatima4",
-  "version": "1-3170a917ffb9",
+  "version": "1-3170a917ffb9-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 135980,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua of Sayeda Fatima (sa) for the hereafter",
+      "title": "Hz. Fatıma'nın ahiret duası",
       "lines": [
         {
           "arabic": "اَللَّهُمَّ قَنِّعْنِي بِمَا رَزَقْتَنِي",

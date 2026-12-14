@@ -1,20 +1,20 @@
 {
   "id": "sunday-rites-taqeeb--dua-10",
-  "title": "Pazar dua ve ziyaretleri",
+  "title": "Pazar tesbihi",
   "category": "dua",
   "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/sunday-rites-taqeeb.json",
     "timing": null,
-    "audio": "https://mp3.duas.org/saturday-tasbih.mp3",
+    "audio": null,
     "reciter": "saturday tasbih"
   },
   "reciter": "saturday tasbih",
-  "version": "1-3dd4464568ec",
+  "version": "1-3dd4464568ec-tr2",
   "hasTiming": false,
-  "hasAudio": true,
-  "durationMs": 178077,
+  "hasAudio": false,
+  "durationMs": 0,
   "purposes": [],
   "recommendedDays": [
     "saturday"
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Sunday Tasbih",
+      "title": "Pazar tesbihi",
       "lines": [
         {
           "arabic": "سُبْحَانَ مَنْ مَلَأَ الدَّهْرَ قُدْسُهُ",

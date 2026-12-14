@@ -1,9 +1,9 @@
 {
   "id": "sahifa-fatimiya-dua-for-sleep--dua-5",
-  "title": "Dua of Sayeda Fatima (sa) at bedtime",
+  "title": "Hz. Fatıma'nın yatmadan önceki duası",
   "category": "dua",
   "description": "",
-  "imam": "Lady Fatima Zahra (sa)",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-for-sleep.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-9d3a3f85d7d5",
+  "version": "1-9d3a3f85d7d5-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua of Sayeda Fatima (sa) at bedtime",
+      "title": "Hz. Fatıma'nın yatmadan önceki duası",
       "lines": [
         {
           "arabic": "اَلْحَمْدُ لِلّٰهِ، اللَّهُمَّ اِنِّى اُشْهِدُكَ فَاشْهِدُكَ فَاشْهَدُوا يَا مَنْ حَضَرَنى اَنَّهُمَا قَدْ آذَيَانى فِى حَيَاتِى وَ عِنْدَ مَوْتِى-",

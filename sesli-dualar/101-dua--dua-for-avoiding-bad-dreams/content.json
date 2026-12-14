@@ -1,9 +1,9 @@
 {
   "id": "101-dua--dua-for-avoiding-bad-dreams",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Kötü rüyadan korunma duası",
   "category": "dua",
-  "description": "In Kitab-e-Tibbul Aimma Hazrat Ali (a.s.) has stated that if a child cries a lot or a woman is afraid in her dreams or a person cannot sleep in the nights then the following ayat should be recited.",
-  "imam": "Imam Ali (as)",
+  "description": "",
+  "imam": "İmam Ali (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-a18a62d47c9f",
+  "version": "1-a18a62d47c9f-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua for avoiding bad dreams",
+      "title": "Kötü rüyadan korunma duası",
       "lines": [
         {
           "arabic": "فَضَرَبْنَا عَلٰى اٰذَانِهِمْ فِى الْكَهْفِ سِنِيْنَ عَدَدًا. ثُمَّ بَعَثْنَاهُمْ لِنَعْلَمَ اَىُّ الْحِزْبَيْنِ اَحْصٰى لِمَا لَبِثُوْآ اَمَدًا.",

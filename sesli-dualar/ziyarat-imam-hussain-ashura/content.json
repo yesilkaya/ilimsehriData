@@ -3,7 +3,7 @@
   "title": "Aşura Ziyareti",
   "category": "ziyaret",
   "description": "Aşura günü okunan İmam Hüseyin ziyareti.",
-  "imam": "Imam Hussain (as)",
+  "imam": "İmam Hüseyin (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/ziyarat-imam-hussain-ashura.json",
     "timing": "https://www.duas.org/data_v2/ziyarat-imam-hussain-ashura-timing.json",
@@ -11,7 +11,7 @@
     "reciter": "ziyarat ashura imam hussain"
   },
   "reciter": "ziyarat ashura imam hussain",
-  "version": "1-0ff952218c33",
+  "version": "1-0ff952218c33-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 730800,
@@ -29,7 +29,7 @@
   },
   "sections": [
     {
-      "title": "Ziyarat Ashura - Imam Hussain(as)",
+      "title": "Aşura Ziyareti",
       "lines": [
         {
           "arabic": "بِسْمِ اللهِ الرّحْمٰنِ الرّحِیْمِ",

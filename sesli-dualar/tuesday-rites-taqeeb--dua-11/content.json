@@ -1,20 +1,20 @@
 {
   "id": "tuesday-rites-taqeeb--dua-11",
-  "title": "Salı dua ve ziyaretleri",
+  "title": "Salı sığınma duası",
   "category": "dua",
   "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/tuesday-rites-taqeeb.json",
     "timing": null,
-    "audio": "https://mp3.duas.org/monday-isteaz.mp3",
+    "audio": null,
     "reciter": "monday isteaz"
   },
   "reciter": "monday isteaz",
-  "version": "1-4f6f642e467f",
+  "version": "1-4f6f642e467f-tr2",
   "hasTiming": false,
-  "hasAudio": true,
-  "durationMs": 117168,
+  "hasAudio": false,
+  "durationMs": 0,
   "purposes": [
     "korunma"
   ],
@@ -29,7 +29,7 @@
   },
   "sections": [
     {
-      "title": "Tuesday Dua to Seek Protection",
+      "title": "Salı sığınma duası",
       "lines": [
         {
           "arabic": "أُعِيذُ نَفْسِي بِاللهِ الْأَكْبَرِ رَبِّ السَّمَاوَاتِ الْقَائِمَاتِ بِلَا عَمْدٍ",

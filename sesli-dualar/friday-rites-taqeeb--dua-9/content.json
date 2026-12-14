@@ -1,6 +1,6 @@
 {
   "id": "friday-rites-taqeeb--dua-9",
-  "title": "Cuma dua ve ziyaretleri",
+  "title": "Cuma sabah namazından sonraki dua (Şeyh Tûsî)",
   "category": "dua",
   "description": "",
   "imam": "",
@@ -11,7 +11,7 @@
     "reciter": "tamadtufri"
   },
   "reciter": "tamadtufri",
-  "version": "1-1b23788d645b",
+  "version": "1-1b23788d645b-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 113659,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Friday Dua After Salaat-ul Fajr (Shaykh al-Tusi)",
+      "title": "Cuma sabah namazından sonraki dua (Şeyh Tûsî)",
       "lines": [
         {
           "arabic": "اَللَّهُمَّ إِنِّي تَعَمَّدْتُ إِلَيْكَ بِحَاجَتِي",

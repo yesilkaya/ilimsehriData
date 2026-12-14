@@ -1,8 +1,8 @@
 {
   "id": "101-dua--dua-after-every-prayer",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Her namazdan sonra dua",
   "category": "dua",
-  "description": "Hazrat Imam Mohammed Baqir (a.s.) says. \"Whoever recites the following Dua thrice after finishing the prayer and without having moved, Allah will pardon all his sins even if these be as many as the foams of the sea.",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-548d422d5afd",
+  "version": "1-548d422d5afd-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua after every prayer",
+      "title": "Her namazdan sonra dua",
       "lines": [
         {
           "arabic": "اَسْتَغْفَرُوْ ا اللهَ الَّذِيْ لَا اَلٰهَ اِلاَّ هُوَ الْحَيُّ الْقَيُّوْمُ ذُوْ الْجَلَالِ وَ الْاِكْرَامِ وَ اَتُوْبُ اِلَيْهِ.",

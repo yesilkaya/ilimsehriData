@@ -1,8 +1,8 @@
 {
   "id": "101-dua--dua-for-safety-of-pregnancy-and-avoiding-abortion",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Gebeliğin selameti ve düşüğün önlenmesi için dua",
   "category": "dua",
-  "description": "There will be safety for pregnant women in all respect and there will be no abortion if the following Dua written with saffron, and wrapped in wax-cloth is tied on the stomach of the women.",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-32e54b66b557",
+  "version": "1-32e54b66b557-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -29,7 +29,7 @@
   },
   "sections": [
     {
-      "title": "Dua for Safety of Pregnancy and Avoiding Abortion",
+      "title": "Gebeliğin selameti ve düşüğün önlenmesi için dua",
       "lines": [
         {
           "arabic": "يَآاَيُّهَا النَّاسُ اتَّقُوْا رَبَّكُمْ، اِنَّ زَلْزَلَةَ السَّاعَةِ شَىْءٌ عَظِيْمٌ.",

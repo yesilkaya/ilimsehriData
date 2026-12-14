@@ -1,8 +1,8 @@
 {
   "id": "friday-rites-taqeeb--dua-24",
-  "title": "Cuma dua ve ziyaretleri",
+  "title": "Cuma ikindi namazından sonraki dua",
   "category": "dua",
-  "description": "It has been narrated that the best hours of Fridays are these coming after the `Asr Prayer. Accordingly, it is recommended to repeat the following invocation one hundred times at that time: allahumma salli `ala muhammadin wa ali muhammadin wa `ajjil farajahum One who says the following invocation after the `Asr Prayer on Fridays will be awarded the reward of the righteous deeds of all men and jinn on that day. One who repeats this invocation ten times immediately after the `Asr Prayer on Fridays",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/friday-rites-taqeeb.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-f7368249faa5",
+  "version": "1-f7368249faa5-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Friday - after Salaat-ul 'Asr",
+      "title": "Cuma ikindi namazından sonraki dua",
       "lines": [
         {
           "arabic": "اَللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
@@ -104,7 +104,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "صَلَوَاتُ اللّهِ وَملاَئِكَتِهِ",
@@ -172,7 +172,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "اَللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
@@ -240,7 +240,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "أَسْتَغْفِرُ ٱللَّهَ وَأَتُوبُ إِلَيْهِ",

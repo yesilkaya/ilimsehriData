@@ -1,9 +1,9 @@
 {
   "id": "sahifa-fatimiya-dua-on-friday",
-  "title": "Dua of Sayeda Fatima (sa) for Friday",
+  "title": "Hz. Fatıma'nın cuma duası",
   "category": "dua",
   "description": "",
-  "imam": "Lady Fatima Zahra (sa)",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-on-friday.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "Sy Fatima Friday 1"
   },
   "reciter": "Sy Fatima Friday 1",
-  "version": "1-84ecd327f714",
+  "version": "1-84ecd327f714-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 110593,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua of Sayeda Fatima (sa) for Friday",
+      "title": "Hz. Fatıma'nın cuma duası",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ اجْعَلْنَا مِنْ اَقْرَبِ مَنْ تَقَرَّبَ اِلَيْكَ،",

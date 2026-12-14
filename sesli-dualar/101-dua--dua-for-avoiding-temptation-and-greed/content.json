@@ -1,8 +1,8 @@
 {
   "id": "101-dua--dua-for-avoiding-temptation-and-greed",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Vesvese ve hırstan korunma duası",
   "category": "dua",
-  "description": "A another tradition related to the same Imam (a.s.) states a person complained to him of being besieged with temptations and greed. The Imam (a.s.) ordered him to keep his hand on his heart and recite the following Dua:",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-8bbaff645acf",
+  "version": "1-8bbaff645acf-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -28,7 +28,7 @@
   },
   "sections": [
     {
-      "title": "Dua for avoiding temptation & greed",
+      "title": "Vesvese ve hırstan korunma duası",
       "lines": [
         {
           "arabic": "بِسْمِ اللَّهِ وَ بِاللَّهِ وَ مُحَمَّدٌ رَسُوْلُ اللَّهِ صَلَّي اللهُ عَلَيْهِ وَ آلِهٖ وَ سَلَّمَ وَ لَا حَوْلَ وَ لَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيْمِ اَللّٰهُمَّ امْسَحْ عَنِّيْ مَا أَجِدُ",

@@ -1,6 +1,6 @@
 {
   "id": "sunday-rites-taqeeb--dua-13",
-  "title": "Pazar dua ve ziyaretleri",
+  "title": "Pazar akşamı duası",
   "category": "dua",
   "description": "",
   "imam": "",
@@ -11,7 +11,7 @@
     "reciter": "sunday night"
   },
   "reciter": "sunday night",
-  "version": "1-cfa4706161e4",
+  "version": "1-cfa4706161e4-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 743105,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Sunday Evening Dua (Night preceding Monday)",
+      "title": "Pazar akşamı duası",
       "lines": [
         {
           "arabic": "سُبْحَانَكَ رَبَّنَا وَ لَكَ الْحَمْدُ",

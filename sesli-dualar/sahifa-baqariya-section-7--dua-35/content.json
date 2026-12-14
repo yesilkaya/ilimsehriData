@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-7--dua-35",
-  "title": "Dua for Protection from All Directions (Sahifa Baqariya : Dua 35)",
+  "title": "Sahife-i Bakıriyye 35: her yönden korunma duası",
   "category": "dua",
   "description": "",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-7.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-7d40e1813d73",
+  "version": "1-7d40e1813d73-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Dua for Protection from All Directions (Sahifa Baqariya : Dua 35)",
+      "title": "Sahife-i Bakıriyye 35: her yönden korunma duası",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ وَمِنْ خَلْفِي",

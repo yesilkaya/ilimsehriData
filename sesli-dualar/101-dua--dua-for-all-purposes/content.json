@@ -1,8 +1,8 @@
 {
   "id": "101-dua--dua-for-all-purposes",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Her hacet için dua",
   "category": "dua",
-  "description": "The following is recommended to be recited off and on for all purpose. This is an experienced Dua in Persian Poem. It is very effective to be free from the needs of other",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-27de25684647",
+  "version": "1-27de25684647-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua for all purposes",
+      "title": "Her hacet için dua",
       "lines": [
         {
           "arabic": "یا رب تو چنان کن که پریشان نشوم / محتاج برادران و خویشان نشوم / بی منت مخلوق مرا روزی ده / تا از در تو بر در ایشان نروم",

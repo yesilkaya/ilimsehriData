@@ -1,9 +1,9 @@
 {
   "id": "101-dua--for-removing-worries",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Sıkıntıların gitmesi için dua",
   "category": "dua",
-  "description": "According to Imam Moosa Kazim (a.s.) for disappearance of worries and poverty one should recite Ten times after (namaz subah) morning prayer, this Dua:",
-  "imam": "Imam Musa Kazim (as)",
+  "description": "",
+  "imam": "İmam Kazım (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-eb97470b4214",
+  "version": "1-eb97470b4214-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "For removing Worries",
+      "title": "Sıkıntıların gitmesi için dua",
       "lines": [
         {
           "arabic": "سُبْحَانَ اللَّهِ الْعَظِيْمِ وَ بِحَمْدِهٖ أَسْتَغْفِرُ اللَّهَ وَ أَسْأَلُهٗ مِنْ فَضْلِهٖ",

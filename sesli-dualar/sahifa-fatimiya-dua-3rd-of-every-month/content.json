@@ -1,9 +1,9 @@
 {
   "id": "sahifa-fatimiya-dua-3rd-of-every-month",
-  "title": "Dua of Sayeda Fatima (sa) on 3rd day of every month",
+  "title": "Hz. Fatıma'nın her ayın üçüncü günü duası",
   "category": "dua",
   "description": "",
-  "imam": "Lady Fatima Zahra (sa)",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-3rd-of-every-month.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-dc5588411346",
+  "version": "1-dc5588411346-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Dua of Sayeda Fatima (sa) on 3rd day of every month",
+      "title": "Hz. Fatıma'nın her ayın üçüncü günü duası",
       "lines": [
         {
           "arabic": "سُبْحَانَ مَنِ اسْتَنَارَ بِالْحَوْلِ وَ الْقُوَّةِ",

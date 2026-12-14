@@ -1,6 +1,6 @@
 {
   "id": "saturday-rites-taqeeb--dua-11",
-  "title": "Cumartesi dua ve ziyaretleri",
+  "title": "Cumartesi sığınma duası",
   "category": "dua",
   "description": "",
   "imam": "",
@@ -11,7 +11,7 @@
     "reciter": "saturday isteaz"
   },
   "reciter": "saturday isteaz",
-  "version": "1-c53e5f391704",
+  "version": "1-c53e5f391704-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 312137,
@@ -29,7 +29,7 @@
   },
   "sections": [
     {
-      "title": "Saturday Dua to Seek Protection",
+      "title": "Cumartesi sığınma duası",
       "lines": [
         {
           "arabic": "‏ أُعِيذُ نَفْسِي بِاللهِ الَّذِي‏ لا إِلهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ",
@@ -98,15 +98,6 @@
           "arabic": "وَلاَ يَؤُودُهُ حِفْظُهُمَا وَهُوَ الْعَلِيُّ الْعَظِيمُ",
           "transliteration": "wa laa ya'ooduhoo hifzuhumaa wa huwal-'aliyyul-'azeem",
           "translationEn": "and their preservation does not burden Him. He is the Highest, the Great.",
-          "startMs": null,
-          "endMs": null,
-          "meal": null,
-          "mealStatus": "missing"
-        },
-        {
-          "arabic": "---",
-          "transliteration": "---",
-          "translationEn": "<b>Then you read Al-Fatiha, Al-Naas, Al-Falaq, and Al-Tawheed; then repeat the following :</b>",
           "startMs": null,
           "endMs": null,
           "meal": null,

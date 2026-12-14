@@ -3,7 +3,7 @@
   "title": "İmam Hüseyin 15 Recep ve 15 Şaban Ziyareti",
   "category": "ziyaret",
   "description": "15 Recep ve 15 Şaban'da okunan İmam Hüseyin ziyareti.",
-  "imam": "Imam Hussain (as)",
+  "imam": "İmam Hüseyin (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/15-rajab-15-shaban-ziyarat-imam-husain.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "ziyarah imam husain 1 15 rajab"
   },
   "reciter": "ziyarah imam husain 1 15 rajab",
-  "version": "1-67d31234094f",
+  "version": "1-67d31234094f-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 690216,
@@ -29,7 +29,7 @@
   },
   "sections": [
     {
-      "title": "Ziyarat Imam Hussain (as) - 1st, 15 Rajab, 15 Shaban",
+      "title": "İmam Hüseyin 15 Recep ve 15 Şaban Ziyareti",
       "lines": [
         {
           "arabic": "السَّلاَمُ عَلَيْكَ يَا بْنَ رَسُولِ ٱللَّهِ",
@@ -556,7 +556,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "السَّلاَمُ عَلَيْكَ أَيُّهَا ٱلصِّدِّيقُ ٱلطَّيِّبُ",
@@ -714,7 +714,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "زَادَ ٱللَّهُ فِي شَرَفِكُمْ فِي ٱلآخِرَةِ",

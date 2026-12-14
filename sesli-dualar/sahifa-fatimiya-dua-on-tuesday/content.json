@@ -1,9 +1,9 @@
 {
   "id": "sahifa-fatimiya-dua-on-tuesday",
-  "title": "Dua of Sayeda Fatima (sa) for Tuesday",
+  "title": "Hz. Fatıma'nın salı duası",
   "category": "dua",
   "description": "",
-  "imam": "Lady Fatima Zahra (sa)",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-on-tuesday.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "fatima30"
   },
   "reciter": "fatima30",
-  "version": "1-848ce59d02eb",
+  "version": "1-848ce59d02eb-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 77220,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua of Sayeda Fatima (sa) for Tuesday",
+      "title": "Hz. Fatıma'nın salı duası",
       "lines": [
         {
           "arabic": "اَلّٰهُمَّ اجْعَلْ غَفْلَةَ النَّاسِ لَنَا ذِكْرً",

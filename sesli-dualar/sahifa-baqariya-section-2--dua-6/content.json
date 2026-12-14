@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-2--dua-6",
-  "title": "Tahmid - Hamdan Kathiran Tayyiban Mubarakan Fih (Sahifa Baqariya : Dua 6)",
+  "title": "Sahife-i Bakıriyye 6: hamden kesîran",
   "category": "dua",
   "description": "",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-2.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-d150c2d45c2b",
+  "version": "1-d150c2d45c2b-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Tahmid - Hamdan Kathiran Tayyiban Mubarakan Fih (Sahifa Baqariya : Dua 6)",
+      "title": "Sahife-i Bakıriyye 6: hamden kesîran",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ لَكَ الْحَمْدُ كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ",

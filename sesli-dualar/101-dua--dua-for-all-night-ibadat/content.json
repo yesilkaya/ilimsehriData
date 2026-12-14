@@ -1,9 +1,9 @@
 {
   "id": "101-dua--dua-for-all-night-ibadat",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Bütün gece ibadeti için dua",
   "category": "dua",
-  "description": "The Holy prophet (s.a.w.a.) Said, \"Whoever recites the following verses of Surah Aal-e-Imraan (3: 190-194) every night then he gets the reward of the whole night's Ibadat.",
-  "imam": "Prophet Muhammad (saw)",
+  "description": "",
+  "imam": "Hz. Muhammed (s.a.v)",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-f1bb831df2e4",
+  "version": "1-f1bb831df2e4-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -28,7 +28,7 @@
   },
   "sections": [
     {
-      "title": "Dua for all Night Ibadat",
+      "title": "Bütün gece ibadeti için dua",
       "lines": [
         {
           "arabic": "اِنَّ فِىْ خَلْقِ السَّمَاوَاتِ وَالْاَرْضِ وَاخْتِلاَفِ الَّيْلِ وَالنَّهَارِ لَاٰيَاتٍ لّاُِولِى الْاَلْبَابِ. الَّذِيْنَ يَذْكُرُوْنَ اللهَ قِيَامًا وَّ قُعُوْدًا وَّ عَلٰي جُنُوْبِهِمْ وَ يَتَفَكَّرُوْنَ فِى خَلْقِ السَّمَاوَاتِ وَالْاَرْضِ، رَبَّنَا مَا خَلَقْتَ هٰذَا بَاطِلاً، سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ. رَبَّنَآ اِنَّكَ مَنْ تُدْخِلِ النَّارَ فَقَدْ اَخْزَيْتَهٗ، وَمَا لِلظَّالِمِيْنَ مِنْ اَنْصَارٍ. رَبَّنَآ اِنَّنَا سَمِعْنَا مُنَادٍيًا يُّنَادِىْ لِلْاِيْمَانِ اَنْ اٰمِنُوْا بِرَبِّكُمْ فَاٰمَنَّا، رَبَّنَا فَاغْفِرْ لَنَا ذُنُوْبَنَا وَ كَفِّرْعَنَّا سَيِّاٰتِنَا وَ تَوَفَّنَا مَعَ الْاَبْرَارِ. رَبَّنَا وَ اٰتِنَا مَا وَعَدْتَّنَا عَلٰي رُسُلِكَ وَلاَ تُخْزِنَا يَوْمَ الْقِيَامَةِ، اِنَّكَ لاَ تُخْلِفُ الْمِيْعَادَ.",

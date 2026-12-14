@@ -1,9 +1,9 @@
 {
   "id": "sahifa-fatimiya-dua-morning-evening",
-  "title": "Dua of Sayeda Fatima (sa) in the morning and evening",
+  "title": "Hz. Fatıma'nın sabah-akşam duası",
   "category": "dua",
   "description": "",
-  "imam": "Lady Fatima Zahra (sa)",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-morning-evening.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "sahifa fatimasa morn eve13"
   },
   "reciter": "sahifa fatimasa morn eve13",
-  "version": "1-7f704981c587",
+  "version": "1-7f704981c587-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 86962,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Dua of Sayeda Fatima (sa) in the morning and evening",
+      "title": "Hz. Fatıma'nın sabah-akşam duası",
       "lines": [
         {
           "arabic": "يَا حَيُّ يَا قَيُّوْمُ بِرَحْمَتِكَ اسْتَغِيْتُ فَاَغِثْنِيْ",

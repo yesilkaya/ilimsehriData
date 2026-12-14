@@ -1,9 +1,9 @@
 {
   "id": "101-dua--while-entering-the-graveyard",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Kabristana girerken dua",
   "category": "dua",
-  "description": "Imam Husain (a.s.) says whoever enter a graveyard says as follows, Allah will write in his record \"goodness' equivalent to the number of creation from the period of Hazrat Adam (a.s.) to the occurrence of Resurrection.",
-  "imam": "Imam Hussain (as)",
+  "description": "",
+  "imam": "İmam Hüseyin (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-ca67e3eb04e8",
+  "version": "1-ca67e3eb04e8-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -28,7 +28,7 @@
   },
   "sections": [
     {
-      "title": "While Entering the Graveyard",
+      "title": "Kabristana girerken dua",
       "lines": [
         {
           "arabic": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ. اَللّٰهُمَّ رَبَّ هٰذِهِ الْأَرْوَاحِ الْفَانِيَةِ وَ الْأَجْسَادِ الْبَالِيَةِ وَ الْعِظَامِ النَّخِرَةِ الَّتِيْ خَرَجَتْ مِنَ الدُّنْيَا وَ هِيَ بِكَ مُؤْمِنَةٌ أَدْخِلْ عَلَيْهِمْ رَوْحاً مِنْكَ وَ سَلَاماً مِنِّيْ.",

@@ -1,9 +1,9 @@
 {
   "id": "sahifa-fatimiya-dua-for-fever",
-  "title": "Dua of Sayeda Fatima (sa) for safety from fever",
+  "title": "Hz. Fatıma'nın hummadan korunma duası",
   "category": "dua",
-  "description": "Du`a' al-nur—a prayer that Lady Fatimah al-Zahra' (`a) taught to Salman. It is reported in Muhaj al Dawat by sayyid bin Tawus. A feverish person is recommended to say repeatedly in mornings and evenings.The Holy Prophet had given this dua'a to his daughter with instruction that whoso recites it daily,in the morning and evening, remains safe from fever.",
-  "imam": "Lady Fatima Zahra (sa)",
+  "description": "",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-for-fever.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "Noor"
   },
   "reciter": "Noor",
-  "version": "1-133176796d49",
+  "version": "1-133176796d49-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 114599,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua of Sayeda Fatima (sa) for safety from fever",
+      "title": "Hz. Fatıma'nın hummadan korunma duası",
       "lines": [
         {
           "arabic": "اَللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",

@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-7--dua-33",
-  "title": "Supplication for Guidance, Piety, Chastity, and Sufficiency (Sahifa Baqariya : Dua 33)",
+  "title": "Sahife-i Bakıriyye 33: hidayet, takva, iffet ve istiğna duası",
   "category": "dua",
   "description": "",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-7.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-23bb826b52a2",
+  "version": "1-23bb826b52a2-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Supplication for Guidance, Piety, Chastity, and Sufficiency (Sahifa Baqariya : Dua 33)",
+      "title": "Sahife-i Bakıriyye 33: hidayet, takva, iffet ve istiğna duası",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى",

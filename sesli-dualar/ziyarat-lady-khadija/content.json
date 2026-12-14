@@ -3,7 +3,7 @@
   "title": "Hz. Hatice Ziyareti",
   "category": "ziyaret",
   "description": "Hz. Hatice (s.a) ziyareti.",
-  "imam": "Lady Khadija (sa)",
+  "imam": "Hz. Hatice (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/ziyarat-lady-khadija.json",
     "timing": "https://www.duas.org/data_v2/ziyarat-lady-khadija-timing.json",
@@ -11,7 +11,7 @@
     "reciter": "Ziyarat Sayyida Khadijah (A.S.)"
   },
   "reciter": "Ziyarat Sayyida Khadijah (A.S.)",
-  "version": "1-c509c4af11b7",
+  "version": "1-c509c4af11b7-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 152842,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Ziyarat Khadija bint-e-Khawailad (sa)",
+      "title": "Hz. Hatice Ziyareti",
       "lines": [
         {
           "arabic": "اَلسَّلاَمُ عَلَيْكِ يَا اُمَّ الْاَئِمَّةِ الطَّاهِرِيْنَ اَلسَّلاَمُ عَلَيْكِ يَا اُمَّ المُؤْمِنِيْنَ",

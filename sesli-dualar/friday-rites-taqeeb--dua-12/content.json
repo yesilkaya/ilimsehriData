@@ -1,9 +1,9 @@
 {
   "id": "friday-rites-taqeeb--dua-12",
-  "title": "Cuma dua ve ziyaretleri",
+  "title": "İmam Sadık'ın cuma duası",
   "category": "dua",
-  "description": "On the authority of Muhammad ibn Sinan, he said: The scholar (peace be upon him) said to me: O Muhammad ibn Sinan, did you say the obligatory supplication on this day, and it was Friday? So I said: What is it, my lord? He said this supplication.",
-  "imam": "Imam Jafar Sadiq (as)",
+  "description": "",
+  "imam": "İmam Sadık (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/friday-rites-taqeeb.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "friday imam sadiq as dua"
   },
   "reciter": "friday imam sadiq as dua",
-  "version": "1-fdda6ada3bb0",
+  "version": "1-fdda6ada3bb0-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 205200,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Friday dua by Imam Sadiq (as)",
+      "title": "İmam Sadık'ın cuma duası",
       "lines": [
         {
           "arabic": "اَلسَّلامُ عَلَيْكَ أَيُّهَا الْيَوْمُ الْجَدِيدُ الْمُبَارَكُ الَّذِي جَعَلَ اللَّهُ عِيداً لِأَوْلِيَائِهِ الْمُطَهَّرِينَ مِنَ الدَّنَسِ الْخَارِجِينَ عَنِ الْبَلْوَى",

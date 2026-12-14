@@ -1,9 +1,9 @@
 {
   "id": "ramadan-dua-moonsighting--dua-5",
-  "title": "Syeda Fatima (sa) Dua - Ramadan Moonsighting",
+  "title": "Hz. Fatıma'nın Ramazan hilali duası",
   "category": "dua",
   "description": "Syeda Fatima (sa) Dua(35 sahifa) moonsighting Ramadhan month",
-  "imam": "Lady Fatima Zahra (sa)",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/ramadan-dua-moonsighting.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "Rammoon5"
   },
   "reciter": "Rammoon5",
-  "version": "1-807e3fdc0606",
+  "version": "1-807e3fdc0606-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 75442,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Syeda Fatima (sa) Dua - Ramadan Moonsighting",
+      "title": "Hz. Fatıma'nın Ramazan hilali duası",
       "lines": [
         {
           "arabic": "رَبُّنَا وَ رَبُّكَ اللَّهُ رَبُّ الْعَالَمِينَ",

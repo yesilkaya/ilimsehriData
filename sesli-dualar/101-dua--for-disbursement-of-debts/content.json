@@ -1,8 +1,8 @@
 {
   "id": "101-dua--for-disbursement-of-debts",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Borçların ödenmesi için dua",
   "category": "dua",
-  "description": "The following should be recites on Friday and also can be recited on other week days:",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-f93e7ed7f487",
+  "version": "1-f93e7ed7f487-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -29,7 +29,7 @@
   },
   "sections": [
     {
-      "title": "For Disbursement of Debts",
+      "title": "Borçların ödenmesi için dua",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ اكْـفِنِيْ بِحَلاَلِكَ عَنْ حَـرَامِكَ وَ اَغْنِنِيْ بِفَضْلِكَ عَمَّنْ سِوَاكَ يَا حَيُّ يَا قَيُّوْمُ.",

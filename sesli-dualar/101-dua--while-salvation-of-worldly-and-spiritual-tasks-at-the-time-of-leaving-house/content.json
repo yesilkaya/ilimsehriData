@@ -1,8 +1,8 @@
 {
   "id": "101-dua--while-salvation-of-worldly-and-spiritual-tasks-at-the-time-of-leaving-house",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Evden çıkarken dünya ve ahiret işleri için dua",
   "category": "dua",
-  "description": "It is stated from Imam Muhammed Baqir (a.s.) that a person who will recite the following prayer when leaving the house, God will accomplish all his worldly and spiritual task of salvation:",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-694c2ea21d27",
+  "version": "1-694c2ea21d27-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "While salvation of worldly and spiritual tasks at the time of leaving house",
+      "title": "Evden çıkarken dünya ve ahiret işleri için dua",
       "lines": [
         {
           "arabic": "بِسْمِ اللَّهِ حَسْبِيَ اللَّهُ تَوَكَّلْتُ عَلَى اللَّهِ اَللّٰهُمَّ إِنِّي أَسْأَلُكَ خَيْرَ أُمُوْرِيْ كُلِّهَا وَ أَعُوْذُ بِكَ مِنْ خِزْيِ الدُّنْيَا وَ عَذَابِ الْآخِرَةِ .",

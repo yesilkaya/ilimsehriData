@@ -1,8 +1,8 @@
 {
   "id": "101-dua--for-seeking-forgiveness-of-sins-dua-in-sajdah",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Secdede bağışlanma duası",
   "category": "dua",
-  "description": "The most beloved one of Allah is he who often makes prostration and therein recites the following Doas.",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-b42fc05f2a36",
+  "version": "1-b42fc05f2a36-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "For seeking forgiveness of sins (Dua in Sajdah)",
+      "title": "Secdede bağışlanma duası",
       "lines": [
         {
           "arabic": "رَبِّ إِنِّي ظَلَمْتُ نَفْسِيْ فَاغْفِرْ لِيْ اِنَّهٗ لَا يَغْفِرُ الذُّنُوْبَ اِلاَّ اَنْتَ.",

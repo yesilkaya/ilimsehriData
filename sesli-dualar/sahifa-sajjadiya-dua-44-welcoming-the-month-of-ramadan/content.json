@@ -1,9 +1,9 @@
 {
   "id": "sahifa-sajjadiya-dua-44-welcoming-the-month-of-ramadan",
-  "title": "Sahifa Sajjadia Dua 44 for welcoming of the Month of Ramadhan",
+  "title": "Sahife-i Seccadiye 44: Ramazan'ı karşılama duası",
   "category": "dua",
   "description": "",
-  "imam": "Imam Zainul Abideen (as)",
+  "imam": "İmam Seccad (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-sajjadiya-dua-44-welcoming-the-month-of-ramadan.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "sahifasajjadia 44ramadhanbegin"
   },
   "reciter": "sahifasajjadia 44ramadhanbegin",
-  "version": "1-b9efd024ce4e",
+  "version": "1-b9efd024ce4e-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 638929,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Sahifa Sajjadia Dua 44 for welcoming of the Month of Ramadhan",
+      "title": "Sahife-i Seccadiye 44: Ramazan'ı karşılama duası",
       "lines": [
         {
           "arabic": "الْحَمْدُ للهِ الَّذِي هَدَانَا لِحَمْدِهِ",

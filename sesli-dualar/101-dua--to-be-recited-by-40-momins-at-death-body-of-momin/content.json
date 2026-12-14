@@ -1,9 +1,9 @@
 {
   "id": "101-dua--to-be-recited-by-40-momins-at-death-body-of-momin",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Vefat edenin yanında kırk müminin duası",
   "category": "dua",
-  "description": "A reliable tradition from Imam Ja'far-e-Sadiq (a.s.) states that if on the death of Momin's body other Momin's should assembled and recite Then God will answer, \"I have accepted your evidence and have forgiven all those sins of his which you were not aware of and of which I had knowledge.\"",
-  "imam": "Imam Jafar Sadiq (as)",
+  "description": "",
+  "imam": "İmam Sadık (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-620f8469ba58",
+  "version": "1-620f8469ba58-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -28,7 +28,7 @@
   },
   "sections": [
     {
-      "title": "To be Recited by 40 Momins at Death Body of Momin",
+      "title": "Vefat edenin yanında kırk müminin duası",
       "lines": [
         {
           "arabic": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ. اَللّٰهُمَّ إِنَّا لَا نَعْلَمُ مِنْهُ إِلَّا خَيْراً وَ أَنْتَ أَعْلَمُ بِهٖ مِنَّا.",

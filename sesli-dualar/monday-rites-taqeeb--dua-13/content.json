@@ -1,8 +1,8 @@
 {
   "id": "monday-rites-taqeeb--dua-13",
-  "title": "Pazartesi dua ve ziyaretleri",
+  "title": "Pazartesi gecesi duası",
   "category": "dua",
-  "description": "Prayer for Monday evening ( Night preceding Tuesday)",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/monday-rites-taqeeb.json",
@@ -11,7 +11,7 @@
     "reciter": "monday night"
   },
   "reciter": "monday night",
-  "version": "1-2fef6e0cd7ee",
+  "version": "1-2fef6e0cd7ee-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 453042,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Monday Night Dua",
+      "title": "Pazartesi gecesi duası",
       "lines": [
         {
           "arabic": "سُبْحَانَكَ اللَّهُمَّ وَ بِحَمْدِكَ",

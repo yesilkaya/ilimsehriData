@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-8--dua-45",
-  "title": "Dua Against Making the World the Greatest Concern (Sahifa Baqariya : Dua 45)",
+  "title": "Sahife-i Bakıriyye 45: dünyayı en büyük kaygı edinmemek için dua",
   "category": "dua",
   "description": "Here is Section 5 — Comprehensive Supplications (Jawāmiʿ al‑Maṭālib),",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-8.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-664222f07812",
+  "version": "1-664222f07812-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Dua Against Making the World the Greatest Concern (Sahifa Baqariya : Dua 45)",
+      "title": "Sahife-i Bakıriyye 45: dünyayı en büyük kaygı edinmemek için dua",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ لَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا …",

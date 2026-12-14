@@ -1,6 +1,6 @@
 {
   "id": "wednesday-rites-taqeeb--dua-10",
-  "title": "Çarşamba dua ve ziyaretleri",
+  "title": "Çarşamba tesbihi",
   "category": "dua",
   "description": "",
   "imam": "",
@@ -11,7 +11,7 @@
     "reciter": "wedtasbih"
   },
   "reciter": "wedtasbih",
-  "version": "1-e1018df92644",
+  "version": "1-e1018df92644-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 286680,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Wednesday Tasbih",
+      "title": "Çarşamba tesbihi",
       "lines": [
         {
           "arabic": "‏ سُبْحَانَ مَنْ تُسَبِّحُ لَهُ الْأَنْعَامُ بِأَصْوَاتِهَا يَقُولُونَ سُبُّوحاً قُدُّوساً",

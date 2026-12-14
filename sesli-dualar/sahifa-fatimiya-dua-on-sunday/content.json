@@ -1,9 +1,9 @@
 {
   "id": "sahifa-fatimiya-dua-on-sunday",
-  "title": "Dua of Sayeda Fatima (sa) for Sunday",
+  "title": "Hz. Fatıma'nın pazar duası",
   "category": "dua",
   "description": "",
-  "imam": "Lady Fatima Zahra (sa)",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-on-sunday.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "fatima28"
   },
   "reciter": "fatima28",
-  "version": "1-2cf3604f336c",
+  "version": "1-2cf3604f336c-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 64896,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua of Sayeda Fatima (sa) for Sunday",
+      "title": "Hz. Fatıma'nın pazar duası",
       "lines": [
         {
           "arabic": "ا َللّٰهُمَّ اجْعَلْ اَوَّلَ يَوْمِيْ هٰذَا فَلَاحًا،",

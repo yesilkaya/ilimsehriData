@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-9--dua-46",
-  "title": "Supplication by the Greatest Name (Ism al-A'zam) (Sahifa Baqariya : Dua 46)",
+  "title": "Sahife-i Bakıriyye 46: İsm-i A'zam ile dua",
   "category": "dua",
   "description": "",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-9.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-9141b18d1b10",
+  "version": "1-9141b18d1b10-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Supplication by the Greatest Name (Ism al-A'zam) (Sahifa Baqariya : Dua 46)",
+      "title": "Sahife-i Bakıriyye 46: İsm-i A'zam ile dua",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ بِاسْمِكَ الْعَظِيمِ الْأَعْظَمِ",

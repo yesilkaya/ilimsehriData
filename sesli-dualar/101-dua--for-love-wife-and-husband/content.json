@@ -1,8 +1,8 @@
 {
   "id": "101-dua--for-love-wife-and-husband",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Eşler arasında sevgi duası (1)",
   "category": "dua",
-  "description": "The Dua is recommended to be recited on some sweet and the same should be eaten by both the persons particularly wife and husband for one week. There will be great affection and love between them InshaAllah.",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-5935a17462a3",
+  "version": "1-5935a17462a3-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "For love (Wife & Husband) (1)",
+      "title": "Eşler arasında sevgi duası (1)",
       "lines": [
         {
           "arabic": "اِنِّىْٓ اَحْبَبْتُ حُبَّ الْخَيْرِ عَنْ ذِكْرِ رَبِّىْ، حَتّٰى تَوَارَتْ بِالْحِجَابِ",

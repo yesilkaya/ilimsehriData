@@ -1,9 +1,9 @@
 {
   "id": "thursday-rites-taqeeb--dua-2",
-  "title": "Perşembe dua ve ziyaretleri",
+  "title": "İmam Seccad'ın perşembe duası",
   "category": "dua",
   "description": "",
-  "imam": "Imam Zainul Abideen (as)",
+  "imam": "İmam Seccad (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/thursday-rites-taqeeb.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "Thursday Dua AbdulHayy Al Qambar"
   },
   "reciter": "Thursday Dua AbdulHayy Al Qambar",
-  "version": "1-e16d1fe6f77d",
+  "version": "1-e16d1fe6f77d-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 189623,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Thursday Dua by Imam Zainul Abideen (as)",
+      "title": "İmam Seccad'ın perşembe duası",
       "lines": [
         {
           "arabic": "اَلْحَمْدُ لِلَّهِ ٱلَّذِي أَذْهَبَ ٱللَّيْلَ مُظْلِماً بِقُدْرَتِهِ",

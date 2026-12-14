@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-8--dua-44",
-  "title": "Supplication for Pure Sustenance and Beneficial Knowledge (Sahifa Baqariya : Dua 44)",
+  "title": "Sahife-i Bakıriyye 44: temiz rızık ve faydalı ilim duası",
   "category": "dua",
   "description": "",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-8.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-8cae2305259f",
+  "version": "1-8cae2305259f-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Supplication for Pure Sustenance and Beneficial Knowledge (Sahifa Baqariya : Dua 44)",
+      "title": "Sahife-i Bakıriyye 44: temiz rızık ve faydalı ilim duası",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ رِزْقًا طَيِّبًا",

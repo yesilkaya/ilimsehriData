@@ -1,9 +1,9 @@
 {
   "id": "dua-yastasheer",
-  "title": "Dua Yastasheer",
+  "title": "Yestaşir Duası",
   "category": "dua",
-  "description": "Imam `Ali Amir al-Mu'minin (`a) said, “The Messenger of Allah (`a) taught me this supplication and ordered me to say it under all circumstances - sorrow and joy.",
-  "imam": "Imam Ali (as)",
+  "description": "",
+  "imam": "İmam Ali (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/dua-yastasheer.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "Dua Yastasheer Dr Usama"
   },
   "reciter": "Dua Yastasheer Dr Usama",
-  "version": "1-8fc5b0248186",
+  "version": "1-8fc5b0248186-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 441809,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Dua Yastasheer",
+      "title": "Yestaşir Duası",
       "lines": [
         {
           "arabic": "الْحَمْدُ لِلَّهِ ٱلَّذِي",

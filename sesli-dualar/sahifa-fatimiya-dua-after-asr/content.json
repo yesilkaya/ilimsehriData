@@ -1,9 +1,9 @@
 {
   "id": "sahifa-fatimiya-dua-after-asr",
-  "title": "Dua of Sayeda Fatima (sa) after Asr Salaat",
+  "title": "Hz. Fatıma'nın ikindi namazından sonraki duası",
   "category": "dua",
   "description": "",
-  "imam": "Lady Fatima Zahra (sa)",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-after-asr.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "asr syedafatima"
   },
   "reciter": "asr syedafatima",
-  "version": "1-4270bd4f43b5",
+  "version": "1-4270bd4f43b5-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 766198,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Dua of Sayeda Fatima (sa) after Asr Salaat",
+      "title": "Hz. Fatıma'nın ikindi namazından sonraki duası",
       "lines": [
         {
           "arabic": "سُبْحَانَ مَنْ يَعْلَمُ جَوَارِحَ الْقُلُوْبِ",

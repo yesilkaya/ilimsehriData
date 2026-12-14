@@ -1,9 +1,9 @@
 {
   "id": "sahifa-fatimiya-dua-on-thursday",
-  "title": "Dua of Sayeda Fatima (sa) for Thursday",
+  "title": "Hz. Fatıma'nın perşembe duası",
   "category": "dua",
   "description": "",
-  "imam": "Lady Fatima Zahra (sa)",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-on-thursday.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "fatima3"
   },
   "reciter": "fatima3",
-  "version": "1-9c38302c55ff",
+  "version": "1-9c38302c55ff-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 129558,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua of Sayeda Fatima (sa) for Thursday",
+      "title": "Hz. Fatıma'nın perşembe duası",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ اِنِّيْ اَسْاَلُكَ الْهُدٰى وَ التُّقٰى،",

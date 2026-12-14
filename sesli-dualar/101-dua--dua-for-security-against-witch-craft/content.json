@@ -1,8 +1,8 @@
 {
   "id": "101-dua--dua-for-security-against-witch-craft",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Sihirden korunma duası",
   "category": "dua",
-  "description": "On 17 th Oct. 1961, a scholar of Ilme Zafr in Najaf Ashraf recommended the following invocation to a person a youth from among whose kinsfolk has a deranged mind. The youth regained his mental balance as a result of the recitation there of by his elders. The said scholar also said that a man is rendered secure against sorcery by the recitation of this invocation.",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-2ed510da3ea9",
+  "version": "1-2ed510da3ea9-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua for security against Witch Craft",
+      "title": "Sihirden korunma duası",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ رَبَّ مُوْسٰى وَ خَاصَّهٗ بِكَـلَامِهٖ وَ هَازِمَ مَنْ كَادَهٗ بِسِحْرِهٖ بِعَصَاهُ وَ مُعِيْدَهَا بَعْدَ الْعَوْدِ ثُعْبَاناً وَ مُلَقِّفَهَا إِفْكَ أَهْلِ الْإِفْكِ وَ مُفْسِدَ عَمَلِ السَّاحِرِيْنَ وَ مُبْطِلَ كَيْدِ أَهْلِ الْفَسَادِ مَنْ كَادَنِي بِسِحْرٍ أَوْ بِضُرٍّ عَامِداً أَوْ غَيْرَ عَامِدٍ أَعْلَمُهٗ أَوْ لَا أَعْلَمُهٗ وَ أَخَافُهٗ أَوْ لَا أَخَافُهٗ فَاقْطَعْ مِنْ أَسْبَابِ السَّمَاوَاتِ عَمَلَهٗ حَتّٰى تُرْجِعَهٗ عَنِّي غَيْرَ نَافِذٍ وَ لَا ضَارٍّ لِيْ وَ لَا شَامِتٍ بِيْ إِنِّيْ أَدْرَأُ بِعَظَمَتِكَ فِي نُحُوْرِ الْأَعْدَاءِ فَكُنْ لِي مِنْهُمْ مُدَافِعاً أَحْسَنَ مُدَافَعَةٍ وَ أَتَمَّهَا يَا كَرِيْمُ .",

@@ -1,9 +1,9 @@
 {
   "id": "tuesday-rites-taqeeb--dua-2",
-  "title": "Salı dua ve ziyaretleri",
+  "title": "İmam Seccad'ın salı duası",
   "category": "dua",
   "description": "",
-  "imam": "Imam Zainul Abideen (as)",
+  "imam": "İmam Seccad (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/tuesday-rites-taqeeb.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "Tuesday Dua AbdulHayy Al Qambar"
   },
   "reciter": "Tuesday Dua AbdulHayy Al Qambar",
-  "version": "1-dc68d8ad7c0f",
+  "version": "1-dc68d8ad7c0f-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 192340,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Tuesday Dua by Imam Zainul Abideen (as)",
+      "title": "İmam Seccad'ın salı duası",
       "lines": [
         {
           "arabic": "اَلْحَمْدُ لِلَّهِ",

@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-4--dua-15",
-  "title": "Tazarru wa Ibtihal - Faith without Asking (Sahifa Baqariya : Dua 15)",
+  "title": "Sahife-i Bakıriyye 15: tazarru ve ibtihal",
   "category": "munacat",
   "description": "",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-4.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-b0cb5a874bac",
+  "version": "1-b0cb5a874bac-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -28,7 +28,7 @@
   },
   "sections": [
     {
-      "title": "Tazarru wa Ibtihal - Faith without Asking (Sahifa Baqariya : Dua 15)",
+      "title": "Sahife-i Bakıriyye 15: tazarru ve ibtihal",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ إِنَّكَ وَهَبْتَنَا أَجَلَّ شَيْءٍ عِنْدَكَ، وَهُوَ الْإِيمَانُ بِكَ مِنْ غَيْرِ سُؤَالٍ",

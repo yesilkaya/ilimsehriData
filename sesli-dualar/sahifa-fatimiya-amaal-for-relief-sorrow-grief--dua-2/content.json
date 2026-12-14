@@ -1,9 +1,9 @@
 {
   "id": "sahifa-fatimiya-amaal-for-relief-sorrow-grief--dua-2",
-  "title": "Amaal of Sayeda Fatima (sa) for seeking relief from sorrow and grief",
+  "title": "Hz. Fatıma'nın gam ve kederi gidermek için ameli",
   "category": "dua",
-  "description": "It is narrated from Imam Ja’far Sadiq (a.s.) that: My mother, Lady Fatima Zahra (s.a.) used to offer a Prayer, which Jibraeel had brought. In the first of its two units Surah Hamd and Surah Qadr is recited and in the second unit, Surah Hamd once and Surah Tauheed a hundred times . After the Prayer, Tasbih of Lady Fatima (s.a.) is recited. After that the knees are exposed and placed on the Prayer mat and the following supplication is recited and after that one’s needs are sought. Then invoke bles",
-  "imam": "Lady Fatima Zahra (sa)",
+  "description": "",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-fatimiya-amaal-for-relief-sorrow-grief.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-29411d801174",
+  "version": "1-29411d801174-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Amaal of Sayeda Fatima (sa) for seeking relief from sorrow and grief",
+      "title": "Hz. Fatıma'nın gam ve kederi gidermek için ameli",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ اِنِّيْ اَتَوَجَّهُ اِلَيْكَ بِهِمْ،",

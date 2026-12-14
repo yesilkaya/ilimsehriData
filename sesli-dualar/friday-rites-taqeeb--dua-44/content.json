@@ -1,8 +1,8 @@
 {
   "id": "friday-rites-taqeeb--dua-44",
-  "title": "Cuma dua ve ziyaretleri",
+  "title": "Cuma sabahından önceki dua",
   "category": "dua",
-  "description": "Friday Dua just Before Dawn / Fajr on Thursday Night Shaykh al-Tusi, Sayyid Ibn Tawus, and others have mentioned the following The dua alludes to dangers of total reliance on one's own intelligence.",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/friday-rites-taqeeb.json",
@@ -11,7 +11,7 @@
     "reciter": "dua before dawn on friday"
   },
   "reciter": "dua before dawn on friday",
-  "version": "1-9ac573ef9e7b",
+  "version": "1-9ac573ef9e7b-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 237072,
@@ -29,7 +29,7 @@
   },
   "sections": [
     {
-      "title": "Friday Dua Before Fajr (Dawn)",
+      "title": "Cuma sabahından önceki dua",
       "lines": [
         {
           "arabic": "اَللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وآلِهِ",

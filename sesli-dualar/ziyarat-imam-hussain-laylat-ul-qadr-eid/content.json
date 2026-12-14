@@ -3,7 +3,7 @@
   "title": "İmam Hüseyin Kadir Gecesi ve Bayram Ziyareti",
   "category": "ziyaret",
   "description": "Kadir gecesi ve bayramda okunan İmam Hüseyin ziyareti.",
-  "imam": "Imam Hussain (as)",
+  "imam": "İmam Hüseyin (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/ziyarat-imam-hussain-laylat-ul-qadr-eid.json",
     "timing": "https://www.duas.org/data_v2/ziyarat-imam-hussain-laylat-ul-qadr-eid-timing.json",
@@ -11,7 +11,7 @@
     "reciter": "ZiyarahNightsofQadr"
   },
   "reciter": "ZiyarahNightsofQadr",
-  "version": "1-da1772087341",
+  "version": "1-da1772087341-tr2",
   "hasTiming": true,
   "hasAudio": true,
   "durationMs": 400656,
@@ -29,7 +29,7 @@
   },
   "sections": [
     {
-      "title": "Ziyarat of Imam Husain(as) on Laylat ul Qadr and Eid",
+      "title": "İmam Hüseyin Kadir Gecesi ve Bayram Ziyareti",
       "lines": [
         {
           "arabic": "اَلسَّلاَمُ عَلَيْكَ يَا بْنَ رَسُولِ ٱللَّهِ",
@@ -295,7 +295,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "اَلسَّلاَمُ عَلَيْكَ يَا مَوْلاَيَ وَٱبْنَ مَوْلاَيَ",
@@ -345,7 +345,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "اَلسَّلاَمُ عَلَيْكُمْ ايُّهَا ٱلصِّدِّيقُونَ",
@@ -422,7 +422,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "اَلسَّلاَمُ عَلَيْكَ يَا بْنَ امِيرِ ٱلْمُؤْمِنِينَ",

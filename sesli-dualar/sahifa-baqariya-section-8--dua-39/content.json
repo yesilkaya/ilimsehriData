@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-8--dua-39",
-  "title": "Dua for Expansive Halal Sustenance (Rizq) (Sahifa Baqariya : Dua 39)",
+  "title": "Sahife-i Bakıriyye 39: geniş helal rızık duası",
   "category": "dua",
   "description": "",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-8.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-e56db2b59a89",
+  "version": "1-e56db2b59a89-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Dua for Expansive Halal Sustenance (Rizq) (Sahifa Baqariya : Dua 39)",
+      "title": "Sahife-i Bakıriyye 39: geniş helal rızık duası",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ ارْزُقْنِي رِزْقًا وَاسِعًا حَلَالًا طَيِّبًا",

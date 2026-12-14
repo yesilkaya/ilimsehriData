@@ -1,9 +1,9 @@
 {
   "id": "sahifa-sajjadiya-dua-42-completion-of-reading-of-quran",
-  "title": "Sahifa Sajjadia - Dua 42 - Completion of reading of Quran",
+  "title": "Sahife-i Seccadiye 42: Kur'an hatmi duası",
   "category": "dua",
   "description": "",
-  "imam": "Imam Zainul Abideen (as)",
+  "imam": "İmam Seccad (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-sajjadiya-dua-42-completion-of-reading-of-quran.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "sahifasajjadia 42qurancomplete"
   },
   "reciter": "sahifasajjadia 42qurancomplete",
-  "version": "1-20890cb6c65a",
+  "version": "1-20890cb6c65a-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 661290,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Sahifa Sajjadia - Dua 42 - Completion of reading of Quran",
+      "title": "Sahife-i Seccadiye 42: Kur'an hatmi duası",
       "lines": [
         {
           "arabic": "أَللَّهُمَّ إنَّكَ أَعَنْتَنِي عَلَى خَتْمِ كِتَابِكَ",

@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-6--dua-27",
-  "title": "Dua for Righteous Inner and Outward State (Sahifa Baqariya : Dua 27)",
+  "title": "Sahife-i Bakıriyye 27: iç ve dışın salahı",
   "category": "dua",
   "description": "",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-6.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-b2c8de037122",
+  "version": "1-b2c8de037122-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -28,7 +28,7 @@
   },
   "sections": [
     {
-      "title": "Dua for Righteous Inner and Outward State (Sahifa Baqariya : Dua 27)",
+      "title": "Sahife-i Bakıriyye 27: iç ve dışın salahı",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ اجْعَلْ سَرِيرَتِي خَيْرًا مِنْ عَلَانِيَتِي",

@@ -1,8 +1,8 @@
 {
   "id": "friday-rites-taqeeb--dua-23",
-  "title": "Cuma dua ve ziyaretleri",
+  "title": "Cuma guslünden sonraki dua",
   "category": "dua",
-  "description": ".It is highly recommended to bathe oneself, ie, to do Ghusl. In fact, this is one of the most confirmed rituals of Fridays. The Holy Prophet (peace and blessings upon him and his family) is reported to have instructed Imam `Ali (peace be upon him) by saying, “O `Ali; wash yourself every Friday even if you have to purchase water with your daily provisions and have nothing to eat. Verily, no voluntary act is better than this.” Imam al-Sadiq (peace be upon him) is also reported to have said: Whoeve",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/friday-rites-taqeeb.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-976f386fb428",
+  "version": "1-976f386fb428-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Friday Dua after ghusl e jummah",
+      "title": "Cuma guslünden sonraki dua",
       "lines": [
         {
           "arabic": "أَشْهَدُ أَنْ لاَ إِلٰهَ إِلاَّ ٱللَّهُ",

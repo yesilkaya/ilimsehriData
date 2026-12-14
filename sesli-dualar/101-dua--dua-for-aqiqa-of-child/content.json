@@ -1,9 +1,9 @@
 {
   "id": "101-dua--dua-for-aqiqa-of-child",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Akika duası",
   "category": "dua",
-  "description": "A reliable tradition states that Imam Ja'far-e-Sadiq (a.s.) used to recite the following prayer while the animal of Aqiqa was being sacrificed. and if it is a girl the first part of the prayer is enough.",
-  "imam": "Imam Jafar Sadiq (as)",
+  "description": "",
+  "imam": "İmam Sadık (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-75fcbb91e40d",
+  "version": "1-75fcbb91e40d-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua for Aqiqa of child",
+      "title": "Akika duası",
       "lines": [
         {
           "arabic": "بِسْمِ اللهِ وَبِاللهِ اَللّٰہُمَّ هٰذِهٖ عَقِیْقَةٌ عَنْ فُلانٍ (take the name of the child and his father) لَحْمُہَا بِلَحْمِہٖ وَدَمُہَا بِدَمِہٖ وَعَظْمُہَا بِعَظْمِہٖ اَللّٰہُمَّ اجْعَلْہَا وِقَاءً لِآلِ مُحَمَّدٍ عَلَیْہِ وَآلِہِ السَّلَامُ.",

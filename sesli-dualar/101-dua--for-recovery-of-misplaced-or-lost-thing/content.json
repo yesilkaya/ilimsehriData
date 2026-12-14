@@ -1,8 +1,8 @@
 {
   "id": "101-dua--for-recovery-of-misplaced-or-lost-thing",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Kaybolan şeyi bulmak için dua",
   "category": "dua",
-  "description": "Sometimes it so happens that something is lost or misplaced and then because one cannot find it one gets perplexed. In case something is lost or misplaced, and one has to search it before mid-day, one should recite the following Dua thrice, and after each recitation Allah the thing will be found out.",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-6cfaa4bb8e27",
+  "version": "1-6cfaa4bb8e27-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "For recovery of misplaced or lost thing",
+      "title": "Kaybolan şeyi bulmak için dua",
       "lines": [
         {
           "arabic": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ اَصْبَحْتُ فِيْ اَمَانِ اللهِ وَ اَمْسَيْتُ فِيْ جَوَارِ اللهِ.",

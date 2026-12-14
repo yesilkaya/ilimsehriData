@@ -1,9 +1,9 @@
 {
   "id": "friday-rites-taqeeb--dua-32",
-  "title": "Cuma dua ve ziyaretleri",
+  "title": "İmam Sadık'ın ikindiden sonraki cuma duası",
   "category": "dua",
-  "description": "Reported from Imam al-Sadiq (peace be upon him) who said: If you wish to please Muhammad and the Household of Muhammad (peace be upon them all) you may say the following invocation:",
-  "imam": "Imam Jafar Sadiq (as)",
+  "description": "",
+  "imam": "İmam Sadık (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/friday-rites-taqeeb.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "arafasalwat"
   },
   "reciter": "arafasalwat",
-  "version": "1-5eb5304569f9",
+  "version": "1-5eb5304569f9-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 178521,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Friday Dua by Imam Sadiq (as) - after Asr salaat",
+      "title": "İmam Sadık'ın ikindiden sonraki cuma duası",
       "lines": [
         {
           "arabic": "اَللَّهُمَّ يَا أَجْوَدَ مَنْ أَعْطَىٰ",

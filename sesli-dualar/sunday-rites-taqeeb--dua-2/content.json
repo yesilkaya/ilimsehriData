@@ -1,9 +1,9 @@
 {
   "id": "sunday-rites-taqeeb--dua-2",
-  "title": "Pazar dua ve ziyaretleri",
+  "title": "İmam Seccad'ın pazar duası",
   "category": "dua",
   "description": "",
-  "imam": "Imam Zainul Abideen (as)",
+  "imam": "İmam Seccad (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sunday-rites-taqeeb.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "Sunday Dua AbdulHayy Al Qambar"
   },
   "reciter": "Sunday Dua AbdulHayy Al Qambar",
-  "version": "1-e9a6d72752e4",
+  "version": "1-e9a6d72752e4-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 201430,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Sunday Dua by Imam Zainul Abideen (as)",
+      "title": "İmam Seccad'ın pazar duası",
       "lines": [
         {
           "arabic": "بِسْمِ ٱللَّهِ الَّذِي لاَ أَرْجُو إِلاَّ فَضْلَهُ",

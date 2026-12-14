@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-8--dua-42",
-  "title": "Seeking Refuge from Poverty, Need, and Injustice (Sahifa Baqariya : Dua 42)",
+  "title": "Sahife-i Bakıriyye 42: fakirlik, ihtiyaç ve haksızlıktan sığınma",
   "category": "dua",
   "description": "",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-8.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-a81a85728c18",
+  "version": "1-a81a85728c18-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Seeking Refuge from Poverty, Need, and Injustice (Sahifa Baqariya : Dua 42)",
+      "title": "Sahife-i Bakıriyye 42: fakirlik, ihtiyaç ve haksızlıktan sığınma",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْفَقْرِ وَالْفَاقَةِ وَالذُّلِّ",

@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-6--dua-29",
-  "title": "Dua Against Disappointment and Self-Reliance (Sahifa Baqariya : Dua 29)",
+  "title": "Sahife-i Bakıriyye 29: hayal kırıklığı ve kendine güvenmekten sığınma",
   "category": "dua",
   "description": "",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-6.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-3fbec77cff38",
+  "version": "1-3fbec77cff38-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -28,7 +28,7 @@
   },
   "sections": [
     {
-      "title": "Dua Against Disappointment and Self-Reliance (Sahifa Baqariya : Dua 29)",
+      "title": "Sahife-i Bakıriyye 29: hayal kırıklığı ve kendine güvenmekten sığınma",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ لَا تَرُدَّنِي خَائِبًا",

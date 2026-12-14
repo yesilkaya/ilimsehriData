@@ -1,20 +1,20 @@
 {
   "id": "thursday-rites-taqeeb--dua-11",
-  "title": "Perşembe dua ve ziyaretleri",
+  "title": "Perşembe sığınma duası",
   "category": "dua",
   "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/thursday-rites-taqeeb.json",
     "timing": null,
-    "audio": "https://mp3.duas.org/monday-isteaz.mp3",
+    "audio": null,
     "reciter": "monday isteaz"
   },
   "reciter": "monday isteaz",
-  "version": "1-d991ef9a9597",
+  "version": "1-d991ef9a9597-tr2",
   "hasTiming": false,
-  "hasAudio": true,
-  "durationMs": 117168,
+  "hasAudio": false,
+  "durationMs": 0,
   "purposes": [
     "korunma"
   ],
@@ -29,7 +29,7 @@
   },
   "sections": [
     {
-      "title": "Thursday Dua to Seek Protection",
+      "title": "Perşembe sığınma duası",
       "lines": [
         {
           "arabic": "أُعِيذُ نَفْسِي‏ بِرَبِّ الْمَشارِقِ وَ الْمَغارِبِ",

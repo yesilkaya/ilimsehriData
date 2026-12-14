@@ -1,9 +1,9 @@
 {
   "id": "sahifa-fatimiya-dua-for-imam-ali-her-husband",
-  "title": "Dua of Sayeda Fatima (sa) for Imam Ali (as) her husband",
+  "title": "Hz. Fatıma'nın İmam Ali için duası",
   "category": "dua",
   "description": "",
-  "imam": "Lady Fatima Zahra (sa)",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-for-imam-ali-her-husband.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-0b3e243097e5",
+  "version": "1-0b3e243097e5-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua of Sayeda Fatima (sa) for Imam Ali (as) her husband",
+      "title": "Hz. Fatıma'nın İmam Ali için duası",
       "lines": [
         {
           "arabic": "جَمَعَ اللهُ بَيْنِي وَ بَيْنَكَ",

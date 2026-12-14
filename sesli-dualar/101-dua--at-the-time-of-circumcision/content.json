@@ -1,9 +1,9 @@
 {
   "id": "101-dua--at-the-time-of-circumcision",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Sünnet anında dua",
   "category": "dua",
-  "description": "It is stated from Imam Ja'far-e-Sadiq (a.s.) that at the time of circumcision the following Dua: should be recited: (Even if the circumcision is performed near the age of puberty the Dua should be recited)",
-  "imam": "Imam Jafar Sadiq (as)",
+  "description": "",
+  "imam": "İmam Sadık (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-90cb8e384142",
+  "version": "1-90cb8e384142-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "At the time of Circumcision",
+      "title": "Sünnet anında dua",
       "lines": [
         {
           "arabic": "ا َللّٰهُمَّ هٰذِهٖ سُنَّتُكَ وَ سُنَّةُ نَبِيِّكَ صَلَوَاتُكَ عَلَيْهِ وَ آلِهٖ وَ اتِّبَاعٌ مِنَّا لَكَ وَ لِنَبِيِّكَ بِمَشِيَّتِكَ وَ بِإِرَادَتِكَ وَ قَضَآئِكَ لِأَمْرٍ أَنْتَ أَرَدْتَهٗ وَ قَضَآءٍ حَتَمْتَهٗ وَ أَمْرٍ أَنْفَذْتَهٗ فَأَذَقْتَهٗ حَرَّ الْحَدِيْدِ فِي خِتَانِهٖ وَ حِجَامَتِهٖ لِأَمْرٍ أَنْتَ أَعْرَفُ بِهٖ مِنِّي اَللّٰهُمَّ فَطَهِّرْهُ مِنَ الذُّنُوبِ وَ زِدْ فِي عُمُرِهٖ وَ ادْفَعِ الْآفَاتِ عَنْ بَدَنِهٖ وَ الْأَوْجَاعَ عَنْ جِسْمِهٖ وَ زِدْهُ مِنَ الْغِنٰى وَ ادْفَعْ عَنْهُ الْفَقْرَ فَإِنَّكَ تَعْلَمُ وَ لَا نَعْلَمُ.",

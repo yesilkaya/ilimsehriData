@@ -1,8 +1,8 @@
 {
   "id": "101-dua--dua-for-increase-in-business",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Ticaretin artması için dua (1)",
   "category": "dua",
-  "description": "Whoever wishes to see progress in the profit of his business he should recite the following verses of Quran daily",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-a5321a916742",
+  "version": "1-a5321a916742-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -28,7 +28,7 @@
   },
   "sections": [
     {
-      "title": "Dua for Increase in Business (1)",
+      "title": "Ticaretin artması için dua (1)",
       "lines": [
         {
           "arabic": "يَّرْجُوْنَ تِجَارًةً لَّنْ تَبُوْرَ.",

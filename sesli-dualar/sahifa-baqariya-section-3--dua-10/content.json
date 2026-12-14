@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-3--dua-10",
-  "title": "Sana - Innaka Tara wa La Tura (Sahifa Baqariya : Dua 10)",
+  "title": "Sahife-i Bakıriyye 10: inneke terâ ve lâ türâ",
   "category": "dua",
   "description": "(Partial / Incomplete Dua - Text truncated in source.)",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-3.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-824d83dfb08e",
+  "version": "1-824d83dfb08e-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Sana - Innaka Tara wa La Tura (Sahifa Baqariya : Dua 10)",
+      "title": "Sahife-i Bakıriyye 10: inneke terâ ve lâ türâ",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ إِنَّكَ تَرى وَلَا تُرى",

@@ -3,7 +3,7 @@
   "title": "Mücir Duası",
   "category": "dua",
   "description": "Sığınma ve bağışlanma için okunan Mücir duası.",
-  "imam": "Prophet Muhammad (saw)",
+  "imam": "Hz. Muhammed (s.a.v)",
   "source": {
     "page": "https://www.duas.org/data_v2/dua-mujeer.json",
     "timing": "https://www.duas.org/data_v2/dua-mujeer-timing.json",
@@ -11,7 +11,7 @@
     "reciter": "mujeer buhamed"
   },
   "reciter": "mujeer buhamed",
-  "version": "1-a4e8772f767e",
+  "version": "1-a4e8772f767e-tr2",
   "hasTiming": true,
   "hasAudio": true,
   "durationMs": 838584,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua Mujeer",
+      "title": "Mücir Duası",
       "lines": [
         {
           "arabic": "سُبْحَانَكَ يَا اللَّهُ",

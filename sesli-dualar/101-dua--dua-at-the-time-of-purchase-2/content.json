@@ -1,9 +1,9 @@
 {
   "id": "101-dua--dua-at-the-time-of-purchase-2",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Alışveriş anında dua (2)",
   "category": "dua",
-  "description": "A reliable tradition from Imam Ja'far-e-Sadiq (a.s.) states that whenever one wants to buy something one should recite the following Dua thrice:",
-  "imam": "Imam Jafar Sadiq (as)",
+  "description": "",
+  "imam": "İmam Sadık (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-58499a9d2856",
+  "version": "1-58499a9d2856-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua at the time of purchase (2)",
+      "title": "Alışveriş anında dua (2)",
       "lines": [
         {
           "arabic": "يَا حَيُّ يَا قَيُّوْمُ يَا دَآئِمُ يَا رَءُوْفُ يَا رَحِيْمُ أَسْأَلُكَ بِعِزَّتِكَ وَ قُدْرَتِكَ وَ مَا أَحَاطَ بِهٖ عِلْمُكَ أَنْ تَقْسِمَ لِي مِنَ التِّجَارَةِ الْيَوْمَ أَعْظَمَهَا رِزْقاً وَ أَوْسَعَهَا فَضْلًا وَ خَيْرَهَا عَاقِبَةً فَإِنَّهٗ لَا خَيْرَ فِيْمَا لَا عَاقِبَةَ لَهٗ.",

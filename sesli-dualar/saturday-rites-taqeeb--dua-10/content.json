@@ -1,6 +1,6 @@
 {
   "id": "saturday-rites-taqeeb--dua-10",
-  "title": "Cumartesi dua ve ziyaretleri",
+  "title": "Cumartesi tesbihi",
   "category": "dua",
   "description": "",
   "imam": "",
@@ -11,7 +11,7 @@
     "reciter": "saturday tasbih"
   },
   "reciter": "saturday tasbih",
-  "version": "1-6ea2528dd3a4",
+  "version": "1-6ea2528dd3a4-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 178077,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Saturday Tasbih",
+      "title": "Cumartesi tesbihi",
       "lines": [
         {
           "arabic": "سُبْحَانَ الْإِلَهِ الْحَقِّ",

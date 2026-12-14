@@ -1,9 +1,9 @@
 {
   "id": "101-dua--dua-for-reward-of-paradise",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Cennet sevabı için dua",
   "category": "dua",
-  "description": "Abu Tamama (a.r.) relates that the Holy Prophet (s.a.w.a.) said whoever recites the last portion of Surah Hashr (59:22, 23 & 24) at night and during the day and dies the same day in that case Allah makes the paradise for him in cumbent Maqil Bin Yasar (a.r.) relates that the Prophet (s.a.w.a.) said Whoever recites thrice A'ooze Billahe Minash Shaita-nir Rajeem and then recites the last three Verses (59: 22, 23 & 24) of Suratul Hashr. Allah appoints seventy thousand angles to protect him from all",
-  "imam": "Prophet Muhammad (saw)",
+  "description": "",
+  "imam": "Hz. Muhammed (s.a.v)",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-e0a6fee97461",
+  "version": "1-e0a6fee97461-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -28,7 +28,7 @@
   },
   "sections": [
     {
-      "title": "Dua for reward of paradise",
+      "title": "Cennet sevabı için dua",
       "lines": [
         {
           "arabic": "هُوَ اللهُ الَّذِىْ لَآ اِلٰهَ اِلاَّ هُوَ، عَالِمُ الْغَيْبِ وَالشَّهَادَةِ هُوَ الرَّحْمٰنُ الرَّحِيْمُ. هُوَ اللهُ الَّذِىْ لَآ اِلٰهَ اِلاَّ هُوَ، الْمَلِكُ الْقُدُّوْسُ السَّلَامُ الْمُؤْمِنُ الْمُهَيْمِنُ الْعَزِيْزُ الْجَبَّارُ الْمُتَكَبِّرُ، سُبْحَانَ اللهِ عَمَّا يُشْرِكُوْنَ . هُوَ اللهُ الْخَالِقُ الْبَارِئُ الْمُصَوِّرُ لَهُ الْاَسْمَآءُ الْحُسْنٰى، يُسَبِّحُ لَهٗ مَا فِى السَّمَاوَاتِ وَالْاَرْضِ، وَ هُوَ الْعَزِيْزُ الْحَكِيْمُ.",

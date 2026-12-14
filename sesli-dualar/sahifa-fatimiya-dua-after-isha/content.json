@@ -1,9 +1,9 @@
 {
   "id": "sahifa-fatimiya-dua-after-isha",
-  "title": "Dua of Sayeda Fatima (sa) after Isha Salaat",
+  "title": "Hz. Fatıma'nın yatsı namazından sonraki duası",
   "category": "dua",
   "description": "",
-  "imam": "Lady Fatima Zahra (sa)",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-after-isha.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "isha syedafatima"
   },
   "reciter": "isha syedafatima",
-  "version": "1-dea76a22a672",
+  "version": "1-dea76a22a672-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 809874,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Dua of Sayeda Fatima (sa) after Isha Salaat",
+      "title": "Hz. Fatıma'nın yatsı namazından sonraki duası",
       "lines": [
         {
           "arabic": "سُبْحَانَ مَنْ تَوَاضَعَ كُلُّ شَيْ‏ءٍ لِعَظَمَتِهٖ",

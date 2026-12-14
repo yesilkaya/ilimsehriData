@@ -1,9 +1,9 @@
 {
   "id": "101-dua--to-be-recited-at-the-time-of-death-2",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Vefat anında dua (2)",
   "category": "dua",
-  "description": "A reliable tradition from Imam Muhammad Baqir (a.s.) stated that if you see anyone nearing death then one should make recite this kalemate Farj.",
-  "imam": "Imam Muhammad Baqir (as)",
+  "description": "",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-b7fe4d95d560",
+  "version": "1-b7fe4d95d560-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "To be Recited at the Time of Death (2)",
+      "title": "Vefat anında dua (2)",
       "lines": [
         {
           "arabic": "لَا إِلٰهَ إِلَّا اللَّهُ الْحَلِيْمُ الْكَرِيْمُ لَا إِلٰهَ إِلَّا اللَّهُ الْعَلِيُّ الْعَظِيْمُ سُبْحَانَ اللَّهِ رَبِّ السَّمَاوَاتِ السَّبْعِ وَ رَبِّ الْأَرَضِيْنَ السَّبْعِ وَ مَا فِيْهِنَّ وَ مَا بَيْنَهُنَّ وَ رَبِّ الْعَرْشِ الْعَظِيْمِ وَ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِيْنَ.",

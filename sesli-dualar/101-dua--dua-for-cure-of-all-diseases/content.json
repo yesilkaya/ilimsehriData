@@ -1,8 +1,8 @@
 {
   "id": "101-dua--dua-for-cure-of-all-diseases",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Hastalıklardan şifa duası",
   "category": "dua",
-  "description": "Hazrat Ameerul Mo'mineen Ali Ibne Talib (a.s.) used to recite the following Dua for cure of all diseases this can be recited at any time by a sick person. Regular recitation of this Dua will save from sickness and sins will be forgiven. This should be repeated off and on.",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-8d229b54fbaf",
+  "version": "1-8d229b54fbaf-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -28,7 +28,7 @@
   },
   "sections": [
     {
-      "title": "Dua for cure of all Diseases",
+      "title": "Hastalıklardan şifa duası",
       "lines": [
         {
           "arabic": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ. اَللّٰهُمَّ إِنِّي أَسْأَلُكَ تَعْجِيْلَ عَافِيَتِكَ أَوْ صَبْراً عَلٰى بَلِيَّتِكَ أَوْ خُرُوْجًا إِلٰى رَحْمَتِكَ .",

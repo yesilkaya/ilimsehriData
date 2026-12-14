@@ -1,9 +1,9 @@
 {
   "id": "friday-rites-taqeeb--dua-2",
-  "title": "Cuma dua ve ziyaretleri",
+  "title": "İmam Seccad'ın cuma duası",
   "category": "dua",
   "description": "",
-  "imam": "Imam Zainul Abideen (as)",
+  "imam": "İmam Seccad (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/friday-rites-taqeeb.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "Friday Dua AbdulHayy Al Qambar"
   },
   "reciter": "Friday Dua AbdulHayy Al Qambar",
-  "version": "1-1c461701e314",
+  "version": "1-1c461701e314-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 179722,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Friday Dua by Imam Zainul Abideen (as)",
+      "title": "İmam Seccad'ın cuma duası",
       "lines": [
         {
           "arabic": "اَلْحَمْدُ لِلَّهِ ٱلْأَوَّلِ قَبْلَ ٱلْإِنْشَاءِ وَٱلْإِحْيَاءِ",

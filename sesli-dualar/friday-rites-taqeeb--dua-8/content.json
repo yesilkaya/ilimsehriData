@@ -1,8 +1,8 @@
 {
   "id": "friday-rites-taqeeb--dua-8",
-  "title": "Cuma dua ve ziyaretleri",
+  "title": "Cuma sabah namazından sonraki dua",
   "category": "dua",
-  "description": "it has been narrated that one who, after the the Dawn Prayer on Fridays, does devotional acts and says supplications and invocations until sunrise, will be raised seventy ranks to the Supreme Paradise. 2 Rakaat salaat: In the first unit of the dawn / fajr prayer, it is recommended to recite Surah al-Jumu`ah (No. 62) after surah Al-hamd and, in the second unit, Surah al-Tawhid (No. 112) after surah Al-hamd. it is recommended to say the following prayer after the Dawn (Fajr) Prayer (before speakin",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/friday-rites-taqeeb.json",
@@ -11,7 +11,7 @@
     "reciter": "maqultufri"
   },
   "reciter": "maqultufri",
-  "version": "1-cc8c52e3cde3",
+  "version": "1-cc8c52e3cde3-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 77088,
@@ -29,7 +29,7 @@
   },
   "sections": [
     {
-      "title": "Friday Dua After Salaat-ul Fajr",
+      "title": "Cuma sabah namazından sonraki dua",
       "lines": [
         {
           "arabic": "اَللَّهُمَّ مَا قُلْتُ فِي جُمُعَتِي هٰذِهِ مِنْ قَوْلٍ",
@@ -115,7 +115,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "اَللَّهُمَّ ٱجْعَلْ صَلاَتَكَ",

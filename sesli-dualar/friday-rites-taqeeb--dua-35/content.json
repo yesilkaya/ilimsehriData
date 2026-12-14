@@ -1,8 +1,8 @@
 {
   "id": "friday-rites-taqeeb--dua-35",
-  "title": "Cuma dua ve ziyaretleri",
+  "title": "Cuma akşamından önceki dua",
   "category": "dua",
-  "description": "Shaykh al-Tusi has mentioned that the last hour of Friday, which lasts to sunset, is the hour in which prayers are responded. Therefore, it is required to pray to Almighty Allah insistently at that hour. It has been also narrated that this hour begins when half of the sun disk sets and the other half only remains visible. Lady Fatimah al-Zahra' (peace be upon her), used to pray to Almighty Allah at this hour so that her prayers be answered. It is recommended to recite befo re sunset the famous p",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/friday-rites-taqeeb.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-53b93dfa6031",
+  "version": "1-53b93dfa6031-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Friday last hours - before maghrib",
+      "title": "Cuma akşamından önceki dua",
       "lines": [
         {
           "arabic": "سُبْحَانَكَ لاَ إِلٰهَ إِلاَّ أَنْتَ",

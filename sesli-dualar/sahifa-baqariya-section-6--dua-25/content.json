@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-6--dua-25",
-  "title": "Makarim al-Akhlaq - Ya Hashiya al-Izzi Qulub (Sahifa Baqariya : Dua 25)",
+  "title": "Sahife-i Bakıriyye 25: güzel ahlak duası",
   "category": "dua",
   "description": "(Partial / Incomplete Dua - Text truncated in source.)",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-6.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-4f5bc350af43",
+  "version": "1-4f5bc350af43-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -28,7 +28,7 @@
   },
   "sections": [
     {
-      "title": "Makarim al-Akhlaq - Ya Hashiya al-Izzi Qulub (Sahifa Baqariya : Dua 25)",
+      "title": "Sahife-i Bakıriyye 25: güzel ahlak duası",
       "lines": [
         {
           "arabic": "يَا حَاشِيَ الْعِزِّ قُلُوبَ أَهْلِ التَّقْوَى، وَيَا مُتَوَلِّيَهُمْ بِحُسْنِ سَرَائِرِهِمْ …",

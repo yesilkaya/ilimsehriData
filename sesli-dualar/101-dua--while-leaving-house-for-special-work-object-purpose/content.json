@@ -1,9 +1,9 @@
 {
   "id": "101-dua--while-leaving-house-for-special-work-object-purpose",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Özel bir iş için evden çıkarken dua",
   "category": "dua",
-  "description": "A reliable tradition from Hazrat Ali (a.s.) state that when a person enter his house he should offer salutation and his house is not present he should say:",
-  "imam": "Imam Ali (as)",
+  "description": "",
+  "imam": "İmam Ali (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-4886e6ff6fbd",
+  "version": "1-4886e6ff6fbd-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "While Leaving House For Special Work/Object/Purpose",
+      "title": "Özel bir iş için evden çıkarken dua",
       "lines": [
         {
           "arabic": "اَلسَّلاَمُ عَلَيْنَا مِنْ رَبِّنَا",

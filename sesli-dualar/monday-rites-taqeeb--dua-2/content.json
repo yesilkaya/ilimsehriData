@@ -1,9 +1,9 @@
 {
   "id": "monday-rites-taqeeb--dua-2",
-  "title": "Pazartesi dua ve ziyaretleri",
+  "title": "İmam Seccad'ın pazartesi duası",
   "category": "dua",
   "description": "",
-  "imam": "Imam Zainul Abideen (as)",
+  "imam": "İmam Seccad (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/monday-rites-taqeeb.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "Monday Dua AbdulHayy Al Qambar"
   },
   "reciter": "Monday Dua AbdulHayy Al Qambar",
-  "version": "1-bdff76d1d00a",
+  "version": "1-bdff76d1d00a-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 282672,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Monday Dua by Imam Zainul Abideen (as)",
+      "title": "İmam Seccad'ın pazartesi duası",
       "lines": [
         {
           "arabic": "اَلْحَمْدُ لِلَّهِ ٱلَّذِي لَمْ يُشْهِدْ أَحَداً",

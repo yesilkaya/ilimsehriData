@@ -1,9 +1,9 @@
 {
   "id": "saturday-rites-taqeeb--dua-2",
-  "title": "Cumartesi dua ve ziyaretleri",
+  "title": "İmam Seccad'ın cumartesi duası",
   "category": "dua",
   "description": "",
-  "imam": "Imam Zainul Abideen (as)",
+  "imam": "İmam Seccad (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/saturday-rites-taqeeb.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "Saturday Dua AbdulHayy Al Qambar"
   },
   "reciter": "Saturday Dua AbdulHayy Al Qambar",
-  "version": "1-eeb956258da5",
+  "version": "1-eeb956258da5-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 151641,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Saturday Dua by Imam Zainul Abideen (as)",
+      "title": "İmam Seccad'ın cumartesi duası",
       "lines": [
         {
           "arabic": "بِسْمِ ٱللَّهِ كَلِمَةِ ٱلْمُعْتَصِمِينَ",

@@ -1,6 +1,6 @@
 {
   "id": "saturday-rites-taqeeb--dua-13",
-  "title": "Cumartesi dua ve ziyaretleri",
+  "title": "Cumartesi akşamı duası",
   "category": "dua",
   "description": "",
   "imam": "",
@@ -11,7 +11,7 @@
     "reciter": "saturday night"
   },
   "reciter": "saturday night",
-  "version": "1-fc35c97ed0aa",
+  "version": "1-fc35c97ed0aa-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 668395,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Saturday Evening Dua (Night preceding Sunday)",
+      "title": "Cumartesi akşamı duası",
       "lines": [
         {
           "arabic": "اللَّهُمَّ رَبَّنَا لَكَ الْحَمْدُ وَ لَكَ الْمُلْكُ",

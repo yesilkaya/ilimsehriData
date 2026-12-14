@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-4--dua-14",
-  "title": "Munajat - Ilahi Kafa bi Izzan (Sahifa Baqariya : Dua 14)",
+  "title": "Sahife-i Bakıriyye 14: münacat",
   "category": "munacat",
-  "description": "(The original continued text is truncated in the source.)",
-  "imam": "Imam Muhammad Baqir (as)",
+  "description": "",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-4.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-f9b189dcd548",
+  "version": "1-f9b189dcd548-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -28,7 +28,7 @@
   },
   "sections": [
     {
-      "title": "Munajat - Ilahi Kafa bi Izzan (Sahifa Baqariya : Dua 14)",
+      "title": "Sahife-i Bakıriyye 14: münacat",
       "lines": [
         {
           "arabic": "إِلٰهِي كَفَى بِي عِزًّا أَنْ أَكُونَ لَكَ عَبْدًا",

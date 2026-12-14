@@ -1,6 +1,6 @@
 {
   "id": "monday-rites-taqeeb--dua-10",
-  "title": "Pazartesi dua ve ziyaretleri",
+  "title": "Pazartesi tesbihi",
   "category": "dua",
   "description": "",
   "imam": "",
@@ -11,7 +11,7 @@
     "reciter": "monday tasbih"
   },
   "reciter": "monday tasbih",
-  "version": "1-b84c54823e7c",
+  "version": "1-b84c54823e7c-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 206080,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Monday Tasbih",
+      "title": "Pazartesi tesbihi",
       "lines": [
         {
           "arabic": "سُبْحَانَ الْحَنَّانِ الْمَنَّانِ الْجَوَادِ",

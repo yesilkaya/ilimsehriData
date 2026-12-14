@@ -1,9 +1,9 @@
 {
   "id": "101-dua--at-the-time-of-wearing-jewels",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Takı takarken dua",
   "category": "dua",
-  "description": "According to Imam Ja'far-e-Sadiq (a.s.) the Holy Prophet. (s.a.w.a.) uses to wear the ring on the fret finger and has prohibited wearing of ring on the middle finger. According to Imam Ja'far-e-Sadiq (a.s.) A ring should be worn at the very end of the finger where it joins with palm. According to Fiqhur-Riza one should recite the following prayer while wearing the ring: It is Sunnat to have a silver ring. Men are prohibited from wearing gold ring. Wearing iron, steel or brass ring is makrooh for",
-  "imam": "Prophet Muhammad (saw), Imam Jafar Sadiq (as)",
+  "description": "",
+  "imam": "Hz. Muhammed (s.a.v), İmam Sadık (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-a5d9c98b9988",
+  "version": "1-a5d9c98b9988-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "At the time of wearing Jewels",
+      "title": "Takı takarken dua",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ سِمْنِي بِسِيْمَاءِ الْإِيمَانِ وَ اخْتِمْ لِي بِالْخَيْرِ وَ اجْعَلْ عَاقِبَتِيْ إِلٰى خَيْرٍ وَ إِنَّكَ أَنْتَ الْعَزِيْزُ الْكَرِيْمُ.",

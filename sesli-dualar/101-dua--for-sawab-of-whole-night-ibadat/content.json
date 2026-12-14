@@ -1,9 +1,9 @@
 {
   "id": "101-dua--for-sawab-of-whole-night-ibadat",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Bütün gece ibadetinin sevabı için dua",
   "category": "dua",
-  "description": "The Holy Prophet (s.a.w.a.) says, \"Whoever recites the following verses of Aal-e-Imraan (Chap. 3) every night, will get the heavenly reward equivalent to the Ibadat of the whole night\"",
-  "imam": "Prophet Muhammad (saw)",
+  "description": "",
+  "imam": "Hz. Muhammed (s.a.v)",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-096c279863fd",
+  "version": "1-096c279863fd-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -28,7 +28,7 @@
   },
   "sections": [
     {
-      "title": "For Sawab of whole Night Ibadat",
+      "title": "Bütün gece ibadetinin sevabı için dua",
       "lines": [
         {
           "arabic": "رَبَّنَا مَا خَلَقْتَ هٰذَا بَاطِلاً، سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ. رَبَّنَآ اِنَّكَ مَنْ تُدْخِلِ النَّارَ فَقَدْ اَخْزَيْتَهٗ، وَمَا لِلظَّالِمِيْنَ مِنْ اَنْصَارٍ. رَبَّنَآ اِنَّنَا سَمِعْنَا مُنَادٍيًا يُّنَادِىْ لِلْاِيْمَانِ اَنْ اٰمِنُوْا بِرَبِّكُمْ فَاٰمَنَّا، رَبَّنَا فَاغْفِرْ لَنَا ذُنُوْبَنَا وَ كَفِّرْعَنَّا سَيِّاٰتِنَا وَ تَوَفَّنَا مَعَ الْاَبْرَارِ. رَبَّنَا وَ اٰتِنَا مَا وَعَدْتَّنَا عَلٰي رُسُلِكَ وَلاَ تُخْزِنَا يَوْمَ الْقِيَامَةِ، اِنَّكَ لاَ تُخْلِفُ الْمِيْعَادَ.",

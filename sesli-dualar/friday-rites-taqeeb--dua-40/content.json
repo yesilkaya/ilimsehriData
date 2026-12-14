@@ -1,8 +1,8 @@
 {
   "id": "friday-rites-taqeeb--dua-40",
-  "title": "Cuma dua ve ziyaretleri",
+  "title": "Ahzab duası",
   "category": "dua",
-  "description": "It is recommended to read this dua on Friday. Imam Ali (a.s.) said the grieved will have his grief removed by Allah, the distressed will have his distress dispelled by Allah and the wish seeker will have his wish granted by Allah. (Ref Bihar al Anwar vol 87 Page 55)",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/friday-rites-taqeeb.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-268feb03bf6a",
+  "version": "1-268feb03bf6a-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Friday Dua Ahzab",
+      "title": "Ahzab duası",
       "lines": [
         {
           "arabic": "بِسْمِ اللَّهِ وَ بِاللَّهِ،",

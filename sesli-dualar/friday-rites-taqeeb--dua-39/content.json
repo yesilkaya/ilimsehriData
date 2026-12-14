@@ -1,6 +1,6 @@
 {
   "id": "friday-rites-taqeeb--dua-39",
-  "title": "Cuma dua ve ziyaretleri",
+  "title": "Allahümme c'alnî duası",
   "category": "dua",
   "description": "",
   "imam": "",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-68c19d4cd8cd",
+  "version": "1-68c19d4cd8cd-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Friday Dua Allhummajalni",
+      "title": "Allahümme c'alnî duası",
       "lines": [
         {
           "arabic": "اللّهُمَّ اجْعَلْني أخْشاكَ كأني أراكَ",

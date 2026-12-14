@@ -1,9 +1,9 @@
 {
   "id": "101-dua--for-a-traveller-s-family",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Yolcunun ailesi için dua",
   "category": "dua",
-  "description": "According to the Holy Prophet (s.a.w.a.) the best care-taker of your family, who will look after them while your are travelling is, that at the time of departure you should offer two rak'at prayers and recite:",
-  "imam": "Prophet Muhammad (saw)",
+  "description": "",
+  "imam": "Hz. Muhammed (s.a.v)",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-73fd5ec406b0",
+  "version": "1-73fd5ec406b0-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "For a traveller's family",
+      "title": "Yolcunun ailesi için dua",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ إِنِّيْ أَسْتَوْدِعُكَ نَفْسِيْ وَ أَهْلِيْ وَ مَالِيْ وَ دِيْنِيْ وَ دُنْيَايَ وَ آخِرَتِيْ وَ أَمَانَتِيْ وَ خَوَاتِيْمَ عَمَلِيْ",

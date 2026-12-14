@@ -1,9 +1,9 @@
 {
   "id": "sahifa-alaviya-102-dua-sanamay-quraish",
-  "title": "Dua Sanamay Quraish",
+  "title": "Senâm-ı Kureyş",
   "category": "dua",
-  "description": "The prayer of Sanamay-Quraish (the idols of Quraish) is a very authentic supplication of Imam Ali bin Abi Talib (as) against the oppressors",
-  "imam": "Imam Ali (as)",
+  "description": "",
+  "imam": "İmam Ali (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-alaviya-102-dua-sanamay-quraish.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "Saname Quraish"
   },
   "reciter": "Saname Quraish",
-  "version": "1-1fe37434e8ea",
+  "version": "1-1fe37434e8ea-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 650109,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Dua Sanamay Quraish",
+      "title": "Senâm-ı Kureyş",
       "lines": [
         {
           "arabic": "اَللَّهُمَّ الْعَنْ صَنَمَيْ قُرَيْشٍ",

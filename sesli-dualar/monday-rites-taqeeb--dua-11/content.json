@@ -1,6 +1,6 @@
 {
   "id": "monday-rites-taqeeb--dua-11",
-  "title": "Pazartesi dua ve ziyaretleri",
+  "title": "Pazartesi sığınma duası",
   "category": "dua",
   "description": "",
   "imam": "",
@@ -11,7 +11,7 @@
     "reciter": "monday isteaz"
   },
   "reciter": "monday isteaz",
-  "version": "1-c57d223d25af",
+  "version": "1-c57d223d25af-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 117168,
@@ -29,7 +29,7 @@
   },
   "sections": [
     {
-      "title": "Monday Dua to Seek Protection",
+      "title": "Pazartesi sığınma duası",
       "lines": [
         {
           "arabic": "‏ أُعِيذُ نَفْسِي بِرَبِّي الْأَكْبَرِ مِمَّا يَخْفَى وَ مَا يَظْهَرُ",

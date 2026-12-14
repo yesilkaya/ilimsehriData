@@ -1,9 +1,9 @@
 {
   "id": "sahifa-fatimiya-call-for-help",
-  "title": "Dua to call for help of Sayeda Fatima (sa)",
+  "title": "Hz. Fatıma'ya tevessül duası",
   "category": "dua",
   "description": "",
-  "imam": "Lady Fatima Zahra (sa)",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-fatimiya-call-for-help.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-2d7f7181273f",
+  "version": "1-2d7f7181273f-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua to call for help of Sayeda Fatima (sa)",
+      "title": "Hz. Fatıma'ya tevessül duası",
       "lines": [
         {
           "arabic": "يَا مُحَمَّدُ يَا رَسُولَ اللَّهِ",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "يَا مَوْلَاتِي فَاطِمَةُ",
@@ -109,7 +109,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "يَا آمِنًا مِنْ كُلِّ شَيْءٍ",
@@ -213,7 +213,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "اللَّهُمَّ صَلِّ عَلَى فَاطِمَةَ وَ أَبِيهَا",
@@ -245,7 +245,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "إِلٰهِي بِحَقِّ فَاطِمَةَ وَ أَبِيهَا",

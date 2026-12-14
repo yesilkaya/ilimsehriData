@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-8--dua-43",
-  "title": "Dua for the Provision of the Family of Muhammad (Sahifa Baqariya : Dua 43)",
+  "title": "Sahife-i Bakıriyye 43: Muhammed ailesinin rızkı için dua",
   "category": "dua",
   "description": "",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-8.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-bc99ed9f2839",
+  "version": "1-bc99ed9f2839-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Dua for the Provision of the Family of Muhammad (Sahifa Baqariya : Dua 43)",
+      "title": "Sahife-i Bakıriyye 43: Muhammed ailesinin rızkı için dua",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ اجْعَلْ رِزْقَ آلِ مُحَمَّدٍ قُوتًا",

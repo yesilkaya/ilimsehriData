@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-2--dua-8",
-  "title": "Praise of Divine Omnipotence (Ayat al-Kursi framing) (Sahifa Baqariya : Dua 8)",
+  "title": "Sahife-i Bakıriyye 8: ilahî kudret hamdi",
   "category": "dua",
   "description": "",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-2.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-68a729794039",
+  "version": "1-68a729794039-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Praise of Divine Omnipotence (Ayat al-Kursi framing) (Sahifa Baqariya : Dua 8)",
+      "title": "Sahife-i Bakıriyye 8: ilahî kudret hamdi",
       "lines": [
         {
           "arabic": "الْحَمْدُ لِلَّهِ مُحَيِّثِ الْحَيْثِ، وَمُكَيِّفِ الْكَيْفِ، وَمُؤَيِّنِ الْأَيْنِ",

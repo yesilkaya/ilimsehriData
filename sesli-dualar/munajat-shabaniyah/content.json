@@ -1,9 +1,9 @@
 {
   "id": "munajat-shabaniyah",
-  "title": "Munajat Shabaniyah",
+  "title": "Münacat-ı Şabaniyye",
   "category": "munacat",
-  "description": "Imam `Ali Amir al-Mu'minin and the Holy Imams (peace be upon them) who used to recite it in the month of Shaban.” It is advisable to recite it with presence of heart all the time. It is recommended to say the following whispered prayer (munajat) that has been narrated by Ibn Khalawayh who commented on it, saying, “This is the confidential prayer of Imam `Ali Amir al-Mu'minin and the Holy Imams (peace be upon them) who used to recite it in the month of Shaban.” It is advisable to recite it with p",
-  "imam": "Imam Ali (as)",
+  "description": "",
+  "imam": "İmam Ali (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/munajat-shabaniyah.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "shabania munajaat"
   },
   "reciter": "shabania munajaat",
-  "version": "1-9286319dc207",
+  "version": "1-9286319dc207-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 898011,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Munajat Shabaniyah",
+      "title": "Münacat-ı Şabaniyye",
       "lines": [
         {
           "arabic": "اَللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",

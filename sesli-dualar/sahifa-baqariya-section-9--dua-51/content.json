@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-9--dua-51",
-  "title": "Ya man La Yahtaju ila at-Tafsir (Sahifa Baqariya : Dua 51)",
+  "title": "Sahife-i Bakıriyye 51: Yâ men lâ yahtâcü ilet tefsîr",
   "category": "dua",
   "description": "(Partial / Incomplete Dua - Text truncated in source.)",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-9.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-4ab65c738fc7",
+  "version": "1-4ab65c738fc7-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Ya man La Yahtaju ila at-Tafsir (Sahifa Baqariya : Dua 51)",
+      "title": "Sahife-i Bakıriyye 51: Yâ men lâ yahtâcü ilet tefsîr",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ يَا مَنْ لَا يَحْتَاجُ إِلَى التَّفْسِيرِ …",

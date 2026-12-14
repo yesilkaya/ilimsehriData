@@ -1,9 +1,9 @@
 {
   "id": "101-dua--dua-for-easy-delivery-of-child",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Kolay doğum duası",
   "category": "dua",
-  "description": "The following Dua has been narrated by Hazrat Ali (a.s.) for easy delivery of child. It is recommended to write this Dua on a paper with saffron and tied as an amulet on the arm or the neck of the lady. Insha Allah there will be no difficulty at the time of delivery of a child :",
-  "imam": "Imam Ali (as)",
+  "description": "",
+  "imam": "İmam Ali (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-8d41f8cc3bd7",
+  "version": "1-8d41f8cc3bd7-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua for easy delivery of child",
+      "title": "Kolay doğum duası",
       "lines": [
         {
           "arabic": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ. يَا خَالِقَ النَّفْسِ مِنَ النَّفْسِ وَ مُخْرِجَ النَّفْسِ مِنَ النَّفْسِ خَلِّصْهَا.",

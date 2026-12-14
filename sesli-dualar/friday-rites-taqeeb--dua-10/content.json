@@ -1,9 +1,9 @@
 {
   "id": "friday-rites-taqeeb--dua-10",
-  "title": "Cuma dua ve ziyaretleri",
+  "title": "Hz. Muhammed'in cuma duası",
   "category": "dua",
-  "description": "is reported to have said that one who repeats the following prayer seven times on Friday will be also allowed Paradise if he departs life on that day:",
-  "imam": "Prophet Muhammad (saw)",
+  "description": "",
+  "imam": "Hz. Muhammed (s.a.v)",
   "source": {
     "page": "https://www.duas.org/data_v2/friday-rites-taqeeb.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-a07a159da7b8",
+  "version": "1-a07a159da7b8-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Friday dua Holy Prophet (sawa)",
+      "title": "Hz. Muhammed'in cuma duası",
       "lines": [
         {
           "arabic": "اَللَّهُمَّ انْتَ رَبِّي",

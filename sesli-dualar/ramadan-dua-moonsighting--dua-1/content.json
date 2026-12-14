@@ -1,8 +1,8 @@
 {
   "id": "ramadan-dua-moonsighting--dua-1",
-  "title": "Moonsighting of the Month of Ramadhan - Rabbi wa Rabbukallah",
+  "title": "Ramazan hilali: Rabbi ve rabbükellah",
   "category": "dua",
-  "description": "When your eyes fall on the new moon, you must not point to it; rather you should turn yourself towards the kiblah, raise both your hands towards the sky, and address the new moon with the following words:",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/ramadan-dua-moonsighting.json",
@@ -11,7 +11,7 @@
     "reciter": "Rabbi wa Rabbukallah"
   },
   "reciter": "Rabbi wa Rabbukallah",
-  "version": "1-6e0df9466a22",
+  "version": "1-6e0df9466a22-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 47263,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Moonsighting of the Month of Ramadhan - Rabbi wa Rabbukallah",
+      "title": "Ramazan hilali: Rabbi ve rabbükellah",
       "lines": [
         {
           "arabic": "رَبّي وَرَبّكَ اللّهُ رَبّ العَالَمِينَ.",

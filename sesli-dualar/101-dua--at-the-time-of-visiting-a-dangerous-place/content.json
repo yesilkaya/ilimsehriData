@@ -1,9 +1,9 @@
 {
   "id": "101-dua--at-the-time-of-visiting-a-dangerous-place",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Tehlikeli bir yere girerken dua",
   "category": "dua",
-  "description": "According to Imam Ja'far-e-Sadiq (a.s.) if a person had to visit a place where he is afraid of something then he should recite the following ayat (verse): and when that thing or person comes in front of him, he should recite the Ayatul Kursi .",
-  "imam": "Imam Jafar Sadiq (as)",
+  "description": "",
+  "imam": "İmam Sadık (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-0976f2b82702",
+  "version": "1-0976f2b82702-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "At the time of visiting a dangerous place",
+      "title": "Tehlikeli bir yere girerken dua",
       "lines": [
         {
           "arabic": "رَبِّ اَدْخِلْنِىْ مُدْخَلَ صِدْقٍ وَّ اَخْرِجْنِىْ مُخْرَجَ صِدْقٍ وَّ اجْعَلْ لِّىْ مِنْ لَّدُنْكَ سُلْطَانًا نَصِيْرًا.",

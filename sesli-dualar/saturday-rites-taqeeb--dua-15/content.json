@@ -1,9 +1,9 @@
 {
   "id": "saturday-rites-taqeeb--dua-15",
-  "title": "Cumartesi dua ve ziyaretleri",
+  "title": "Hz. Muhammed ziyareti",
   "category": "ziyaret",
   "description": "",
-  "imam": "Prophet Muhammad (saw)",
+  "imam": "Hz. Muhammed (s.a.v)",
   "source": {
     "page": "https://www.duas.org/data_v2/saturday-rites-taqeeb.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "saturday ziyarat holyprophet saws"
   },
   "reciter": "saturday ziyarat holyprophet saws",
-  "version": "1-19783786f462",
+  "version": "1-19783786f462-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 292128,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Saturday: Ziyarat of Holy Prophet (SAWA)",
+      "title": "Hz. Muhammed ziyareti",
       "lines": [
         {
           "arabic": "أَشْهَدُ أَنْ لاَ إِلٰهَ إِلاَّ ٱللَّهُ",

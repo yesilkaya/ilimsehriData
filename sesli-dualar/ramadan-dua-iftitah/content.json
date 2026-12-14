@@ -3,7 +3,7 @@
   "title": "İftitah Duası",
   "category": "dua",
   "description": "Ramazan gecelerinde okunan İftitah duası.",
-  "imam": "Imam Mahdi (atfs)",
+  "imam": "İmam Mehdi (a.f)",
   "source": {
     "page": "https://www.duas.org/data_v2/ramadan-dua-iftitah.json",
     "timing": "https://www.duas.org/data_v2/ramadan-dua-iftitah-timing.json",
@@ -11,7 +11,7 @@
     "reciter": "Iftitah"
   },
   "reciter": "Iftitah",
-  "version": "1-268ed6a4929a",
+  "version": "1-268ed6a4929a-tr2",
   "hasTiming": true,
   "hasAudio": true,
   "durationMs": 1209234,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua Iftitah",
+      "title": "İftitah Duası",
       "lines": [
         {
           "arabic": "اَللَّهُمَّ إِنِّي أَفْتَتِحُ ٱلثَّنَاءَ بِحَمْدِكَ",

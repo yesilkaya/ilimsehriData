@@ -1,8 +1,8 @@
 {
   "id": "101-dua--for-here-after",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Ahiret için dua",
   "category": "dua",
-  "description": "The following Dua in its context with its meaning seems to be very effective and advantageous. Many a learned persons recite this in the Qunoot and many recite it after finishing the prayer.",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-f9e54a2c7d8c",
+  "version": "1-f9e54a2c7d8c-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "For Here After",
+      "title": "Ahiret için dua",
       "lines": [
         {
           "arabic": "اِلٰهِيْ بِاَخَصِّ صِفَاتِكَ وَ بِعِزِّ جَلَالِكَ وَ بِاَعْظَمِ اَسْمَآئِكَ وَ بِعِصْمَةِ اَنْبِيَآئِكَ وَ بِنُوْرِ اَوْلِيَآئِكَ وَ بِدَمِ شُهْدَآئِكَ وَ بِمِدَادِ عُلَمَآئِكَ وَ بِدُعَآءِ صُلَحَآئِكَ وَ بِمُنَاجَاتِ فُقَرَآئِكَ نَسْئَلُكَ زِيَادَةً فِيْ الْعِلْمِ وَصِحَّةً فِيْ الْجِسْمِ وَ طُوْلاً فِيْ الْعُمْرِ فِيْ طَاعَتِكَ وَ سِعَةً فِيْ الرِّزْقِ وَ تَوْبَةً قَبْلَ الْمَوْتِ وَ رَاحَةً عِنْدَ الْمَوْتِ وَ مَغْفِرَةً بَعْدَ الْمَوْتِ وَ نُوْرًا فِيْ الْقَبْرِ وَ نَجَاةً مِّنَ النَّارِ وَ دُخْوْلًا فِيْ الْجَنَّةِ وَ عَافِيَةً مِنْ كُلِّ بَلَآءِ الدُّنْيَا وَعَذَابِ الْآخِرَةِ بِحَقِّ مُحَمَّدٍ وَ اَهْلِ بَيْتِهِ الطَّيِّبِيْنَ الطَّاهِرِيْنَ.",

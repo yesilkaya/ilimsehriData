@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-1--dua-2",
-  "title": "Subhana man Huwa Baqin La Yafna (Sahifa Baqariya : Dua 2)",
+  "title": "Sahife-i Bakıriyye 2: Sübhâne men hüve bâkın lâ yefnâ",
   "category": "dua",
   "description": "(Partial / Incomplete Dua - Text truncated in source.)",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-1.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-4e25dc7799f7",
+  "version": "1-4e25dc7799f7-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Subhana man Huwa Baqin La Yafna (Sahifa Baqariya : Dua 2)",
+      "title": "Sahife-i Bakıriyye 2: Sübhâne men hüve bâkın lâ yefnâ",
       "lines": [
         {
           "arabic": "سُبْحَانَ مَنْ هُوَ بَاقٍ لَا يَفْنَى",

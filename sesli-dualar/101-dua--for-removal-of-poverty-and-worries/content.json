@@ -1,9 +1,9 @@
 {
   "id": "101-dua--for-removal-of-poverty-and-worries",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Fakirlik ve sıkıntının gitmesi için dua",
   "category": "dua",
-  "description": "A reliable Tradition from the Holy Prophet (s.a.w.a.) states that a person who is severely afflicted with poverty should recite This Kalima is one of the many treasures of Heavens. It is a cure for seventy types of diseases and most minor of the diseases being sadness. According to many Traditions Laa hawla wa laa quwwata illaa billaahil a'liyyil a'zeem is a cure for various types of sadness,",
-  "imam": "Prophet Muhammad (saw)",
+  "description": "",
+  "imam": "Hz. Muhammed (s.a.v)",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-b7f7d7621bb1",
+  "version": "1-b7f7d7621bb1-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -28,7 +28,7 @@
   },
   "sections": [
     {
-      "title": "For removal of Poverty and Worries",
+      "title": "Fakirlik ve sıkıntının gitmesi için dua",
       "lines": [
         {
           "arabic": "لَا حَوْلَ وَ لاَ قُوَّةَ اِلاَّ بِاللهِ الْعَلِيِّ الْعَظِيْمِ.",

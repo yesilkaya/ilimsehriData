@@ -1,8 +1,8 @@
 {
   "id": "101-dua--while-on-hill-or-on-great-height",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Yüksek bir yerdeyken dua",
   "category": "dua",
-  "description": "In another he has stated that if a person on the top of great height recited: Then all the things till the very low end of the earth will recite the same Kalma.",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-61a230f872c3",
+  "version": "1-61a230f872c3-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "While on hill or on great height",
+      "title": "Yüksek bir yerdeyken dua",
       "lines": [
         {
           "arabic": "لَا اِلٰهَ اِلاَّ اللهُ وَ اللهُ اَكْبَرُ",

@@ -1,9 +1,9 @@
 {
   "id": "ramadan-iftaar-dua-noor",
-  "title": "Dua Noor - Iftaar",
+  "title": "Nur duası (iftar)",
   "category": "dua",
-  "description": "The Holy Prophet (peace be upon him and his family) recommended this dua to Imam Ali (peace be upon him) ,,,",
-  "imam": "Prophet Muhammad (saw), Imam Ali (as)",
+  "description": "",
+  "imam": "Hz. Muhammed (s.a.v), İmam Ali (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/ramadan-iftaar-dua-noor.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "allhummarabilnoorilazeem"
   },
   "reciter": "allhummarabilnoorilazeem",
-  "version": "1-c1ee3d520671",
+  "version": "1-c1ee3d520671-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 271692,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua Noor - Iftaar",
+      "title": "Nur duası (iftar)",
       "lines": [
         {
           "arabic": "اللّٰهُمَّ رَبَّ النُّوْرِ الْعَظِيْمِ وَ رَبَّ الْكُرْسِيِّ الرَّفِيْعِ",

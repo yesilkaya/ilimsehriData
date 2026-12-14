@@ -1,9 +1,9 @@
 {
   "id": "101-dua--dua-and-prayer-at-the-time-of-storm-in-the-sea",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Denizde fırtına anında dua",
   "category": "dua",
-  "description": "The reporter of this tradition states that whenever there was a storm at sea he used to recite the following prayers shown by Imam Ja'far-e-Sadiq (a.s.): it seemed that there was no storm at all, as the raging sea would suddenly and certainly go calm.",
-  "imam": "Imam Jafar Sadiq (as)",
+  "description": "",
+  "imam": "İmam Sadık (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-000c634ad5c7",
+  "version": "1-000c634ad5c7-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua and prayer at the time of storm in the sea",
+      "title": "Denizde fırtına anında dua",
       "lines": [
         {
           "arabic": "اَللهُ الَّذِىْ نَزَّلَ الْكِتَابَ، وَ هُوَ يَتَوَلَّى الصَّالِحِيْنَ.",

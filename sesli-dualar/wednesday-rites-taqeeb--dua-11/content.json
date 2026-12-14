@@ -1,9 +1,9 @@
 {
   "id": "wednesday-rites-taqeeb--dua-11",
-  "title": "Çarşamba dua ve ziyaretleri",
+  "title": "İmam Rıza ziyareti",
   "category": "ziyaret",
   "description": "",
-  "imam": "Imam Ali Reza (as)",
+  "imam": "İmam Rıza (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/wednesday-rites-taqeeb.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "Special wed ziyarat Imam razaas"
   },
   "reciter": "Special wed ziyarat Imam razaas",
-  "version": "1-013786af0c4e",
+  "version": "1-013786af0c4e-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 183192,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Wednesday Ziyarat of Imam Ali Ridha (as)",
+      "title": "İmam Rıza ziyareti",
       "lines": [
         {
           "arabic": "اَلسَّلَامُ عَلَى الرِّضَا الْمُرْتَضٰى سَـمِيِّ سَيِّدِ الْوَصِيِّيْنَ",

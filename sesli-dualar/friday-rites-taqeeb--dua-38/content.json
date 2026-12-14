@@ -1,6 +1,6 @@
 {
   "id": "friday-rites-taqeeb--dua-38",
-  "title": "Cuma dua ve ziyaretleri",
+  "title": "Cuma gecesi duası",
   "category": "dua",
   "description": "",
   "imam": "",
@@ -11,7 +11,7 @@
     "reciter": "friday night"
   },
   "reciter": "friday night",
-  "version": "1-74005a718d81",
+  "version": "1-74005a718d81-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 356856,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Friday night Dua",
+      "title": "Cuma gecesi duası",
       "lines": [
         {
           "arabic": "سُبْحَانَكَ اللَّهُمَّ رَبَّنَا [وَ بِحَمْدِكَ‏] وَ لَكَ الْحَمْدُ",

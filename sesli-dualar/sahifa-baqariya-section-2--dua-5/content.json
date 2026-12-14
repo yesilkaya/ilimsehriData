@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-2--dua-5",
-  "title": "Tahmid - Allahumma laka al-Hamd bi-Mahamidik (Sahifa Baqariya : Dua 5)",
+  "title": "Sahife-i Bakıriyye 5: hamd duası",
   "category": "dua",
   "description": "",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-2.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-a5006d5af27c",
+  "version": "1-a5006d5af27c-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Tahmid - Allahumma laka al-Hamd bi-Mahamidik (Sahifa Baqariya : Dua 5)",
+      "title": "Sahife-i Bakıriyye 5: hamd duası",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ لَكَ الْحَمْدُ بِمَحَامِدِكَ كُلِّهَا",

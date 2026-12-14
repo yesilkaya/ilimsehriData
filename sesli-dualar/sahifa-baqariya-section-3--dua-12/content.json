@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-3--dua-12",
-  "title": "Dua al-Tawhid - Ya Ahad Ya Samad (Sahifa Baqariya : Dua 12)",
+  "title": "Sahife-i Bakıriyye 12: Yâ Ehad Yâ Samed",
   "category": "dua",
-  "description": "(Completion implied from Sūrat al‑Ikhlāṣ.)",
-  "imam": "Imam Muhammad Baqir (as)",
+  "description": "",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-3.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-48e68d42c006",
+  "version": "1-48e68d42c006-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua al-Tawhid - Ya Ahad Ya Samad (Sahifa Baqariya : Dua 12)",
+      "title": "Sahife-i Bakıriyye 12: Yâ Ehad Yâ Samed",
       "lines": [
         {
           "arabic": "يَا أَحَدُ يَا صَمَدُ",

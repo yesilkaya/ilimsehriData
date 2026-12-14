@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-6--dua-30",
-  "title": "Dua for Closeness, Rank, and Sincerity (Sahifa Baqariya : Dua 30)",
+  "title": "Sahife-i Bakıriyye 30: yakınlık, makam ve ihlas duası",
   "category": "dua",
   "description": "",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-6.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-340eb19db70d",
+  "version": "1-340eb19db70d-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -28,7 +28,7 @@
   },
   "sections": [
     {
-      "title": "Dua for Closeness, Rank, and Sincerity (Sahifa Baqariya : Dua 30)",
+      "title": "Sahife-i Bakıriyye 30: yakınlık, makam ve ihlas duası",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ اجْعَلْنِي مِنْ أَحَبِّ عِبَادِكَ إِلَيْكَ",

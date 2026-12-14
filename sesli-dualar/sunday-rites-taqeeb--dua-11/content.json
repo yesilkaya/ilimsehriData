@@ -1,6 +1,6 @@
 {
   "id": "sunday-rites-taqeeb--dua-11",
-  "title": "Pazar dua ve ziyaretleri",
+  "title": "Pazar sığınma duası",
   "category": "dua",
   "description": "",
   "imam": "",
@@ -11,7 +11,7 @@
     "reciter": "sunday isteaz"
   },
   "reciter": "sunday isteaz",
-  "version": "1-edb1f82c0f7a",
+  "version": "1-edb1f82c0f7a-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 129593,
@@ -29,7 +29,7 @@
   },
   "sections": [
     {
-      "title": "Sunday Dua to Seek Protection",
+      "title": "Pazar sığınma duası",
       "lines": [
         {
           "arabic": "اللهُ أَ كْبَرُ اللهُ أَ كْبَرُ اسْتَوَى الرَّبُّ عَلَى الْعَرْشِ",

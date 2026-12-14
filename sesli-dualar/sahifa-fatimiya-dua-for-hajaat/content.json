@@ -1,9 +1,9 @@
 {
   "id": "sahifa-fatimiya-dua-for-hajaat",
-  "title": "Duas of Sayeda Fatima (sa) for fulfillment of needs (hajaat )",
+  "title": "Hz. Fatıma'nın hacet duası",
   "category": "dua",
   "description": "",
-  "imam": "Lady Fatima Zahra (sa)",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-for-hajaat.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "fatima14"
   },
   "reciter": "fatima14",
-  "version": "1-519472db1924",
+  "version": "1-519472db1924-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 343278,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Duas of Sayeda Fatima (sa) for fulfillment of needs (hajaat )",
+      "title": "Hz. Fatıma'nın hacet duası",
       "lines": [
         {
           "arabic": "يَا اَعَزَّ مَذْكُوْرٍ",
@@ -446,7 +446,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "يَا رَبَّ الْاَوَّلِيْنَ وَ الْآخِرِيْنَ، وَ يَا خَيْرَ الْاَوَّلِيْنَ وَ الْآخِرِيْنَ، يَا ذَا الْقُوَّةِ الْمَتِيْنَ، وَ يَا رَاحِمَ الْمَسَاكِيْنِ، وَ يَا اَرْحَمَ الرَّاحِمِيْنَ.‏",
@@ -460,7 +460,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "اَلْحَمْدُ لِلهِ الَّذِيْ لَا يَنْسٰي مَنْ ذَكَرَہٗ، وَ لَا یَخِیْبُ مَنْ دَعَاہُ وَ لَا یَقْطَعُ رَجَاءَ مَنْ رَجَاہُ.",
@@ -474,7 +474,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ اِنِّيْ اَسْاَلُكَ بِحَقِّ كُلِّ اِسْمٍ هُوَ لَكَ، يَحِقُّ عَلَيْكَ فِيْهِ اِجَابَةُ الدُّعَاءِ اِذَا دُعِيْتَ بِهٖ، وَ اَسْاَلُكَ بِحَقِّ كُلِّ ذِيْ حَقٍّ عَلَيْكَ.",

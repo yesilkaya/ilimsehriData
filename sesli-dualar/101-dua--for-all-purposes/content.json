@@ -1,8 +1,8 @@
 {
   "id": "101-dua--for-all-purposes",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Her iş için kısa dua",
   "category": "dua",
-  "description": "There is a tradition in the book al-Kafi that Mohammad bin Muslim said, \"Once I asked one of the Imams to teach me some Dua for the fulfilment of desire.\" And Imam (a.s.) said, \"Why are you unware of \"Adoa al-Ilhaah\" why don't you recite it for your purpose?\" I asked, \"Which is it?\" And Imam (a.s.) recited the following Dua: Recite Durood and humbly supplicate before Almighty; InshaAllah your desire will be surely fulfilled",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-481ac39fc621",
+  "version": "1-481ac39fc621-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "For all purposes",
+      "title": "Her iş için kısa dua",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ رَبَّ السَّمَاوَاتِ السَّبْعِ وَ مَا بَيْنَهُنَّ وَ رَبَّ الْعَرْشِ الْعَظِيْمِ وَ رَبَّ جَبْرَئِيْلَ وَ مِيْكَـائِيْلَ وَ إِسْرَافِيْلَ وَ رَبَّ الْقُرْآنِ الْعَظِيْمِ وَ رَبَّ مُحَمَّدٍ خَاتَمِ النَّبِيِّيْنَ إِنِّي أَسْأَلُكَ بِالَّذِيْ تَقُوْمُ بِهِ السَّمَآءَ وَ بِهٖ تَقُوْمُ الْأَرْضَ وَ بِهٖ تُفَرِّقُ بَيْنَ الْجَمْعِ وَ بِهٖ تَجْمَعُ بَيْنَ الْمُتَفَرِّقِ وَ بِهٖ تَرْزُقُ الْأَحْيَآءَ وَ بِهٖ أَحْصَيْتَ عَدَدَ الرِّمَالِ وَ وَزْنَ الْجِبَالِ وَ كَيْلَ الْبُحُوْرِ.",

@@ -1,9 +1,9 @@
 {
   "id": "wednesday-rites-taqeeb--dua-2",
-  "title": "Çarşamba dua ve ziyaretleri",
+  "title": "İmam Seccad'ın çarşamba duası",
   "category": "dua",
   "description": "",
-  "imam": "Imam Zainul Abideen (as)",
+  "imam": "İmam Seccad (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/wednesday-rites-taqeeb.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "Wednesday Dua AbdulHayy Al Qambar"
   },
   "reciter": "Wednesday Dua AbdulHayy Al Qambar",
-  "version": "1-47bc9e3c58e7",
+  "version": "1-47bc9e3c58e7-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 185548,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Wednesday Dua by Imam Zainul Abideen (as)",
+      "title": "İmam Seccad'ın çarşamba duası",
       "lines": [
         {
           "arabic": "اَلْحَمْدُ لِلَّهِ ٱلَّذِي جَعَلَ ٱللَّيلَ لِبَاساً",

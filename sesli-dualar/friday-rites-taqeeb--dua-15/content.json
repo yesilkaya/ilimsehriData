@@ -1,8 +1,8 @@
 {
   "id": "friday-rites-taqeeb--dua-15",
-  "title": "Cuma dua ve ziyaretleri",
+  "title": "Cuma namazına yakın dua",
   "category": "dua",
-  "description": "Among the recommended acts on Fridays is that one may say the following prayer at midday as is narrated by Muhammad ibn Muslim on the authority of Imam Ja`far al-Sadiq (peace be upon him). Yet, the following form of the supplication has been quoted from Shaykh al-Tusi’s famous book entitled Misbah al-Mutahajjid: Shaykh al-Saduq has narrated that Imam Ja`far al-Sadiq (peace be upon him) said to recite Surah al-Jumu`ah (No. 62) and Surah al-Munafiqun (No. 63) in the Dhuhr (noon) Prayer on Fridays ",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/friday-rites-taqeeb.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-72728087eea6",
+  "version": "1-72728087eea6-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Friday - close to Jumah / Dhuhr",
+      "title": "Cuma namazına yakın dua",
       "lines": [
         {
           "arabic": "لاَ إِلٰهَ إِلاَّ ٱللَّهُ",
@@ -275,7 +275,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "اَللَّهُمَّ ٱجْعَلْ صَلاَتَكَ",
@@ -307,7 +307,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "اَللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ وَعَجِّلْ فَرَجَهُمْ",
@@ -321,7 +321,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "اَللَّهُمَّ ٱجْعَلْنِي مِنْ أَهْلِ ٱلْجَنَّةِ",

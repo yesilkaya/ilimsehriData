@@ -1,8 +1,8 @@
 {
   "id": "101-dua--dua-and-prayers-for-getting-a-child",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Evlat için dua ve namaz",
   "category": "dua",
-  "description": "It is stated in tradition that a man who want his wife to conceive should offer to rak'at Namaz (Prayer) after Juma prayer and lengthen Ruku and Sajdah (prostration) and recite the following prayer",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-e574e330b1f6",
+  "version": "1-e574e330b1f6-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -28,7 +28,7 @@
   },
   "sections": [
     {
-      "title": "Dua and prayers for getting a child",
+      "title": "Evlat için dua ve namaz",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ بِمَا سَأَلَكَ بِهٖ زَكَرِيَّا يَا رَبِّ لَا تَذَرْنِي فَرْداً وَ أَنْتَ خَيْرُ الْوَارِثِيْنَ اَللّٰهُمَّ هَبْ لِي مِنْ لَدُنْكَ ذُرِّيَّةً طَيِّبَةً إِنَّكَ سَمِيْعُ الدُّعَآءِ اَللّٰهُمَّ بِاسْمِكَ اسْتَحْلَلْتُهَا وَ فِي أَمَانَتِكَ أَخَذْتُهَا فَإِنْ قَضَيْتَ فِي رَحِمِهَا وَلَداً فَاجْعَلْهُ غُلَاماً مُبَارَكاً زَكِيّاً وَ لَا تَجْعَلْ لِلشَّيْطَانِ فِيْهِ شِرْكاً وَ لَا نَصِيْبًا.",

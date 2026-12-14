@@ -1,9 +1,9 @@
 {
   "id": "ramadan-dua-moonsighting--dua-4",
-  "title": "Ramadan Moonsighting - Ayyuhal Khalqul Muti",
+  "title": "Ramazan hilali: Eyyühel halkul mutî",
   "category": "dua",
-  "description": "It is recommended, at the sight of the new moon of Ramadhan, to say the supplication number forty-three of the al- Sahifah al-Kamilah al-Sajjadiyyah. Sayyid Ibn Tawus narrated that Imam `Ali ibn al-Husayn Zayn al-Abideen (a.s), once, gazed at the new moon of Ramadhan while he was walking. He therefore stopped and said the following:",
-  "imam": "Imam Zainul Abideen (as)",
+  "description": "",
+  "imam": "İmam Seccad (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/ramadan-dua-moonsighting.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "Ayyuhal Khalqul muti"
   },
   "reciter": "Ayyuhal Khalqul muti",
-  "version": "1-2979c26b4fd1",
+  "version": "1-2979c26b4fd1-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 204728,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Ramadan Moonsighting - Ayyuhal Khalqul Muti",
+      "title": "Ramazan hilali: Eyyühel halkul mutî",
       "lines": [
         {
           "arabic": "أَيّهَا الخَلْقُ المُطِيعُ،",

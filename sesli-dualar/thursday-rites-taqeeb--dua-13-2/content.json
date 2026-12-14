@@ -1,8 +1,8 @@
 {
   "id": "thursday-rites-taqeeb--dua-13-2",
-  "title": "Perşembe dua ve ziyaretleri",
+  "title": "Perşembe'nin son saatleri duası",
   "category": "dua",
-  "description": "Shaykh al-Tusi has recorded that it is recommended to say the following prayer of forgiveness at the last hour of Thursdays:",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/thursday-rites-taqeeb.json",
@@ -11,7 +11,7 @@
     "reciter": "thurlasthour"
   },
   "reciter": "thurlasthour",
-  "version": "1-02130199d66b",
+  "version": "1-02130199d66b-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 101400,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "last hours of Thursday - Dua",
+      "title": "Perşembe'nin son saatleri duası",
       "lines": [
         {
           "arabic": "أَسْتَغْفِرُ ٱللَّهَ الَّذِي لاَ إِلٰهَ إِلاَّ هُوَ",

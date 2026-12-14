@@ -1,9 +1,9 @@
 {
   "id": "101-dua--at-the-time-of-arrival-in-new-place",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Yeni bir yere varınca dua",
   "category": "dua",
-  "description": "Another tradition states that the Holy Prophet (s.a.w.a.) asked Hazrat Ali (a.s.) to recite the following Dua when alighting on a destination that he may avail of all the benefits of the place and remain safe from its mischief.",
-  "imam": "Prophet Muhammad (saw), Imam Ali (as)",
+  "description": "",
+  "imam": "Hz. Muhammed (s.a.v), İmam Ali (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-a0b71ed7285f",
+  "version": "1-a0b71ed7285f-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "At the time of arrival in new place",
+      "title": "Yeni bir yere varınca dua",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ أَنْزِلْنِيْ مُنْزَلًا مُبَارَكًا وَ أَنْتَ خَيْرُ الْمُنْزِلِيْنَ.",

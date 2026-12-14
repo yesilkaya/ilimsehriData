@@ -11,7 +11,7 @@
     "reciter": "ziyarah jamia hojarat"
   },
   "reciter": "ziyarah jamia hojarat",
-  "version": "1-3c02812a9260",
+  "version": "1-3c02812a9260-tr2",
   "hasTiming": true,
   "hasAudio": true,
   "durationMs": 1173120,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Ziyarat Jamia - Kabeera",
+      "title": "Camia-i Kebîre Ziyareti",
       "lines": [
         {
           "arabic": "اَلسَّلاَمُ عَلَيْكُمْ يَا أَهْلَ بَيْتِ ٱلنُّبُوَّةِ",

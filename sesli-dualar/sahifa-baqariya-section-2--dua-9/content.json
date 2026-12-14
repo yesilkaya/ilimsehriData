@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-2--dua-9",
-  "title": "Tahmid, Isti'anah, and Istighfar (Sahifa Baqariya : Dua 9)",
+  "title": "Sahife-i Bakıriyye 9: hamd, istiâne ve istiğfar",
   "category": "dua",
   "description": "(Partial / Incomplete Dua - Text truncated in source.)",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-2.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-0afa9d614269",
+  "version": "1-0afa9d614269-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Tahmid, Isti'anah, and Istighfar (Sahifa Baqariya : Dua 9)",
+      "title": "Sahife-i Bakıriyye 9: hamd, istiâne ve istiğfar",
       "lines": [
         {
           "arabic": "الْحَمْدُ لِلَّهِ نَحْمَدُهُ، وَنَسْتَعِينُهُ، وَنَسْتَغْفِرُهُ، وَنَعُوذُ بِهِ مِنْ شُرُورِ ...",

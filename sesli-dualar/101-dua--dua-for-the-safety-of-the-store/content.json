@@ -1,8 +1,8 @@
 {
   "id": "101-dua--dua-for-the-safety-of-the-store",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Dükkânın korunması için dua",
   "category": "dua",
-  "description": "It is stated in Fiqh ar-Reza, when one packs something with care, wants to keep it safely, then one should recite Ayatul Kursi and one can write Ayatul Kursi and the following Dua and keep it inside, the package. This will keep that merchandise safe from all accidents.",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-dd00b37da793",
+  "version": "1-dd00b37da793-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -28,7 +28,7 @@
   },
   "sections": [
     {
-      "title": "Dua for the safety of the store",
+      "title": "Dükkânın korunması için dua",
       "lines": [
         {
           "arabic": "وَ جَعَلْنَا مِنْۢ بَيْنِ اَيْدِيْهِمْ سَدًّا وَّ مِنْ خَلْفِهِمْ سَدًَّا فَاَغْشَيْنَاهُمْ فَهُمْ لاَ يُبْصِرُوْنَ. لَا ضَيْعَةَ عَلٰي مَا حَفِظَهُ اللهُ. فَاِنْ تَوَلَّوْا فَقُلْ حَسْبِىَ اللهُ، لَآ اِلٰهَ اِلاَّ هُوَ، عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيْمِ.",

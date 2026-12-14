@@ -1,9 +1,9 @@
 {
   "id": "sahifa-fatimiya-dua-on-monday",
-  "title": "Dua of Sayeda Fatima (sa) for Monday",
+  "title": "Hz. Fatıma'nın pazartesi duası",
   "category": "dua",
   "description": "",
-  "imam": "Lady Fatima Zahra (sa)",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-on-monday.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "fatima29"
   },
   "reciter": "fatima29",
-  "version": "1-0082d8906842",
+  "version": "1-0082d8906842-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 69420,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua of Sayeda Fatima (sa) for Monday",
+      "title": "Hz. Fatıma'nın pazartesi duası",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ اِنِّيْ اَسْاَلُكَ قُوَّةً فِيْ عِبَادَتِكَ،",

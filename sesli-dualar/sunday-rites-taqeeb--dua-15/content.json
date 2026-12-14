@@ -1,9 +1,9 @@
 {
   "id": "sunday-rites-taqeeb--dua-15",
-  "title": "Pazar dua ve ziyaretleri",
+  "title": "İmam Ali ziyareti",
   "category": "ziyaret",
   "description": "",
-  "imam": "Imam Ali (as)",
+  "imam": "İmam Ali (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sunday-rites-taqeeb.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "sunday ziyarat imamali as"
   },
   "reciter": "sunday ziyarat imamali as",
-  "version": "1-7955985c481f",
+  "version": "1-7955985c481f-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 104640,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Sunday: Ziyarat of Imam Ali (as)",
+      "title": "İmam Ali ziyareti",
       "lines": [
         {
           "arabic": "اَلسَّلاَمُ عَلَىٰ ٱلشَّجَرَةِ ٱلنَّبَوِيَّةِ",

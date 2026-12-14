@@ -1,9 +1,9 @@
 {
   "id": "sahifa-sajjadiya-dua-45-farewell-to-the-month-of-ramadan",
-  "title": "Sahifa Sajjadia - Dua 45 - Farewell to the Month of Ramadhan",
+  "title": "Sahife-i Seccadiye 45: Ramazan vedası",
   "category": "dua",
-  "description": "This supplication is one of the masterpieces of the Ṣaḥīfah al-Sajjādiyyah. It is a supplication bidding adieu to the blessed month of fasting and self-reformation, a month that is beloved by the friends of Allah. As such, the supplication is read with the sorrow and sadness, just as one would grieve when saying goodbye to an intimate companion or a near relative leaving for a year-long journey.",
-  "imam": "Imam Zainul Abideen (as)",
+  "description": "",
+  "imam": "İmam Seccad (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-sajjadiya-dua-45-farewell-to-the-month-of-ramadan.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "sahifasajjadia 45ramadhanfarewell"
   },
   "reciter": "sahifasajjadia 45ramadhanfarewell",
-  "version": "1-60d15673d352",
+  "version": "1-60d15673d352-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 1274227,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Sahifa Sajjadia - Dua 45 - Farewell to the Month of Ramadhan",
+      "title": "Sahife-i Seccadiye 45: Ramazan vedası",
       "lines": [
         {
           "arabic": "أللَّهُمَّ يَا مَنْ لا يَرْغَبُ فِي الْجَزَاءِ،",

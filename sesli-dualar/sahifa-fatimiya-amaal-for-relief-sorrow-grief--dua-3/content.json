@@ -1,9 +1,9 @@
 {
   "id": "sahifa-fatimiya-amaal-for-relief-sorrow-grief--dua-3",
-  "title": "Dua of Sayeda Fatima (sa) for important matters, seeking relief from sorrow and grief",
+  "title": "Hz. Fatıma'nın önemli işler ve gam için duası",
   "category": "dua",
   "description": "",
-  "imam": "Lady Fatima Zahra (sa)",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-fatimiya-amaal-for-relief-sorrow-grief.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-7b676d764b53",
+  "version": "1-7b676d764b53-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Dua of Sayeda Fatima (sa) for important matters, seeking relief from sorrow and grief",
+      "title": "Hz. Fatıma'nın önemli işler ve gam için duası",
       "lines": [
         {
           "arabic": "بِحَقِّ يٰسۗ وَ الْقُرْآنِ الْحَكِيْمِ، وَ بِحَقِّ طٰہٰ وَ الْقُرْآنِ الْعَظِيْمِ.",

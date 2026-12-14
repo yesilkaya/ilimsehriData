@@ -1,9 +1,9 @@
 {
   "id": "monday-rites-taqeeb--dua-5",
-  "title": "Pazartesi dua ve ziyaretleri",
+  "title": "İmam Hasan ve İmam Hüseyin ziyareti",
   "category": "ziyaret",
   "description": "Ziyarat of Imam Hasan (as) on Monday",
-  "imam": "Imam Hasan (as), Imam Hussain (as)",
+  "imam": "İmam Hasan (a.s), İmam Hüseyin (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/monday-rites-taqeeb.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "monday ziyarat"
   },
   "reciter": "monday ziyarat",
-  "version": "1-08b2079d66ab",
+  "version": "1-08b2079d66ab-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 275256,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Monday Ziyarat of Imam Hassan (as) and Imam Husain (as)",
+      "title": "İmam Hasan ve İmam Hüseyin ziyareti",
       "lines": [
         {
           "arabic": "اَلسَّلاَمُ عَلَيْكَ يَا بْنَ رَسُولِ رَبِّ ٱلْعَالَمِينَ",
@@ -230,7 +230,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "اَلسَّلاَمُ عَلَيْكَ يَا بْنَ رَسُولِ ٱللَّهِ",
@@ -424,7 +424,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "يَا مَوْلاَيَ يَا أَبَا مُحَمَّدٍ",

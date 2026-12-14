@@ -1,9 +1,9 @@
 {
   "id": "sahifa-alaviya-126-dua-day-3-of-month",
-  "title": "Sahifa Alaviya - Dua for 3rd of every month",
+  "title": "Sahife-i Aleviyye: her ayın üçüncü günü duası",
   "category": "dua",
   "description": "",
-  "imam": "Imam Ali (as)",
+  "imam": "İmam Ali (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-alaviya-126-dua-day-3-of-month.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "dayofmonth sa 1"
   },
   "reciter": "dayofmonth sa 1",
-  "version": "1-629c92a13028",
+  "version": "1-629c92a13028-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 527386,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Sahifa Alaviya - Dua for 3rd of every month",
+      "title": "Sahife-i Aleviyye: her ayın üçüncü günü duası",
       "lines": [
         {
           "arabic": "اَلْحَمْدُ لِلهِ الْقائِمِ الدَّائِمِ الْحَكيمِ الْكَريمِ",

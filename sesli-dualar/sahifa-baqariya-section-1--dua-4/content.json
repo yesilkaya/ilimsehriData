@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-1--dua-4",
-  "title": "Qunut with Turbat al-Husayn (for Healing) (Sahifa Baqariya : Dua 4)",
+  "title": "Sahife-i Bakıriyye 4: türbet ile şifa kunutu",
   "category": "dua",
   "description": "",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-1.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-d7d6b63d5361",
+  "version": "1-d7d6b63d5361-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Qunut with Turbat al-Husayn (for Healing) (Sahifa Baqariya : Dua 4)",
+      "title": "Sahife-i Bakıriyye 4: türbet ile şifa kunutu",
       "lines": [
         {
           "arabic": "سُبْحَانَ اللَّهِ مَلِكِ السَّمَاوَاتِ السَّبْعِ وَالْأَرَضِينَ السَّبْعِ وَمَا فِيهِنَّ وَمَا بَيْنَهُنَّ",

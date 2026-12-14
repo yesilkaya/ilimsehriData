@@ -1,8 +1,8 @@
 {
   "id": "friday-rites-taqeeb--dua-41",
-  "title": "Cuma dua ve ziyaretleri",
+  "title": "Cuma namazı",
   "category": "dua",
-  "description": "Salat Jafar Tayyar before Salaat-ul Dhuhr Salats of Masumeen on Friday Salaat Aarabi One of these prayers preferred for Friday is al-Salat al-Kamilah (The Perfect Prayer) that has been mentioned by many master scholars through numerous authentic series of reporters from Imam Ja`far al-Sadiq (peace be upon him) on the authority of his honorable fathers on the authority of the Holy Prophet—Allah’s peace and blessings be upon them all. In this connection, the Holy Prophet (peace and blessings be up",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/friday-rites-taqeeb.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-60184b322829",
+  "version": "1-60184b322829-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Friday - Salaat",
+      "title": "Cuma namazı",
       "lines": [
         {
           "arabic": "سُبْحَانَ ٱللَّهِ وَٱلْحَمْدُ لِلَّهِ",

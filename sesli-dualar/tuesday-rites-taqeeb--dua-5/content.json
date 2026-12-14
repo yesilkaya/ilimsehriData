@@ -1,9 +1,9 @@
 {
   "id": "tuesday-rites-taqeeb--dua-5",
-  "title": "Salı dua ve ziyaretleri",
+  "title": "İmam Seccad, İmam Bakır ve İmam Sadık ziyareti",
   "category": "ziyaret",
   "description": "Ziyarat of Imam Hasan (as) on Monday",
-  "imam": "Imam Zainul Abideen (as), Imam Muhammad Baqir (as), Imam Jafar Sadiq (as)",
+  "imam": "İmam Seccad (a.s), İmam Bakır (a.s), İmam Sadık (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/tuesday-rites-taqeeb.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "tuesday ziyarat"
   },
   "reciter": "tuesday ziyarat",
-  "version": "1-42a6064a4570",
+  "version": "1-42a6064a4570-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 151560,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Tuesday Ziyarat of Imam Zain ul Abideen (as), , Imam Mohammed Baqer (as) and Imam Jafar Sadiq (as)",
+      "title": "İmam Seccad, İmam Bakır ve İmam Sadık ziyareti",
       "lines": [
         {
           "arabic": "اَلسَّلاَمُ عَلَيْكُمْ يَا خُزَّانَ عِلْمِ ٱللَّهِ",

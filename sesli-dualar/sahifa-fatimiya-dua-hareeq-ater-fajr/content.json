@@ -1,9 +1,9 @@
 {
   "id": "sahifa-fatimiya-dua-hareeq-ater-fajr",
-  "title": "Dua Hareeq of Sayeda Fatima (sa) after Fajr",
+  "title": "Hz. Fatıma'nın sabah namazından sonraki Harîk duası",
   "category": "dua",
-  "description": "This supplication is narrated from Imam Sajjad (A.S.), who narrates from his forefathers (peace be upon them), narrates from the Messenger of Allah (peace be upon him), from Almighty Allah; and the section that has been added upon it is by our master, Imam Mahdi (A.S.)",
-  "imam": "Lady Fatima Zahra (sa)",
+  "description": "",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-hareeq-ater-fajr.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "hareeq"
   },
   "reciter": "hareeq",
-  "version": "1-7dfe75d2a10c",
+  "version": "1-7dfe75d2a10c-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 2868114,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Dua Hareeq of Sayeda Fatima (sa) after Fajr",
+      "title": "Hz. Fatıma'nın sabah namazından sonraki Harîk duası",
       "lines": [
         {
           "arabic": "أَللَّهُمَّ إِنّي أَصْبَحْتُ اُشْهِدُكَ وَكَفى بِكَ شَهِيداً",
@@ -219,7 +219,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "يا أَهْلَ التَّقْوى وَأَهْلَ الْمَغْفِرَةِ",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "لا إِلهَ إِلَّا اللهُ وَحْدَهُ لا شَريكَ لَهُ",
@@ -319,7 +319,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "سُبْحانَ اللهِ وَالْحَمْدُ للهِِ وَلا إِلهَ إِلَّا اللهُ وَاللهُ أَكْبَرُ",
@@ -405,7 +405,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "أَللَّهُمَّ صَلِّ عَلى مُحَمَّدٍ وَأَهْلِ بَيْتِ مُحَمَّدٍ الْمُبارَكينَ",
@@ -2678,7 +2678,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "أَللَّهُمَّ رَبَّ النُّورِ الْعَظيمِ",

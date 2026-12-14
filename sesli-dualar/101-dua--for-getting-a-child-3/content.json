@@ -1,8 +1,8 @@
 {
   "id": "101-dua--for-getting-a-child-3",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Evlat için dua (3)",
   "category": "dua",
-  "description": "The following Dua is recommended to be recited 3 times after every Wajib (obligatory) prayer, the person will be bestowed with a child by Almighty God.",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-9f52a53c2a92",
+  "version": "1-9f52a53c2a92-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "For getting a child (3)",
+      "title": "Evlat için dua (3)",
       "lines": [
         {
           "arabic": "رَبِّ لاَ تَذَرْنِىْ فَرْدًا وَّ اَنْتَ خَيْرُ الْوَارِثِيْنَ",

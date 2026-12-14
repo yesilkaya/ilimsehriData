@@ -1,8 +1,8 @@
 {
   "id": "101-dua--for-obedience",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "İtaat için dua",
   "category": "dua",
-  "description": "The following Dua should be recited 7 times after each Wajib prayer and at the time of reciting this Dua one should keep in mind the disobedient child. It is well experienced and effective.",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-5ab8e63db6d0",
+  "version": "1-5ab8e63db6d0-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -28,7 +28,7 @@
   },
   "sections": [
     {
-      "title": "For Obedience",
+      "title": "İtaat için dua",
       "lines": [
         {
           "arabic": "رَبِّ ...اَصْلِحْ لِىْ فِىْ ذُرِّيَّتِىْ، اِنِّىْ تُبْتُ اِلَيْكَ وَ اِنِّىْ مِنَ الْمُسْلِمِيْنَ",

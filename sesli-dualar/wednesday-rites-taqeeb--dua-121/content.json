@@ -1,8 +1,8 @@
 {
   "id": "wednesday-rites-taqeeb--dua-121",
-  "title": "Çarşamba dua ve ziyaretleri",
+  "title": "Çarşamba rızık ameli",
   "category": "dua",
-  "description": "Perform this ritual every Wednesday. From the proven supplications of Shaykh Mufid for seeking rizq / sustenance Recite the Quran Verse 42:19 of sustenance 7 seven times",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/wednesday-rites-taqeeb.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-422492854737",
+  "version": "1-422492854737-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -29,7 +29,7 @@
   },
   "sections": [
     {
-      "title": "Wednesday - Amaal for Rizq / sustenance",
+      "title": "Çarşamba rızık ameli",
       "lines": [
         {
           "arabic": "اَللهُ لَطِيْفٌ بِعِبَادِهِ يَرْزُقُ مَنْ يَشَآءُ وَ هُوَ الْقَوِيُّ الْعَزِيْزُ.",
@@ -43,7 +43,7 @@
       ]
     },
     {
-      "title": "Continue Dua Segments",
+      "title": "",
       "lines": [
         {
           "arabic": "اَللَّهُمَّ اَدِمْ نِعْمَتَكَ وَ الْطُفْ بِنَا فِيْمَا قَدَّرْتَهُ.",

@@ -1,8 +1,8 @@
 {
   "id": "101-dua--for-true-belief-for-one-s-family",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Ailenin doğru inancı için dua",
   "category": "dua",
-  "description": "If the following Dua is recited once every Wajib (obligatory) prayer his wife and children will become true believers.",
+  "description": "",
   "imam": "",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-49f2378dd673",
+  "version": "1-49f2378dd673-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -29,7 +29,7 @@
   },
   "sections": [
     {
-      "title": "For true belief for one's family",
+      "title": "Ailenin doğru inancı için dua",
       "lines": [
         {
           "arabic": "رَبَّنَا هَبْ لَنَا مِنْ اَزْوَاجِنَا وَ ذُرِّيَّاتِنَا قُرَّةَ اَعْيُنٍ وَّ اجْعَلْنَا لِلْمُتَّقِيْنَ اِمَامًا.",

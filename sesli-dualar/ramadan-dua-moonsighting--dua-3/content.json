@@ -1,9 +1,9 @@
 {
   "id": "ramadan-dua-moonsighting--dua-3",
-  "title": "Ramadan Moonsighting - Allahumma Ahillahu Alayna",
+  "title": "Ramazan hilali: Allahümme ehillehu aleyna",
   "category": "dua",
-  "description": "It has been narrated that when the Holy Prophet (a.s) would see the new moon of Ramadhan, he would turn his face to the kiblah direction and say the following:",
-  "imam": "Prophet Muhammad (saw)",
+  "description": "",
+  "imam": "Hz. Muhammed (s.a.v)",
   "source": {
     "page": "https://www.duas.org/data_v2/ramadan-dua-moonsighting.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": "amni moon"
   },
   "reciter": "amni moon",
-  "version": "1-ad5f4ed04a1b",
+  "version": "1-ad5f4ed04a1b-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 91944,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Ramadan Moonsighting - Allahumma Ahillahu Alayna",
+      "title": "Ramazan hilali: Allahümme ehillehu aleyna",
       "lines": [
         {
           "arabic": "اللّهُمّ أَهِلّهُ عَلَيْنَا بِالأَمْنِ وَالإيمَانِ",

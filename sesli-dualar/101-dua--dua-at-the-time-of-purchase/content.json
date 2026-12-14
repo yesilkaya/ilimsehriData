@@ -1,9 +1,9 @@
 {
   "id": "101-dua--dua-at-the-time-of-purchase",
-  "title": "101 Kısa Ehlibeyt Duası",
+  "title": "Alışveriş anında dua (1)",
   "category": "dua",
-  "description": "According to Imam Ja'far-e-Sadiq (a.s.) whenever one buys something one should say Allaho-Akbar thrice and then recite the following prayers:",
-  "imam": "Imam Jafar Sadiq (as)",
+  "description": "",
+  "imam": "İmam Sadık (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/101-dua.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-bcd9f974d83b",
+  "version": "1-bcd9f974d83b-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua at the Time of Purchase (1)",
+      "title": "Alışveriş anında dua (1)",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ إِنِّي اشْتَرَيْتُهٗ أَلْتَمِسُ فِيْهِ مِنْ فَضْلِكَ فَصَلِّ عَلٰى مُحَمَّدٍ وَ آلِ مُحَمَّدٍ اَللّٰهُمَّ فَاجْعَلْ لِي فِيْهِ فَضْلًا اَللّٰهُمَّ إِنِّي اشْتَرَيْتُهٗ أَلْتَمِسُ فِيهِ مِنْ رِزْقِك فَاجْعَلْ فِيهِ رِزْقاً.",

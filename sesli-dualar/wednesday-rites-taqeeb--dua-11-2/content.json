@@ -1,6 +1,6 @@
 {
   "id": "wednesday-rites-taqeeb--dua-11-2",
-  "title": "Çarşamba dua ve ziyaretleri",
+  "title": "Çarşamba sığınma duası",
   "category": "dua",
   "description": "",
   "imam": "",
@@ -11,7 +11,7 @@
     "reciter": "wednesday isteaz"
   },
   "reciter": "wednesday isteaz",
-  "version": "1-a3f95354ccad",
+  "version": "1-a3f95354ccad-tr2",
   "hasTiming": false,
   "hasAudio": true,
   "durationMs": 87456,
@@ -29,7 +29,7 @@
   },
   "sections": [
     {
-      "title": "Wednesday Dua to Seek Protection",
+      "title": "Çarşamba sığınma duası",
       "lines": [
         {
           "arabic": "أُعِيذُ نَفْسِي بِاللهِ الْأَكْبَرِ رَبِّ السَّمَاوَاتِ الْقَائِمَاتِ بِلَا عَمْدٍ",

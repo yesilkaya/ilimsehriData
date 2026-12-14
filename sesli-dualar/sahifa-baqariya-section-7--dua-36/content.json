@@ -1,9 +1,9 @@
 {
   "id": "sahifa-baqariya-section-7--dua-36",
-  "title": "Dua for Preservation of Senses and Health (Sahifa Baqariya : Dua 36)",
+  "title": "Sahife-i Bakıriyye 36: duyuların ve sağlığın korunması",
   "category": "dua",
   "description": "",
-  "imam": "Imam Muhammad Baqir (as)",
+  "imam": "İmam Bakır (a.s)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-baqariya-section-7.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-5b40c05f9ec0",
+  "version": "1-5b40c05f9ec0-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Dua for Preservation of Senses and Health (Sahifa Baqariya : Dua 36)",
+      "title": "Sahife-i Bakıriyye 36: duyuların ve sağlığın korunması",
       "lines": [
         {
           "arabic": "اَللّٰهُمَّ مَتِّعْنِي بِسَمْعِي وَبَصَرِي وَقُوَّتِي مَا أَحْيَيْتَنِي",

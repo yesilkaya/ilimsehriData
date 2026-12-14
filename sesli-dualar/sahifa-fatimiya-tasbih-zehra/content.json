@@ -1,9 +1,9 @@
 {
   "id": "sahifa-fatimiya-tasbih-zehra",
-  "title": "Tasbih of Sayeda Fatima (sa) after every Salaat",
+  "title": "Hz. Fatıma'nın her namazdan sonraki tesbihi",
   "category": "dua",
-  "description": "It is recommended to remain seated facing the Qiblah in the state of Wudhu (ablution), immediately following the completion of an obligatory (wajib) prayer, before changing your posture or speaking. It is highly recommended to use prayer beads made from the earth of Karbala (Turbah / clay of Imam Husayn), or alternatively, your fingers. Recite with presence of mind, focus, and without unnecessary interruption between the counts.",
-  "imam": "Lady Fatima Zahra (sa)",
+  "description": "",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-fatimiya-tasbih-zehra.json",
     "timing": null,
@@ -11,7 +11,7 @@
     "reciter": ""
   },
   "reciter": "",
-  "version": "1-c192c5cba40b",
+  "version": "1-c192c5cba40b-tr2",
   "hasTiming": false,
   "hasAudio": false,
   "durationMs": 0,
@@ -25,7 +25,7 @@
   },
   "sections": [
     {
-      "title": "Tasbih of Sayeda Fatima (sa) after every Salaat",
+      "title": "Hz. Fatıma'nın her namazdan sonraki tesbihi",
       "lines": [
         {
           "arabic": "اللهُ أَكْبَرُ 34x",

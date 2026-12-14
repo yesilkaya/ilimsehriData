@@ -1,20 +1,20 @@
 {
   "id": "sahifa-fatimiya-dua-to request-noble-morals",
-  "title": "Dua of Sayeda Fatima (sa) to seek Noble Morals",
+  "title": "Hz. Fatıma'nın güzel ahlak duası",
   "category": "dua",
-  "description": "To seek noble moral qualities and good deeds",
-  "imam": "Lady Fatima Zahra (sa)",
+  "description": "",
+  "imam": "Hz. Fatıma Zehra (s.a)",
   "source": {
     "page": "https://www.duas.org/data_v2/sahifa-fatimiya-dua-to%20request-noble-morals.json",
     "timing": null,
-    "audio": "https://mp3.duas.org/Fatima/fatima3.mp3",
+    "audio": null,
     "reciter": "fatima3"
   },
   "reciter": "fatima3",
-  "version": "1-cd83152832b7",
+  "version": "1-cd83152832b7-tr2",
   "hasTiming": false,
-  "hasAudio": true,
-  "durationMs": 129558,
+  "hasAudio": false,
+  "durationMs": 0,
   "purposes": [
     "ahlak"
   ],
@@ -27,7 +27,7 @@
   },
   "sections": [
     {
-      "title": "Dua of Sayeda Fatima (sa) to seek Noble Morals",
+      "title": "Hz. Fatıma'nın güzel ahlak duası",
       "lines": [
         {
           "arabic": "اَللَّهُمَّ بِعِلْمِكَ الْغَيْبَ",
